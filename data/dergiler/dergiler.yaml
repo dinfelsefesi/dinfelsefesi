@@ -1741,3 +1741,154 @@
     scopus: null
   yayin_modeli: Süreli Yayın (Nisan - Ekim)
   listeye_giris: elle   # Abdullah Akgül'ün isteğiyle eklendi (4 Kasım 2026); ad, dizin ve gönderim bilgisi gece taramasında DergiPark'tan okunur
+# 28 Kasım 2026: Din felsefesi sekmesine düşen makalelerin yayımlandığı dergiler listeye eklendi.
+# Ölçüt: akademisyenin bir makalesi başlıklara bağlanmışsa ya da anahtar kelimesinde din felsefesi geçiyorsa, yayımlandığı dergi din felsefesi yayını kabul ediyor sayılır.
+# Dizin, yayın modeli ve gönderim durumu gece taramasıyla dolar.
+- kod: afes
+  ad: "Afro Eurasian Studies"
+  link: https://dergipark.org.tr/tr/pub/afes
+  listeye_giris: tarama
+- kod: aicusbed
+  ad: "Ağrı İbrahim Çeçen Üniversitesi Sosyal Bilimler Enstitüsü Dergisi"
+  link: https://dergipark.org.tr/tr/pub/aicusbed
+  listeye_giris: tarama
+- kod: anemon
+  ad: "Anemon Muş Alparslan Üniversitesi Sosyal Bilimler Dergisi"
+  link: https://dergipark.org.tr/tr/pub/anemon
+  listeye_giris: tarama
+- kod: apjir
+  ad: "Akademik Platform İslami Araştırmalar Dergisi"
+  sahip: "Akademik Perspektif Derneği"
+  link: https://dergipark.org.tr/tr/pub/apjir
+  listeye_giris: tarama
+- kod: beytulhikme
+  ad: "Beytulhikme An International Journal of Philosophy"
+  sahip: "Asos Yayınları"
+  link: https://dergipark.org.tr/tr/pub/beytulhikme
+  listeye_giris: tarama
+- kod: busbed
+  ad: "Bingöl Üniversitesi Sosyal Bilimler Enstitüsü Dergisi"
+  link: https://dergipark.org.tr/tr/pub/busbed
+  listeye_giris: tarama
+- kod: edid
+  ad: "Edebali İslamiyat Dergisi"
+  sahip: "Bilecik Şeyh Edebali Üniversitesi"
+  link: https://dergipark.org.tr/tr/pub/edid
+  listeye_giris: tarama
+- kod: emakalat
+  ad: "e-Makalat Mezhep Araştırmaları Dergisi"
+  sahip: "Ahmet İshak DEMİR"
+  link: https://dergipark.org.tr/tr/pub/emakalat
+  listeye_giris: tarama
+- kod: entelekya
+  ad: "Entelekya Logico-Metaphysical Review"
+  sahip: "İlyas ALTUNER"
+  link: https://dergipark.org.tr/tr/pub/entelekya
+  listeye_giris: tarama
+- kod: firatsbed
+  ad: "Fırat Üniversitesi Sosyal Bilimler Dergisi"
+  link: https://dergipark.org.tr/tr/pub/firatsbed
+  listeye_giris: tarama
+- kod: gopsbad
+  ad: "Sosyal Bilimler Araştırmaları Dergisi"
+  link: https://dergipark.org.tr/tr/pub/gopsbad
+  listeye_giris: tarama
+- kod: gumusmaviatlas
+  ad: "Mavi Atlas"
+  sahip: "Gümüşhane Üniversitesi"
+  link: https://dergipark.org.tr/tr/pub/gumusmaviatlas
+  listeye_giris: tarama
+- kod: hafizadergisi
+  ad: "HAFIZA"
+  sahip: "Akif AKTO"
+  link: https://dergipark.org.tr/tr/pub/hafizadergisi
+  listeye_giris: tarama
+- kod: ibad
+  ad: "IBAD Sosyal Bilimler Dergisi"
+  sahip: "Hayrullah KAHYA"
+  link: https://dergipark.org.tr/tr/pub/ibad
+  listeye_giris: tarama
+- kod: ictimaiyat
+  ad: "İçtimaiyat"
+  sahip: "Esengul Kara"
+  link: https://dergipark.org.tr/tr/pub/ictimaiyat
+  listeye_giris: tarama
+- kod: intjscs
+  ad: "International Journal of Sport Culture and Science"
+  sahip: "Uluslararası Bilim Kültür ve Spor Derneği (UBİKS)"
+  link: https://dergipark.org.tr/tr/pub/intjscs
+  listeye_giris: tarama
+- kod: kaygi
+  ad: "Kaygı. Bursa Uludağ Üniversitesi Fen-Edebiyat Fakültesi Felsefe Dergisi"
+  sahip: "Bursa Uludağ Üniversitesi"
+  link: https://dergipark.org.tr/tr/pub/kaygi
+  listeye_giris: tarama
+- kod: kilissbd
+  ad: "Kilis 7 Aralık Üniversitesi Sosyal Bilimler Dergisi"
+  sahip: "Kilis 7 Aralık Üniversitesi"
+  link: https://dergipark.org.tr/tr/pub/kilissbd
+  listeye_giris: tarama
+- kod: korkutataturkiyat
+  ad: "Korkut Ata Türkiyat Araştırmaları Dergisi"
+  link: https://dergipark.org.tr/tr/pub/korkutataturkiyat
+  listeye_giris: tarama
+- kod: maed
+  ad: "MAKÜ-Mehmet Akif Ersoy Dergisi"
+  sahip: "Burdur Mehmet Akif Ersoy Üniversitesi"
+  link: https://dergipark.org.tr/tr/pub/maed
+  listeye_giris: tarama
+- kod: metazihin
+  ad: "MetaZihin: Yapay Zeka ve Zihin Felsefesi Dergisi"
+  sahip: "Murat ARICI"
+  link: https://dergipark.org.tr/tr/pub/metazihin
+  listeye_giris: tarama
+- kod: mjss
+  ad: "MANAS Sosyal Araştırmalar Dergisi"
+  link: https://dergipark.org.tr/tr/pub/mjss
+  listeye_giris: tarama
+- kod: muhafazakar
+  ad: "Muhafazakar Düşünce Dergisi"
+  sahip: "Kadim Yayınları"
+  link: https://dergipark.org.tr/tr/pub/muhafazakar
+  listeye_giris: tarama
+- kod: mukaddime
+  ad: "Mukaddime"
+  link: https://dergipark.org.tr/tr/pub/mukaddime
+  listeye_giris: tarama
+- kod: nohusosbil
+  ad: "Niğde Ömer Halisdemir Üniversitesi Sosyal Bilimler Enstitüsü Dergisi"
+  link: https://dergipark.org.tr/tr/pub/nohusosbil
+  listeye_giris: tarama
+- kod: opus
+  ad: "OPUS Uluslararası Toplum Araştırmaları Dergisi"
+  sahip: "İdeal Kent Yayınları"
+  link: https://dergipark.org.tr/tr/pub/opus
+  listeye_giris: tarama
+- kod: pesausad
+  ad: "PESA Uluslararası Sosyal Araştırmalar Dergisi"
+  link: https://dergipark.org.tr/tr/pub/pesausad
+  listeye_giris: tarama
+- kod: sbe
+  ad: "Süleyman Demirel Üniversitesi Sosyal Bilimler Enstitüsü Dergisi"
+  link: https://dergipark.org.tr/tr/pub/sbe
+  listeye_giris: tarama
+- kod: sinopusd
+  ad: "Sinop Üniversitesi Sosyal Bilimler Dergisi"
+  sahip: "Sinop Üniversitesi"
+  link: https://dergipark.org.tr/tr/pub/sinopusd
+  listeye_giris: tarama
+- kod: tudear
+  ad: "Türkiye Din Eğitimi Araştırmaları Dergisi"
+  sahip: "Mehmet BAHÇEKAPILI"
+  link: https://dergipark.org.tr/tr/pub/tudear
+  listeye_giris: tarama
+- kod: ujte
+  ad: "Universal Journal of Theology"
+  sahip: "İsmail ŞİMŞEK"
+  link: https://dergipark.org.tr/tr/pub/ujte
+  listeye_giris: tarama
+- kod: usb
+  ad: "Çanakkale Onsekiz Mart Üniversitesi Uluslararası Sosyal Bilimler Dergisi"
+  sahip: "Çanakkale Onsekiz Mart Üniversitesi"
+  link: https://dergipark.org.tr/tr/pub/usb
+  listeye_giris: tarama
