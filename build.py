@@ -1713,7 +1713,7 @@ def render_fis(tur, k) -> str:
     else:
         duzey = {"giris": "giriş düzeyi", "ileri": "ileri düzey"}.get(h.get("duzey"), "")
         bas = (f"<h1>{e(h['baslik'])}{taslak_etiketi(h)}</h1>"
-               f"<p class='alt-ad'>{e(h['eser_turu']).capitalize()} · {e(h['yil'])}{' · ' + duzey if duzey else ''}</p>")
+               f"<p class='alt-ad'>{e(ESER_TUR_AD.get(h['eser_turu'], str(h['eser_turu']).capitalize()))} ·{e(h['yil'])}{' · ' + duzey if duzey else ''}</p>")
         hedef = eser_baglantisi(h)
         erisim = ""
         if hedef:
@@ -1872,6 +1872,7 @@ KISI_JS = """<script>
 </script>"""
 
 
+ESER_TUR_AD = {"kitap": "Kitap", "kitap-bolumu": "Kitap bölümü", "makale": "Makale", "bildiri": "Bildiri", "tez": "Tez"}
 TUR_SIRA = {"kitap": 0, "kitap-bolumu": 1, "makale": 2, "bildiri": 3, "tez": 4}
 TUR_COGUL = [("kitap", "Kitaplar"), ("kitap-bolumu", "Kitap bölümleri"), ("makale", "Makaleler"),
              ("bildiri", "Bildiriler"), ("tez", "Tezler")]
@@ -1950,7 +1951,7 @@ def eser_ogeleri() -> list:
 def eser_satiri(k) -> str:
     h = FIS[("eser", k)]
     yazar = ", ".join(bag("kisi", y) for y in liste(h.get("yazar")))
-    bilgi = [yazar, e(h.get("yil")), e(str(h.get("eser_turu", "")).capitalize())]
+    bilgi = [yazar, e(h.get("yil")), e(ESER_TUR_AD.get(h.get("eser_turu"), str(h.get("eser_turu", "")).capitalize()))]
     duzey = {"giris": "giriş düzeyi", "ileri": "ileri düzey"}.get(h.get("duzey"))
     if duzey:
         bilgi.append(duzey)

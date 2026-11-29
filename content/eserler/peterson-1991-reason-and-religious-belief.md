@@ -11,7 +11,7 @@ acik_erisim: hayır
 duzey: giris
 turkce_cevirisi: "Akıl ve İnanç: Din Felsefesine Giriş, çev. Rahim Acar, İstanbul: Küre, 2006"
 ilgili_terimler: [teodise]
-basliklar: [kotuluk-problemi]
+basliklar: [kotuluk-problemi, din-felsefesi-tanim-yontem-tarih]
 imza: dinfelsefesi.com.tr
 durum: taslak
 guncelleme: 2026-10-20
