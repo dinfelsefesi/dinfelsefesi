@@ -1114,6 +1114,29 @@
   "gun": "2026-12-09"
  },
  {
+  "date": "2025-08-28",
+  "title_tr": "Richard Dawkins’te Argumentum Ad Hominem: Ateizm Argümanları Kapsamında Bir Analiz",
+  "title_en": "Argumentum Ad Hominem in Richard Dawkins: An Analysis in Terms of Arguments for Atheism",
+  "lang": "tr",
+  "authors": "Fatma Yüce",
+  "journal": "İlahiyat Tetkikleri Dergisi",
+  "year": "2025",
+  "doi": "",
+  "url": "https://dergipark.org.tr/en/pub/ilted/article/1649569",
+  "open_access": "evet",
+  "lead": "Biyolog ve doğa bilimci olan Richard Dawkins, yeni ateizmin en önemli temsilcilerinden biridir.",
+  "summary_tr": "Biyolog ve doğa bilimci olan Richard Dawkins, yeni ateizmin en önemli temsilcilerinden biridir. Varoluşsal sorulara Tanrı ve dinden bağımsız cevaplar üreten Dawkins, yeni ateizmin argümanlarını tüm dünyada popüler hale getirmiştir. Dawkins ateistik argümanlarını savunmak için bilim, felsefe ve mantığı bir araç olarak kullanmıştır. Bu durum onun birçok mantık hatası yapmasına neden olmuştur. Bu çalışma Dawkins’in en çok yaptığı informel mantık hatası argumentum ad homineme odaklanmaktadır. Makalenin özgün taraflarından biri daha önce çalışılmamış olan bu konuyu ele almasıdır.\n\nAyrıca makalenin teorik kısmını oluşturan birinci bölümde literatürdeki tasniflerden farklı olarak daha açıklayıcı olduğu düşünülen yeni bir tasnif önerilmiş ve önerilen her bir alt tür için çıkarım biçimleri formülize edilmiştir. Makalenin uygulama kısmını oluşturan ikinci bölümde ad hominem Dawkins’in yeni ateistik argümanlarına uygulanmıştır. Bunun neticesinde Dawkins’in kişi karalama mantık hatasının dindara ve ilahiyatçıya yönelik olduğu, kişi karalamanın ötesinde Tanrı’yı da hedef aldığı tespit edilmiş ve bu kapsamda yeni türler önerilmiştir.\n\nDindar karalama mantık hatası için argumentum ad religiosum, ilahiyatçı karalama mantık hatası için argumentum ad theologum ve Tanrı karalama mantık hatası için argumentum ad deum türleri önerilmiş, önerilen yeni türler tanımlanmış ve çıkarsama biçimleri formülize edilmiştir. Makalede yöntem olarak literatür analizi kullanılmıştır.",
+  "why_tr": "",
+  "tags": [
+   "Ateizm",
+   "Mantık Hatası",
+   "Richard Dawkins",
+   "Argumentum Ad Hominem"
+  ],
+  "otomatik": true,
+  "gun": "2026-12-10"
+ },
+ {
   "date": "2025-06-25",
   "title_tr": "Epistemik Belirsizlikten Ahlaki Yükümlülüğe: İhtiyat İlkesi ve İnanma İradesi Argümanı",
   "title_en": "",
@@ -1132,7 +1155,7 @@
    "ihtiyat ilkesi",
    "çevre etiği"
   ],
-  "gun": "2026-12-10",
+  "gun": "2026-12-11",
   "lang": "tr"
  },
  {
@@ -1154,7 +1177,7 @@
    "tabiî hukuk",
    "vahiy ve akıl"
   ],
-  "gun": "2026-12-11",
+  "gun": "2026-12-12",
   "lang": "tr"
  }
 ]
