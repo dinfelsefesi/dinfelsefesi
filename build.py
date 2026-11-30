@@ -1768,10 +1768,16 @@ def render_dizin(tur) -> str:
     elif not kimlikler:
         icerik = '<p class="giris">Henüz fiş eklenmedi.</p>'
     say = "" if tur == "kisi" else f' <span class="say">{len(kimlikler)} fiş</span>'
-    body = f'<h1>{basliklar[0]}</h1><details class="acik-not"><summary>Açıklamayı oku</summary><p class="aciklama-kisa">{basliklar[1]}{say}{" " + KISI_ACIKLAMA if tur == "kisi" else ""}</p></details>{icerik}'
+    giris = f'<p class="giris">{e(KISI_GIRIS)}</p>' if tur == "kisi" and KISI_GIRIS else ""
+    body = f'<h1>{basliklar[0]}</h1>{giris}<details class="acik-not"><summary>Açıklamayı oku</summary><p class="aciklama-kisa">{basliklar[1]}{say}{" " + KISI_ACIKLAMA if tur == "kisi" else ""}</p></details>{icerik}'
+    if tur == "kisi":
+        return page(f"Türkiye'de Din Felsefesi Akademisyenleri · {SITE_NAME}", body, KLASOR[tur], canonical=f"{SITE_URL}/{KLASOR[tur]}/",
+                    desc=f"Türkiye'deki üniversitelerde din felsefesi alanında çalışan {KISI_SAYI} akademisyenin listesi. Unvan, üniversite, fakülte, yayınlar ve çalışma konuları.")
     return page(f"{basliklar[0]} · {SITE_NAME}", body, KLASOR[tur], canonical=f"{SITE_URL}/{KLASOR[tur]}/")
 
 KISI_ACIKLAMA = ""
+KISI_GIRIS = ""
+KISI_SAYI = 0
 KAPSAM = [("turkiye", "Türkiye akademisi"), ("uluslararasi", "Uluslararası akademi")]
 YOK_PROFIL = "https://akademik.yok.gov.tr/academician-details?authorGuidId="
 
@@ -1798,7 +1804,12 @@ def turkiye_listesi() -> tuple[str, int]:
                         f'<td data-etiket="Üniversite">{e(p.get("universite"))}</td>'
                         f'<td data-etiket="Fakülte">{e(p.get("fakulte"))}</td></tr>')
     tarih = tr_date(str(veri.get("tarih"))) if veri.get("tarih") else ""
-    global KISI_ACIKLAMA
+    global KISI_ACIKLAMA, KISI_GIRIS, KISI_SAYI
+    n_uni = len({p.get("universite") for p in kisiler if p.get("universite")})
+    KISI_SAYI = len(kisiler)
+    KISI_GIRIS = (f"Bu sayfada Türkiye'deki üniversitelerde din felsefesi alanında çalışan {len(kisiler)} akademisyen yer alıyor. "
+                  f"Akademisyenler {n_uni} farklı üniversitede görev yapıyor. Her birinin sayfasında unvanı, bağlı olduğu fakülte, "
+                  f"din felsefesi alanındaki yayınları ve çalıştığı konular bulunuyor.")
     KISI_ACIKLAMA = (f'Türkiye\'deki üniversitelerde din felsefesi alanında çalışan öğretim elemanları. '
            f'Liste, YÖK Akademik\'te bilim alanı olarak İlahiyat Temel Alanı\'nda Din Felsefesi\'ni işaretlemiş akademisyenler ile '
            f'İlahiyat Temel Alanı\'nda Felsefe ve Din Bilimleri ya da Sosyal, Beşeri ve İdari Bilimler Temel Alanı\'nda Felsefe alanında '
@@ -4655,7 +4666,7 @@ def render_alt_ag(items, tur_, k) -> str:
 {ag_araci(v)}
 {liste_}"""
     return page(f"{ad_} · İlişki ağı · {SITE_NAME}", body, "ag", desc=f"{ad_} {tanim} bağlı kavram, kişi ve eserlerin ağı.",
-                canonical=ag_adresi(tur_, k), dizinleme=AKADEMI_ACIK or tur_ != "kisi-tr")
+                canonical=ag_adresi(tur_, k), dizinleme=False)  # 30.11.2026: ağ alt sayfaları zayıf içerikli, asıl fiş sayfalarıyla yarışmasın
 
 
 # ---------------------------------------------------------------- dergiler
@@ -5482,7 +5493,7 @@ def main() -> None:
     # Site haritası ve robots.txt. Deneme yayınında (NOINDEX) sayfalar yine taranabilir ama "noindex" etiketi
     # yüzünden dizine eklenmez; yayına geçildiğinde yalnızca NOINDEX kapatılır.
     harita = "".join(f"<url><loc>{e(SITE_URL + '/' + (y + '/' if y else ''))}</loc></url>" for y in SAYFALAR
-                     if AKADEMI_ACIK or not y.startswith(("kisiler/akademi/", "ag/kisiler/akademi/")))
+                     if (AKADEMI_ACIK or not y.startswith("kisiler/akademi/")) and not y.startswith("ag/"))
     (OUT / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n'
                                      f'<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{harita}</urlset>\n', encoding="utf-8")
     (OUT / "robots.txt").write_text(f"User-agent: *\nAllow: /\n\nSitemap: {SITE_URL}/sitemap.xml\n", encoding="utf-8")
