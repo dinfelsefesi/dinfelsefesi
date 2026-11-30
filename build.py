@@ -1593,7 +1593,8 @@ def render_basliklar() -> str:
             'Kartlardaki çizimler başlıkların konusunu simgeler. '
             f'Başlıklarda geçen kavramların tanımları <a href="{SITE_URL}/terimler/">terimler</a> dizinindedir.</p></details>'
             + baslik_secici() + harita_html() + BASLIK_SEC_JS)
-    return page(f"Başlıklar · {SITE_NAME}", body, "basliklar", canonical=f"{SITE_URL}/basliklar/")
+    return page("Din Felsefesi Konuları ve Ana Başlıkları", body, "basliklar", canonical=f"{SITE_URL}/basliklar/",
+                desc="Din felsefesinin ana başlıkları. Tanrı'nın varlığının delilleri, kötülük problemi, dinî tecrübe, özgürlük, ibadet ve diğer konular; her başlıkta kişiler, eserler ve makaleler.")
 
 
 # ---------------------------------------------------------------- fiş sayfaları
@@ -1771,7 +1772,7 @@ def render_dizin(tur) -> str:
     giris = f'<p class="giris">{e(KISI_GIRIS)}</p>' if tur == "kisi" and KISI_GIRIS else ""
     body = f'<h1>{basliklar[0]}</h1>{giris}<details class="acik-not"><summary>Açıklamayı oku</summary><p class="aciklama-kisa">{basliklar[1]}{say}{" " + KISI_ACIKLAMA if tur == "kisi" else ""}</p></details>{icerik}'
     if tur == "kisi":
-        return page(f"Türkiye'de Din Felsefesi Akademisyenleri · {SITE_NAME}", body, KLASOR[tur], canonical=f"{SITE_URL}/{KLASOR[tur]}/",
+        return page("Türkiye'de Din Felsefesi Akademisyenleri", body, KLASOR[tur], canonical=f"{SITE_URL}/{KLASOR[tur]}/",
                     desc=f"Türkiye'deki üniversitelerde din felsefesi alanında çalışan {KISI_SAYI} akademisyenin listesi. Unvan, üniversite, fakülte, yayınlar ve çalışma konuları.")
     return page(f"{basliklar[0]} · {SITE_NAME}", body, KLASOR[tur], canonical=f"{SITE_URL}/{KLASOR[tur]}/")
 
@@ -2783,7 +2784,8 @@ def render_tezler() -> str:
             f'<div class="eser-ust"><p class="eser-sayi"><span id="tez-say"></span></p>{siralama}</div>'
             f'<ul class="eser-liste tez-liste eser-numarali">{"".join(satirlar)}</ul>'
             f'<p class="giris eser-bos" hidden>Seçime uyan tez bulunamadı.</p>')
-    return page(f"Tezler · {SITE_NAME}", body + TEZ_JS, "tezler", canonical=f"{SITE_URL}/tezler/")
+    return page("Din Felsefesi Tezleri", body + TEZ_JS, "tezler", canonical=f"{SITE_URL}/tezler/",
+                desc="Din felsefesi akademisyenlerinin danışmanlığını yaptığı yüksek lisans ve doktora tezleri. Tamamlanan ve devam eden tezler, danışman ve yıl bilgisiyle.")
 
 
 TEZ_JS = """<script>
@@ -2902,7 +2904,8 @@ def render_eserler() -> str:
             f'<ul class="eser-liste eser-numarali">{temel}{turkce}</ul>'
             f'<p class="giris eser-bos" hidden>Seçime uyan eser bulunamadı.</p>'
             '<button type="button" class="yukari-cik" hidden aria-label="Başa dön">\u2191</button>')
-    return page(f"Eserler · {SITE_NAME}", body + ESER_JS, "eserler", canonical=f"{SITE_URL}/eserler/")
+    return page("Din Felsefesi Eserleri ve Makaleleri", body + ESER_JS, "eserler", canonical=f"{SITE_URL}/eserler/",
+                desc="Türkiye akademisindeki din felsefecilerinin eserleri ve Türkiye'de yayımlanan din felsefesi makaleleri. Konu başlıklarına ve eser türlerine göre listelenir.")
 
 
 ESER_JS = """<script>
@@ -4363,7 +4366,7 @@ def render_akademisyen(s: str, items=None) -> str:
         body = body.replace(alt.group(0), "").replace("<!--ALTNOT-->", '<p class="aciklama-kisa">' + alt.group(1) + "</p>")
     else:
         body = body.replace("<!--ALTNOT-->", "")
-    return page(f'{p["ad"]} · {SITE_NAME}', body, "kisiler", desc=desc, canonical=akademi_url(s), jsonld=jl, dizinleme=AKADEMI_ACIK)
+    return page(f'{p["ad"]} · Din Felsefesi Akademisyeni', body, "kisiler", desc=desc, canonical=akademi_url(s), jsonld=jl, dizinleme=AKADEMI_ACIK)
 
 
 # ---------------------------------------------------------------- ilişki ağı
@@ -4933,7 +4936,7 @@ def render_dergiler() -> str:
             f'<ul class="d-liste">{satirlar}</ul><p class="giris d-bos" hidden>Seçime uyan dergi bulunamadı. Bir süzgeci kaldırmayı deneyin.</p>')
     gorsel = paylasim_gorseli("dergiler", "dinfelsefesi.com.tr", "Türkiye'de din felsefesi makalesi yayımlayan dergiler",
                               "Dizinler, yayın ayları, gönderim durumu ve makaleler")
-    return page(f"Dergiler · {SITE_NAME}", body + DERGI_JS, "dergiler", canonical=f"{SITE_URL}/dergiler/",
+    return page("Türkiye'de Din Felsefesi Dergileri", body + DERGI_JS, "dergiler", canonical=f"{SITE_URL}/dergiler/",
                 desc="Türkiye'de din felsefesi makalesi yayımlayan dergiler: dizinler, yayın ayları, gönderim durumu ve yayımlanan makaleler.",
                 gorsel=gorsel)
 
