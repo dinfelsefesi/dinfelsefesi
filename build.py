@@ -5230,11 +5230,10 @@ def akademide_bu_ay_html() -> str:
     yayin = [m for m in dp_veri() if (m.get("yayim") if yayim_var else len(str(m.get("tarih") or "")) >= 10)
              and (m["konular"] or m["ilgili"])]
     yayin.sort(key=lambda m: m["tarih"], reverse=True)
-    # Bu ay ya da geçen ay en az üç çalışma yayımlandıysa yalnızca o ayın çalışmaları gösterilir ve başlıkta ay yazar
+    # Son dört ayın en yenisinde en az üç çalışma yayımlandıysa yalnızca o ayın çalışmaları gösterilir ve başlıkta ay yazar
     yayin_ayi = ""
     if yayim_var:
-        gecen = (bugun_.replace(day=1) - timedelta(days=1))
-        for y_, a_ in ((bugun_.year, bugun_.month), (gecen.year, gecen.month)):
+        for y_, a_ in son_aylar(bugun_):
             o_ay = [m for m in yayin if m["tarih"][:7] == f"{y_}-{a_:02d}"]
             if len(o_ay) >= 3:
                 yayin, yayin_ayi = o_ay, f"{AYLAR[a_ - 1]} {y_}"
@@ -5308,6 +5307,17 @@ def ozet_kisalt(metin: str, en_cok: int = 250) -> str:
     return kes.rstrip(",;:") + "…"
 
 
+def son_aylar(bugun_, n=4):
+    """Bu aydan başlayarak geriye n ay: (yıl, ay). Ay başında yeni ayın çalışmaları henüz yokken
+    önceki ayların çalışmaları karışık liste yerine kendi ay başlığıyla görünür."""
+    y_, a_ = bugun_.year, bugun_.month
+    for _ in range(n):
+        yield y_, a_
+        a_ -= 1
+        if a_ == 0:
+            y_, a_ = y_ - 1, 12
+
+
 def ana_notlar_html(items) -> str:
     """Ana sayfada üç kısa not kutusu: günün makalesi, tebrikler, son yayımlananlar."""
     from datetime import date
@@ -5334,9 +5344,8 @@ def ana_notlar_html(items) -> str:
     yayin = [m for m in dp_veri() if (m.get("yayim") if yayim_var else len(str(m.get("tarih") or "")) >= 10) and (m["konular"] or m["ilgili"])]
     yayin.sort(key=lambda m: m["tarih"], reverse=True)
     yayin_ayi = ""
-    if yayim_var:  # bu ay ya da geçen ay en az üç çalışma yayımlandıysa yalnızca o ayın çalışmaları gösterilir
-        gecen = (bugun_.replace(day=1) - timedelta(days=1))
-        for y_, a_ in ((bugun_.year, bugun_.month), (gecen.year, gecen.month)):
+    if yayim_var:  # son dört ayın en yenisinde en az üç çalışma yayımlandıysa yalnızca o ayın çalışmaları gösterilir
+        for y_, a_ in son_aylar(bugun_):
             o_ay = [m for m in yayin if m["tarih"][:7] == f"{y_}-{a_:02d}"]
             if len(o_ay) >= 3:
                 yayin, yayin_ayi = o_ay, f"{AYLAR[a_ - 1]} {y_}"
