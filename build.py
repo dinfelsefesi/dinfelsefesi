@@ -1325,7 +1325,7 @@ SAYFALAR = []  # site haritasına girecek sayfalar (yönlendirmeler hariç)
 
 _ATLA_ETIKET = re.compile(r"<(script|style|pre|code|textarea)\b", re.I)
 _BLOK = re.compile(r"</?(p|li|h[1-6]|div|td|th|dt|dd|section|article|blockquote|figcaption|ul|ol|br)\b", re.I)
-_KESME = re.compile(r"(?<=\w)(?:'|&#x27;|&#39;)(?=\w)")
+_KESME = re.compile(r"(?:(?<=\w)|^)(?:'|&#x27;|&#39;)(?=\w)")  # ^: bağlantıdan hemen sonra gelen ek (Plantinga</a>'nın)
 _TIRNAK = re.compile(r'"|&quot;|&#34;')
 
 
