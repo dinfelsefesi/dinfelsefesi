@@ -648,7 +648,7 @@ table.kisiler tbody tr:target{background:var(--accent-soft)}
 .kv2-bag{display:flex;flex-wrap:wrap;align-items:center;gap:.6rem .6rem;margin:1.1rem 0 0;padding:.95rem 0 0 .9rem;background:linear-gradient(90deg,var(--gold-logo),rgba(201,162,75,.12)) top/100% 1px no-repeat}
 .kv2-ik{display:inline-flex;align-items:center;padding:0 .2rem;border:0;text-decoration:none;color:var(--ink)}
 /* bağlantı simgeleri: çerçevesiz, tek renk (sitenin altını) */
-.kv2-ik b{display:inline-flex;align-items:center;justify-content:center;min-width:0;height:2.2rem;color:var(--gold);font:700 .85rem var(--sans);font-style:normal;letter-spacing:0;
+.kv2-ik b{display:inline-flex;align-items:center;justify-content:center;min-width:0;height:2.2rem;color:var(--gold-logo);font:700 .85rem var(--sans);font-style:normal;letter-spacing:0;
   background:none!important;border:0!important;border-radius:0!important;box-shadow:none!important;transition:transform .15s,filter .15s}
 .kv2-ik:hover b,.kv2-ik:focus-visible b{transform:translateY(-2px);filter:brightness(.88)}
 .kv2-ik b svg{width:1.4rem;height:1.4rem}
@@ -900,7 +900,7 @@ aside.yan ul.calisan-liste li .say{font-size:.8rem;color:var(--ink-soft);font-va
 .hk-ad{display:block;font-family:var(--display);font-size:1.3rem;margin-bottom:.35rem}
 .hk-acik{display:block;font-size:.95rem;color:var(--ink-soft);line-height:1.45}
 .harita-gorsel{padding:0;overflow:hidden}
-.hk-resim{display:block;background:#eef1f5;border-bottom:1px solid var(--rule)}
+.hk-resim{display:block;background:var(--panel);border-bottom:1px solid var(--rule)}
 .hk-resim svg{display:block;width:100%;height:auto}
 .harita-gorsel .hk-ad{margin:0;padding:.7rem 1.1rem .8rem}
 .kb-yillar{margin:.6rem 0 .8rem}.kb-yillar button{font-family:var(--sans);font-size:.82rem;padding:.22rem .6rem;border-radius:6px}
@@ -1052,10 +1052,16 @@ a.ic-bag{text-decoration-style:dotted}
 .pano-ust .durum-satiri{font-family:var(--sans);font-size:.86rem;font-style:normal;letter-spacing:.02em}
 .pano-kapilar{grid-template-columns:repeat(6,minmax(0,1fr));gap:.8rem;margin:1rem 0}
 .pano-kapilar .hk-ad{padding:.5rem .7rem .6rem;font-size:1.05rem}
-.pano-notlar{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem;margin:0 0 1.4rem}
+.pano-notlar{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr) minmax(0,1fr);gap:1rem;margin:0 0 1.4rem;align-items:start}
 .pano-notlar .gn-kart{padding:1rem 1.1rem}
-.pano-notlar .gn-kart h3{font-family:var(--sans);font-weight:700;font-size:.78rem;letter-spacing:.09em;text-transform:uppercase;color:var(--accent);margin:0 0 .75rem;padding-bottom:.55rem;border-bottom:1px solid var(--gold-logo)}
-.pano-notlar .gn-kart h3 .gn-ay{font-weight:400;letter-spacing:.02em;text-transform:none;color:var(--ink-soft);margin-left:.4rem}
+.pano-notlar .gn-kart h3{font-family:var(--display);font-weight:500;font-size:1.2rem;letter-spacing:0;text-transform:none;color:var(--ink);margin:0 0 .75rem;padding-bottom:.5rem;border-bottom:1px solid var(--gold-logo)}
+.pano-notlar .gn-kart h3 .gn-ay{font-family:var(--sans);font-size:.82rem;font-style:italic;font-weight:400;letter-spacing:.02em;text-transform:none;color:var(--ink-soft);margin-left:.4rem}
+.gn-devam{margin:.2rem 0 0}
+.gn-devam summary{cursor:pointer;font-family:var(--sans);font-size:.86rem;color:var(--accent-ink);padding:.45rem 0 .1rem;list-style:none}
+.gn-devam summary::-webkit-details-marker{display:none}
+.gn-devam summary::after{content:" ▾";font-size:.75rem}
+.gn-devam[open] summary::after{content:" ▴"}
+.gn-devam[open] summary{order:2}
 .pano-notlar .gn-liste li{padding:.35rem 0}
 .pano-notlar .gn-liste a{font-size:1.02rem}
 .gn-alt .gn-tarih{white-space:nowrap}
@@ -1066,20 +1072,34 @@ a.ic-bag{text-decoration-style:dotted}
 .kartvizit.kv-baslik .kv-logo{display:none}
 .kv-baslik h1{padding-right:0}
 .kv-guncel{margin:.45rem 0 0;font-style:italic;font-size:.86rem;color:var(--ink-soft)}
+/* Kenar sütunundaki okuma listelerinde kitap adları italik ve normal ağırlıkta (künye geleneği) */
+aside.yan .eser-ad{font-style:italic;font-weight:400}
+/* Yazdırma: şerit, menü, kenar sütunu ve süsler kâğıda çıkmaz; metin ve künye kalır */
+@media print{
+  header.site,footer,nav,.deneme,aside.yan,.ag-git,.paylas,.acik-not,.pano-kapilar,.gn-devam summary{display:none!important}
+  body{background:#fff;color:#000;font-size:11pt}
+  main{padding:0}.wrap{max-width:none}
+  .metin,.giris{max-width:none}
+  .fis-duzen{display:block}
+  .kartvizit,.arguman,.klasik,.gn-kart{box-shadow:none!important;background:#fff!important}
+  a{color:#000;text-decoration:none}
+  .metin a[href^="http"]::after{content:" (" attr(href) ")";font-size:8.5pt;color:#444}
+  .gn-devam{display:block}.gn-devam > ul{display:block}
+}
 .pano-notlar .gn-liste .gn-alt a{font-size:inherit;font-family:inherit}
-.pn-ozet-kap{margin:.6rem 0 .3rem;flex:1 1 0;min-height:3rem;overflow-y:auto;padding-right:.4rem}
-.pn-ozet{margin:0;font-size:.86rem;line-height:1.5;color:var(--ink-soft);display:block;-webkit-line-clamp:none!important}
-@media (max-width:900px){.pn-ozet-kap{flex:none;max-height:16rem}}
-.pn-alt-linkler{margin-top:auto!important}
-.pano-notlar{grid-template-rows:minmax(0,1fr)}
-.pano-notlar .gn-kart{display:flex;flex-direction:column;min-height:0;overflow:hidden}
-.pano-notlar .gn-liste{flex:1 1 auto;min-height:0;overflow-y:auto;padding-right:.4rem}
-@media (max-width:900px){.pano-notlar{grid-template-rows:none}.pano-notlar .gn-liste{max-height:26rem;flex:none}}
+.pn-ozet-kap{margin:.6rem 0 .3rem}
+.pn-ozet{margin:0;font-size:.92rem;line-height:1.55;color:var(--ink);display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:12;overflow:hidden}
+.pano-notlar .gn-kart{display:flex;flex-direction:column}
+/* telefonda ve dar ekranda günün makalesi kapı kartlarından önce gelir; kapılar küçülür */
+@media (max-width:900px){.ana-akis{display:flex;flex-direction:column}.ana-akis .pano-notlar{order:1}.ana-akis .pano-kapilar{order:2}
+  .pn-ozet{-webkit-line-clamp:8}}
 .pn-alt-baslik{font-family:var(--display);font-weight:500;font-size:1rem;margin:1.1rem 0 .4rem;color:var(--gold)}
 .pn-baslik{margin:0 0 .3rem;font-family:var(--display);font-size:1.02rem;line-height:1.3}
 .pano-notlar .gn-hepsi{display:flex;flex-wrap:wrap;gap:.2rem 1rem;margin:.5rem 0 0;padding-top:0}
 @media (max-width:900px){.pano-kapilar{grid-template-columns:repeat(3,minmax(0,1fr))}.pano-notlar{grid-template-columns:minmax(0,1fr)}}
-@media (max-width:520px){.pano-kapilar{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:520px){.pano-kapilar{grid-template-columns:repeat(3,minmax(0,1fr));gap:.5rem}
+  .pano-kapilar .hk-resim{padding:.35rem .5rem}.pano-kapilar .hk-resim svg{height:3.2rem}
+  .pano-kapilar .hk-ad{font-size:.9rem;padding:.35rem .5rem .45rem}}
 .karsilama{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:2rem 4rem;align-items:center;padding-block:1rem 1rem}
 .karsilama h1{font-size:2.55rem;margin-bottom:.8rem}
 .karsilama p{font-size:1.04rem;line-height:1.5;color:var(--ink-soft);margin:0 0 .8rem}
@@ -5280,10 +5300,15 @@ ANA_KAPI_RESIM = {
     "kisiler": _kapi_svg(
         "".join(f'<circle cx="{x}" cy="{y}" r="{r}" fill="{c}"/><path d="M{x - 2.2 * r} 128 A{2.2 * r} {2.2 * r} 0 0 1 {x + 2.2 * r} 128 Z" fill="{c}" fill-opacity=".85"/>'
                 for x, y, r, c in [(160, 60, 17, _A), (92, 74, 12, _G), (228, 74, 12, _I)])),
+    # Eserler: rafta kitap sırtları (sırtta iki altın bant), biri yana yaslanmış. Sütun grafiği gibi okunmasın diye boylar birbirine yakın.
     "eserler": _kapi_svg(
-        "".join(f'<rect x="{x}" y="{130 - h}" width="{w}" height="{h}" rx="3" fill="{c}" fill-opacity="{o}"/>'
-                for x, w, h, c, o in [(72, 28, 84, _A, 1), (104, 24, 100, _G, .9), (132, 30, 76, _A, .6), (166, 26, 96, _I, .6), (196, 30, 82, _G, 1), (230, 24, 90, _A, .8)])
-        + f'<path d="M60 134 H260" stroke="{_I}" stroke-opacity=".5" stroke-width="1.6"/>'),
+        "".join(f'<rect x="{x}" y="{130 - h}" width="{w}" height="{h}" rx="2.5" fill="{c}"/>'
+                f'<rect x="{x}" y="{130 - h + 12}" width="{w}" height="3" fill="{b}" fill-opacity=".9"/>'
+                f'<rect x="{x}" y="{130 - 16}" width="{w}" height="3" fill="{b}" fill-opacity=".9"/>'
+                for x, w, h, c, b in [(84, 26, 92, _A, _G), (112, 24, 98, _G, "#fff"), (138, 28, 90, _A, _G), (168, 24, 96, _A, _G), (194, 26, 94, _G, "#fff")])
+        + f'<g transform="rotate(14 236 130)"><rect x="224" y="38" width="24" height="92" rx="2.5" fill="{_A}" fill-opacity=".75"/>'
+          f'<rect x="224" y="50" width="24" height="3" fill="{_G}"/><rect x="224" y="114" width="24" height="3" fill="{_G}"/></g>'
+        + f'<path d="M64 132 H262" stroke="{_A}" stroke-opacity=".45" stroke-width="2"/>'),
     "tezler": _kapi_svg(
         f'<path d="M160 36 L252 74 L160 112 L68 74 Z" fill="{_A}"/><path d="M104 96 V124 Q160 146 216 124 V96 L160 118 Z" fill="{_A}" fill-opacity=".7"/>'
         f'<path d="M252 74 V120" stroke="{_G}" stroke-width="3"/><circle cx="252" cy="124" r="6" fill="{_G}"/>'),
@@ -5344,34 +5369,38 @@ def ana_notlar_html(items) -> str:
                  f'<a href="{SITE_URL}/gunun-makalesi/">Önceki günlerin makaleleri →</a></p>')
     else:
         gunun = '<h3>Günün makalesi</h3><p class="gn-bos">Henüz kayıt yok.</p>'
+    def acilir_liste(lis, gorunen=7, ne="kayıt"):
+        """İlk birkaç madde görünür, gerisi kutunun içinde kaydırma yerine 'n ... daha' düğmesiyle açılır."""
+        if len(lis) <= gorunen + 1:
+            return f'<ul class="gn-liste">{"".join(lis)}</ul>'
+        return (f'<ul class="gn-liste">{"".join(lis[:gorunen])}</ul>'
+                f'<details class="gn-devam"><summary>{len(lis) - gorunen} {ne} daha</summary>'
+                f'<ul class="gn-liste">{"".join(lis[gorunen:])}</ul></details>')
     tb = tebrikler()
-    satir = "".join(
+    t_lis = [
         f'<li><a href="{akademi_url(slugify(x["ad"]))}">{e(x["ad"])}</a> '
         + ("doktorasını tamamladı" if x["unvan"] == "doktora" else e(UNVAN_ADI[x["unvan"]]))
-        + f'<span class="gn-alt">{e(x["tez_univ"] if x["unvan"] == "doktora" else (x["p"].get("universite") or ""))}</span></li>' for x in tb[:30])
-    tebrik = (f'<h3>Tebrikler <span class="gn-ay">{bugun_.year}</span></h3><ul class="gn-liste">{satir}</ul>'
+        + f'<span class="gn-alt">{e(x["tez_univ"] if x["unvan"] == "doktora" else (x["p"].get("universite") or ""))}</span></li>' for x in tb[:30]]
+    satir = acilir_liste(t_lis, ne="tebrik") if t_lis else ""
+    tebrik = (f'<h3>Tebrikler <span class="gn-ay">{bugun_.year}</span></h3>{satir}'
               if satir
               else f'<h3>Tebrikler <span class="gn-ay">{bugun_.year}</span></h3><p class="gn-bos">Bu dönemde kayıt yok.</p>')
     yayim_var = any(m.get("yayim") for m in dp_veri())
     yayin = [m for m in dp_veri() if (m.get("yayim") if yayim_var else len(str(m.get("tarih") or "")) >= 10) and (m["konular"] or m["ilgili"])]
     yayin.sort(key=lambda m: m["tarih"], reverse=True)
     # Yeniden eskiye son 20 çalışma; başlıkta ay yazmaz, yayım ayı künyede sayının yanında durur: Dergi, S. 2 (Ekim 2026).
-    sat2 = ""
+    y_lis = []
     for m in yayin[:20]:
         yazar, dergi = dp_kunye(m)
         t_ = str(m.get("tarih") or "")
         ay_ = (f' <span class="gn-tarih">({AYLAR[int(t_[5:7]) - 1]} {t_[:4]})</span>'
                if len(t_) >= 7 and t_[5:7].isdigit() and 1 <= int(t_[5:7]) <= 12 else "")
-        sat2 += f'<li>{eser_adi(m["baglanti"], m["baslik"], "")}<span class="gn-alt">{yazar} · {dergi}{ay_}</span></li>'
-    yayinlar_ = (f'<h3>Son yayımlananlar</h3><ul class="gn-liste">{sat2}</ul>'
-                 if sat2 else '<h3>Son yayımlananlar</h3><p class="gn-bos">Henüz kayıt yok.</p>')
-    pn_js = ("<script>(function(){function f(){var n=document.querySelector('.pano-notlar');"
-             "if(n){if(innerWidth>900){var ft=document.querySelector('footer');n.style.height=Math.max(380,innerHeight-(n.getBoundingClientRect().top+pageYOffset)-(ft?ft.offsetHeight:0)-112)+'px'}else{n.style.height=''}}"
-             "document.querySelectorAll('.pn-ozet').forEach(function(p){p.style.webkitLineClamp='unset';"
-             "var lh=parseFloat(getComputedStyle(p).lineHeight)||20;p.style.webkitLineClamp=Math.max(2,Math.floor(p.parentNode.clientHeight/lh));});}"
-             "f();addEventListener('resize',f);document.addEventListener('toggle',f,true);if(document.fonts&&document.fonts.ready)document.fonts.ready.then(f);})();</script>")
-    return (f'<div class="pano-notlar"><section class="gn-kart">{gunun}</section><section class="gn-kart gn-tebrik">{tebrik}</section>'
-            f'<section class="gn-kart">{yayinlar_}</section></div>' + pn_js)
+        y_lis.append(f'<li>{eser_adi(m["baglanti"], m["baslik"], "")}<span class="gn-alt">{yazar} · {dergi}{ay_}</span></li>')
+    yayinlar_ = (f'<h3>Son yayımlananlar</h3>{acilir_liste(y_lis, ne="makale")}'
+                 if y_lis else '<h3>Son yayımlananlar</h3><p class="gn-bos">Henüz kayıt yok.</p>')
+    # Kutular kendi içinde kaydırılmaz; yükseklik içerikle belirlenir (2 Aralık 2026 görünüm turu).
+    return (f'<div class="pano-notlar"><section class="gn-kart gn-gunun">{gunun}</section><section class="gn-kart gn-tebrik">{tebrik}</section>'
+            f'<section class="gn-kart">{yayinlar_}</section></div>')
 
 
 def render_ana(items) -> str:
@@ -5388,8 +5417,10 @@ def render_ana(items) -> str:
   <details class="acik-not"><summary>Açıklamayı oku</summary>
   <p class="aciklama-kisa">Din felsefesinin temel problemleri birer okuma metniyle ele alınır, terimler, düşünürler ve eserler de bu metinlere bağlı fişlerle sunulur. Sitede ayrıca Türkiye'deki <a href="{SITE_URL}/kisiler/">din felsefesi akademisyenlerinin</a> listesi, din felsefesi makalesi yayımlayan <a href="{SITE_URL}/dergiler/">dergiler</a> ve DergiPark'ta yayımlanmış <a href="{SITE_URL}/eserler/">çalışmalar</a> yer alır. <a href="{SITE_URL}/gunun-makalesi/">Günün makalesi</a> bölümünde her gün bir makale, kendi özetine dayanan kısa bir tanıtımla öne çıkarılır. {durum}</p></details>
 </section>
+<div class="ana-akis">
 {ana_kapilar_html()}
 {ana_notlar_html(items)}
+</div>
 """
     # Ana sayfanın paylaşım görseli sitenin genel kartıdır (bağlantı paylaşıldığında sitenin kendisi tanıtılır).
     gorsel = f"{SITE_URL}/paylas/site.png"
