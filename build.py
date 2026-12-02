@@ -1084,12 +1084,23 @@ aside.yan .eser-ad{font-style:italic;font-weight:400}
   .kartvizit,.arguman,.klasik,.gn-kart{box-shadow:none!important;background:#fff!important}
   a{color:#000;text-decoration:none}
   .metin a[href^="http"]::after{content:" (" attr(href) ")";font-size:8.5pt;color:#444}
-  .gn-devam{display:block}.gn-devam > ul{display:block}
+  .gn-kaydir{max-height:none;overflow:visible;-webkit-mask-image:none;mask-image:none}.pano-notlar .gn-kart{height:auto}
 }
 .pano-notlar .gn-liste .gn-alt a{font-size:inherit;font-family:inherit}
 .pn-ozet-kap{margin:.6rem 0 .3rem}
-.pn-ozet{margin:0;font-size:.92rem;line-height:1.55;color:var(--ink);display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:12;overflow:hidden}
+.pn-ozet{margin:0;font-size:.92rem;line-height:1.55;color:var(--ink);display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:10;overflow:hidden}
 .pano-notlar .gn-kart{display:flex;flex-direction:column}
+/* Kutular eşit boyda; Tebrikler ve Son yayımlananlar kendi içinde kayar. Çubuk ince ve soluk,
+   altta hafif solma "devamı var" der. Günün makalesinin özeti kaymaz, satır sınırıyla kesilir. */
+@media (min-width:901px){.pano-notlar{align-items:stretch}.pano-notlar .gn-kart{height:31rem}
+  .pn-alt-linkler{margin-top:auto!important}}
+.gn-kaydir{flex:1 1 auto;min-height:0;overflow-y:auto;padding-right:.35rem;scrollbar-width:thin;scrollbar-color:#c3c9d2 transparent;
+  -webkit-mask-image:linear-gradient(#000 calc(100% - 2rem),transparent);mask-image:linear-gradient(#000 calc(100% - 2rem),transparent)}
+.gn-kaydir .gn-liste{padding-bottom:1.6rem}
+.gn-kaydir::-webkit-scrollbar{width:6px}
+.gn-kaydir::-webkit-scrollbar-thumb{background:#c3c9d2;border-radius:3px}
+.gn-kaydir::-webkit-scrollbar-track{background:transparent}
+@media (max-width:900px){.gn-kaydir{max-height:24rem}}
 /* telefonda ve dar ekranda günün makalesi kapı kartlarından önce gelir; kapılar küçülür */
 @media (max-width:900px){.ana-akis{display:flex;flex-direction:column}.ana-akis .pano-notlar{order:1}.ana-akis .pano-kapilar{order:2}
   .pn-ozet{-webkit-line-clamp:8}}
@@ -5370,12 +5381,8 @@ def ana_notlar_html(items) -> str:
     else:
         gunun = '<h3>Günün makalesi</h3><p class="gn-bos">Henüz kayıt yok.</p>'
     def acilir_liste(lis, gorunen=7, ne="kayıt"):
-        """İlk birkaç madde görünür, gerisi kutunun içinde kaydırma yerine 'n ... daha' düğmesiyle açılır."""
-        if len(lis) <= gorunen + 1:
-            return f'<ul class="gn-liste">{"".join(lis)}</ul>'
-        return (f'<ul class="gn-liste">{"".join(lis[:gorunen])}</ul>'
-                f'<details class="gn-devam"><summary>{len(lis) - gorunen} {ne} daha</summary>'
-                f'<ul class="gn-liste">{"".join(lis[gorunen:])}</ul></details>')
+        """Liste kutunun içinde kayar (ince çubuk, altta solma); kutular eşit boyda kalır."""
+        return f'<div class="gn-kaydir"><ul class="gn-liste">{"".join(lis)}</ul></div>'
     tb = tebrikler()
     t_lis = [
         f'<li><a href="{akademi_url(slugify(x["ad"]))}">{e(x["ad"])}</a> '
