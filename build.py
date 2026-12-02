@@ -385,8 +385,9 @@ h2{font-family:var(--display);font-weight:500;font-size:1.4rem;line-height:1.25;
 .yol{font-style:italic;font-size:.92rem;color:var(--ink-soft);margin:0 0 .6rem}
 .yol a{color:var(--ink-soft)}
 .giris{font-size:1.02rem;line-height:1.5;color:var(--ink-soft);max-width:var(--measure);margin:0 0 1.5rem}
-.metin{max-width:var(--measure)}
-.metin p{margin:0 0 .8rem}
+.metin{max-width:64ch;font-size:1.0625rem;line-height:1.65}  /* uzun okuma: 17px, satır başına ~68 karakter */
+.metin p{margin:0 0 .85rem}
+i.dergi-ad{font-style:italic}
 .metin h2{color:var(--ink);font-size:1.5rem;margin-top:2rem;margin-bottom:.5rem}
 .metin > h2:first-child + p::first-letter,.metin > p:first-child::first-letter{font-family:var(--display);float:left;font-size:3.4em;line-height:.82;padding:.06em .1em 0 0;color:var(--gold)}
 .say{font-style:italic;font-size:.9rem;color:var(--ink-soft);font-variant-numeric:oldstyle-nums}
@@ -3844,7 +3845,7 @@ def dp_yazar_sayilari() -> dict:
 
 def dp_kunye(m, yazar_bag=True) -> str:
     yazar = ", ".join(akademisyen_bag(y) if yazar_bag else e(y) for y in m["yazarlar"])
-    dergi = e(m["dergi"]) + (f", {e(m['cilt_sayi'])}" if m["cilt_sayi"] else "")
+    dergi = f'<i class="dergi-ad">{e(m["dergi"])}</i>' + (f", {e(m['cilt_sayi'])}" if m["cilt_sayi"] else "")
     return yazar, dergi
 
 
@@ -4021,7 +4022,7 @@ def diger_yayin_ogeleri(v) -> list:
         kayitlar.append((baslik_anahtari(m["baslik"]), m["yil"]))
         if d:
             doiler.add(d)
-        dergi = e(m["dergi"]) + (f", {e(m['cilt_sayi'])}" if m["cilt_sayi"] else "")
+        dergi = f'<i class="dergi-ad">{e(m["dergi"])}</i>' + (f", {e(m['cilt_sayi'])}" if m["cilt_sayi"] else "")
         ogeler.append({"grup": "diger", "tur": "makale", "yil": m["yil"], "ad": m["baslik"], "kaynak": "dergipark", "kunye": m["dergi"],
                        "html": eser_adi(m["baglanti"], m["baslik"]) +
                                f'<span class="eser-bilgi">{dergi}, {e(m["yil"])}</span>'})
@@ -4378,7 +4379,7 @@ def render_akademisyen(s: str, items=None) -> str:
                        "html": ad_html + f'<span class="eser-bilgi">{e(h.get("yayin") or h.get("yil") or "")}</span>'})
     for m in v["makaleler"]:
         yazar = ", ".join(akademisyen_bag(y) if slugify(y) != s else e(y) for y in m["yazarlar"])
-        dergi = e(m["dergi"]) + (f", {e(m['cilt_sayi'])}" if m["cilt_sayi"] else "")
+        dergi = f'<i class="dergi-ad">{e(m["dergi"])}</i>' + (f", {e(m['cilt_sayi'])}" if m["cilt_sayi"] else "")
         konu = ", ".join(bag("baslik", b) for b in (m["konular"] or m["ilgili"]) if ("baslik", b) in FIS and not FIS[("baslik", b)].get("ust_baslik"))
         ogeler.append({"grup": "df", "tur": DP_YAYIN_TUR.get(m["tur"], "makale"), "yil": m["yil"], "ad": m["baslik"],
                        "kaynak": {None: "dergipark", "dergipark-akademisyen": "dergipark"}.get(m.get("kaynak"), m.get("kaynak")),

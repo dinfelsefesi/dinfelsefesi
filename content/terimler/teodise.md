@@ -6,7 +6,7 @@ ingilizce: Theodicy
 diger_karsiliklar: []
 kisa_tanim: >-
   Tanrı'nın kötülüğe izin vermesinin gerçek gerekçelerini açıklama ve böylece
-  ilahi iyilik ve adaleti savunma girişimi.
+  ilahî iyilik ve adaleti savunma girişimi.
 klasik_gelenekte:
   basliklar: [adl, aslah, hikmet, şer]
   not: >-
@@ -14,7 +14,7 @@ klasik_gelenekte:
     daha mükemmelinin mümkün olmadığı yönündeki sözü etrafında gelişen
     tartışmayı teodise başlığı altında incelemiştir. Mu'tezile'nin aslah görüşü
     de bu başlıkla karşılaştırılabilir. Klasik tartışmaların hareket noktası
-    ilahi hikmet ve adalettir.
+    ilahî hikmet ve adalettir.
 ilgili_terimler: [ozgur-irade-savunmasi]
 ilgili_kisiler: [john-hick]
 ilgili_eserler: [hick-1966-evil-and-the-god-of-love, ormsby-1984-theodicy-in-islamic-thought, yaran-1997-kotuluk-ve-teodise]

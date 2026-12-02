@@ -21,7 +21,7 @@ tartisma_sorulari:
   - Ahlaki kötülük ile doğal kötülük arasındaki ayrım, özgür irade savunmasının kapsamını hangi bakımdan sınırlamaktadır?
   - Bir savunmanın başarılı sayılması için neyi göstermesi yeterlidir? Bir teodiseden bunun ötesinde ne beklenmektedir?
   - Rowe'un argümanındaki anlamsız kötülük öncülüne şüpheci teizmin yönelttiği itiraz ne ölçüde ikna edicidir?
-  - Klasik kelamdaki aslah tartışması çağdaş kötülük problemine hangi bakımdan katkı sağlayabilir, hangi bakımdan bu problemin dışında kalmaktadır?
+  - Klasik kelâmdaki aslah tartışması çağdaş kötülük problemine hangi bakımdan katkı sağlayabilir, hangi bakımdan bu problemin dışında kalmaktadır?
 alt_basliklar: []
 ilgili_basliklar: ["teizme-yonelik-itirazlar", "ozgurluk"]
 imza: dinfelsefesi.com.tr
@@ -74,7 +74,7 @@ not: Argüman geçerlidir, tartışma öncüllerin doğruluğu üzerinedir. Rowe
 kaynak: William L. Rowe, "The Problem of Evil and Some Varieties of Atheism", *American Philosophical Quarterly* 16 (1979).
 :::
 
-Stephen Wykstra'nın 1984 tarihli cevabı, bu argümanın kilit adımına yönelmektedir. Bir acının hiçbir amaca hizmet etmediğini görmüyor olmamız, ancak böyle bir amaç bulunsaydı onu görebilecek durumda olmamız hâlinde amacın yokluğuna delil sayılabilir. Wykstra'ya göre sonlu insan bilgisi ile ilahi bilgi arasındaki fark düşünüldüğünde bu şart sağlanmamaktadır. Bu itiraz daha sonra şüpheci teizm adıyla anılan geniş bir tartışmanın başlangıcı olmuştur.
+Stephen Wykstra'nın 1984 tarihli cevabı, bu argümanın kilit adımına yönelmektedir. Bir acının hiçbir amaca hizmet etmediğini görmüyor olmamız, ancak böyle bir amaç bulunsaydı onu görebilecek durumda olmamız hâlinde amacın yokluğuna delil sayılabilir. Wykstra'ya göre sonlu insan bilgisi ile ilahî bilgi arasındaki fark düşünüldüğünde bu şart sağlanmamaktadır. Bu itiraz daha sonra şüpheci teizm adıyla anılan geniş bir tartışmanın başlangıcı olmuştur.
 
 ## Savunma ve Teodise
 
@@ -84,6 +84,6 @@ Hristiyan düşüncesindeki teodiseler John Hick tarafından iki gelenek altınd
 
 ## Klasik İslam Düşüncesinde Şer
 
-Klasik İslam düşüncesinde şer meselesi geniş bir literatüre sahiptir, ancak bu tartışmaların çağdaş kötülük problemiyle ilişkisi dikkatle kurulmalıdır. Klasik tartışmalar Allah'ın varlığını öncül olarak kabul etmekte ve şerrin ilahi hikmet ve adaletle nasıl bağdaştığını sormaktadır. Mu'tezile'de mesele adl ve aslah başlıkları altında, Allah'ın kulları için en iyisini yapmasının gerekip gerekmediği sorusu etrafında tartışılmıştır. Eş'arîler Allah için böyle bir gerekliliği kabul etmez. İbn Sînâ'da şer büyük ölçüde ademî, yani bir varlığın değil bir yokluğun sonucu olarak açıklanır. İbn Sînâ ayrıca bizzat ve bilaraz şer ayrımını yapar ve az şerrin çok hayır için kaçınılmaz olduğunu savunur. Gazâlî'nin mevcut âlemden daha mükemmelinin mümkün olmadığı yönündeki sözü sonraki yüzyıllarda uzun bir tartışma doğurmuştur. Eric Ormsby bu tartışmayı ayrıntılı biçimde incelemiştir.
+Klasik İslam düşüncesinde şer meselesi geniş bir literatüre sahiptir, ancak bu tartışmaların çağdaş kötülük problemiyle ilişkisi dikkatle kurulmalıdır. Klasik tartışmalar Allah'ın varlığını öncül olarak kabul etmekte ve şerrin ilahî hikmet ve adaletle nasıl bağdaştığını sormaktadır. Mu'tezile'de mesele adl ve aslah başlıkları altında, Allah'ın kulları için en iyisini yapmasının gerekip gerekmediği sorusu etrafında tartışılmıştır. Eş'arîler Allah için böyle bir gerekliliği kabul etmez. İbn Sînâ'da şer büyük ölçüde ademî, yani bir varlığın değil bir yokluğun sonucu olarak açıklanır. İbn Sînâ ayrıca bizzat ve bilaraz şer ayrımını yapar ve az şerrin çok hayır için kaçınılmaz olduğunu savunur. Gazâlî'nin mevcut âlemden daha mükemmelinin mümkün olmadığı yönündeki sözü sonraki yüzyıllarda uzun bir tartışma doğurmuştur. Eric Ormsby bu tartışmayı ayrıntılı biçimde incelemiştir.
 
 Söz konusu tartışmalar, Tanrı'nın varlığını sorgulayan bir argümana verilmiş cevaplar olarak okunduğunda tarihsel bağlamlarından koparılmış olur. Çağdaş literatürdeki kavramlarla karşılaştırıldığında, klasik şer tartışmalarının kötülük probleminin kendisinden çok teodise kavramına yakın olduğu söylenebilir.

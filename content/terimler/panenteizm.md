@@ -24,4 +24,4 @@ guncelleme: '2026-10-20'
 
 Panenteizm, teizm ile panteizm arasında bir konum olarak değerlendirilmektedir. Panteizmden farklı olarak Tanrı'nın âlemi aştığını kabul eder. Teizmden farklı olarak ise âlemi Tanrı'nın dışında değil, bir anlamda O'nun içinde düşünür ve Tanrı ile âlem arasında karşılıklı bir ilişki öngörür.
 
-Terimin 19. yüzyılda Karl Christian Friedrich Krause tarafından kullanıldığı kabul edilmektedir. Çağdaş literatürde panenteizm özellikle süreç felsefesinden beslenen yaklaşımlarla ve din-bilim tartışmalarındaki ilahi etkinlik modelleriyle birlikte ele alınmaktadır.
+Terimin 19. yüzyılda Karl Christian Friedrich Krause tarafından kullanıldığı kabul edilmektedir. Çağdaş literatürde panenteizm özellikle süreç felsefesinden beslenen yaklaşımlarla ve din-bilim tartışmalarındaki ilahî etkinlik modelleriyle birlikte ele alınmaktadır.
