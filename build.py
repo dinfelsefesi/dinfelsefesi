@@ -1055,6 +1055,7 @@ a.ic-bag{text-decoration-style:dotted}
 .pano-notlar .gn-kart h3 .gn-ay{font-weight:400;letter-spacing:.02em;text-transform:none;color:var(--ink-soft);margin-left:.4rem}
 .pano-notlar .gn-liste li{padding:.35rem 0}
 .pano-notlar .gn-liste a{font-size:1.02rem}
+.rozet.rozet-ay{color:var(--gold);border-color:var(--gold);background:transparent;white-space:nowrap}
 .pano-notlar .gn-liste .gn-alt a{font-size:inherit;font-family:inherit}
 .pn-ozet-kap{margin:.6rem 0 .3rem;flex:1 1 0;min-height:3rem;overflow-y:auto;padding-right:.4rem}
 .pn-ozet{margin:0;font-size:.86rem;line-height:1.5;color:var(--ink-soft);display:block;-webkit-line-clamp:none!important}
@@ -5344,19 +5345,15 @@ def ana_notlar_html(items) -> str:
     yayim_var = any(m.get("yayim") for m in dp_veri())
     yayin = [m for m in dp_veri() if (m.get("yayim") if yayim_var else len(str(m.get("tarih") or "")) >= 10) and (m["konular"] or m["ilgili"])]
     yayin.sort(key=lambda m: m["tarih"], reverse=True)
-    yayin_ayi = ""
-    if yayim_var:  # son dört ayın en yenisinde en az üç çalışma yayımlandıysa yalnızca o ayın çalışmaları gösterilir
-        for y_, a_ in son_aylar(bugun_):
-            o_ay = [m for m in yayin if m["tarih"][:7] == f"{y_}-{a_:02d}"]
-            if len(o_ay) >= 3:
-                yayin, yayin_ayi = o_ay, f"{AYLAR[a_ - 1]} {y_}"
-                break
-    ay_etiket = f' <span class="gn-ay">{yayin_ayi}</span>' if yayin_ayi else ""
+    # Yeniden eskiye son 20 çalışma; başlıkta ay yazmaz, her çalışmanın yanında yayım ayı kutucuğu durur.
     sat2 = ""
-    for m in yayin[:30]:
+    for m in yayin[:20]:
         yazar, dergi = dp_kunye(m)
-        sat2 += f'<li>{eser_adi(m["baglanti"], m["baslik"], "")}<span class="gn-alt">{yazar} · {dergi}</span></li>'
-    yayinlar_ = (f'<h3>Son yayımlananlar{ay_etiket}</h3><ul class="gn-liste">{sat2}</ul>'
+        t_ = str(m.get("tarih") or "")
+        ay_kutu = (f' <span class="rozet rozet-ay">{AYLAR[int(t_[5:7]) - 1]} {t_[:4]}</span>'
+                   if len(t_) >= 7 and t_[5:7].isdigit() and 1 <= int(t_[5:7]) <= 12 else "")
+        sat2 += f'<li>{eser_adi(m["baglanti"], m["baslik"], "")}{ay_kutu}<span class="gn-alt">{yazar} · {dergi}</span></li>'
+    yayinlar_ = (f'<h3>Son yayımlananlar</h3><ul class="gn-liste">{sat2}</ul>'
                  if sat2 else '<h3>Son yayımlananlar</h3><p class="gn-bos">Henüz kayıt yok.</p>')
     pn_js = ("<script>(function(){function f(){var n=document.querySelector('.pano-notlar');"
              "if(n){if(innerWidth>900){var ft=document.querySelector('footer');n.style.height=Math.max(380,innerHeight-(n.getBoundingClientRect().top+pageYOffset)-(ft?ft.offsetHeight:0)-112)+'px'}else{n.style.height=''}}"
