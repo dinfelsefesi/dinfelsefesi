@@ -6,7 +6,7 @@ Ofis yalnız yargı gerektiren işleri alır.
 
 ## Ajanlar
 
-1. **Tarama**: YÖK Akademik yönetilen tez taraması (aylık, ayın ilk haftası). Kurallar `data/tez/BENIOKU.md`.
+1. **Tarama**: YÖK Akademik yönetilen tez taraması (aylık, ayın 16'sı; listedeki bütün hocalar taranır). Kurallar `data/tez/BENIOKU.md`.
    Yerleşik tarayıcı gerekir; Claude masaüstü uygulaması açık olmalıdır. Öğrenci adı hiçbir yere yazılmaz.
 2. **Veri sağlığı** (haftalık): `scripts/unvan_izle.py` çıktısı, eşleşmeyen YÖK/ORCID/AVESİS kayıtları,
    `data/haric.yaml` ve `elle_tasnif.yaml` dosyalarına düşecek sınıflandırma adayları. Yalnız öneri listesi üretir.
@@ -15,6 +15,24 @@ Ofis yalnız yargı gerektiren işleri alır.
 4. **Denetçi**: başarısız Actions çalışmaları, `build.py` derleme hataları, kırık bağlantılar, `kart-kontrol` çıktısı,
    sayfa başlığı/açıklama tutarlılığı, sitemap ve IndexNow durumu.
 5. **Yayın**: `main`'e gitmeden `build.py` ile derler ve kontrol eder; yalnız Abdullah Bey onaylarsa birleştirir.
+
+## Takvim (2 Aralık 2026'da sabitlendi)
+
+Günlük: gün 18.00'de (İstanbul) değişir; 18.10'daki zamanlanmış görev siteyi derler, ertesi günün makalesi yayına girer.
+GitHub zamanlayıcısı saatlerce gecikebildiği için akşam yayını bu göreve dayanır.
+
+Aylık:
+
+| Gün | İş | Sitede neyi günceller |
+|---|---|---|
+| 2 | DergiPark hasadı, makale yayım tarihleri | Yeni çıkan dergi sayıları |
+| 3 | ORCID toplama, yazar doğrulaması ve sınıflandırma | Günün makalesinin yeni listesi |
+| 9 | AVESİS toplama, unvan izleme | Unvanlar, yayın listeleri |
+| 10 | YÖK/AVESİS künyeleri, DOI'siz makale araması | Hoca ve başlık sayfalarındaki eserler |
+| 16 | Tez taraması (canlı oturum, hatırlatmayla) | Tezler sayfası |
+
+Sıra önemlidir: ORCID işi hasat bitmeden çalışmamalı; künyeler AVESİS toplamasından sonra gelir.
+Yabancı dergi taraması (`tara.yml`, `content/adaylar.json`) 2 Aralık 2026'da durduruldu.
 
 ## Çalışma kuralları
 

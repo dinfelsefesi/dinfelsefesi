@@ -1,10 +1,10 @@
 name: YÖK DOI'siz makaleleri arama
 # YÖK Akademik ve AVESİS listelerinde DOI'si olmayan makaleler adlarıyla OpenAlex'te ve TR Dizin'de aranır;
-# bulunanların anahtar kelime ve özetleri kaydedilir. Ayda bir, DOI okumasından sonra çalışır.
+# bulunanların anahtar kelime ve özetleri kaydedilir. Ayda bir, DOI okumasından sonra, ayın 10'unda çalışır.
 on:
   workflow_dispatch:
   schedule:
-    - cron: "37 14 3 * *"
+    - cron: "37 14 10 * *"
 permissions:
   contents: write
 concurrency:

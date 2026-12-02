@@ -1,10 +1,12 @@
 name: ORCID toplama
 # Türkiye akademisi listesindeki kişilerin ORCID numaraları DergiPark makale sayfalarından,
 # eser listeleri ORCID kayıtlarından alınır. DOI'li eserlerin anahtar kelimeleri OpenAlex ve DergiPark'tan okunur. Ayda bir, DergiPark hasadından sonra çalışır.
+# Hasat beş saate kadar sürebildiği için aynı gün değil, ertesi gün (ayın 3'ü) çalışır: günün makalesi yalnız
+# burada doğrulanmış makalelerden seçilir, hasat bitmeden çalışırsa yeni makaleler listeye giremez.
 on:
   workflow_dispatch:
   schedule:
-    - cron: "53 5 2 * *"
+    - cron: "53 5 3 * *"
 permissions:
   contents: write
 concurrency:

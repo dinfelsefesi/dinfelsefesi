@@ -1,10 +1,10 @@
 name: AVESİS toplama
 # Türkiye akademisi listesindeki kişilerin üniversitelerinin AVESİS sistemindeki yayın listeleri okunur.
-# Ayda bir, ORCID toplamasından sonra çalışır.
+# Ayda bir, ayın 9'unda çalışır (takvim: content/WEB_OFIS.md).
 on:
   workflow_dispatch:
   schedule:
-    - cron: "41 9 3 * *"
+    - cron: "41 9 9 * *"
 permissions:
   contents: write
 concurrency:

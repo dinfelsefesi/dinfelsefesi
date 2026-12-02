@@ -1,10 +1,10 @@
 name: YÖK ve AVESİS DOI künyeleri
 # YÖK Akademik ve AVESİS listelerindeki DOI'lerin anahtar kelime ve özetleri OpenAlex ve DergiPark'tan okunur.
-# Ayda bir, AVESİS toplamasından sonra çalışır.
+# Ayda bir, AVESİS toplamasından bir gün sonra, ayın 10'unda çalışır (takvim: content/WEB_OFIS.md).
 on:
   workflow_dispatch:
   schedule:
-    - cron: "23 12 3 * *"
+    - cron: "23 12 10 * *"
 permissions:
   contents: write
 concurrency:
