@@ -4058,6 +4058,38 @@
    ],
    "yil": "2026"
   },
+  "10.17335/sakaifd.1948215": {
+   "baslik": "Tasavvufî Düşünce ve Wabi-sabi Felsefesi Üzerine Mukayeseli Bir İnceleme",
+   "dergi": "Sakarya Üniversitesi İlahiyat Fakültesi Dergisi",
+   "dil": "tr",
+   "kaynak": "dergipark",
+   "kelimeler": [
+    "Din Felsefesi",
+    "Tasavvuf",
+    "Wabi-sabi",
+    "Japon Estetiği",
+    "Fânilik",
+    "Fakr"
+   ],
+   "konu_adlari": [
+    "Islamic Thought and Society Studies",
+    "Study and Philosophy of Religion",
+    "Cultural and Mythological Studies",
+    "Humanities",
+    "Art"
+   ],
+   "oa_tur": "article",
+   "ozet": "Modern hayatın hız, tüketim ve kusursuzluk merkezli yapısı, insanın geçicilik, eksiklik ve kırılganlıkla kurduğu ilişkiyi dönüştürmektedir. Japon estetik düşüncesinde şekillenen wabi-sabi, bu yönelime karşı sadeliği, kusurluluğu, tamamlanmamışlığı ve zamanın nesneler üzerindeki izlerini değerli gören bir anlayış sunar. Tasavvuf da insanın aczini, fakrını ve fâniliğini kabul etmesini; tevazu, teslimiyet ve nefs terbiyesi yoluyla manevî olgunluğa yönelmesini esas alır. Bu çalışma, iki gelenek arasında kurulan benzerlikleri kavramsal ve metodolojik açıdan sorgulamayı, karşılaştırmanın imkânlarını ve sınırlarını belirlemeyi amaçlamaktadır. Bu doğrultuda wabi-sabinin tarihî arka planı ve estetik ilkeleri ile tasavvuftaki güzellik, fakr, fenâ, tevazu, sadelik ve teslimiyet kavramları incelenmiştir. Nitel araştırma yaklaşımına dayanan çalışmada doküman analizi ve karşılaştırmalı yöntem kullanılmış; wabi-sabi literatürüyle klasik ve modern tasavvuf kaynakları birlikte değerlendirilmiştir. İnceleme, her iki geleneğin modern hayatın hız ve mükemmellik arayışına karşı sadelik, yavaşlık, içsel olgunlaşma ve geçicilik bilinci bakımından ortak bir duyarlılık geliştirdiğini göstermektedir. Bununla beraber bu yakınlık, iki anlayışın özdeş olduğu anlamına gelmemektedir. Wabi-sabi geçicilik ve kusurluluğu doğaya yönelen estetik ve kültürel bir hassasiyet içinde anlamlandırırken tasavvuf, yaratılmışların eksikliğini tevhid, ilâhî hakikat ve Allah’a yakınlaşma amacıyla açıklar. Bu nedenle, söz konusu benzerlikler iki geleneği aynılaştıran unsurlar olarak değil, farklı düşünce dünyalarının ortak insanlık tecrübelerine verdikleri cevaplar olarak değerlendirilmelidir. Böyle bir yaklaşım hem karşılaştırmanın sınırlarını belirginleştirmekte hem de tasavvufî kavramların kendilerine özgü anlam çerçevesiyle birlikte metafizik ve ahlâkî temellerini korumaktadır.",
+   "sayfa": "https://dergipark.org.tr/tr/pub/sakaifd/article/1948215",
+   "tur_ipucu": [
+    "Araştırma Makalesi"
+   ],
+   "yazarlar": [
+    "Hakan Hemşinli",
+    "İsa Yalçın"
+   ],
+   "yil": "2026"
+  },
   "10.17335/sakaifd.546603": {
    "baslik": "Latif Tokat (ed.) Din Felsefesi",
    "dergi": "Sakarya Üniversitesi İlahiyat Fakültesi Dergisi",
@@ -12587,6 +12619,38 @@
    ],
    "yil": "2026"
   },
+  "10.3390/rel17111338": {
+   "baslik": "Can Two Traditions Form One Knower? Multiple Religious Engagement and the Epistemology of Formation",
+   "dergi": "Religions",
+   "dil": "en",
+   "kaynak": "openalex",
+   "kelimeler": [
+    "social epistemology",
+    "Sufism",
+    "testimonial knowledge",
+    "comparative learning",
+    "conceptual schemes",
+    "ultimate reality",
+    "epistemic value"
+   ],
+   "konu_adlari": [
+    "Study and Philosophy of Religion",
+    "Epistemology, Ethics, and Metaphysics",
+    "Islamic Thought and Society Studies",
+    "Testimonial",
+    "Epistemology",
+    "Competence (human resources)",
+    "Sociology"
+   ],
+   "oa_tur": "article",
+   "ozet": "Diller’s religious partialism explores how several traditions can contribute to knowledge of ultimate reality. Stepanenko distinguishes metaconceptual and perspectival variants and argues that the latter offers more reason for local affiliation. This article evaluates that claim through social epistemology, selected Sufi texts, and Buddhist–Christian comparative work. Two grounds emerge. Distinctive contributions give reason to sustain practices where their continued availability depends on them. Where the target includes using several conceptual schemes, each learner must acquire that competence, although others can teach it. On an account permitting testimonial knowledge, an established comparative conclusion may instead be learned without repeating the inquiry behind it. Diller’s recognition that local insights are mixed with error makes selection, interpretation, and assessment central to comparative learning. Sufi accounts distinguish educational requirements from access to teaching relationships. These findings give qualified support to Stepanenko’s affiliation claim by identifying conditions that strengthen reasons for local involvement. Affiliation becomes necessary only where no adequate, feasible nonaffiliative route supplies the required competence or access. It can therefore be epistemically valuable without being necessary, and necessary without being sufficient for knowledge.",
+   "sayfa": "https://doi.org/10.3390/rel17111338",
+   "tur_ipucu": [],
+   "yazarlar": [
+    "Enis Doko"
+   ],
+   "yil": "2026"
+  },
   "10.3390/rel6031082": {
    "baslik": "Qur’anic Interpretation and the Problem of Literalism: Ibn Rushd and the Enlightenment Project in the Islamic World",
    "dergi": "Religions",
@@ -19254,5 +19318,5 @@
    "yil": "2017"
   }
  },
- "tarih": "2026-11-03"
+ "tarih": "2026-12-02"
 }

@@ -1145,39 +1145,6 @@
   ],
   "yil": "2019"
  },
- "10.14395/hid.1882376": {
-  "baslik": "Kurtuluş ve Hakikat İddiaları Bağlamında William Lane Craig’in Dinî Tekelcilik Yaklaşımı ve Eleştirisi",
-  "basliklar": [
-   "dini-cesitlilik"
-  ],
-  "dergi": "Hitit İlahiyat Dergisi",
-  "durum": "konulu",
-  "elle": false,
-  "eslesen": [
-   "dini cesitlilik → dini-cesitlilik",
-   "dislayicilik → dini-cesitlilik",
-   "tekelcilik → dini-cesitlilik",
-   "kurtulus → dini-cesitlilik"
-  ],
-  "ilgili": [],
-  "kaynak": "dergipark",
-  "kelimeler": [
-   "Din Felsefesi",
-   "William L. Craig",
-   "Dinî Çeşitlilik",
-   "Dışlayıcılık",
-   "Tekelcilik",
-   "Kurtuluş"
-  ],
-  "sahipler": [
-   "İsmail Yalçıntaş"
-  ],
-  "tur": "",
-  "yazarlar": [
-   "İsmail Yalçıntaş"
-  ],
-  "yil": "2026"
- },
  "10.14428/thl.v9i2.86823": {
   "baslik": "Omnisubjectivity as a Divine Attribute from Islamic Perspective",
   "basliklar": [
@@ -1332,30 +1299,6 @@
    "Sevcan Öztürk"
   ],
   "yil": "2026"
- },
- "10.17050/kafkasilahiyat.334057": {
-  "baslik": "Aristoteles’in ‘İlk Muharrik’i İle Leibniz’in ‘Yeter Neden’inin Mukayesesi",
-  "basliklar": [],
-  "dergi": "Kafkas Üniversitesi İlahiyat Fakültesi Dergisi",
-  "durum": "konusuz",
-  "elle": false,
-  "eslesen": [],
-  "ilgili": [],
-  "kaynak": "dergipark",
-  "kelimeler": [
-   "Aristoteles",
-   "Leibniz",
-   "İlk Muharrik",
-   "Yeter Neden"
-  ],
-  "sahipler": [
-   "Okan Bağcı"
-  ],
-  "tur": "",
-  "yazarlar": [
-   "Okan Bağcı"
-  ],
-  "yil": "2017"
  },
  "10.17121/ressjournal.1228": {
   "baslik": "ANALİTİK FELSEFÎ TEOLOJİ'NİN İMKÂNI",
@@ -1933,32 +1876,6 @@
   "yazarlar": [],
   "yil": "2019"
  },
- "10.28949/bilimname.1577704": {
-  "baslik": "An Inquiry on the Opposition to Reason and Philosophy in the Akhbārī School During the Safavid Era",
-  "basliklar": [],
-  "dergi": "Bilimname",
-  "durum": "konusuz",
-  "elle": false,
-  "eslesen": [],
-  "ilgili": [],
-  "kaynak": "dergipark",
-  "kelimeler": [
-   "İslam Felsefesi",
-   "Şîa",
-   "Safevîler",
-   "Ahbârî Ekolü",
-   "Felsefe Karşıtlığı"
-  ],
-  "sahipler": [
-   "Ömer Faruk Erdem"
-  ],
-  "tur": "",
-  "yazarlar": [
-   "Sinan Yılmaz",
-   "Ö. Faruk Erdem"
-  ],
-  "yil": "2025"
- },
  "10.29228/beytulhikme.65716": {
   "baslik": "Considerations on Contemporary Philosophy of Religion: A Critical and Hermeneutic Analysis",
   "basliklar": [
@@ -2263,29 +2180,6 @@
    "Tuncay Akgün"
   ],
   "yil": "2018"
- },
- "10.30523/mutefekkir.1775336": {
-  "baslik": "An Examination on The Problem of the Legitimacy of Islamic Philosophy in the Maktab-e Tafkīk School",
-  "basliklar": [],
-  "dergi": "Mütefekkir",
-  "durum": "konusuz",
-  "elle": false,
-  "eslesen": [],
-  "ilgili": [],
-  "kaynak": "openalex",
-  "kelimeler": [
-   "Islamic philosophy",
-   "eastern Iran"
-  ],
-  "sahipler": [
-   "Ömer Faruk Erdem"
-  ],
-  "tur": "",
-  "yazarlar": [
-   "Sinan Yılmaz",
-   "Ö. Faruk Erdem"
-  ],
-  "yil": "2025"
  },
  "10.31820/ejap.18.2.10": {
   "baslik": "Is God Perfectly Good In Islam",
@@ -2592,6 +2486,37 @@
   ],
   "yil": "2026"
  },
+ "10.3390/rel17111338": {
+  "baslik": "Can Two Traditions Form One Knower? Multiple Religious Engagement and the Epistemology of Formation",
+  "basliklar": [
+   "din-epistemolojisi"
+  ],
+  "dergi": "Religions",
+  "durum": "konulu",
+  "elle": false,
+  "eslesen": [
+   "social epistemology → din-epistemolojisi"
+  ],
+  "ilgili": [],
+  "kaynak": "openalex",
+  "kelimeler": [
+   "social epistemology",
+   "Sufism",
+   "testimonial knowledge",
+   "comparative learning",
+   "conceptual schemes",
+   "ultimate reality",
+   "epistemic value"
+  ],
+  "sahipler": [
+   "Enis Doko"
+  ],
+  "tur": "",
+  "yazarlar": [
+   "Enis Doko"
+  ],
+  "yil": "2026"
+ },
  "10.37609/akya.3945": {
   "baslik": "Biyoetik Açıdan İnsan Doğası",
   "basliklar": [],
@@ -2616,37 +2541,6 @@
    "Emine Göçer"
   ],
   "yil": "2025"
- },
- "10.37697/eskiyeni.1597037": {
-  "baslik": "David Hume'un Teleolojik Argüman Eleştirisinin Eleştirisi",
-  "basliklar": [
-   "tanrinin-varliginin-delilleri"
-  ],
-  "dergi": "Eskiyeni",
-  "durum": "konulu",
-  "elle": true,
-  "eslesen": [
-   "teleolojik delil → tanrinin-varliginin-delilleri",
-   "deliller → tanrinin-varliginin-delilleri",
-   "analojik akil yurutme → din-dili"
-  ],
-  "ilgili": [],
-  "kaynak": "dergipark",
-  "kelimeler": [
-   "Din Felsefesi",
-   "teleolojik delil",
-   "David Hume",
-   "deliller",
-   "analojik akıl yürütme"
-  ],
-  "sahipler": [
-   "Abdullah Pakoğlu"
-  ],
-  "tur": "",
-  "yazarlar": [
-   "Abdullah Pakoğlu"
-  ],
-  "yil": "2026"
  },
  "10.47526/3007-8598.6523": {
   "baslik": "The Eternity of the World in Islamic and Christian Thought: A Comparative Study of al-Rāzī and Aquinas",
@@ -2686,36 +2580,6 @@
   "tur": "",
   "yazarlar": [
    "Muammer İskenderoğlu"
-  ],
-  "yil": "2026"
- },
- "10.51553/bozifder.1955364": {
-  "baslik": "From Tripartite Freedom to Fair Opportunity: T. H. Green and David O. Brink",
-  "basliklar": [],
-  "dergi": "Bozok Üniversitesi İlahiyat Fakültesi Dergisi",
-  "durum": "kapsam-disi",
-  "elle": true,
-  "eslesen": [
-   "ahlaki ozgurluk → din-ve-ahlak",
-   "ahlaki ozgurluk → ozgurluk",
-   "mukemmel ozgurluk → ozgurluk"
-  ],
-  "ilgili": [],
-  "kaynak": "dergipark",
-  "kelimeler": [
-   "Din Felsefesi",
-   "Ahlaki Özgürlük",
-   "Mükemmel Özgürlük",
-   "Adil Fırsat",
-   "Öz-Belirlenim",
-   "Normatif Yetkinlik"
-  ],
-  "sahipler": [
-   "Esma Aygün Yakın"
-  ],
-  "tur": "",
-  "yazarlar": [
-   "Esma Aygün Yakın"
   ],
   "yil": "2026"
  },
@@ -2943,35 +2807,6 @@
    "Tugay Halifeoğlu",
    "Yavuz Cavdar",
    "Hülya Çatal"
-  ],
-  "yil": "2025"
- },
- "10.55256/temasa.1806963": {
-  "baslik": "John C. Polkinghorne’da Kaos Teorisi Bağlamında İlahi Fiil ve İnayet Problemi",
-  "basliklar": [
-   "tanri-alem-iliskisi"
-  ],
-  "dergi": "Temaşa Erciyes Üniversitesi Felsefe Bölümü Dergisi",
-  "durum": "konulu",
-  "elle": false,
-  "eslesen": [
-   "inayet → tanri-alem-iliskisi"
-  ],
-  "ilgili": [],
-  "kaynak": "dergipark",
-  "kelimeler": [
-   "Din Felsefesi",
-   "John Polkinghorne",
-   "Kaos Teorisi",
-   "İlahi Fiil",
-   "İnayet"
-  ],
-  "sahipler": [
-   "Serdar Atalay"
-  ],
-  "tur": "",
-  "yazarlar": [
-   "Serdar Atalay"
   ],
   "yil": "2025"
  },

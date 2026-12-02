@@ -215,7 +215,7 @@
   "eslesen": [],
   "ilgili": [],
   "kanit": {
-   "Rıfat Atay": "profil-listesi"
+   "Rıfat Atay": "orcid"
   },
   "tur": ""
  },
@@ -282,7 +282,7 @@
   ],
   "ilgili": [],
   "kanit": {
-   "Mehmet Ata Az": "profil-listesi"
+   "Mehmet Ata Az": "orcid"
   },
   "tur": ""
  },
@@ -408,6 +408,28 @@
   },
   "tur": ""
  },
+ "1044973": {
+  "akademisyenler": [
+   "Habib Şener"
+  ],
+  "baslik": "David Hume’un Tanrı Anlayışı ve Antropomorfizm Eleştirisi",
+  "basliklar": [
+   "tanri-alem-iliskisi",
+   "tanri-tasavvurlari"
+  ],
+  "durum": "konulu",
+  "elle": false,
+  "eslesen": [
+   "antropomorfizm → tanri-tasavvurlari",
+   "teizm → tanri-tasavvurlari",
+   "deizm → tanri-alem-iliskisi"
+  ],
+  "ilgili": [],
+  "kanit": {
+   "Habib Şener": "profil-listesi"
+  },
+  "tur": ""
+ },
  "1048317": {
   "akademisyenler": [
    "Yasin Gökhan"
@@ -523,7 +545,7 @@
   ],
   "ilgili": [],
   "kanit": {
-   "Mustafa Eren": "kurum"
+   "Mustafa Eren": "profil-listesi"
   },
   "tur": ""
  },
@@ -730,6 +752,21 @@
   },
   "tur": ""
  },
+ "1077423": {
+  "akademisyenler": [
+   "Recep Alpyağıl"
+  ],
+  "baslik": "The Author of the Palimpsest Texts or \"Scraping Again\" the Texts of Borges (1899-1986) Today - Through the Case of Averroes-",
+  "basliklar": [],
+  "durum": "konusuz",
+  "elle": false,
+  "eslesen": [],
+  "ilgili": [],
+  "kanit": {
+   "Recep Alpyağıl": "profil-listesi"
+  },
+  "tur": ""
+ },
  "1077776": {
   "akademisyenler": [
    "Necmettin Tan"
@@ -813,7 +850,7 @@
   "eslesen": [],
   "ilgili": [],
   "kanit": {
-   "Gülşen Yaylı": "profil"
+   "Gülşen Yaylı": "profil-listesi"
   },
   "tur": ""
  },
@@ -855,7 +892,7 @@
   ],
   "ilgili": [],
   "kanit": {
-   "Mehmet Ata Az": "profil-listesi"
+   "Mehmet Ata Az": "orcid-kaydi"
   },
   "tur": ""
  },
@@ -1063,6 +1100,27 @@
   "ilgili": [],
   "kanit": {
    "Rıfat Atay": "profil-listesi"
+  },
+  "tur": ""
+ },
+ "1107613": {
+  "akademisyenler": [
+   "Aliye Çınar Köysüren"
+  ],
+  "baslik": "Ontolojiden Epistemolojiye Pratik Hikmet Merkezli Bir Okuma",
+  "basliklar": [
+   "din-epistemolojisi",
+   "olum-ve-otesi"
+  ],
+  "durum": "konulu",
+  "elle": false,
+  "eslesen": [
+   "nefs teorisi → olum-ve-otesi",
+   "modern epistemoloji → din-epistemolojisi"
+  ],
+  "ilgili": [],
+  "kanit": {
+   "Aliye Çınar Köysüren": "profil-listesi"
   },
   "tur": ""
  },
@@ -1757,7 +1815,7 @@
   ],
   "ilgili": [],
   "kanit": {
-   "Kasım Müminoğlu": "profil-listesi"
+   "Kasım Müminoğlu": "orcid-kaydi"
   },
   "tur": ""
  },
@@ -1952,7 +2010,7 @@
   ],
   "ilgili": [],
   "kanit": {
-   "Kasım Müminoğlu": "profil-listesi"
+   "Kasım Müminoğlu": "orcid-kaydi"
   },
   "tur": ""
  },
@@ -2092,6 +2150,30 @@
   "ilgili": [],
   "kanit": {
    "Latif Tokat": "profil-listesi"
+  },
+  "tur": ""
+ },
+ "128108": {
+  "akademisyenler": [
+   "Recep Kılıç"
+  ],
+  "baslik": "Vahiy: Mahiyeti, İmkânı ve Doğrulanması Üzerine",
+  "basliklar": [
+   "din-epistemolojisi",
+   "tanri-alem-iliskisi"
+  ],
+  "durum": "konulu",
+  "elle": false,
+  "eslesen": [
+   "onermesel vahiy → din-epistemolojisi",
+   "kisisel vahiy → din-epistemolojisi",
+   "feyezan olarak vahiy → din-epistemolojisi",
+   "tabii vahiy → din-epistemolojisi",
+   "mucize → tanri-alem-iliskisi"
+  ],
+  "ilgili": [],
+  "kanit": {
+   "Recep Kılıç": "profil-listesi"
   },
   "tur": ""
  },
@@ -2356,6 +2438,21 @@
   },
   "tur": ""
  },
+ "1319848": {
+  "akademisyenler": [
+   "Halis Çavuşoğlu"
+  ],
+  "baslik": "Varoluşçuluğun Terminolojisinin Kökenleri ve Özcülüğün Kavramsal Epistemolojisi Üzerine",
+  "basliklar": [],
+  "durum": "konusuz",
+  "elle": false,
+  "eslesen": [],
+  "ilgili": [],
+  "kanit": {
+   "Halis Çavuşoğlu": "profil-listesi"
+  },
+  "tur": ""
+ },
  "1323172": {
   "akademisyenler": [
    "Fatih Özgökman"
@@ -2524,7 +2621,7 @@
   "eslesen": [],
   "ilgili": [],
   "kanit": {
-   "Mehmet Ulukütük": "profil-listesi"
+   "Mehmet Ulukütük": "kurum"
   },
   "tur": ""
  },
@@ -2662,7 +2759,7 @@
   "eslesen": [],
   "ilgili": [],
   "kanit": {
-   "Hande Nur Bozbuğa": "profil-listesi"
+   "Hande Nur Bozbuğa": "orcid-kaydi"
   },
   "tur": ""
  },
@@ -2847,6 +2944,21 @@
   },
   "tur": ""
  },
+ "1577704": {
+  "akademisyenler": [
+   "Ömer Faruk Erdem"
+  ],
+  "baslik": "An Inquiry on the Opposition to Reason and Philosophy in the Akhbārī School During the Safavid Era",
+  "basliklar": [],
+  "durum": "konusuz",
+  "elle": false,
+  "eslesen": [],
+  "ilgili": [],
+  "kanit": {
+   "Ömer Faruk Erdem": "profil-listesi"
+  },
+  "tur": ""
+ },
  "1582082": {
   "akademisyenler": [
    "Mehmet Sait Reçber"
@@ -2903,6 +3015,28 @@
   "ilgili": [],
   "kanit": {
    "Mevlüt Albayrak": "profil-listesi"
+  },
+  "tur": ""
+ },
+ "1597037": {
+  "akademisyenler": [
+   "Abdullah Pakoğlu"
+  ],
+  "baslik": "David Hume'un Teleolojik Argüman Eleştirisinin Eleştirisi",
+  "basliklar": [
+   "din-dili",
+   "tanrinin-varliginin-delilleri"
+  ],
+  "durum": "konulu",
+  "elle": false,
+  "eslesen": [
+   "teleolojik delil → tanrinin-varliginin-delilleri",
+   "deliller → tanrinin-varliginin-delilleri",
+   "analojik akil yurutme → din-dili"
+  ],
+  "ilgili": [],
+  "kanit": {
+   "Abdullah Pakoğlu": "profil-listesi"
   },
   "tur": ""
  },
@@ -3284,7 +3418,7 @@
   "eslesen": [],
   "ilgili": [],
   "kanit": {
-   "Gülşen Yaylı": "kurum"
+   "Gülşen Yaylı": "profil-listesi"
   },
   "tur": ""
  },
@@ -3507,6 +3641,21 @@
   },
   "tur": ""
  },
+ "1775336": {
+  "akademisyenler": [
+   "Ömer Faruk Erdem"
+  ],
+  "baslik": "An Examination on The Problem of the Legitimacy of Islamic Philosophy in the Maktab-e Tafkīk School",
+  "basliklar": [],
+  "durum": "konusuz",
+  "elle": false,
+  "eslesen": [],
+  "ilgili": [],
+  "kanit": {
+   "Ömer Faruk Erdem": "profil-listesi"
+  },
+  "tur": ""
+ },
  "1776765": {
   "akademisyenler": [
    "İsmail Şimşek"
@@ -3613,6 +3762,25 @@
   },
   "tur": ""
  },
+ "1806963": {
+  "akademisyenler": [
+   "Serdar Atalay"
+  ],
+  "baslik": "John C. Polkinghorne’da Kaos Teorisi Bağlamında İlahi Fiil ve İnayet Problemi",
+  "basliklar": [
+   "tanri-alem-iliskisi"
+  ],
+  "durum": "konulu",
+  "elle": false,
+  "eslesen": [
+   "inayet → tanri-alem-iliskisi"
+  ],
+  "ilgili": [],
+  "kanit": {
+   "Serdar Atalay": "profil-listesi"
+  },
+  "tur": ""
+ },
  "1817851": {
   "akademisyenler": [
    "Ruhattin Yazoğlu"
@@ -3629,6 +3797,27 @@
   "ilgili": [],
   "kanit": {
    "Ruhattin Yazoğlu": "profil-listesi"
+  },
+  "tur": ""
+ },
+ "1823733": {
+  "akademisyenler": [
+   "Hasan Er"
+  ],
+  "baslik": "Kategori Yanlışı Tezinin Din Dili Bağlamında Yorumu: Gilbert Ryle’ın Mantığından Hareketle Bir Analiz",
+  "basliklar": [
+   "din-dili",
+   "olum-ve-otesi"
+  ],
+  "durum": "konulu",
+  "elle": false,
+  "eslesen": [
+   "din dili → din-dili",
+   "zihin-beden dualizmi → olum-ve-otesi"
+  ],
+  "ilgili": [],
+  "kanit": {
+   "Hasan Er": "profil-listesi"
   },
   "tur": ""
  },
@@ -3792,6 +3981,26 @@
   },
   "tur": ""
  },
+ "1866726": {
+  "akademisyenler": [
+   "Sait Kar"
+  ],
+  "baslik": "John Toland’da Özgürlük, Determinizm ve Ahlaki Sorumluluk",
+  "basliklar": [
+   "insan-tasavvurlari",
+   "ozgurluk"
+  ],
+  "durum": "konulu",
+  "elle": false,
+  "eslesen": [
+   "ozgurluk → ozgurluk"
+  ],
+  "ilgili": [],
+  "kanit": {
+   "Sait Kar": "profil-listesi"
+  },
+  "tur": ""
+ },
  "1872560": {
   "akademisyenler": [
    "Naim Şahin"
@@ -3827,6 +4036,21 @@
   },
   "tur": ""
  },
+ "1875940": {
+  "akademisyenler": [
+   "Hasan Er"
+  ],
+  "baslik": "Teolojik Nihilizm Problemi ve Fenomenolojik Bir Karşı Hamle: Jean-Luc Marion’da Nihilizmin Onto-Teoloji Eleştirisi ile Aşılması",
+  "basliklar": [],
+  "durum": "konusuz",
+  "elle": false,
+  "eslesen": [],
+  "ilgili": [],
+  "kanit": {
+   "Hasan Er": "profil-listesi"
+  },
+  "tur": ""
+ },
  "1876046": {
   "akademisyenler": [
    "Muammer İskenderoğlu"
@@ -3839,6 +4063,28 @@
   "ilgili": [],
   "kanit": {
    "Muammer İskenderoğlu": "profil-listesi"
+  },
+  "tur": ""
+ },
+ "1882376": {
+  "akademisyenler": [
+   "İsmail Yalçıntaş"
+  ],
+  "baslik": "Kurtuluş ve Hakikat İddiaları Bağlamında William Lane Craig’in Dinî Tekelcilik Yaklaşımı ve Eleştirisi",
+  "basliklar": [
+   "dini-cesitlilik"
+  ],
+  "durum": "konulu",
+  "elle": false,
+  "eslesen": [
+   "dini cesitlilik → dini-cesitlilik",
+   "dislayicilik → dini-cesitlilik",
+   "tekelcilik → dini-cesitlilik",
+   "kurtulus → dini-cesitlilik"
+  ],
+  "ilgili": [],
+  "kanit": {
+   "İsmail Yalçıntaş": "profil-listesi"
   },
   "tur": ""
  },
@@ -3975,6 +4221,27 @@
   },
   "tur": ""
  },
+ "1941717": {
+  "akademisyenler": [
+   "Hasan Tanrıverdi"
+  ],
+  "baslik": "The Ontological Status Of Virtual Sacredness",
+  "basliklar": [
+   "din-ve-bilim",
+   "yapay-zeka-ve-teknoloji"
+  ],
+  "durum": "konulu",
+  "elle": false,
+  "eslesen": [
+   "dijital din → yapay-zeka-ve-teknoloji",
+   "dijitallesme → yapay-zeka-ve-teknoloji"
+  ],
+  "ilgili": [],
+  "kanit": {
+   "Hasan Tanrıverdi": "profil-listesi"
+  },
+  "tur": ""
+ },
  "1942120": {
   "akademisyenler": [
    "Muhammet Sait Duran"
@@ -3994,7 +4261,7 @@
   ],
   "ilgili": [],
   "kanit": {
-   "Muhammet Sait Duran": "orcid"
+   "Muhammet Sait Duran": "profil-listesi"
   },
   "tur": ""
  },
@@ -4013,6 +4280,21 @@
   "ilgili": [],
   "kanit": {
    "Ergin Ögcem": "profil-listesi"
+  },
+  "tur": ""
+ },
+ "1948215": {
+  "akademisyenler": [
+   "Hakan Hemşinli"
+  ],
+  "baslik": "Tasavvufî Düşünce ve Wabi-sabi Felsefesi Üzerine Mukayeseli Bir İnceleme",
+  "basliklar": [],
+  "durum": "konusuz",
+  "elle": false,
+  "eslesen": [],
+  "ilgili": [],
+  "kanit": {
+   "Hakan Hemşinli": "profil-listesi"
   },
   "tur": ""
  },
@@ -4056,6 +4338,29 @@
   },
   "tur": ""
  },
+ "1955364": {
+  "akademisyenler": [
+   "Esma Aygün Yakın"
+  ],
+  "baslik": "From Tripartite Freedom to Fair Opportunity: T. H. Green and David O. Brink",
+  "basliklar": [
+   "din-ve-ahlak",
+   "insan-tasavvurlari",
+   "ozgurluk"
+  ],
+  "durum": "konulu",
+  "elle": false,
+  "eslesen": [
+   "ahlaki ozgurluk → din-ve-ahlak",
+   "ahlaki ozgurluk → ozgurluk",
+   "mukemmel ozgurluk → ozgurluk"
+  ],
+  "ilgili": [],
+  "kanit": {
+   "Esma Aygün Yakın": "profil-listesi"
+  },
+  "tur": ""
+ },
  "203952": {
   "akademisyenler": [
    "Mustafa Eren"
@@ -4067,7 +4372,7 @@
   "eslesen": [],
   "ilgili": [],
   "kanit": {
-   "Mustafa Eren": "profil"
+   "Mustafa Eren": "profil-listesi"
   },
   "tur": ""
  },
@@ -4127,7 +4432,7 @@
   ],
   "ilgili": [],
   "kanit": {
-   "Kemal Batak": "profil"
+   "Kemal Batak": "profil-listesi"
   },
   "tur": ""
  },
@@ -4147,7 +4452,7 @@
   ],
   "ilgili": [],
   "kanit": {
-   "Recep Alpyağıl": "kurum"
+   "Recep Alpyağıl": "profil-listesi"
   },
   "tur": ""
  },
@@ -4489,7 +4794,7 @@
   ],
   "ilgili": [],
   "kanit": {
-   "Kemal Batak": "kurum"
+   "Kemal Batak": "profil-listesi"
   },
   "tur": ""
  },
@@ -4790,6 +5095,21 @@
   },
   "tur": ""
  },
+ "279616": {
+  "akademisyenler": [
+   "Ömer Faruk Erdem"
+  ],
+  "baslik": "MİTOLOJİK DÖNEM VE SONRASINDA TÜRKLER’İN FELSEFİ ANLAYIŞI VE FELSEFEYE KATKILARINA GENEL BİR BAKIŞ",
+  "basliklar": [],
+  "durum": "konusuz",
+  "elle": false,
+  "eslesen": [],
+  "ilgili": [],
+  "kanit": {
+   "Ömer Faruk Erdem": "profil-listesi"
+  },
+  "tur": ""
+ },
  "279786": {
   "akademisyenler": [
    "Ergin Ögcem"
@@ -4811,6 +5131,21 @@
   "ilgili": [],
   "kanit": {
    "Ergin Ögcem": "profil-listesi"
+  },
+  "tur": ""
+ },
+ "283450": {
+  "akademisyenler": [
+   "Fatih Topaloğlu"
+  ],
+  "baslik": "Biyoetik: Felsefi ve Teolojik Arka Plan / Bioethics: Philisophical And Theological Backround",
+  "basliklar": [],
+  "durum": "kelime-yok",
+  "elle": false,
+  "eslesen": [],
+  "ilgili": [],
+  "kanit": {
+   "Fatih Topaloğlu": "profil-listesi"
   },
   "tur": ""
  },
@@ -4871,7 +5206,7 @@
   ],
   "ilgili": [],
   "kanit": {
-   "Mehmet Şükrü Özkan": "profil"
+   "Mehmet Şükrü Özkan": "profil-listesi"
   },
   "tur": ""
  },
@@ -4891,7 +5226,7 @@
   ],
   "ilgili": [],
   "kanit": {
-   "Mehmet Şükrü Özkan": "profil"
+   "Mehmet Şükrü Özkan": "profil-listesi"
   },
   "tur": ""
  },
@@ -4953,7 +5288,7 @@
   ],
   "ilgili": [],
   "kanit": {
-   "Kemal Batak": "profil"
+   "Kemal Batak": "profil-listesi"
   },
   "tur": ""
  },
@@ -4998,7 +5333,7 @@
   "eslesen": [],
   "ilgili": [],
   "kanit": {
-   "Mehmet Ulukütük": "profil-listesi"
+   "Mehmet Ulukütük": "profil"
   },
   "tur": ""
  },
@@ -5099,6 +5434,21 @@
   },
   "tur": ""
  },
+ "322593": {
+  "akademisyenler": [
+   "Sait Kar"
+  ],
+  "baslik": "Felsefi Açıdan İslamofobi ve Eleştirisi",
+  "basliklar": [],
+  "durum": "konusuz",
+  "elle": false,
+  "eslesen": [],
+  "ilgili": [],
+  "kanit": {
+   "Sait Kar": "profil-listesi"
+  },
+  "tur": ""
+ },
  "326961": {
   "akademisyenler": [
    "Betül Akdemir Süleyman"
@@ -5152,7 +5502,7 @@
   ],
   "ilgili": [],
   "kanit": {
-   "Kasım Müminoğlu": "profil-listesi"
+   "Kasım Müminoğlu": "orcid-kaydi"
   },
   "tur": ""
  },
@@ -5175,6 +5525,21 @@
   },
   "tur": ""
  },
+ "334057": {
+  "akademisyenler": [
+   "Okan Bağcı"
+  ],
+  "baslik": "Aristoteles’in ‘İlk Muharrik’i İle Leibniz’in ‘Yeter Neden’inin Mukayesesi",
+  "basliklar": [],
+  "durum": "konusuz",
+  "elle": false,
+  "eslesen": [],
+  "ilgili": [],
+  "kanit": {
+   "Okan Bağcı": "profil-listesi"
+  },
+  "tur": ""
+ },
  "334058": {
   "akademisyenler": [
    "Tuncay İmamoğlu"
@@ -5187,6 +5552,51 @@
   "ilgili": [],
   "kanit": {
    "Tuncay İmamoğlu": "profil-listesi"
+  },
+  "tur": ""
+ },
+ "334853": {
+  "akademisyenler": [
+   "Habib Şener"
+  ],
+  "baslik": "John Locke’un Mucize Anlayışı",
+  "basliklar": [
+   "din-epistemolojisi",
+   "tanri-alem-iliskisi",
+   "tanrinin-varliginin-delilleri"
+  ],
+  "durum": "konulu",
+  "elle": false,
+  "eslesen": [
+   "vahiy → din-epistemolojisi",
+   "mucize → tanri-alem-iliskisi",
+   "delil → tanrinin-varliginin-delilleri"
+  ],
+  "ilgili": [],
+  "kanit": {
+   "Habib Şener": "profil-listesi"
+  },
+  "tur": ""
+ },
+ "338169": {
+  "akademisyenler": [
+   "Fatih Topaloğlu"
+  ],
+  "baslik": "John Hick'in Dinî Tecrübe Anlayışı",
+  "basliklar": [
+   "din-epistemolojisi",
+   "dini-tecrube"
+  ],
+  "durum": "konulu",
+  "elle": false,
+  "eslesen": [
+   "dini tecrube → dini-tecrube",
+   "vahiy → din-epistemolojisi",
+   "bilgi → din-epistemolojisi"
+  ],
+  "ilgili": [],
+  "kanit": {
+   "Fatih Topaloğlu": "profil-listesi"
   },
   "tur": ""
  },
@@ -5460,6 +5870,25 @@
   },
   "tur": ""
  },
+ "363169": {
+  "akademisyenler": [
+   "Ömer Faruk Erdem"
+  ],
+  "baslik": "William James’te Hakikat Problemi",
+  "basliklar": [
+   "din-epistemolojisi"
+  ],
+  "durum": "konulu",
+  "elle": false,
+  "eslesen": [
+   "epistemoloji → din-epistemolojisi"
+  ],
+  "ilgili": [],
+  "kanit": {
+   "Ömer Faruk Erdem": "profil-listesi"
+  },
+  "tur": ""
+ },
  "364620": {
   "akademisyenler": [
    "Selin Olur"
@@ -5533,7 +5962,7 @@
   ],
   "ilgili": [],
   "kanit": {
-   "Habib Şener": "profil"
+   "Habib Şener": "profil-listesi"
   },
   "tur": ""
  },
@@ -5630,7 +6059,7 @@
   ],
   "ilgili": [],
   "kanit": {
-   "Habib Şener": "profil"
+   "Habib Şener": "profil-listesi"
   },
   "tur": ""
  },
@@ -5708,6 +6137,25 @@
   "ilgili": [],
   "kanit": {
    "Mustafa Ateş": "profil-listesi"
+  },
+  "tur": ""
+ },
+ "377617": {
+  "akademisyenler": [
+   "Saim Gündoğan"
+  ],
+  "baslik": "Varlık, Bilgi, Değer ve Siyaset Üzerine Kelam Yazıları",
+  "basliklar": [
+   "din-epistemolojisi"
+  ],
+  "durum": "konulu",
+  "elle": false,
+  "eslesen": [
+   "bilgi → din-epistemolojisi"
+  ],
+  "ilgili": [],
+  "kanit": {
+   "Saim Gündoğan": "profil-listesi"
   },
   "tur": ""
  },
@@ -5850,7 +6298,7 @@
   ],
   "ilgili": [],
   "kanit": {
-   "Habib Şener": "profil"
+   "Habib Şener": "profil-listesi"
   },
   "tur": ""
  },
@@ -5958,7 +6406,7 @@
   "eslesen": [],
   "ilgili": [],
   "kanit": {
-   "Mehmet Ata Az": "profil-listesi"
+   "Mehmet Ata Az": "profil"
   },
   "tur": ""
  },
@@ -6093,7 +6541,7 @@
   "eslesen": [],
   "ilgili": [],
   "kanit": {
-   "Recep Kılıç": "kurum"
+   "Recep Kılıç": "profil-listesi"
   },
   "tur": ""
  },
@@ -6160,7 +6608,7 @@
   "eslesen": [],
   "ilgili": [],
   "kanit": {
-   "Hanifi Özcan": "kurum"
+   "Hanifi Özcan": "profil-listesi"
   },
   "tur": ""
  },
@@ -6179,7 +6627,26 @@
   ],
   "ilgili": [],
   "kanit": {
-   "Ömer Faruk Erdem": "kurum"
+   "Ömer Faruk Erdem": "profil-listesi"
+  },
+  "tur": ""
+ },
+ "436346": {
+  "akademisyenler": [
+   "Ömer Faruk Erdem"
+  ],
+  "baslik": "William James’in Gifford Konferansları ve The Varieties of Religious Experience İsimli Eserinin Yankıları Üzerine Bir Analiz",
+  "basliklar": [
+   "dini-tecrube"
+  ],
+  "durum": "konulu",
+  "elle": false,
+  "eslesen": [
+   "dini tecrube → dini-tecrube"
+  ],
+  "ilgili": [],
+  "kanit": {
+   "Ömer Faruk Erdem": "profil-listesi"
   },
   "tur": ""
  },
@@ -6317,7 +6784,7 @@
   "eslesen": [],
   "ilgili": [],
   "kanit": {
-   "Mehmet Ulukütük": "profil-listesi"
+   "Mehmet Ulukütük": "profil"
   },
   "tur": ""
  },
@@ -6432,6 +6899,29 @@
   },
   "tur": ""
  },
+ "467040": {
+  "akademisyenler": [
+   "Habib Şener"
+  ],
+  "baslik": "Jean Meslier Düşüncesinde Ateizmin Temel Dayanakları ve Eleştirisi",
+  "basliklar": [
+   "kotuluk-problemi",
+   "tanri-tasavvurlari",
+   "teizme-yonelik-itirazlar"
+  ],
+  "durum": "konulu",
+  "elle": false,
+  "eslesen": [
+   "teizm → tanri-tasavvurlari",
+   "ateizm → teizme-yonelik-itirazlar",
+   "kotuluk problemi → kotuluk-problemi"
+  ],
+  "ilgili": [],
+  "kanit": {
+   "Habib Şener": "profil-listesi"
+  },
+  "tur": ""
+ },
  "467404": {
   "akademisyenler": [
    "Osman Murat Deniz"
@@ -6494,7 +6984,7 @@
   ],
   "ilgili": [],
   "kanit": {
-   "Habib Şener": "kurum"
+   "Habib Şener": "profil-listesi"
   },
   "tur": ""
  },
@@ -6559,7 +7049,7 @@
   ],
   "ilgili": [],
   "kanit": {
-   "Mehmet Şükrü Özkan": "kurum"
+   "Mehmet Şükrü Özkan": "profil-listesi"
   },
   "tur": ""
  },
@@ -6589,7 +7079,7 @@
   "eslesen": [],
   "ilgili": [],
   "kanit": {
-   "Mehmet Ulukütük": "profil-listesi"
+   "Mehmet Ulukütük": "profil"
   },
   "tur": ""
  },
@@ -6706,6 +7196,21 @@
   },
   "tur": ""
  },
+ "488429": {
+  "akademisyenler": [
+   "Emine Göçer"
+  ],
+  "baslik": "3. Uluslararası İslam ve Biyoetik Sempozyumu",
+  "basliklar": [],
+  "durum": "kelime-yok",
+  "elle": false,
+  "eslesen": [],
+  "ilgili": [],
+  "kanit": {
+   "Emine Göçer": "profil-listesi"
+  },
+  "tur": ""
+ },
  "488604": {
   "akademisyenler": [
    "Engin Erdem"
@@ -6756,7 +7261,7 @@
   ],
   "ilgili": [],
   "kanit": {
-   "Mehmet Ulukütük": "profil-listesi"
+   "Mehmet Ulukütük": "profil"
   },
   "tur": ""
  },
@@ -7047,7 +7552,7 @@
   ],
   "ilgili": [],
   "kanit": {
-   "Mehmet Ulukütük": "profil-listesi"
+   "Mehmet Ulukütük": "profil"
   },
   "tur": ""
  },
@@ -7277,7 +7782,7 @@
   "eslesen": [],
   "ilgili": [],
   "kanit": {
-   "Mehmet Ulukütük": "profil-listesi"
+   "Mehmet Ulukütük": "orcid-kaydi"
   },
   "tur": ""
  },
@@ -7478,7 +7983,7 @@
   ],
   "ilgili": [],
   "kanit": {
-   "Mehmet Ata Az": "profil-listesi"
+   "Mehmet Ata Az": "orcid-kaydi"
   },
   "tur": ""
  },
@@ -7552,7 +8057,7 @@
   ],
   "ilgili": [],
   "kanit": {
-   "Rahim Acar": "profil-listesi"
+   "Rahim Acar": "orcid"
   },
   "tur": ""
  },
@@ -7891,7 +8396,7 @@
   ],
   "ilgili": [],
   "kanit": {
-   "Rahim Acar": "profil-listesi"
+   "Rahim Acar": "orcid"
   },
   "tur": ""
  },
@@ -7974,7 +8479,7 @@
   "eslesen": [],
   "ilgili": [],
   "kanit": {
-   "Hande Nur Bozbuğa": "profil-listesi"
+   "Hande Nur Bozbuğa": "orcid-kaydi"
   },
   "tur": ""
  },
@@ -7994,7 +8499,7 @@
   ],
   "ilgili": [],
   "kanit": {
-   "Mehmet Ata Az": "profil-listesi"
+   "Mehmet Ata Az": "orcid"
   },
   "tur": ""
  },
@@ -8134,7 +8639,7 @@
   ],
   "ilgili": [],
   "kanit": {
-   "Mehmet Ata Az": "profil-listesi"
+   "Mehmet Ata Az": "orcid-kaydi"
   },
   "tur": ""
  },
@@ -8156,7 +8661,7 @@
   ],
   "ilgili": [],
   "kanit": {
-   "Kasım Müminoğlu": "profil-listesi"
+   "Kasım Müminoğlu": "orcid-kaydi"
   },
   "tur": ""
  },
@@ -8387,7 +8892,7 @@
   "eslesen": [],
   "ilgili": [],
   "kanit": {
-   "Kasım Müminoğlu": "profil-listesi"
+   "Kasım Müminoğlu": "orcid-kaydi"
   },
   "tur": ""
  },
@@ -8783,7 +9288,7 @@
   ],
   "ilgili": [],
   "kanit": {
-   "Hande Nur Bozbuğa": "profil-listesi"
+   "Hande Nur Bozbuğa": "orcid-kaydi"
   },
   "tur": ""
  },
@@ -9480,7 +9985,7 @@
   ],
   "ilgili": [],
   "kanit": {
-   "Hande Nur Bozbuğa": "profil-listesi"
+   "Hande Nur Bozbuğa": "orcid"
   },
   "tur": ""
  },
