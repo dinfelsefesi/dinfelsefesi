@@ -1578,6 +1578,12 @@
    "kayit": 63,
    "sure_sn": 2,
    "tarandi": "2026-11-02"
+  },
+  "2026-12": {
+   "eslesen": 3,
+   "kayit": 301,
+   "sure_sn": 13,
+   "tarandi": "2026-12-02"
   }
  },
  "yazar_adlari": [
@@ -1591,7 +1597,6 @@
   "Afra Konyalı",
   "Ahmet Bayındır",
   "Ahmet Erkan",
-  "Ahmet Kavlak",
   "Ahmet Uğurlu",
   "Alber Erol Nahum",
   "Ali Osman Dilek",
@@ -2005,6 +2010,10 @@
   "2026-11": {
    "eslesen": 0,
    "tarandi": "2026-11-02"
+  },
+  "2026-12": {
+   "eslesen": 1,
+   "tarandi": "2026-12-02"
   }
  }
 }
