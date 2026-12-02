@@ -1874,7 +1874,7 @@ KISI_JS = """<script>
   }
   var g=document.getElementById('kisi-ara');
   if(g){
-    var kucuk=function(s){return s.replace(/I/g,'ı').replace(/İ/g,'i').toLowerCase().replace(/[âäāàá]/g,'a').replace(/[êēëè]/g,'e').replace(/[îïīìı]/g,'i').replace(/[ôōòö]/g,'o').replace(/[ûūùü]/g,'u').replace(/ş/g,'s').replace(/ğ/g,'g').replace(/ç/g,'c').replace(/[\'`´‘’ʻʼʽʾʿ]/g,'').replace(/[-‐–]/g,' ').replace(/([a-z])\1+/g,'$1').replace(/\bibn[iu]l?\b/g,'ibn').replace(/\bibnul/g,'ibn ').replace(/\bibn [iu]\b/g,'ibn');};
+    var kucuk=function(s){return s.replace(/I/g,'ı').replace(/İ/g,'i').toLowerCase().replace(/[âäāàá]/g,'a').replace(/[êēëè]/g,'e').replace(/[îïīìı]/g,'i').replace(/[ôōòö]/g,'o').replace(/[ûūùü]/g,'u').replace(/ş/g,'s').replace(/ğ/g,'g').replace(/ç/g,'c').replace(/[\'`´‘’ʻʼʽʾʿ]/g,'').replace(/[-‐–]/g,' ').replace(/([a-z])\\1+/g,'$1').replace(/\\bibn[iu]l?\\b/g,'ibn').replace(/\\bibnul/g,'ibn ').replace(/\\bibn [iu]\\b/g,'ibn');};
     g.addEventListener('input',function(){
       var q=kucuk(g.value.trim()), n=0;
       document.querySelectorAll('table.kisiler tbody tr').forEach(function(r){var v=!q||r.dataset.ara.indexOf(q)>-1; r.hidden=!v; if(v)n++;});
@@ -2794,7 +2794,7 @@ TEZ_JS = """<script>
   var lis=[].slice.call(document.querySelectorAll('ul.tez-liste > li')), ul=document.querySelector('ul.tez-liste');
   var g=document.getElementById('tez-ara'), sb=document.querySelectorAll('.eser-sirala button');
   var f={tur:'',durum:''}, alan='yil', yon=-1;
-  var kucuk=function(s){return s.replace(/I/g,'ı').replace(/İ/g,'i').toLowerCase().replace(/[âäāàá]/g,'a').replace(/[êēëè]/g,'e').replace(/[îïīìı]/g,'i').replace(/[ôōòö]/g,'o').replace(/[ûūùü]/g,'u').replace(/ş/g,'s').replace(/ğ/g,'g').replace(/ç/g,'c').replace(/[\'`´‘’ʻʼʽʾʿ]/g,'').replace(/[-‐–]/g,' ').replace(/([a-z])\1+/g,'$1').replace(/\bibn[iu]l?\b/g,'ibn').replace(/\bibnul/g,'ibn ').replace(/\bibn [iu]\b/g,'ibn');};
+  var kucuk=function(s){return s.replace(/I/g,'ı').replace(/İ/g,'i').toLowerCase().replace(/[âäāàá]/g,'a').replace(/[êēëè]/g,'e').replace(/[îïīìı]/g,'i').replace(/[ôōòö]/g,'o').replace(/[ûūùü]/g,'u').replace(/ş/g,'s').replace(/ğ/g,'g').replace(/ç/g,'c').replace(/[\'`´‘’ʻʼʽʾʿ]/g,'').replace(/[-‐–]/g,' ').replace(/([a-z])\\1+/g,'$1').replace(/\\bibn[iu]l?\\b/g,'ibn').replace(/\\bibnul/g,'ibn ').replace(/\\bibn [iu]\\b/g,'ibn');};
   var kar=function(a,b){return a.localeCompare(b,'tr',{sensitivity:'base'});};
   var isaretli=[];
   function norm(t){var r='';for(var i=0;i<t.length;i++){var c=kucuk(t.charAt(i));r+=c.length===1?c:t.charAt(i).toLowerCase().charAt(0);}return r;}
@@ -2916,7 +2916,7 @@ ESER_JS = """<script>
   var sb=document.querySelectorAll('.eser-sirala button');
   var g=document.getElementById('eser-ara');
   var konu='', tur='', alan='', yon=1;
-  var kucuk=function(s){return s.replace(/I/g,'ı').replace(/İ/g,'i').toLowerCase().replace(/[âäāàá]/g,'a').replace(/[êēëè]/g,'e').replace(/[îïīìı]/g,'i').replace(/[ôōòö]/g,'o').replace(/[ûūùü]/g,'u').replace(/ş/g,'s').replace(/ğ/g,'g').replace(/ç/g,'c').replace(/[\'`´‘’ʻʼʽʾʿ]/g,'').replace(/[-‐–]/g,' ').replace(/([a-z])\1+/g,'$1').replace(/\bibn[iu]l?\b/g,'ibn').replace(/\bibnul/g,'ibn ').replace(/\bibn [iu]\b/g,'ibn');};
+  var kucuk=function(s){return s.replace(/I/g,'ı').replace(/İ/g,'i').toLowerCase().replace(/[âäāàá]/g,'a').replace(/[êēëè]/g,'e').replace(/[îïīìı]/g,'i').replace(/[ôōòö]/g,'o').replace(/[ûūùü]/g,'u').replace(/ş/g,'s').replace(/ğ/g,'g').replace(/ç/g,'c').replace(/[\'`´‘’ʻʼʽʾʿ]/g,'').replace(/[-‐–]/g,' ').replace(/([a-z])\\1+/g,'$1').replace(/\\bibn[iu]l?\\b/g,'ibn').replace(/\\bibnul/g,'ibn ').replace(/\\bibn [iu]\\b/g,'ibn');};
   var kar=function(a,b){return a.localeCompare(b,'tr',{sensitivity:'base'});};
   function uygula(yaz){
     var q=kucuk(g.value.trim()), n=0, ts={'':0};
@@ -4949,7 +4949,7 @@ DERGI_JS = """<script>
   var db=document.querySelectorAll('.d-dizin-sec button'), gb=document.querySelectorAll('.d-gonderim-sec button');
   var sb=document.querySelectorAll('.eser-sirala button');
   var dizin=[], gonderim='', alan='df', yon=-1;
-  var kucuk=function(s){return s.replace(/I/g,'ı').replace(/İ/g,'i').toLowerCase().replace(/[âäāàá]/g,'a').replace(/[êēëè]/g,'e').replace(/[îïīìı]/g,'i').replace(/[ôōòö]/g,'o').replace(/[ûūùü]/g,'u').replace(/ş/g,'s').replace(/ğ/g,'g').replace(/ç/g,'c').replace(/[\'`´‘’ʻʼʽʾʿ]/g,'').replace(/[-‐–]/g,' ').replace(/([a-z])\1+/g,'$1').replace(/\bibn[iu]l?\b/g,'ibn').replace(/\bibnul/g,'ibn ').replace(/\bibn [iu]\b/g,'ibn');};
+  var kucuk=function(s){return s.replace(/I/g,'ı').replace(/İ/g,'i').toLowerCase().replace(/[âäāàá]/g,'a').replace(/[êēëè]/g,'e').replace(/[îïīìı]/g,'i').replace(/[ôōòö]/g,'o').replace(/[ûūùü]/g,'u').replace(/ş/g,'s').replace(/ğ/g,'g').replace(/ç/g,'c').replace(/[\'`´‘’ʻʼʽʾʿ]/g,'').replace(/[-‐–]/g,' ').replace(/([a-z])\\1+/g,'$1').replace(/\\bibn[iu]l?\\b/g,'ibn').replace(/\\bibnul/g,'ibn ').replace(/\\bibn [iu]\\b/g,'ibn');};
   var kar=function(a,b){return a.localeCompare(b,'tr',{sensitivity:'base'});};
   function uygula(yaz){
     var q=kucuk(g.value.trim()).split(/\\s+/).filter(Boolean), a=ay.value, n=0;
