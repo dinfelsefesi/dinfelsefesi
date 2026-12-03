@@ -52,6 +52,12 @@ EDITOR = "Abdullah Akgül"
 ILETISIM = "dinfelsefesi@gmail.com"
 YIL = datetime.now().year
 X_HESABI = "dinfelsefesi_tr"
+# 3 Aralık 2026: X hesabı askıya alındı, itiraz bekleniyor. Askı kalkınca True yapılır;
+# alt bilgideki X simgesi ve twitter:site etiketi geri gelir. Okurların "X'te paylaş" bağlantısı bundan etkilenmez.
+X_HESABI_ACIK = False
+X_SIMGE_HTML = (f'<a class="ilt-simge" href="https://x.com/{X_HESABI}" rel="noopener" title="X: @{X_HESABI}" aria-label="X: @{X_HESABI}">'
+                '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M17.3 3.5h3l-6.6 7.5 7.8 9.5h-6.1l-4.8-5.9-5.5 5.9H2.1l7-7.9L1.7 3.5h6.2l4.3 5.4 5.1-5.4zm-1 15.2h1.7L7.6 5.2H5.8l10.5 13.5z"/></svg></a>'
+                if X_HESABI_ACIK else "")
 
 AYLAR = ["Ocak", "Şubat", "Mart", "Nisan", "Mayıs", "Haziran",
          "Temmuz", "Ağustos", "Eylül", "Ekim", "Kasım", "Aralık"]
@@ -1272,7 +1278,8 @@ def page(title: str, body: str, aktif: str = "", desc: str = SITE_TAGLINE, canon
           + (f'<meta property="og:url" content="{e(canonical)}">' if canonical else "")
           + f'<meta property="og:image" content="{e(gorsel or SITE_URL + "/paylas/site.png")}">'
           f'<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">'
-          f'<meta name="twitter:card" content="summary_large_image"><meta name="twitter:site" content="@{X_HESABI}">'
+          f'<meta name="twitter:card" content="summary_large_image">'
+          + (f'<meta name="twitter:site" content="@{X_HESABI}">' if X_HESABI_ACIK else '') +
           f'<meta name="twitter:title" content="{e(og_baslik)}"><meta name="twitter:description" content="{e(desc)}">'
           f'<meta name="twitter:image" content="{e(gorsel or SITE_URL + "/paylas/site.png")}">'
           f'<meta name="google-site-verification" content="google08c007317a4ad095">')
@@ -1318,7 +1325,7 @@ def page(title: str, body: str, aktif: str = "", desc: str = SITE_TAGLINE, canon
 </div></main>
 <footer class="site"><div class="wrap">
   <p>© {YIL} <span class="alan"><a href="{SITE_URL}/">dinfelsefesi.com.tr</a> · </span>Din felsefesi için Türkçe başvuru kaynağı</p>
-  <p class="iletisim"><a class="ilt-simge" href="mailto:{ILETISIM}" title="E-posta: {ILETISIM}" aria-label="E-posta: {ILETISIM}"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5.5" width="18" height="13" rx="2" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M3.8 7l8.2 6.2L20.2 7" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg></a><a class="ilt-simge" href="https://x.com/{X_HESABI}" rel="noopener" title="X: @{X_HESABI}" aria-label="X: @{X_HESABI}"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M17.3 3.5h3l-6.6 7.5 7.8 9.5h-6.1l-4.8-5.9-5.5 5.9H2.1l7-7.9L1.7 3.5h6.2l4.3 5.4 5.1-5.4zm-1 15.2h1.7L7.6 5.2H5.8l10.5 13.5z"/></svg></a></p>
+  <p class="iletisim"><a class="ilt-simge" href="mailto:{ILETISIM}" title="E-posta: {ILETISIM}" aria-label="E-posta: {ILETISIM}"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5.5" width="18" height="13" rx="2" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M3.8 7l8.2 6.2L20.2 7" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg></a>{X_SIMGE_HTML}</p>
 </div></footer>
 <script>
 (function(){{var b=document.body,son=window.scrollY,tel=window.matchMedia('(max-width:760px)');
