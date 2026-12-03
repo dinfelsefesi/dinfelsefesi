@@ -966,6 +966,11 @@ footer.site .wrap{padding-block:1rem 1.3rem;display:flex;flex-wrap:wrap;justify-
 footer.site p{margin:0}
 footer.site a{color:var(--ink-soft)}
 footer.site .iletisim a{text-decoration:none}
+/* Alt bilgide iletişim yalnız simge: e-posta ve X; adres üzerine gelince görünür (title) ve ekran okuyucuya söylenir */
+.iletisim{display:flex;gap:.55rem;align-items:center}
+.ilt-simge{display:inline-flex;align-items:center;justify-content:center;width:2rem;height:2rem;border:1px solid var(--rule);border-radius:50%;color:var(--ink-soft);background:var(--card)}
+.ilt-simge svg{width:1rem;height:1rem}
+.ilt-simge:hover,.ilt-simge:focus-visible{color:var(--accent);border-color:var(--accent)}
 footer.site .iletisim .adres{text-decoration:underline;text-decoration-thickness:1px;text-decoration-color:color-mix(in srgb,var(--gold-logo) 70%,transparent);text-underline-offset:3px}
 footer.site .simge{font-style:normal;margin-right:.3em}
 @media (max-width:560px){
@@ -1313,7 +1318,7 @@ def page(title: str, body: str, aktif: str = "", desc: str = SITE_TAGLINE, canon
 </div></main>
 <footer class="site"><div class="wrap">
   <p>© {YIL} <span class="alan"><a href="{SITE_URL}/">dinfelsefesi.com.tr</a> · </span>Din felsefesi için Türkçe başvuru kaynağı</p>
-  <p class="iletisim"><a href="mailto:{ILETISIM}"><span class="simge" aria-hidden="true">✉</span><span class="gizli">E-posta: </span><span class="adres">{ILETISIM}</span></a> · <a href="https://x.com/{X_HESABI}" rel="noopener"><span class="simge" aria-hidden="true">𝕏</span><span class="gizli">X: </span><span class="adres">@{X_HESABI}</span></a></p>
+  <p class="iletisim"><a class="ilt-simge" href="mailto:{ILETISIM}" title="E-posta: {ILETISIM}" aria-label="E-posta: {ILETISIM}"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5.5" width="18" height="13" rx="2" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M3.8 7l8.2 6.2L20.2 7" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg></a><a class="ilt-simge" href="https://x.com/{X_HESABI}" rel="noopener" title="X: @{X_HESABI}" aria-label="X: @{X_HESABI}"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M17.3 3.5h3l-6.6 7.5 7.8 9.5h-6.1l-4.8-5.9-5.5 5.9H2.1l7-7.9L1.7 3.5h6.2l4.3 5.4 5.1-5.4zm-1 15.2h1.7L7.6 5.2H5.8l10.5 13.5z"/></svg></a></p>
 </div></footer>
 <script>
 (function(){{var b=document.body,son=window.scrollY,tel=window.matchMedia('(max-width:760px)');
