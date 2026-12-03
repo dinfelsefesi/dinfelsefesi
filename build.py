@@ -1053,7 +1053,7 @@ a.ic-bag{text-decoration-style:dotted}
 .pano-ust .durum-satiri{font-family:var(--sans);font-size:.86rem;font-style:normal;letter-spacing:.02em}
 .pano-kapilar{grid-template-columns:repeat(6,minmax(0,1fr));gap:.8rem;margin:1rem 0}
 .pano-kapilar .hk-ad{padding:.5rem .7rem .6rem;font-size:1.15rem}
-.pano-notlar{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr) minmax(0,1fr);gap:1rem;margin:0 0 1.4rem;align-items:start}
+.pano-notlar{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem;margin:0 0 1.4rem;align-items:start}
 .pano-notlar .gn-kart{padding:1rem 1.1rem}
 .pano-notlar .gn-kart h3{font-family:var(--display);font-weight:500;font-size:1.2rem;letter-spacing:0;text-transform:none;color:var(--ink);margin:0 0 .75rem;padding-bottom:.5rem;border-bottom:1px solid var(--gold-logo)}
 .pano-notlar .gn-kart h3 .gn-ay{font-family:var(--sans);font-size:.82rem;font-style:normal;font-weight:400;letter-spacing:.02em;text-transform:none;color:var(--ink-soft);margin-left:.4rem}
@@ -1063,8 +1063,10 @@ a.ic-bag{text-decoration-style:dotted}
 .gn-devam summary::after{content:" ▾";font-size:.75rem}
 .gn-devam[open] summary::after{content:" ▴"}
 .gn-devam[open] summary{order:2}
-.pano-notlar .gn-liste li{padding:.35rem 0}
-.pano-notlar .gn-liste a{font-size:1.125rem}
+/* Ana sayfa listeleri: başlıklar gövde harfiyle (Literata), küçük ve sıkı; bağlantı çizgisi ince ve yakın */
+.pano-notlar .gn-liste li{padding:.5rem 0;line-height:1.32}
+.pano-notlar .gn-liste a{font-family:var(--serif);font-size:.94rem;letter-spacing:-.005em;text-underline-offset:2px;text-decoration-color:color-mix(in srgb,var(--accent) 28%,transparent)}
+.pano-notlar .gn-alt{font-size:.75rem;line-height:1.35;margin-top:.2rem}
 .gn-alt .gn-tarih{white-space:nowrap}
 /* Okuma sayfası başlık kartı: kişi kartvizitinin süsleri (sert altın gölge, köşe logosu, halka deseni) kalkar; üstte ince altın çizgi */
 .kartvizit.kv-baslik{background:var(--card);border:1px solid var(--rule);border-top:3px solid var(--gold-logo);border-radius:10px;
