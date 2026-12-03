@@ -386,8 +386,8 @@ h2{font-family:var(--display);font-weight:500;font-size:1.4rem;line-height:1.25;
 .yol a{color:var(--ink-soft)}
 .giris{font-size:1.02rem;line-height:1.5;color:var(--ink-soft);max-width:var(--measure);margin:0 0 1.5rem}
 /* Günün makalesi: özün etiketi küçük üst başlık (büyük ilk harf özün ilk harfine düşer); sonda tam metne bağlantı */
-.oz-etiket{font-family:var(--sans);font-size:.75rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--gold);margin:1.6rem 0 .6rem}
-.tam-metin{max-width:64ch;margin:1.2rem 0 .4rem;padding-top:.9rem;border-top:1px solid var(--rule);font-family:var(--sans);font-size:.95rem;
+.oz-etiket{font-family:var(--sans);font-size:.82rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);margin:1.6rem 0 .6rem}
+.tam-metin{max-width:39.5rem;margin:1.2rem 0 .4rem;padding-top:.9rem;border-top:1px solid var(--rule);font-family:var(--sans);font-size:.95rem;
   display:flex;justify-content:space-between;align-items:baseline;gap:1rem;flex-wrap:wrap}
 .tam-metin a{font-weight:600;font-family:var(--sans);font-style:normal;font-size:inherit}
 .metin{max-width:64ch;font-size:1.0625rem;line-height:1.65}  /* uzun okuma: 17px, satır başına ~68 karakter */
