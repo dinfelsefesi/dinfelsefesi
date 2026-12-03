@@ -385,6 +385,10 @@ h2{font-family:var(--display);font-weight:500;font-size:1.4rem;line-height:1.25;
 .yol{font-style:italic;font-size:.92rem;color:var(--ink-soft);margin:0 0 .6rem}
 .yol a{color:var(--ink-soft)}
 .giris{font-size:1.02rem;line-height:1.5;color:var(--ink-soft);max-width:var(--measure);margin:0 0 1.5rem}
+/* Günün makalesi: özün etiketi küçük üst başlık (büyük ilk harf özün ilk harfine düşer); sonda tam metne bağlantı */
+.oz-etiket{font-family:var(--sans);font-size:.75rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--gold);margin:1.6rem 0 .6rem}
+.tam-metin{max-width:64ch;margin:1.2rem 0 .4rem;padding-top:.9rem;border-top:1px solid var(--rule);font-family:var(--sans);font-size:.95rem}
+.tam-metin a{font-weight:600}
 .metin{max-width:64ch;font-size:1.0625rem;line-height:1.65}  /* uzun okuma: 17px, satır başına ~68 karakter */
 .metin p{margin:0 0 .85rem}
 i.dergi-ad{font-style:italic}
@@ -1468,11 +1472,12 @@ def render_makale(m: dict) -> str:
     <dt>Dergi</dt><dd>{e(m['journal'])}{', ' + e(m['year']) if m.get('year') else ''}</dd>
     <dt>Kaynak</dt><dd><a href="{e(link)}" rel="noopener">{"DOI" if m.get("doi") else "DergiPark" if "dergipark.org.tr" in link else "Makalenin sayfası"}</a>{(' · ' + oa) if oa else ''}</dd>
   </dl></div>
+  {'<p class="oz-etiket">Öz</p>' if m.get('otomatik') else ''}
   <div class="metin">
-    {'<p class="kunye">Makalenin kendi Türkçe özeti</p>' if m.get('otomatik') else ''}
     {paragraphs(m['summary_tr'])}
     {('<h2>Neden önemli</h2>' + paragraphs(m.get('why_tr', ''))) if m.get('why_tr') else ''}
   </div>
+  {f'<p class="tam-metin"><a href="{e(link)}" rel="noopener">Makalenin tam metni{" (açık erişim)" if oa == "Açık erişim" else ""} →</a></p>' if link else ''}
   <div class="etiketler">{''.join(f'<span>#{e(t)}</span>' for t in m.get('tags', []))}</div>
   <p class="paylas">{paylas_dugmesi(m)}</p>
 </article>{ATIF_JS}"""
