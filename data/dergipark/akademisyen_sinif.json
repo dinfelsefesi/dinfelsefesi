@@ -215,7 +215,7 @@
   "eslesen": [],
   "ilgili": [],
   "kanit": {
-   "Rıfat Atay": "profil-listesi"
+   "Rıfat Atay": "orcid"
   },
   "tur": ""
  },
@@ -282,7 +282,7 @@
   ],
   "ilgili": [],
   "kanit": {
-   "Mehmet Ata Az": "profil-listesi"
+   "Mehmet Ata Az": "orcid"
   },
   "tur": ""
  },
@@ -892,7 +892,7 @@
   ],
   "ilgili": [],
   "kanit": {
-   "Mehmet Ata Az": "profil-listesi"
+   "Mehmet Ata Az": "orcid-kaydi"
   },
   "tur": ""
  },
@@ -1815,7 +1815,7 @@
   ],
   "ilgili": [],
   "kanit": {
-   "Kasım Müminoğlu": "profil-listesi"
+   "Kasım Müminoğlu": "orcid-kaydi"
   },
   "tur": ""
  },
@@ -2010,7 +2010,7 @@
   ],
   "ilgili": [],
   "kanit": {
-   "Kasım Müminoğlu": "profil-listesi"
+   "Kasım Müminoğlu": "orcid-kaydi"
   },
   "tur": ""
  },
@@ -2621,7 +2621,7 @@
   "eslesen": [],
   "ilgili": [],
   "kanit": {
-   "Mehmet Ulukütük": "profil-listesi"
+   "Mehmet Ulukütük": "kurum"
   },
   "tur": ""
  },
@@ -2759,7 +2759,7 @@
   "eslesen": [],
   "ilgili": [],
   "kanit": {
-   "Hande Nur Bozbuğa": "profil-listesi"
+   "Hande Nur Bozbuğa": "orcid-kaydi"
   },
   "tur": ""
  },
@@ -4221,6 +4221,26 @@
   },
   "tur": ""
  },
+ "1935386": {
+  "akademisyenler": [
+   "Bilal Bekalp"
+  ],
+  "baslik": "The Problem of Evil After Theodicy: On the Normative Legitimacy of Speech",
+  "basliklar": [
+   "kotuluk-problemi"
+  ],
+  "durum": "konulu",
+  "elle": false,
+  "eslesen": [
+   "kotuluk problemi → kotuluk-problemi",
+   "anti-teodise → kotuluk-problemi"
+  ],
+  "ilgili": [],
+  "kanit": {
+   "Bilal Bekalp": "profil-listesi"
+  },
+  "tur": ""
+ },
  "1941717": {
   "akademisyenler": [
    "Hasan Tanrıverdi"
@@ -5333,7 +5353,7 @@
   "eslesen": [],
   "ilgili": [],
   "kanit": {
-   "Mehmet Ulukütük": "profil-listesi"
+   "Mehmet Ulukütük": "profil"
   },
   "tur": ""
  },
@@ -5502,7 +5522,7 @@
   ],
   "ilgili": [],
   "kanit": {
-   "Kasım Müminoğlu": "profil-listesi"
+   "Kasım Müminoğlu": "orcid-kaydi"
   },
   "tur": ""
  },
@@ -6406,7 +6426,7 @@
   "eslesen": [],
   "ilgili": [],
   "kanit": {
-   "Mehmet Ata Az": "profil-listesi"
+   "Mehmet Ata Az": "profil"
   },
   "tur": ""
  },
@@ -6784,7 +6804,7 @@
   "eslesen": [],
   "ilgili": [],
   "kanit": {
-   "Mehmet Ulukütük": "profil-listesi"
+   "Mehmet Ulukütük": "profil"
   },
   "tur": ""
  },
@@ -7079,7 +7099,7 @@
   "eslesen": [],
   "ilgili": [],
   "kanit": {
-   "Mehmet Ulukütük": "profil-listesi"
+   "Mehmet Ulukütük": "profil"
   },
   "tur": ""
  },
@@ -7261,7 +7281,7 @@
   ],
   "ilgili": [],
   "kanit": {
-   "Mehmet Ulukütük": "profil-listesi"
+   "Mehmet Ulukütük": "profil"
   },
   "tur": ""
  },
@@ -7552,7 +7572,7 @@
   ],
   "ilgili": [],
   "kanit": {
-   "Mehmet Ulukütük": "profil-listesi"
+   "Mehmet Ulukütük": "profil"
   },
   "tur": ""
  },
@@ -7782,7 +7802,7 @@
   "eslesen": [],
   "ilgili": [],
   "kanit": {
-   "Mehmet Ulukütük": "profil-listesi"
+   "Mehmet Ulukütük": "orcid-kaydi"
   },
   "tur": ""
  },
@@ -7983,7 +8003,7 @@
   ],
   "ilgili": [],
   "kanit": {
-   "Mehmet Ata Az": "profil-listesi"
+   "Mehmet Ata Az": "orcid-kaydi"
   },
   "tur": ""
  },
@@ -8057,7 +8077,7 @@
   ],
   "ilgili": [],
   "kanit": {
-   "Rahim Acar": "profil-listesi"
+   "Rahim Acar": "orcid"
   },
   "tur": ""
  },
@@ -8396,7 +8416,7 @@
   ],
   "ilgili": [],
   "kanit": {
-   "Rahim Acar": "profil-listesi"
+   "Rahim Acar": "orcid"
   },
   "tur": ""
  },
@@ -8479,7 +8499,7 @@
   "eslesen": [],
   "ilgili": [],
   "kanit": {
-   "Hande Nur Bozbuğa": "profil-listesi"
+   "Hande Nur Bozbuğa": "orcid-kaydi"
   },
   "tur": ""
  },
@@ -8499,7 +8519,7 @@
   ],
   "ilgili": [],
   "kanit": {
-   "Mehmet Ata Az": "profil-listesi"
+   "Mehmet Ata Az": "orcid"
   },
   "tur": ""
  },
@@ -8639,7 +8659,7 @@
   ],
   "ilgili": [],
   "kanit": {
-   "Mehmet Ata Az": "profil-listesi"
+   "Mehmet Ata Az": "orcid-kaydi"
   },
   "tur": ""
  },
@@ -8661,7 +8681,7 @@
   ],
   "ilgili": [],
   "kanit": {
-   "Kasım Müminoğlu": "profil-listesi"
+   "Kasım Müminoğlu": "orcid-kaydi"
   },
   "tur": ""
  },
@@ -8892,7 +8912,7 @@
   "eslesen": [],
   "ilgili": [],
   "kanit": {
-   "Kasım Müminoğlu": "profil-listesi"
+   "Kasım Müminoğlu": "orcid-kaydi"
   },
   "tur": ""
  },
@@ -9288,7 +9308,7 @@
   ],
   "ilgili": [],
   "kanit": {
-   "Hande Nur Bozbuğa": "profil-listesi"
+   "Hande Nur Bozbuğa": "orcid-kaydi"
   },
   "tur": ""
  },
@@ -9985,7 +10005,7 @@
   ],
   "ilgili": [],
   "kanit": {
-   "Hande Nur Bozbuğa": "profil-listesi"
+   "Hande Nur Bozbuğa": "orcid"
   },
   "tur": ""
  },

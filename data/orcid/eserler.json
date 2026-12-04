@@ -1,5 +1,5 @@
 {
- "tarih": "2026-12-02",
+ "tarih": "2026-12-04",
  "eserler": {
   "0000-0001-6585-9340": [
    {
@@ -1525,6 +1525,14 @@
    }
   ],
   "0000-0001-8733-959X": [
+   {
+    "baslik": "The Problem of Evil After Theodicy: On the Normative Legitimacy of Speech",
+    "tur": "journal-article",
+    "dergi": "İlahiyat Tetkikleri Dergisi",
+    "yil": "2026",
+    "doi": "10.29288/ilted.1935386",
+    "url": "https://doi.org/10.29288/ilted.1935386"
+   },
    {
     "baslik": "Paul K. Moser’in Dinsel Epistemolojisi: Delil, İrade ve İlahi Gizlilik Problemi",
     "tur": "journal-article",
@@ -4112,12 +4120,108 @@
     "url": "https://doi.org/10.1080/09596410.2020.1860569"
    },
    {
+    "baslik": "AL-ASH‘ARI, Abu’l Hasan (260–324/873–935)",
+    "tur": "book-chapter",
+    "dergi": "Biographical Encyclopedia of Islamic Philosophy",
+    "yil": "2015",
+    "doi": "",
+    "url": "https://www.scopus.com/inward/record.url?eid=2-s2.0-86000701277&partnerID=MN8TOARS"
+   },
+   {
+    "baslik": "AL-BASRI, Abu’l Husayn (d. 436/1044)",
+    "tur": "book-chapter",
+    "dergi": "Biographical Encyclopedia of Islamic Philosophy",
+    "yil": "2015",
+    "doi": "",
+    "url": "https://www.scopus.com/inward/record.url?eid=2-s2.0-86000680136&partnerID=MN8TOARS"
+   },
+   {
+    "baslik": "AL-HUDHAYL, Abu’l Hudhayl al-‘Allaf (c.135–235/c.752–850)",
+    "tur": "book-chapter",
+    "dergi": "Biographical Encyclopedia of Islamic Philosophy",
+    "yil": "2015",
+    "doi": "",
+    "url": "https://www.scopus.com/inward/record.url?eid=2-s2.0-86000675964&partnerID=MN8TOARS"
+   },
+   {
+    "baslik": "AL-MAWARDI, Abu’l Hasan (364–450/974–1058)",
+    "tur": "book-chapter",
+    "dergi": "Biographical Encyclopedia of Islamic Philosophy",
+    "yil": "2015",
+    "doi": "",
+    "url": "https://www.scopus.com/inward/record.url?eid=2-s2.0-86000680449&partnerID=MN8TOARS"
+   },
+   {
+    "baslik": "AL-SHAHRASTANI, Abu’l Fath (c. 479–548/c. 1087–1153)",
+    "tur": "book-chapter",
+    "dergi": "Biographical Encyclopedia of Islamic Philosophy",
+    "yil": "2015",
+    "doi": "",
+    "url": "https://www.scopus.com/inward/record.url?eid=2-s2.0-86000702731&partnerID=MN8TOARS"
+   },
+   {
     "baslik": "Fakhr al-Dīn al-Rāzī and Ibn ʿArabī on the Ways to Knowledge of God: Unveiling or Reflection and Reasoning?",
     "tur": "book-chapter",
     "dergi": "History of Christian-Muslim Relations",
     "yil": "2015",
     "doi": "10.1163/9789004297210_010",
     "url": "http://www.scopus.com/inward/record.url?eid=2-s2.0-85071007807&partnerID=MN8TOARS"
+   },
+   {
+    "baslik": "IBN FURAK, Abu’l Hasan (c. 330–406/c. 941–1015)",
+    "tur": "book-chapter",
+    "dergi": "Biographical Encyclopedia of Islamic Philosophy",
+    "yil": "2015",
+    "doi": "",
+    "url": "https://www.scopus.com/inward/record.url?eid=2-s2.0-86000680837&partnerID=MN8TOARS"
+   },
+   {
+    "baslik": "IBN SAB‘IN, Abu Muhammad ‘Abd al-Haqq b. Ibrahim (614–69/1217–70)",
+    "tur": "book-chapter",
+    "dergi": "Biographical Encyclopedia of Islamic Philosophy",
+    "yil": "2015",
+    "doi": "",
+    "url": "https://www.scopus.com/inward/record.url?eid=2-s2.0-86000698409&partnerID=MN8TOARS"
+   },
+   {
+    "baslik": "JUWAYNI, Imam al-Haramayn (419–78/1028–85)",
+    "tur": "book-chapter",
+    "dergi": "Biographical Encyclopedia of Islamic Philosophy",
+    "yil": "2015",
+    "doi": "",
+    "url": "https://www.scopus.com/inward/record.url?eid=2-s2.0-86000675046&partnerID=MN8TOARS"
+   },
+   {
+    "baslik": "MATURIDI, Abu Mansur (c. 247–333/c. 861–944)",
+    "tur": "book-chapter",
+    "dergi": "Biographical Encyclopedia of Islamic Philosophy",
+    "yil": "2015",
+    "doi": "",
+    "url": "https://www.scopus.com/inward/record.url?eid=2-s2.0-86000682986&partnerID=MN8TOARS"
+   },
+   {
+    "baslik": "NASAFI, Abu’l-Mu‘in (c.438–508/c.1046–1115)",
+    "tur": "book-chapter",
+    "dergi": "Biographical Encyclopedia of Islamic Philosophy",
+    "yil": "2015",
+    "doi": "",
+    "url": "https://www.scopus.com/inward/record.url?eid=2-s2.0-86000693062&partnerID=MN8TOARS"
+   },
+   {
+    "baslik": "SABUNI, Nur al-Din (d. 580/1184)",
+    "tur": "book-chapter",
+    "dergi": "Biographical Encyclopedia of Islamic Philosophy",
+    "yil": "2015",
+    "doi": "",
+    "url": "https://www.scopus.com/inward/record.url?eid=2-s2.0-86000701603&partnerID=MN8TOARS"
+   },
+   {
+    "baslik": "‘ABD AL-JABBAR, Qadi (c. 325–415/c. 937–1025)",
+    "tur": "book-chapter",
+    "dergi": "Biographical Encyclopedia of Islamic Philosophy",
+    "yil": "2015",
+    "doi": "",
+    "url": "https://www.scopus.com/inward/record.url?eid=2-s2.0-86000681982&partnerID=MN8TOARS"
    }
   ],
   "0009-0004-2824-4856": [

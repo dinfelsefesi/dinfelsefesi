@@ -9621,6 +9621,32 @@
    ],
    "yil": "2026"
   },
+  "10.29288/ilted.1935386": {
+   "baslik": "The Problem of Evil After Theodicy: On the Normative Legitimacy of Speech",
+   "dergi": "İlahiyat Tetkikleri Dergisi",
+   "dil": "",
+   "kaynak": "dergipark",
+   "kelimeler": [
+    "Din felsefesi",
+    "Kötülük problemi",
+    "Anti-teodise",
+    "Levinas",
+    "Derrida",
+    "Caputo"
+   ],
+   "konu_adlari": [],
+   "oa_tur": "",
+   "ozet": "Rather than revisiting the problem of evil within the classical framework of theodicy, which seeks to reconcile divine goodness with worldly suffering, this article examines the normative legitimacy of speaking in the face of evil within post-theodical thought. Focusing on Levinas, Derrida, and Caputo, it asks how discourse on evil may continue once metaphysical guarantees have been withdrawn, without collapsing into either silence or arbitrariness. The article argues that the decisive question is no longer how evil can be explained, but by what right speech against evil can still be sustained. To that end, it distinguishes the explanatory-justificatory regime of theodicy from an alternative mode of discourse shaped by ethical restraint, testimony, judgment, and responsibility. Levinas clarifies why justificatory speech about another’s suffering becomes ethically suspect; Derrida and Caputo show how post-theodical discourse proceeds under conditions of risk, decision, translation, and historically fragile response. The article concludes that the collapse of theodicy does not entail the end of discourse but rather subjects discourse to a stricter discipline: speech on evil remains legitimate onlyinsofar as it refuses to instrumentalize suffering while retaining the capacity for critique, response, and discernment.",
+   "sayfa": "https://dergipark.org.tr/tr/pub/ilted/article/1935386",
+   "tur_ipucu": [
+    "Araştırma Makalesi",
+    "Interview"
+   ],
+   "yazarlar": [
+    "Bilal Bekalp"
+   ],
+   "yil": ""
+  },
   "10.29288/ilted.690929": {
    "baslik": "Geleneksel Değerler Üzerinden Bir Transhümanizm Eleştirisi",
    "dergi": "İlahiyat Tetkikleri Dergisi",
@@ -19343,5 +19369,5 @@
    "yil": "2017"
   }
  },
- "tarih": "2026-12-02"
+ "tarih": "2026-12-04"
 }
