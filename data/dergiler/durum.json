@@ -1,9 +1,9 @@
 {
- "tarama": "2026-12-05T01:47+03:00",
+ "tarama": "2026-12-06T01:29+03:00",
  "dergiler": {
   "adid": {
    "baslik": "Adıyaman İlahiyat Dergisi",
-   "okundu": "2026-12-05",
+   "okundu": "2026-12-06",
    "dizin": {
     "liste": [
      "ERIH PLUS"
@@ -25,7 +25,7 @@
   },
   "aduilahiyatdergisi": {
    "baslik": "ADÜ İlahiyat Dergisi",
-   "okundu": "2026-12-05",
+   "okundu": "2026-12-06",
    "dizin": {
     "liste": [],
     "trdizin": false,
@@ -45,11 +45,11 @@
   },
   "afes": {
    "baslik": "Afro Eurasian Studies",
-   "okundu": "2026-12-05"
+   "okundu": "2026-12-06"
   },
   "agiid": {
    "baslik": "Ağrı İslami İlimler Dergisi",
-   "okundu": "2026-12-05",
+   "okundu": "2026-12-06",
    "dizin": {
     "liste": [
      "Asos"
@@ -71,7 +71,7 @@
   },
   "ahiilahiyat": {
    "baslik": "Ahi İlahiyat Dergisi",
-   "okundu": "2026-12-05",
+   "okundu": "2026-12-06",
    "dizin": {
     "liste": [
      "DOAJ",
@@ -100,7 +100,7 @@
   },
   "aicusbed": {
    "baslik": "Ağrı İbrahim Çeçen Üniversitesi Sosyal Bilimler Enstitüsü Dergisi",
-   "okundu": "2026-12-05",
+   "okundu": "2026-12-06",
    "dizin": {
     "liste": [
      "Index Copernicus",
@@ -130,7 +130,7 @@
   },
   "akademikincelemeler": {
    "baslik": "Journal of Academic Inquiries",
-   "okundu": "2026-12-05",
+   "okundu": "2026-12-06",
    "dizin": {
     "liste": [
      "DOAJ",
@@ -156,7 +156,7 @@
   },
   "akademikus": {
    "baslik": "Akademik-Us",
-   "okundu": "2026-12-05",
+   "okundu": "2026-12-06",
    "dizin": {
     "liste": [
      "DOAJ",
@@ -188,7 +188,7 @@
   },
   "akdenizilahiyatdergisi": {
    "baslik": "Akdeniz İlahiyat Dergisi",
-   "okundu": "2026-12-05",
+   "okundu": "2026-12-06",
    "dizin": {
     "liste": [
      "ROAD"
@@ -210,7 +210,7 @@
   },
   "akif": {
    "baslik": "Akif",
-   "okundu": "2026-12-05",
+   "okundu": "2026-12-06",
    "dizin": {
     "liste": [
      "DOAJ",
@@ -239,7 +239,7 @@
   },
   "amailad": {
    "baslik": "Amasya İlahiyat Dergisi",
-   "okundu": "2026-12-05",
+   "okundu": "2026-12-06",
    "dizin": {
     "liste": [
      "DOAJ",
@@ -267,7 +267,7 @@
   },
   "anemon": {
    "baslik": "Anemon Muş Alparslan Üniversitesi Sosyal Bilimler Dergisi",
-   "okundu": "2026-12-05",
+   "okundu": "2026-12-06",
    "dizin": {
     "liste": [
      "TR Dizin"
@@ -289,7 +289,7 @@
   },
   "antakiyat": {
    "baslik": "Antakiyat",
-   "okundu": "2026-12-05",
+   "okundu": "2026-12-06",
    "dizin": {
     "liste": [
      "DOAJ",
@@ -319,7 +319,7 @@
   },
   "apjir": {
    "baslik": "Akademik Platform İslami Araştırmalar Dergisi",
-   "okundu": "2026-12-05",
+   "okundu": "2026-12-06",
    "dizin": {
     "liste": [
      "Global Scholar Index",
@@ -347,7 +347,7 @@
   },
   "artukluakademi": {
    "baslik": "Artuklu Akademi",
-   "okundu": "2026-12-05",
+   "okundu": "2026-12-06",
    "dizin": {
     "liste": [
      "DOAJ",
@@ -378,7 +378,7 @@
   },
   "aruiad": {
    "baslik": "ARÜ İlahiyat Araştırmaları Dergisi",
-   "okundu": "2026-12-05",
+   "okundu": "2026-12-06",
    "dizin": {
     "liste": [
      "İSAM",
@@ -403,7 +403,7 @@
   },
   "asar": {
    "baslik": "ÂSÂR Akademik Dinî Araştırmalar Dergisi",
-   "okundu": "2026-12-05",
+   "okundu": "2026-12-06",
    "dizin": {
     "liste": [
      "ERIH PLUS (▶ 31.03.2025)",
@@ -428,7 +428,7 @@
   },
   "atdd": {
    "baslik": "Akademik Tarih ve Düşünce Dergisi",
-   "okundu": "2026-12-05",
+   "okundu": "2026-12-06",
    "dizin": {
     "liste": [
      "Current Index to Journals in Education (CIJE)-WorldCat",
@@ -471,7 +471,9 @@
     "okundu": "2026-11-30"
    },
    "yayin_modeli": "Sürekli Yayın",
-   "gonderim": "acik",
+   "gonderim": "kapali",
+   "gonderim_tarih": "05.12.2026",
+   "acilis": "20.12.2026",
    "sureler": {
     "on_kontrol": 24,
     "degerlendirme": 158,
@@ -480,7 +482,7 @@
   },
   "atebe": {
    "baslik": "ATEBE",
-   "okundu": "2026-12-05",
+   "okundu": "2026-12-06",
    "dizin": {
     "liste": [
      "DOAJ",
@@ -511,7 +513,7 @@
   },
   "auifd": {
    "baslik": "Ankara Üniversitesi İlahiyat Fakültesi Dergisi",
-   "okundu": "2026-12-05",
+   "okundu": "2026-12-06",
    "dizin": {
     "liste": [
      "Scopus",
@@ -540,7 +542,7 @@
   },
   "ausbd": {
    "baslik": "Anadolu Üniversitesi Sosyal Bilimler Dergisi",
-   "okundu": "2026-12-05",
+   "okundu": "2026-12-06",
    "dizin": {
     "liste": [
      "TR Dizin",
@@ -566,7 +568,7 @@
   },
   "babertidergisi": {
    "baslik": "Baberti",
-   "okundu": "2026-12-05",
+   "okundu": "2026-12-06",
    "dizin": {
     "liste": [
      "DOAJ",
@@ -599,7 +601,7 @@
   },
   "baid": {
    "baslik": "Balıkesir İlahiyat Dergisi",
-   "okundu": "2026-12-05",
+   "okundu": "2026-12-06",
    "dizin": {
     "liste": [
      "İndexcopernicus",
@@ -624,7 +626,7 @@
   },
   "balagh": {
    "baslik": "BALAGH - Journal of Islamic and Humanities Studies",
-   "okundu": "2026-12-05",
+   "okundu": "2026-12-06",
    "dizin": {
     "liste": [
      "DOAJ",
@@ -650,7 +652,7 @@
   },
   "batmanakademi": {
    "baslik": "Batman Akademi Dergisi",
-   "okundu": "2026-12-05",
+   "okundu": "2026-12-06",
    "dizin": {
     "liste": [
      "EBSCO",
@@ -677,7 +679,7 @@
   },
   "beuifd": {
    "baslik": "BEÜ İlahiyat Fakültesi Dergisi",
-   "okundu": "2026-12-05",
+   "okundu": "2026-12-06",
    "dizin": {
     "liste": [
      "TR Dizin",
@@ -708,7 +710,7 @@
   },
   "beytulhikme": {
    "baslik": "Beytulhikme An International Journal of Philosophy",
-   "okundu": "2026-12-05"
+   "okundu": "2026-12-06"
   },
   "bider": {
    "baslik": "Bitlis İlahiyat Dergisi",
@@ -725,7 +727,7 @@
   },
   "bilimname": {
    "baslik": "Bilimname",
-   "okundu": "2026-12-05",
+   "okundu": "2026-12-06",
    "dizin": {
     "liste": [
      "TR Dizin",
@@ -757,7 +759,7 @@
   },
   "bitlisilahiyatdergisi": {
    "baslik": "Bitlis İlahiyat Dergisi",
-   "okundu": "2026-12-05",
+   "okundu": "2026-12-06",
    "dizin": {
     "liste": [
      "ERIH PLUS (European Reference Index for the Humanities)",
@@ -781,7 +783,7 @@
   },
   "bozifder": {
    "baslik": "Bozok Üniversitesi İlahiyat Fakültesi Dergisi",
-   "okundu": "2026-12-05",
+   "okundu": "2026-12-06",
    "dizin": {
     "liste": [
      "DOAJ",
@@ -808,7 +810,7 @@
   },
   "buifd": {
    "baslik": "Bingöl Üniversitesi İlahiyat Fakültesi Dergisi",
-   "okundu": "2026-12-05",
+   "okundu": "2026-12-06",
    "dizin": {
     "liste": [
      "TR Dizin"
@@ -843,7 +845,7 @@
   },
   "burdurilahiyat": {
    "baslik": "Burdur İlahiyat Dergisi",
-   "okundu": "2026-12-05",
+   "okundu": "2026-12-06",
    "dizin": {
     "liste": [
      "DOAJ",
@@ -872,7 +874,7 @@
   },
   "busbed": {
    "baslik": "Bingöl Üniversitesi Sosyal Bilimler Enstitüsü Dergisi",
-   "okundu": "2026-12-05",
+   "okundu": "2026-12-06",
    "dizin": {
     "liste": [
      "TR Dizin"
@@ -894,7 +896,7 @@
   },
   "cbayarsos": {
    "baslik": "Manisa Celal Bayar Üniversitesi Sosyal Bilimler Dergisi",
-   "okundu": "2026-12-05",
+   "okundu": "2026-12-06",
    "dizin": {
     "liste": [
      "TR Dizin",
@@ -921,7 +923,7 @@
   },
   "cuid": {
    "baslik": "Cumhuriyet İlahiyat Dergisi",
-   "okundu": "2026-12-05",
+   "okundu": "2026-12-06",
    "dizin": {
     "liste": [
      "Emerging Sources Citation Index (ESCI)",
@@ -948,7 +950,7 @@
   },
   "cuilah": {
    "baslik": "Çukurova Üniversitesi İlahiyat Fakültesi Dergisi (ÇÜİFD)",
-   "okundu": "2026-12-05",
+   "okundu": "2026-12-06",
    "dizin": {
     "liste": [
      "TR Dizin",
@@ -971,7 +973,7 @@
   },
   "da": {
    "baslik": "Dini Araştırmalar",
-   "okundu": "2026-12-05",
+   "okundu": "2026-12-06",
    "dizin": {
     "liste": [
      "DOAJ",
@@ -1002,7 +1004,7 @@
   },
   "daad": {
    "baslik": "Dinbilimleri Akademik Araştırma Dergisi",
-   "okundu": "2026-12-05",
+   "okundu": "2026-12-06",
    "dizin": {
     "liste": [
      "Emerging Sources Citation Index (ESCI)",
@@ -1025,7 +1027,7 @@
   },
   "darulfunun": {
    "baslik": "darulfunun ilahiyat",
-   "okundu": "2026-12-05",
+   "okundu": "2026-12-06",
    "dizin": {
     "liste": [
      "Scopus",
@@ -1055,7 +1057,7 @@
   },
   "darulhadisdergisi": {
    "baslik": "Darulhadis İslami Araştırmalar Dergisi",
-   "okundu": "2026-12-05",
+   "okundu": "2026-12-06",
    "dizin": {
     "liste": [
      "DOAJ",
@@ -1084,7 +1086,7 @@
   },
   "dergiabant": {
    "baslik": "Dergiabant",
-   "okundu": "2026-12-05",
+   "okundu": "2026-12-06",
    "dizin": {
     "liste": [
      "TR Dizin",
@@ -1111,7 +1113,7 @@
   },
   "deuifd": {
    "baslik": "Dokuz Eylül Üniversitesi İlahiyat Fakültesi Dergisi",
-   "okundu": "2026-12-05",
+   "okundu": "2026-12-06",
    "dizin": {
     "liste": [
      "DOAJ",
@@ -1139,7 +1141,7 @@
   },
   "deusosbil": {
    "baslik": "Dokuz Eylül Üniversitesi Sosyal Bilimler Enstitüsü Dergisi",
-   "okundu": "2026-12-05",
+   "okundu": "2026-12-06",
    "dizin": {
     "liste": [
      "TR Dizin",
@@ -1164,7 +1166,7 @@
   },
   "dicd": {
    "baslik": "Dicle İlahiyat Dergisi",
-   "okundu": "2026-12-05",
+   "okundu": "2026-12-06",
    "dizin": {
     "liste": [
      "DOAJ",
@@ -1192,7 +1194,7 @@
   },
   "did": {
    "baslik": "Diyanet İlmi Dergi",
-   "okundu": "2026-12-05",
+   "okundu": "2026-12-06",
    "dizin": {
     "liste": [
      "DOAJ",
@@ -1221,7 +1223,7 @@
   },
   "dinveinsan": {
    "baslik": "Din ve İnsan Dergisi",
-   "okundu": "2026-12-05",
+   "okundu": "2026-12-06",
    "dizin": {
     "liste": [
      "DOAJ",
@@ -1246,7 +1248,7 @@
   },
   "disar": {
    "baslik": "Din Sosyolojisi Araştırmaları",
-   "okundu": "2026-12-05",
+   "okundu": "2026-12-06",
    "dizin": {
     "liste": [
      "Asos",
@@ -1268,7 +1270,7 @@
   },
   "divan": {
    "baslik": "Dîvân Disiplinlerarası Çalışmalar Dergisi",
-   "okundu": "2026-12-05",
+   "okundu": "2026-12-06",
    "dizin": {
     "liste": [
      "DOAJ",
@@ -1299,7 +1301,7 @@
   },
   "duid": {
    "baslik": "Düzce İlahiyat Dergisi",
-   "okundu": "2026-12-05",
+   "okundu": "2026-12-06",
    "dizin": {
     "liste": [
      "DOAJ",
@@ -1328,11 +1330,11 @@
   },
   "edid": {
    "baslik": "Edebali İslamiyat Dergisi",
-   "okundu": "2026-12-05"
+   "okundu": "2026-12-06"
   },
   "eid": {
    "baslik": "Edebali İlahiyat Dergisi",
-   "okundu": "2026-12-05",
+   "okundu": "2026-12-06",
    "dizin": {
     "liste": [],
     "trdizin": false,
@@ -1352,7 +1354,7 @@
   },
   "emakalat": {
    "baslik": "e-Makalat Mezhep Araştırmaları Dergisi",
-   "okundu": "2026-12-05",
+   "okundu": "2026-12-06",
    "dizin": {
     "liste": [
      "TR Dizin",
@@ -1377,11 +1379,11 @@
   },
   "entelekya": {
    "baslik": "Entelekya Logico-Metaphysical Review",
-   "okundu": "2026-12-05"
+   "okundu": "2026-12-06"
   },
   "eren": {
    "baslik": "EREN",
-   "okundu": "2026-12-05",
+   "okundu": "2026-12-06",
    "dizin": {
     "liste": [
      "ERIH PLUS",
@@ -1404,7 +1406,7 @@
   },
   "eskiyeni": {
    "baslik": "Eskiyeni",
-   "okundu": "2026-12-05",
+   "okundu": "2026-12-06",
    "dizin": {
     "liste": [
      "Emerging Sources Citation Index (ESCI)",
@@ -1437,7 +1439,7 @@
   },
   "esoguifd": {
    "baslik": "Eskişehir Osmangazi Üniversitesi İlahiyat Fakültesi Dergisi",
-   "okundu": "2026-12-05",
+   "okundu": "2026-12-06",
    "dizin": {
     "liste": [
      "DOAJ",
@@ -1467,7 +1469,7 @@
   },
   "felsefedunyasi": {
    "baslik": "Felsefe Dünyası",
-   "okundu": "2026-12-05",
+   "okundu": "2026-12-06",
    "dizin": {
     "liste": [
      "DOAJ",
@@ -1498,7 +1500,7 @@
   },
   "firatilahiyat": {
    "baslik": "Fırat Üniversitesi İlahiyat Fakültesi Dergisi",
-   "okundu": "2026-12-05",
+   "okundu": "2026-12-06",
    "dizin": {
     "liste": [
      "DOAJ",
@@ -1530,7 +1532,7 @@
   },
   "firatsbed": {
    "baslik": "Fırat Üniversitesi Sosyal Bilimler Dergisi",
-   "okundu": "2026-12-05",
+   "okundu": "2026-12-06",
    "dizin": {
     "liste": [
      "DOAJ",
@@ -1558,7 +1560,7 @@
   },
   "flsf": {
    "baslik": "FLSF Felsefe ve Sosyal Bilimler Dergisi",
-   "okundu": "2026-12-05",
+   "okundu": "2026-12-06",
    "dizin": {
     "liste": [
      "TR Dizin",
@@ -1588,7 +1590,7 @@
   },
   "gemder": {
    "baslik": "Genç Mütefekkirler Dergisi",
-   "okundu": "2026-12-05",
+   "okundu": "2026-12-06",
    "dizin": {
     "liste": [
      "EBSCO",
@@ -1611,7 +1613,7 @@
   },
   "gibtuislamad": {
    "baslik": "GİBTÜ İslami Araştırmalar Dergisi",
-   "okundu": "2026-12-05",
+   "okundu": "2026-12-06",
    "dizin": {
     "liste": [
      "DOAJ",
@@ -1636,7 +1638,7 @@
   },
   "gifad": {
    "baslik": "Gümüşhane Üniversitesi İlahiyat Fakültesi Dergisi",
-   "okundu": "2026-12-05",
+   "okundu": "2026-12-06",
    "dizin": {
     "liste": [
      "TR Dizin",
@@ -1662,7 +1664,7 @@
   },
   "gopsbad": {
    "baslik": "Sosyal Bilimler Araştırmaları Dergisi",
-   "okundu": "2026-12-05",
+   "okundu": "2026-12-06",
    "dizin": {
     "liste": [
      "TR Dizin"
@@ -1684,7 +1686,7 @@
   },
   "gumusmaviatlas": {
    "baslik": "Mavi Atlas",
-   "okundu": "2026-12-05",
+   "okundu": "2026-12-06",
    "dizin": {
     "liste": [
      "TR Dizin",
@@ -1710,7 +1712,7 @@
   },
   "hafizadergisi": {
    "baslik": "HAFIZA",
-   "okundu": "2026-12-05",
+   "okundu": "2026-12-06",
    "dizin": {
     "liste": [
      "Index Copernicus",
@@ -1734,7 +1736,7 @@
   },
   "haid": {
    "baslik": "Hakkari İlahiyat Dergisi",
-   "okundu": "2026-12-05",
+   "okundu": "2026-12-06",
    "dizin": {
     "liste": [
      "İSAM",
@@ -1759,7 +1761,7 @@
   },
   "hid": {
    "baslik": "Hitit İlahiyat Dergisi",
-   "okundu": "2026-12-05",
+   "okundu": "2026-12-06",
    "dizin": {
     "liste": [
      "Emerging Sources Citation Index (ESCI)",
@@ -1793,7 +1795,7 @@
   },
   "hij": {
    "baslik": "Harran İlahiyat Dergisi",
-   "okundu": "2026-12-05",
+   "okundu": "2026-12-06",
    "dizin": {
     "liste": [
      "TR Dizin"
@@ -1815,7 +1817,7 @@
   },
   "hikem": {
    "baslik": "HİKEM",
-   "okundu": "2026-12-05",
+   "okundu": "2026-12-06",
    "dizin": {
     "liste": [
      "Asian Science Citation Index (ASCI)",
@@ -1838,7 +1840,7 @@
   },
   "ibad": {
    "baslik": "IBAD Sosyal Bilimler Dergisi",
-   "okundu": "2026-12-05",
+   "okundu": "2026-12-06",
    "dizin": {
     "liste": [
      "ERIH PLUS",
@@ -1862,7 +1864,7 @@
   },
   "ictimaiyat": {
    "baslik": "İçtimaiyat",
-   "okundu": "2026-12-05",
+   "okundu": "2026-12-06",
    "dizin": {
     "liste": [
      "DOAJ",
@@ -1890,7 +1892,7 @@
   },
   "idrak": {
    "baslik": "İdrak Dini Araştırmalar Dergisi",
-   "okundu": "2026-12-05",
+   "okundu": "2026-12-06",
    "dizin": {
     "liste": [
      "DOAJ",
@@ -1925,7 +1927,7 @@
   },
   "ifder": {
    "baslik": "Iğdır Üniversitesi İlahiyat Fakültesi Dergisi",
-   "okundu": "2026-12-05",
+   "okundu": "2026-12-06",
    "dizin": {
     "liste": [
      "İSAM",
@@ -1949,7 +1951,7 @@
   },
   "ihya": {
    "baslik": "İhya Uluslararası İslam Araştırmaları Dergisi",
-   "okundu": "2026-12-05",
+   "okundu": "2026-12-06",
    "dizin": {
     "liste": [
      "TR Dizin"
@@ -1971,7 +1973,7 @@
   },
   "ilahiyatname": {
    "baslik": "ilahiyatname",
-   "okundu": "2026-12-05",
+   "okundu": "2026-12-06",
    "dizin": {
     "liste": [
      "EBSCO-Central & Eastern European Academic Source (CEEAS) (indexing start: 09.01.2023)",
@@ -1997,7 +1999,7 @@
   },
   "ilak": {
    "baslik": "İlahiyat Akademi",
-   "okundu": "2026-12-05",
+   "okundu": "2026-12-06",
    "dizin": {
     "liste": [
      "DOAJ",
@@ -2030,7 +2032,7 @@
   },
   "ilmiyat": {
    "baslik": "Tokat İlmiyat Dergisi",
-   "okundu": "2026-12-05",
+   "okundu": "2026-12-06",
    "dizin": {
     "liste": [
      "DOAJ",
@@ -2063,7 +2065,7 @@
   },
   "ilted": {
    "baslik": "İlahiyat Tetkikleri Dergisi",
-   "okundu": "2026-12-05",
+   "okundu": "2026-12-06",
    "dizin": {
     "liste": [
      "Emerging Sources Citation Index (ESCI)",
@@ -2098,7 +2100,7 @@
   },
   "imad": {
    "baslik": "İslam Medeniyeti Araştırmaları Dergisi",
-   "okundu": "2026-12-05",
+   "okundu": "2026-12-06",
    "dizin": {
     "liste": [
      "DOAJ",
@@ -2125,7 +2127,7 @@
   },
   "intjscs": {
    "baslik": "International Journal of Sport Culture and Science",
-   "okundu": "2026-12-05",
+   "okundu": "2026-12-06",
    "dizin": {
     "liste": [
      "EBSCO SPORTDiscus",
@@ -2153,7 +2155,7 @@
   },
   "is": {
    "baslik": "Ilahiyat Studies",
-   "okundu": "2026-12-05",
+   "okundu": "2026-12-06",
    "dizin": {
     "liste": [
      "Emerging Sources Citation Index (ESCI)",
@@ -2179,7 +2181,7 @@
   },
   "isad": {
    "baslik": "İslam Araştırmaları Dergisi",
-   "okundu": "2026-12-05",
+   "okundu": "2026-12-06",
    "dizin": {
     "liste": [
      "TR Dizin",
@@ -2201,7 +2203,7 @@
   },
   "islamiilimler": {
    "baslik": "İslami İlimler Dergisi",
-   "okundu": "2026-12-05",
+   "okundu": "2026-12-06",
    "dizin": {
     "liste": [
      "DOAJ",
@@ -2234,7 +2236,7 @@
   },
   "itkan": {
    "baslik": "İtkan Akademik Araştırmalar Dergisi",
-   "okundu": "2026-12-05",
+   "okundu": "2026-12-06",
    "dizin": {
     "liste": [
      "Index Copernicus",
@@ -2247,9 +2249,8 @@
     "okundu": "2026-11-30"
    },
    "yayin_modeli": "Süreli Yayın (Haziran - Aralık)",
-   "gonderim": "kapali",
-   "gonderim_tarih": "15.10.2026",
-   "acilis": "01.01.2027",
+   "gonderim": "acik",
+   "gonderim_tarih": "05.12.2026",
    "sureler": {
     "on_kontrol": 9,
     "degerlendirme": 52,
@@ -2258,7 +2259,7 @@
   },
   "itobiad": {
    "baslik": "İnsan ve Toplum Bilimleri Araştırmaları Dergisi",
-   "okundu": "2026-12-05",
+   "okundu": "2026-12-06",
    "dizin": {
     "liste": [
      "TR Dizin",
@@ -2291,7 +2292,7 @@
   },
   "iufad": {
    "baslik": "Felsefe Arkivi",
-   "okundu": "2026-12-05",
+   "okundu": "2026-12-06",
    "dizin": {
     "liste": [
      "DOAJ",
@@ -2310,7 +2311,8 @@
     "okundu": "2026-11-30"
    },
    "yayin_modeli": "Süreli Yayın (Haziran - Aralık)",
-   "gonderim": "acik",
+   "gonderim": "kapali",
+   "gonderim_tarih": "05.12.2026",
    "sureler": {
     "on_kontrol": 36,
     "degerlendirme": 187,
@@ -2319,7 +2321,7 @@
   },
   "iuislamtd": {
    "baslik": "İslam Tetkikleri Dergisi",
-   "okundu": "2026-12-05",
+   "okundu": "2026-12-06",
    "dizin": {
     "liste": [
      "TR Dizin",
@@ -2348,7 +2350,7 @@
   },
   "jiss": {
    "baslik": "Çankırı Karatekin Üniversitesi Sosyal Bilimler Enstitüsü Dergisi",
-   "okundu": "2026-12-05",
+   "okundu": "2026-12-06",
    "dizin": {
     "liste": [
      "TR Dizin"
@@ -2370,7 +2372,7 @@
   },
   "jss": {
    "baslik": "Gaziantep Üniversitesi Sosyal Bilimler Dergisi",
-   "okundu": "2026-12-05",
+   "okundu": "2026-12-06",
    "dizin": {
     "liste": [
      "DOAJ",
@@ -2397,7 +2399,7 @@
   },
   "k7auifd": {
    "baslik": "Kilis 7 Aralık Üniversitesi İlahiyat Fakültesi Dergisi",
-   "okundu": "2026-12-05",
+   "okundu": "2026-12-06",
    "dizin": {
     "liste": [
      "DOAJ",
@@ -2424,7 +2426,7 @@
   },
   "kaderdergi": {
    "baslik": "Kader",
-   "okundu": "2026-12-05",
+   "okundu": "2026-12-06",
    "dizin": {
     "liste": [
      "DOAJ",
@@ -2458,7 +2460,7 @@
   },
   "kafkasilahiyat": {
    "baslik": "Kafkas Üniversitesi İlahiyat Fakültesi Dergisi",
-   "okundu": "2026-12-05",
+   "okundu": "2026-12-06",
    "dizin": {
     "liste": [
      "MLA Modern Language Association",
@@ -2488,7 +2490,7 @@
   },
   "kalemname": {
    "baslik": "Kalemname",
-   "okundu": "2026-12-05",
+   "okundu": "2026-12-06",
    "dizin": {
     "liste": [
      "Index Copernicus",
@@ -2517,7 +2519,7 @@
   },
   "katre": {
    "baslik": "Katre Uluslararası İnsan Araştırmaları Dergisi",
-   "okundu": "2026-12-05",
+   "okundu": "2026-12-06",
    "dizin": {
     "liste": [
      "İSAM - İslam Araştırmaları Merkezi",
@@ -2543,7 +2545,7 @@
   },
   "kausbed": {
    "baslik": "Kafkas Üniversitesi Sosyal Bilimler Enstitüsü Dergisi",
-   "okundu": "2026-12-05",
+   "okundu": "2026-12-06",
    "dizin": {
     "liste": [
      "TR Dizin",
@@ -2568,7 +2570,7 @@
   },
   "kaygi": {
    "baslik": "Kaygı. Bursa Uludağ Üniversitesi Fen-Edebiyat Fakültesi Felsefe Dergisi",
-   "okundu": "2026-12-05",
+   "okundu": "2026-12-06",
    "dizin": {
     "liste": [
      "TR Dizin",
@@ -2593,7 +2595,7 @@
   },
   "kider": {
    "baslik": "Kocaeli İlahiyat Dergisi",
-   "okundu": "2026-12-05",
+   "okundu": "2026-12-06",
    "dizin": {
     "liste": [
      "DOAJ",
@@ -2623,7 +2625,7 @@
   },
   "kiid": {
    "baslik": "Kocatepe İslami İlimler Dergisi",
-   "okundu": "2026-12-05",
+   "okundu": "2026-12-06",
    "dizin": {
     "liste": [
      "Emerging Sources Citation Index (ESCI)",
@@ -2652,7 +2654,7 @@
   },
   "kilikya": {
    "baslik": "Kilikya Felsefe Dergisi",
-   "okundu": "2026-12-05",
+   "okundu": "2026-12-06",
    "dizin": {
     "liste": [
      "TR Dizin",
@@ -2680,7 +2682,7 @@
   },
   "kilissbd": {
    "baslik": "Ortadoğu ve Göç",
-   "okundu": "2026-12-05",
+   "okundu": "2026-12-06",
    "yonlendi": "https://dergipark.org.tr/tr/pub/ortadoguvegoc",
    "dizin": {
     "liste": [],
@@ -2701,7 +2703,7 @@
   },
   "kilitbahir": {
    "baslik": "Kilitbahir",
-   "okundu": "2026-12-05",
+   "okundu": "2026-12-06",
    "dizin": {
     "liste": [
      "İSAM İlahiyat Makaleleri Veri Tabanı",
@@ -2729,7 +2731,7 @@
   },
   "kitabiyatilahiyat": {
    "baslik": "Kitabiyat İlahiyat Araştırmaları İnceleme-Eleştiri Dergisi",
-   "okundu": "2026-12-05",
+   "okundu": "2026-12-06",
    "dizin": {
     "liste": [],
     "trdizin": false,
@@ -2749,11 +2751,11 @@
   },
   "korkutataturkiyat": {
    "baslik": "Korkut Ata Türkiyat Araştırmaları Dergisi",
-   "okundu": "2026-12-05"
+   "okundu": "2026-12-06"
   },
   "ksuifd": {
    "baslik": "Kahramanmaraş Sütçü İmam Üniversitesi İlahiyat Fakültesi Dergisi",
-   "okundu": "2026-12-05",
+   "okundu": "2026-12-06",
    "dizin": {
     "liste": [
      "TR Dizin"
@@ -2776,7 +2778,7 @@
   },
   "kuifd": {
    "baslik": "Kastamonu Üniversitesi İlahiyat Fakültesi Dergisi",
-   "okundu": "2026-12-05",
+   "okundu": "2026-12-06",
    "dizin": {
     "liste": [
      "The Erih Plus European Reference Index for Humanities (indexing start: 16.11.2023)",
@@ -2804,7 +2806,7 @@
   },
   "maed": {
    "baslik": "MAKÜ-Mehmet Akif Ersoy Dergisi",
-   "okundu": "2026-12-05",
+   "okundu": "2026-12-06",
    "dizin": {
     "liste": [
      "OpenAire",
@@ -2828,7 +2830,7 @@
   },
   "maide": {
    "baslik": "Manisa İlahiyat Dergisi",
-   "okundu": "2026-12-05",
+   "okundu": "2026-12-06",
    "dizin": {
     "liste": [],
     "trdizin": false,
@@ -2848,7 +2850,7 @@
   },
   "marifetname": {
    "baslik": "Marifetname",
-   "okundu": "2026-12-05",
+   "okundu": "2026-12-06",
    "dizin": {
     "liste": [
      "DOAJ",
@@ -2878,7 +2880,7 @@
   },
   "maruifd": {
    "baslik": "Marmara Üniversitesi İlahiyat Fakültesi Dergisi",
-   "okundu": "2026-12-05",
+   "okundu": "2026-12-06",
    "dizin": {
     "liste": [
      "TR Dizin",
@@ -2903,7 +2905,7 @@
   },
   "mecelle": {
    "baslik": "MECELLE İslâmî Araştırmalar Dergisi",
-   "okundu": "2026-12-05",
+   "okundu": "2026-12-06",
    "dizin": {
     "liste": [
      "AcarIndex"
@@ -2924,7 +2926,7 @@
   },
   "mecmua": {
    "baslik": "Mecmua",
-   "okundu": "2026-12-05",
+   "okundu": "2026-12-06",
    "dizin": {
     "liste": [
      "Erih + (Kabul/Accepted: 22.01.2018)",
@@ -2952,7 +2954,7 @@
   },
   "mesned": {
    "baslik": "Mesned İlahiyat Araştırmaları Dergisi",
-   "okundu": "2026-12-05",
+   "okundu": "2026-12-06",
    "dizin": {
     "liste": [
      "DOAJ",
@@ -2984,7 +2986,7 @@
   },
   "metazihin": {
    "baslik": "MetaZihin: Yapay Zeka ve Zihin Felsefesi Dergisi",
-   "okundu": "2026-12-05",
+   "okundu": "2026-12-06",
    "dizin": {
     "liste": [
      "Philosopher's Index",
@@ -3007,11 +3009,11 @@
   },
   "mevzu": {
    "baslik": "Mevzu – Sosyal Bilimler Dergisi",
-   "okundu": "2026-12-05"
+   "okundu": "2026-12-06"
   },
   "mid": {
    "baslik": "Mersin İlahiyat Dergisi",
-   "okundu": "2026-12-05",
+   "okundu": "2026-12-06",
    "dizin": {
     "liste": [
      "Erih Plus: Onay tarihi : 17.03.2026"
@@ -3033,7 +3035,7 @@
   },
   "milel": {
    "baslik": "Milel ve Nihal",
-   "okundu": "2026-12-05",
+   "okundu": "2026-12-06",
    "dizin": {
     "liste": [
      "DOAJ",
@@ -3061,7 +3063,7 @@
   },
   "mizan": {
    "baslik": "Mizanü'l-Hak: İslami İlimler Dergisi",
-   "okundu": "2026-12-05",
+   "okundu": "2026-12-06",
    "dizin": {
     "liste": [
      "TR Dizin",
@@ -3093,7 +3095,7 @@
   },
   "mjss": {
    "baslik": "MANAS Sosyal Araştırmalar Dergisi",
-   "okundu": "2026-12-05",
+   "okundu": "2026-12-06",
    "dizin": {
     "liste": [
      "TR Dizin",
@@ -3125,7 +3127,7 @@
   },
   "muhafazakar": {
    "baslik": "Muhafazakar Düşünce Dergisi",
-   "okundu": "2026-12-05",
+   "okundu": "2026-12-06",
    "dizin": {
     "liste": [
      "TR Dizin"
@@ -3145,7 +3147,7 @@
   },
   "mukaddime": {
    "baslik": "Mukaddime",
-   "okundu": "2026-12-05",
+   "okundu": "2026-12-06",
    "dizin": {
     "liste": [
      "DOAJ",
@@ -3176,7 +3178,7 @@
   },
   "mutalaa": {
    "baslik": "MUTALAA",
-   "okundu": "2026-12-05",
+   "okundu": "2026-12-06",
    "dizin": {
     "liste": [
      "İSAM (İslam Araştırmaları Merkezi)"
@@ -3224,7 +3226,7 @@
   },
   "nevsosbilen": {
    "baslik": "Nevşehir Hacı Bektaş Veli Üniversitesi SBE Dergisi",
-   "okundu": "2026-12-05",
+   "okundu": "2026-12-06",
    "dizin": {
     "liste": [
      "TR Dizin",
@@ -3260,7 +3262,7 @@
   },
   "nisar": {
    "baslik": "Nisar",
-   "okundu": "2026-12-05",
+   "okundu": "2026-12-06",
    "dizin": {
     "liste": [
      "DOAJ",
@@ -3286,7 +3288,7 @@
   },
   "nohusosbil": {
    "baslik": "Niğde Ömer Halisdemir Üniversitesi Sosyal Bilimler Enstitüsü Dergisi",
-   "okundu": "2026-12-05",
+   "okundu": "2026-12-06",
    "dizin": {
     "liste": [
      "Scientific Indexing Services",
@@ -3312,7 +3314,7 @@
   },
   "oad": {
    "baslik": "Ortaçağ Araştırmaları Dergisi",
-   "okundu": "2026-12-05",
+   "okundu": "2026-12-06",
    "dizin": {
     "liste": [
      "DOAJ",
@@ -3346,7 +3348,7 @@
   },
   "odusobiad": {
    "baslik": "Ordu Üniversitesi Sosyal Bilimler Enstitüsü Sosyal Bilimler Araştırmaları Dergisi",
-   "okundu": "2026-12-05",
+   "okundu": "2026-12-06",
    "dizin": {
     "liste": [
      "TR Dizin",
@@ -3387,7 +3389,7 @@
   },
   "ogusbd": {
    "baslik": "Eskişehir Osmangazi Üniversitesi Sosyal Bilimler Dergisi",
-   "okundu": "2026-12-05",
+   "okundu": "2026-12-06",
    "dizin": {
     "liste": [
      "TR Dizin",
@@ -3411,7 +3413,7 @@
   },
   "oi": {
    "baslik": "Ordu İlahiyat",
-   "okundu": "2026-12-05",
+   "okundu": "2026-12-06",
    "dizin": {
     "liste": [
      "DOAJ",
@@ -3442,7 +3444,7 @@
   },
   "omuifd": {
    "baslik": "Ondokuz Mayıs Üniversitesi İlahiyat Fakültesi Dergisi",
-   "okundu": "2026-12-05",
+   "okundu": "2026-12-06",
    "dizin": {
     "liste": [
      "TR Dizin",
@@ -3470,7 +3472,7 @@
   },
   "opus": {
    "baslik": "OPUS Toplum Araştırmaları Dergisi",
-   "okundu": "2026-12-05",
+   "okundu": "2026-12-06",
    "yonlendi": "https://dergipark.org.tr/tr/pub/opusjsr",
    "dizin": {
     "liste": [
@@ -3497,7 +3499,7 @@
   },
   "paudiv": {
    "baslik": "Pamukkale Divinity",
-   "okundu": "2026-12-05",
+   "okundu": "2026-12-06",
    "dizin": {
     "liste": [
      "TR Dizin",
@@ -3519,7 +3521,7 @@
   },
   "pesausad": {
    "baslik": "PESA Uluslararası Sosyal Araştırmalar Dergisi",
-   "okundu": "2026-12-05",
+   "okundu": "2026-12-06",
    "dizin": {
     "liste": [
      "SOBIAD",
@@ -3543,7 +3545,7 @@
   },
   "rid": {
    "baslik": "Rize İlahiyat Dergisi",
-   "okundu": "2026-12-05",
+   "okundu": "2026-12-06",
    "dizin": {
     "liste": [
      "DOAJ",
@@ -3578,7 +3580,7 @@
   },
   "rumeli": {
    "baslik": "Rumeli İslam Araştırmaları Dergisi",
-   "okundu": "2026-12-05",
+   "okundu": "2026-12-06",
    "dizin": {
     "liste": [],
     "trdizin": false,
@@ -3598,7 +3600,7 @@
   },
   "rusuhder": {
    "baslik": "RUSUH Uşak Üniversitesi İslami İlimler Fakültesi Dergisi",
-   "okundu": "2026-12-05",
+   "okundu": "2026-12-06",
    "dizin": {
     "liste": [
      "ASOS",
@@ -3624,7 +3626,7 @@
   },
   "sakaifd": {
    "baslik": "Sakarya Üniversitesi İlahiyat Fakültesi Dergisi",
-   "okundu": "2026-12-05",
+   "okundu": "2026-12-06",
    "dizin": {
     "liste": [
      "DOAJ",
@@ -3659,7 +3661,7 @@
   },
   "sarkiat": {
    "baslik": "Şarkiyat",
-   "okundu": "2026-12-05",
+   "okundu": "2026-12-06",
    "dizin": {
     "liste": [
      "TR Dizin",
@@ -3690,7 +3692,7 @@
   },
   "sbe": {
    "baslik": "Süleyman Demirel Üniversitesi Sosyal Bilimler Enstitüsü Dergisi",
-   "okundu": "2026-12-05",
+   "okundu": "2026-12-06",
    "dizin": {
     "liste": [
      "DOAJ",
@@ -3719,7 +3721,7 @@
   },
   "sduifd": {
    "baslik": "Makale",
-   "okundu": "2026-12-05",
+   "okundu": "2026-12-06",
    "yonlendi": "https://dergipark.org.tr/tr/pub/makale",
    "dizin": {
     "liste": [
@@ -3750,7 +3752,7 @@
   },
   "sefad": {
    "baslik": "Selçuk Üniversitesi Edebiyat Fakültesi Dergisi",
-   "okundu": "2026-12-05",
+   "okundu": "2026-12-06",
    "dizin": {
     "liste": [
      "Emerging Sources Citation Index (ESCI)",
@@ -3777,7 +3779,7 @@
   },
   "sinopid": {
    "baslik": "Sinop İlahiyat Dergisi",
-   "okundu": "2026-12-05",
+   "okundu": "2026-12-06",
    "dizin": {
     "liste": [
      "Academindex",
@@ -3802,7 +3804,7 @@
   },
   "sinopusd": {
    "baslik": "Sinop Üniversitesi Sosyal Bilimler Dergisi",
-   "okundu": "2026-12-05",
+   "okundu": "2026-12-06",
    "dizin": {
     "liste": [
      "TR Dizin",
@@ -3831,7 +3833,7 @@
   },
   "sirnakifd": {
    "baslik": "Şırnak Üniversitesi İlahiyat Fakültesi Dergisi",
-   "okundu": "2026-12-05",
+   "okundu": "2026-12-06",
    "dizin": {
     "liste": [
      "Emerging Sources Citation Index (ESCI)",
@@ -3869,7 +3871,7 @@
   },
   "sosekev": {
    "baslik": "EKEV Akademi Dergisi",
-   "okundu": "2026-12-05",
+   "okundu": "2026-12-06",
    "dizin": {
     "liste": [
      "TR Dizin"
@@ -3891,7 +3893,7 @@
   },
   "suitder": {
    "baslik": "Süleyman Demirel Üniversitesi İnsan ve Toplum Bilimleri Dergisi",
-   "okundu": "2026-12-05",
+   "okundu": "2026-12-06",
    "dizin": {
     "liste": [
      "DOAJ",
@@ -3916,7 +3918,7 @@
   },
   "tabula": {
    "baslik": "Tabula Rasa: Felsefe ve Teoloji",
-   "okundu": "2026-12-05",
+   "okundu": "2026-12-06",
    "dizin": {
     "liste": [
      "The Philosopher’s Index"
@@ -3937,7 +3939,7 @@
   },
   "takrir": {
    "baslik": "Takrir - Muş Alparslan Üniversitesi İlahiyat Fakültesi Dergisi",
-   "okundu": "2026-12-05",
+   "okundu": "2026-12-06",
    "dizin": {
     "liste": [
      "DOAJ",
@@ -3964,7 +3966,7 @@
   },
   "talid": {
    "baslik": "Türkiye Araştırmaları Literatür Dergisi",
-   "okundu": "2026-12-05",
+   "okundu": "2026-12-06",
    "dizin": {
     "liste": [
      "MLA International Bibliography/ EBSCO",
@@ -3990,7 +3992,7 @@
   },
   "tarr": {
    "baslik": "Turkish Academic Research Review",
-   "okundu": "2026-12-05",
+   "okundu": "2026-12-06",
    "dizin": {
     "liste": [
      "DOAJ",
@@ -4020,7 +4022,7 @@
   },
   "tasavvur": {
    "baslik": "Tasavvur / Tekirdağ İlahiyat Dergisi",
-   "okundu": "2026-12-05",
+   "okundu": "2026-12-06",
    "dizin": {
     "liste": [
      "DOAJ",
@@ -4052,7 +4054,7 @@
   },
   "temasa": {
    "baslik": "Temaşa Erciyes Üniversitesi Felsefe Bölümü Dergisi",
-   "okundu": "2026-12-05",
+   "okundu": "2026-12-06",
    "dizin": {
     "liste": [
      "TR Dizin",
@@ -4085,7 +4087,7 @@
   },
   "tetkik": {
    "baslik": "Tetkik",
-   "okundu": "2026-12-05",
+   "okundu": "2026-12-06",
    "dizin": {
     "liste": [
      "DOAJ",
@@ -4120,7 +4122,7 @@
   },
   "tevilat": {
    "baslik": "Tevilat",
-   "okundu": "2026-12-05",
+   "okundu": "2026-12-06",
    "dizin": {
     "liste": [
      "DOAJ",
@@ -4147,7 +4149,7 @@
   },
   "tiad": {
    "baslik": "Türkiye İlahiyat Araştırmaları Dergisi",
-   "okundu": "2026-12-05",
+   "okundu": "2026-12-06",
    "dizin": {
     "liste": [
      "TR Dizin",
@@ -4172,7 +4174,7 @@
   },
   "tid": {
    "baslik": "Trabzon İlahiyat Dergisi",
-   "okundu": "2026-12-05",
+   "okundu": "2026-12-06",
    "dizin": {
     "liste": [
      "DOAJ",
@@ -4203,7 +4205,7 @@
   },
   "tkhcbva": {
    "baslik": "Türk Kültürü ve Hacı Bektaş Veli Araştırma Dergisi",
-   "okundu": "2026-12-05",
+   "okundu": "2026-12-06",
    "dizin": {
     "liste": [
      "Scopus",
@@ -4227,7 +4229,7 @@
   },
   "tudear": {
    "baslik": "Türkiye Din Eğitimi Araştırmaları Dergisi",
-   "okundu": "2026-12-05",
+   "okundu": "2026-12-06",
    "dizin": {
     "liste": [
      "DOAJ",
@@ -4258,7 +4260,7 @@
   },
   "udfad": {
    "baslik": "Din ve Felsefe Araştırmaları",
-   "okundu": "2026-12-05",
+   "okundu": "2026-12-06",
    "dizin": {
     "liste": [
      "PhilPapers",
@@ -4281,7 +4283,7 @@
   },
   "ujte": {
    "baslik": "Universal Journal of Theology",
-   "okundu": "2026-12-05",
+   "okundu": "2026-12-06",
    "dizin": {
     "liste": [
      "SOBİAD",
@@ -4306,7 +4308,7 @@
   },
   "uluid": {
    "baslik": "Uludağ İlahiyat Dergisi",
-   "okundu": "2026-12-05",
+   "okundu": "2026-12-06",
    "dizin": {
     "liste": [
      "DOAJ",
@@ -4338,7 +4340,7 @@
   },
   "ulum": {
    "baslik": "ULUM",
-   "okundu": "2026-12-05",
+   "okundu": "2026-12-06",
    "dizin": {
     "liste": [
      "DOAJ",
@@ -4365,7 +4367,7 @@
   },
   "umde": {
    "baslik": "UMDE Dini Tetkikler Dergisi",
-   "okundu": "2026-12-05",
+   "okundu": "2026-12-06",
    "dizin": {
     "liste": [
      "DOAJ",
@@ -4399,7 +4401,7 @@
   },
   "usb": {
    "baslik": "TroyAcademy",
-   "okundu": "2026-12-05",
+   "okundu": "2026-12-06",
    "yonlendi": "https://dergipark.org.tr/tr/pub/troyacademy",
    "dizin": {
     "liste": [],
@@ -4419,7 +4421,7 @@
   },
   "uskudarsbd": {
    "baslik": "Üsküdar Üniversitesi Sosyal Bilimler Dergisi",
-   "okundu": "2026-12-05",
+   "okundu": "2026-12-06",
    "dizin": {
     "liste": [
      "TR Dizin",
@@ -4446,7 +4448,7 @@
   },
   "usul": {
    "baslik": "Usul İslam Araştırmaları",
-   "okundu": "2026-12-05",
+   "okundu": "2026-12-06",
    "dizin": {
     "liste": [
      "DOAJ",
@@ -4478,7 +4480,7 @@
   },
   "vanid": {
    "baslik": "Van İlahiyat Dergisi",
-   "okundu": "2026-12-05",
+   "okundu": "2026-12-06",
    "dizin": {
     "liste": [
      "DOAJ",
@@ -4505,7 +4507,7 @@
   },
   "yaduitmed": {
    "baslik": "Yakın Doğu Üniversitesi İslam Tetkikleri Merkezi Dergisi",
-   "okundu": "2026-12-05",
+   "okundu": "2026-12-06",
    "dizin": {
     "liste": [
      "DOAJ",
@@ -4541,7 +4543,7 @@
   },
   "ydoguilaf": {
    "baslik": "Yakın Doğu Üniversitesi İlahiyat Fakültesi Dergisi",
-   "okundu": "2026-12-05",
+   "okundu": "2026-12-06",
    "dizin": {
     "liste": [
      "DOAJ",
