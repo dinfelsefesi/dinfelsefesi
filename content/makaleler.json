@@ -1297,6 +1297,29 @@
   "lang": "tr"
  },
  {
+  "date": "2025-06-20",
+  "title_tr": "J. Locke Epistemolojisinde İman-Akıl İlişkisi ve Tanrı’nın İnâyeti",
+  "title_en": "The Relationship between Faith - Reason and the Grace of God in J. Locke’s Epistemology",
+  "lang": "tr",
+  "authors": "Mahmut Buyankara",
+  "journal": "Diyanet İlmi Dergi",
+  "year": "2025",
+  "doi": "",
+  "url": "https://dergipark.org.tr/en/pub/did/article/1593644",
+  "open_access": "evet",
+  "lead": "Bu çalışmanın temel amacı, katı akılcı bir filozof olarak değerlendirilen John Locke’un bilgi kuramı çerçevesinde vahiy anlayışını incelemek; vahiy yoluyla elde edilen bilgi ile doğal bilgi arasındaki ilişkiyi nasıl temellendirdiğini ortaya koymak ve bu…",
+  "summary_tr": "Bu çalışmanın temel amacı, katı akılcı bir filozof olarak değerlendirilen John Locke’un bilgi kuramı çerçevesinde vahiy anlayışını incelemek; vahiy yoluyla elde edilen bilgi ile doğal bilgi arasındaki ilişkiyi nasıl temellendirdiğini ortaya koymak ve bu bağlamda ilâhî inayetin epistemolojik işlevini değerlendirmektir. İnsanın doğuştan birtakım bilgiler getirdiğine ilişkin rasyonalistlerin iddialarını reddeden Locke’a göre sahip olduğumuz bütün bilgiler deneyim sonucunda elde edilmiştir. Locke açısından ilâhî vahiy insan bilgisini genişleten ona bilmediği konularda yol gösteren önemli bir kaynak niteliğindedir. Bu durumda iki farklı problem ortaya çıkmaktadır.\n\nBirinci problem vahyin doğruluğunun nasıl bilineceğinin açıklığa kavuşturulmasıyla ilgilidir. İkincisi ise vahye ilişkin bilginin ampirik bir şekilde elde edilemiyor olmasının Locke’un, “tüm bilgilerimizin kaynağının deney olduğu” iddiasıyla çelişki oluşturma olasılığıdır. Onun iman, bilgi ve Tanrı’nın inâyeti hakkındaki düşünceleri bu problemlerin çözümüyle doğrudan ilişkili görünmektedir. Bu çalışmada, Locke’un inanç alanında aklın sınırlarını aşan bazı unsurların varlığını kabul ettiği ileri sürülecektir. Bununla birlikte, akla ve genel doğrulara aykırı olmamakla birlikte ampirik olarak temellendirilemeyen meselelerde bireyin Tanrı’nın inayetine güvenmesinin Locke’un epistemolojik sistemiyle çelişmediği savunulacaktır.",
+  "why_tr": "",
+  "tags": [
+   "John Locke",
+   "İman",
+   "Akıl",
+   "İnâyet"
+  ],
+  "otomatik": true,
+  "gun": "2026-12-18"
+ },
+ {
   "date": "2024-06-30",
   "title_tr": "Mâtürîdî'de Ahlaki Mükellefiyet ve Tabiî Hukuk",
   "title_en": "Moral Obligation and Natural Law in al-Māturīdī",
@@ -1315,7 +1338,7 @@
    "tabiî hukuk",
    "vahiy ve akıl"
   ],
-  "gun": "2026-12-18",
+  "gun": "2026-12-19",
   "lang": "tr"
  }
 ]
