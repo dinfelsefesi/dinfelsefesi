@@ -1320,6 +1320,29 @@
   "gun": "2026-12-18"
  },
  {
+  "date": "2025-06-20",
+  "title_tr": "Ahlâk için din gerekli midir? Babanzâde Ahmed Nâim Merkezli Bir İnceleme",
+  "title_en": "Is Religion Necessary for Ethics?: An Analysis Centered on Babanzade Ahmed Naim",
+  "lang": "tr",
+  "authors": "İsmail Yalçıntaş",
+  "journal": "Diyanet İlmi Dergi",
+  "year": "2025",
+  "doi": "",
+  "url": "https://dergipark.org.tr/en/pub/did/article/1667222",
+  "open_access": "evet",
+  "lead": "Babanzâde Ahmed Naim, yaşadığı dönem itibarıyla hem İslâm hem de Batı felsefesinin sorunlarını bilen, her iki düşünce sisteminin temel prensiplerini kavramış entelektüel bir kişiliktir.",
+  "summary_tr": "Babanzâde Ahmed Naim, yaşadığı dönem itibarıyla hem İslâm hem de Batı felsefesinin sorunlarını bilen, her iki düşünce sisteminin temel prensiplerini kavramış entelektüel bir kişiliktir. 1914-1919 yılları arasında Osmanlı döneminde, 1922-1933 yılları arasında ise Cumhuriyet döneminde Darülfünûn Edebiyat Fakültesi’nde felsefe, metafizik, psikoloji ve mantık dersleri vermiştir. Onun özellikle İslâm Ahlâkının Esasları adlı eseri, ahlâk için dinin gerekli olduğuna dair önemli gerekçeler sunmaktadır. O, ahlâkın din ile temellendirilmesi gerektiğini düşünmektedir. Ahlâkın din ile temellendirilmesi, akıldan yoksun olduğu anlamına gelmemektedir.\n\nAksine din, ahlâkî doğruları belirlemede akıl yürütme süreçleriyle birlikte düşünülebilir ve ahlâk konusunda birbirini tamamlayabilir. Ona göre felsefî teorilerden en tutarlısı olan Kant’ın ödev ahlâkı dahi evrensel ahlâk yasasını tam olarak temellendirememektedir. Oysa dine dayalı bir ahlâk (İslâm ahlâkı), yalnızca teorik boyutta soyut gayeler hedeflemekle kalmaz, bu gayeleri pratik hayata yansıtma konusunda daha üstün bir ahlâk yasası sunar. Bu çalışmada, Babanzâde’nin ahlâk anlayışı dinfelsefe ilişkisi çerçevesinde ele alınmakta, ahlâkın hem rasyonel hem de dinî temellerle nasıl desteklenebileceği analiz edilmektedir.",
+  "why_tr": "",
+  "tags": [
+   "Babanzâde",
+   "Ahlâk",
+   "Din",
+   "Akıl"
+  ],
+  "otomatik": true,
+  "gun": "2026-12-19"
+ },
+ {
   "date": "2024-06-30",
   "title_tr": "Mâtürîdî'de Ahlaki Mükellefiyet ve Tabiî Hukuk",
   "title_en": "Moral Obligation and Natural Law in al-Māturīdī",
@@ -1338,7 +1361,7 @@
    "tabiî hukuk",
    "vahiy ve akıl"
   ],
-  "gun": "2026-12-19",
+  "gun": "2026-12-20",
   "lang": "tr"
  }
 ]
