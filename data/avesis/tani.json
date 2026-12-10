@@ -1,5 +1,8 @@
 {
  "bulunamayan": {
+  "Ali Osman Dilek": [
+   "https://avesis.siirt.edu.tr"
+  ],
   "Chrysi Sidiropoulou": [
    "https://avesis.bogazici.edu.tr"
   ],
@@ -14,6 +17,9 @@
   ],
   "Mehmet S. Aydın": [
    "https://avesis.deu.edu.tr"
+  ],
+  "Mehmet Sulhan": [
+   "https://avesis.siirt.edu.tr"
   ],
   "Recep Kılıç": [
    "https://avesis.ankara.edu.tr"
@@ -127,7 +133,7 @@
    "avesis.agri.edu.tr/: URLError: <urlopen error [Errno -2] Name or service not known>"
   ],
   "Balıkesir Üniversitesi": [
-   "avesis.balikesir.edu.tr/robots.txt: HTTPError: HTTP Error 404: Not Found",
+   "avesis.balikesir.edu.tr/robots.txt: AVESİS sayfası değil",
    "avesis.balikesir.edu.tr/: AVESİS sayfası değil"
   ],
   "Bandırma Onyedi Eylül Üniversitesi": [
@@ -250,14 +256,6 @@
    "avesis.selcuk.edu.tr/robots.txt: URLError: <urlopen error [Errno -2] Name or service not known>",
    "avesis.selcuk.edu.tr/: URLError: <urlopen error [Errno -2] Name or service not known>"
   ],
-  "Siirt Üniversitesi": [
-   "avesis.siirt.edu.tr/robots.txt: AVESİS sayfası değil",
-   "avesis.siirt.edu.tr/: AVESİS sayfası değil"
-  ],
-  "Sivas Cumhuriyet Üniversitesi": [
-   "avesis.cumhuriyet.edu.tr/robots.txt: URLError: <urlopen error timed out>",
-   "avesis.cumhuriyet.edu.tr/: URLError: <urlopen error timed out>"
-  ],
   "Tekirdağ Namık Kemal Üniversitesi": [
    "avesis.nku.edu.tr/robots.txt: URLError: <urlopen error [Errno -2] Name or service not known>",
    "avesis.nku.edu.tr/: URLError: <urlopen error [Errno -2] Name or service not known>"
@@ -282,7 +280,7 @@
   ],
   "İstanbul Medeniyet Üniversitesi": [
    "avesis.medeniyet.edu.tr/robots.txt: HTTPError: HTTP Error 404: Not Found",
-   "avesis.medeniyet.edu.tr/: HTTPError: HTTP Error 404: Not Found"
+   "avesis.medeniyet.edu.tr/: AVESİS sayfası değil"
   ],
   "İstanbul Sabahattin Zaim Üniversitesi": [
    "avesis.izu.edu.tr/robots.txt: URLError: <urlopen error [Errno -5] No address associated with hostname>",
@@ -293,7 +291,7 @@
    "avesis.ikcu.edu.tr/: URLError: <urlopen error [Errno -2] Name or service not known>"
   ],
   "Şırnak Üniversitesi": [
-   "avesis.sirnak.edu.tr/robots.txt: URLError: <urlopen error [Errno -5] No address associated with hostname>",
+   "avesis.sirnak.edu.tr/robots.txt: URLError: <urlopen error [Errno -3] Temporary failure in name resolution>",
    "avesis.sirnak.edu.tr/: URLError: <urlopen error [Errno -5] No address associated with hostname>"
   ]
  },
@@ -302,31 +300,43 @@
    "parca": [
     "cvpages.xml"
    ],
-   "profil": 3883
+   "profil": 3865
   },
   "https://avesis.bogazici.edu.tr": {
    "parca": [
     "cvpages.xml"
    ],
-   "profil": 1054
+   "profil": 1088
+  },
+  "https://avesis.cumhuriyet.edu.tr": {
+   "parca": [
+    "cvpages.xml"
+   ],
+   "profil": 1950
   },
   "https://avesis.deu.edu.tr": {
    "parca": [
     "cvpages.xml"
    ],
-   "profil": 3714
+   "profil": 3682
   },
   "https://avesis.erciyes.edu.tr": {
    "parca": [
     "cvpages.xml"
    ],
-   "profil": 2988
+   "profil": 2969
   },
   "https://avesis.ihu.edu.tr": {
    "parca": [],
    "profil": 0
   },
   "https://avesis.ogu.edu.tr": {
+   "parca": [
+    "cvpages.xml"
+   ],
+   "profil": 2460
+  },
+  "https://avesis.siirt.edu.tr": {
    "parca": [],
    "profil": 0
   },
@@ -334,7 +344,7 @@
    "parca": [
     "cvpages.xml"
    ],
-   "profil": 2946
+   "profil": 2938
   }
  }
 }
