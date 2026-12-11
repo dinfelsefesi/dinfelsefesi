@@ -213,6 +213,7 @@
     "Field (mathematics)"
    ],
    "oa_tur": "article",
+   "ozet": "",
    "sayfa": "https://doi.org/10.1007/s11245-026-10496-1",
    "tur_ipucu": [],
    "yazarlar": [
@@ -2425,6 +2426,31 @@
     "Gülşen Yayli"
    ],
    "yil": "2015"
+  },
+  "10.14527/9786052410110": {
+   "baslik": "İş ahlâkı ve değerler eğitimi",
+   "dergi": "Ankara Pegem Akademi Yayıncılık eBooks",
+   "dil": "tr",
+   "kaynak": "openalex",
+   "kelimeler": [
+    "business ethics",
+    "values education",
+    "moral education",
+    "professional ethics"
+   ],
+   "konu_adlari": [
+    "Values and Moral Education",
+    "Ethics in Business and Education",
+    "Education and Character Development"
+   ],
+   "oa_tur": "book",
+   "ozet": "",
+   "sayfa": "https://doi.org/10.14527/9786052410110",
+   "tur_ipucu": [],
+   "yazarlar": [
+    "Mustafa Çakmak"
+   ],
+   "yil": "2017"
   },
   "10.14527/9786257052870.02": {
    "baslik": "İnsan Haklarının Etik Temeli",
@@ -7121,6 +7147,20 @@
    ],
    "yil": "2023"
   },
+  "10.20486/ imad.741202": {
+   "baslik": "",
+   "dergi": "",
+   "dil": "",
+   "kaynak": "bulunamadi",
+   "kelimeler": [],
+   "konu_adlari": [],
+   "oa_tur": "",
+   "ozet": "",
+   "sayfa": "",
+   "tur_ipucu": [],
+   "yazarlar": [],
+   "yil": ""
+  },
   "10.20981/kaygi.1048317": {
    "baslik": "Wittgenstein’ın Anti-Felsefesi",
    "dergi": "Kaygı. Bursa Uludağ Üniversitesi Fen-Edebiyat Fakültesi Felsefe Dergisi",
@@ -8854,6 +8894,35 @@
    ],
    "yil": "2021"
   },
+  "10.29228/akalid.95313": {
+   "baslik": "Bipolar Monism: Holographic and Simulative Universes",
+   "dergi": "Akademik Literatür Sosyal Bilimler Araştırmaları Dergisi",
+   "dil": "tr",
+   "kaynak": "openalex",
+   "kelimeler": [
+    "holographic universe",
+    "ontological multiplicity",
+    "phenomenal world",
+    "simulation theory",
+    "mysticism",
+    "ontology"
+   ],
+   "konu_adlari": [
+    "Philosophy and Theoretical Science",
+    "Epistemology, Ethics, and Metaphysics",
+    "Phenomenology and Existential Philosophy",
+    "Philosophy"
+   ],
+   "oa_tur": "article",
+   "ozet": "Bu çalışma, din felsefesinin temel inceleme alanlarından uluhiyet tasavvuru bağlamında geliştirilen, ulu varlık ile evren arasındaki ilişkinin anlamlandırılması çabasının bir ürünü olan “Holografik ve Simülatif Evrenler” paradigmasının kavramsal içeriğinin izahı amacıyla hazırlanmıştır. Ele alınan temel problem, mutlak monist bir tözel birlik kabulüne karşın gözlemlenen ontik çokluğun imkânının nasıl açıklanacağıdır. Çalışmada bu sorunun cevabı için “Holografik Evren” ve “Simülatif Evren” olmak üzere iki temel kavram kullanılmıştır. Holografik evren; tüm zaman, mekân ve maddeyi içeriminde barındıran, her boyutu kapsamasına karşın hiçbir boyutta bulunmayan, “örtük düzen” olarak da tanımlanan temel ve nedensel öncelik sahibi bir gerçeklik kutbudur. Simülatif evren ise bu mutlak bütünün, sınırlı algı kapasitesine sahip “Cüzi Bilinçler” tarafından eksik ve parçalı idrak edilmesiyle beliren “açık düzen”, yani fenomenal dünyadır. Çalışmada, cüzi bilincin örtük düzendeki “holohareketler” ve “holosıçramalar” aracılığıyla zaman yanılsamasını oluşturduğu ve mutlak bütünlüğün hakikatini sınırlı ve göreli bir gerçeklik (simülasyon) olarak deneyimlediği ifade edilmektedir. Buna göre algılanan evren, kaynağı itibarıyla gerçek ancak algılanışı itibarıyla yanılsamalıdır. Gerçekliğin hem mutlak birliğini hem de algısal çokluğunu aynı anda temellendiren bu yaklaşım, “çift kutuplu monizm” olarak nitelendirilmiştir. Geliştirilen bu paradigma, uluhiyet-evren ilişkisine fiziğin ve mistisizmin din felsefesi ekseninde kesiştiği ontolojik bir zemin sunmaktadır.",
+   "sayfa": "https://doi.org/10.29228/akalid.95313",
+   "tur_ipucu": [],
+   "yazarlar": [
+    "Sait KAR",
+    "Bahadır Yusuf Sayan"
+   ],
+   "yil": "2026"
+  },
   "10.29228/beytulhikme.65716": {
    "baslik": "Considerations on Contemporary Philosophy of Religion: A Critical and Hermeneutic Analysis",
    "dergi": "Beytulhikme An International Journal of Philosophy",
@@ -9199,6 +9268,29 @@
    "tur_ipucu": [],
    "yazarlar": [
     "İsmail Yalçıntaş"
+   ],
+   "yil": "2026"
+  },
+  "10.29228/beytulhikme.89417": {
+   "baslik": "İman ve Felsefe: Ayrı Yollar mı, Aynı Yolun İki Yüzü mü?",
+   "dergi": "Beytulhikme An International Journal of Philosophy",
+   "dil": "tr",
+   "kaynak": "openalex",
+   "kelimeler": [
+    "faith",
+    "philosophy and religion"
+   ],
+   "konu_adlari": [
+    "Study and Philosophy of Religion",
+    "Islamic Thought and Society Studies",
+    "Medieval and Classical Philosophy"
+   ],
+   "oa_tur": "article",
+   "ozet": "",
+   "sayfa": "https://doi.org/10.29228/beytulhikme.89417",
+   "tur_ipucu": [],
+   "yazarlar": [
+    "Sait Kar"
    ],
    "yil": "2026"
   },
@@ -11207,6 +11299,37 @@
    ],
    "yil": "2025"
   },
+  "10.32950/rid.1951782": {
+   "baslik": "Mekanik Kesinlikten Kuantum Belirsizliğine: İlahi İlim Karşısında İnsan Özgürlüğünü Yeniden Düşünmek",
+   "dergi": "Rize İlahiyat Dergisi",
+   "dil": "tr",
+   "kaynak": "dergipark",
+   "kelimeler": [
+    "Din Felsefesi",
+    "İlahi İlim",
+    "Özgürlük",
+    "Kuantum",
+    "Gayb",
+    "Hayret."
+   ],
+   "konu_adlari": [
+    "Theology and Philosophy of Evil",
+    "Islamic Thought and Society Studies",
+    "Karl Barth and Christian Theology",
+    "Philosophy",
+    "Humanities"
+   ],
+   "oa_tur": "article",
+   "ozet": "İlahi ilim ile insan özgürlüğü arasındaki ilişki, din felsefesinin klasik problemlerinden biri olarak Tanrı’nın ezeli, kuşatıcı ve yanılmaz bilgisi ile insanın özgür ve sorumlu bir fail oluşu arasındaki gerilim etrafında tartışılmıştır. Bu tartışmalar çoğu zaman Tanrı’nın geleceği ne şekilde bildiği, ilahi bilginin zamanla nasıl ilişkilendirileceği ve önbilginin insan fiillerini zorunlu kılıp kılmadığı sorularına odaklanmıştır. Bu çalışma, söz konusu klasik çerçevenin önemini kabul etmekle birlikte, problemi insanın fiil öncesindeki epistemik konumu üzerinden yeniden düşünmeyi amaçlamaktadır. Makalenin temel iddiası, Tanrı’nın geleceğe ilişkin bilgisinin varlığının, insanın kendi geleceğine ilişkin bu bilginin içeriğine karar anında eriştiği anlamına gelmediğidir. İnsan, Tanrı’nın kendi gelecekteki fiilleri hakkında ne bildiğini bilmeyen bir varlık olarak eylemini tamamlanmış bir zorunluluk şeklinde değil, önünde açık duran imkânlar ve pratik muhakeme alanı içinde tecrübe eder. Bu epistemik asimetri, özgürlük ve sorumluluk tartışmalarına özgün ve yeni bir yorum zemini sunmaktadır. Çalışma, kavramsal ve felsefî analiz yöntemini izlemektedir. Öncelikle ilahi ilim, özgürlük, teolojik fatalizm, determinizm, indeterminizm ve predestinasyon kavramları arasındaki ayrımlar ele alınmakta; ardından bilgi, zorunluluk ve failin epistemik konumu arasındaki ilişki incelenmektedir. Bu ayrımlar, Tanrı’nın bilgisinin doğruluğu ile insan fiillerinin zorunluluğu arasında çoğu zaman hızlı biçimde kurulan özdeşliğin problemli olduğunu göstermeyi amaçlamaktadır. Böylece çalışma, ilahi bilginin insan eylemlerini nedensel olarak belirleyip belirlemediği sorusunu, failin karar tecrübesiyle birlikte tartışmaya açmaktadır. Makalede ayrıca modern özgürlük tartışmalarının arka planında etkili olan mekanik determinizm, Descartes, Newton ve Laplace hattında gelişen kesinlik ve öngörülebilirlik modeli bağlamında değerlendirilmektedir. Bu model, insan özgürlüğünü doğrudan geçersiz kılan bir kanıt olmayıp, özgürlük düşüncesini nedensel kapalılık, hesaplanabilirlik ve zorunluluk kategorileri içinde daraltan güçlü bir düşünsel iklim olarak ele alınmaktadır. Makalenin ikinci ana ekseni, kuantum fiziğiyle birlikte görünür hale gelen belirsizlik, olasılık, ölçüm sorunu ve gözlemci etkisi gibi kavramların bu mekanik kesinlik modelini nasıl sınırladığıdır. Çalışma, kuantum belirsizliğini özgür iradenin bilimsel kanıtı olarak yorumlamamakta; bunun yerine onu mekanik determinizmin mutlaklaştırılmış kesinlik iddiasını tartışmaya açan felsefî bir eşik olarak değerlendirmektedir. Çünkü belirsizlik, tek başına ahlaki failiyet anlamına gelmediği gibi rastlantısallık da sorumluluğun yerini alamaz. Bununla birlikte kuantum sonrası düşünsel ufuk, gerçekliğin bütünüyle kapalı, tek çizgili ve mutlak biçimde öngörülebilir bir düzen olarak tasarlanmasının zorunlu olmadığını göstermektedir. Bu bağlamda gayb ve hayret kavramları, insanın bilme sınırını ve bu sınır karşısında geliştirebileceği epistemik tevazu ile sorumluluk bilincini ifade eden teo-felsefî imkânlar olarak yorumlanmaktadır. Sonuç olarak makale, ilahi ilim karşısında insan özgürlüğünün determinizm ve rastlantısallık ikilemine sıkıştırılmadan; sınırlı bilgi, açık karar alanı, gayb duyarlılığı, hayret ve sorumlu fail fikri etrafında daha dengeli biçimde ele alınabileceğini savunmaktadır.",
+   "sayfa": "https://dergipark.org.tr/tr/pub/rid/article/1951782",
+   "tur_ipucu": [
+    "Araştırma Makalesi"
+   ],
+   "yazarlar": [
+    "Sait Kar"
+   ],
+   "yil": "2026"
+  },
   "10.32955/neu.ilaf.2025.11.1.08": {
    "baslik": "Aile İçi Şiddetin Estetik-Etik İlişkisi Açısından Değerlendirilmesi",
    "dergi": "Yakın Doğu Üniversitesi İlahiyat Fakültesi Dergisi",
@@ -11390,6 +11513,38 @@
     "Muammer İskenderoğlu"
    ],
    "yil": "2021"
+  },
+  "10.33206/mjss.1890644": {
+   "baslik": "Necati Öner’de Eleştirel Rasyonalizm, İnsan Hürriyeti ve Determinizm",
+   "dergi": "MANAS Sosyal Araştırmalar Dergisi",
+   "dil": "tr",
+   "kaynak": "dergipark",
+   "kelimeler": [
+    "Din Felsefesi",
+    "Necati Öner",
+    "Eleştirel Rasyonalizm",
+    "İnsan Hürriyeti",
+    "Determinizm"
+   ],
+   "konu_adlari": [
+    "Islamic Thought and Society Studies",
+    "Theology and Philosophy of Evil",
+    "Philosophical Ethics and Theory",
+    "Philosophy",
+    "Determinism",
+    "Epistemology"
+   ],
+   "oa_tur": "article",
+   "ozet": "Bu çalışma, Necati Öner’in insan hürriyeti ve determinizm problemine yaklaşımını eleştirel rasyonalizm bağlamında incelemeyi amaçlamaktadır. Çalışmada kavramsal çözümleme ve karşılaştırmalı yorum yöntemi benimsenmiş; Öner’in eleştirel zihniyet, seçme hürriyeti, eylem hürriyeti, vicdan, hoşgörü ve ilahî irade kavramları, Popper’ın eleştirel rasyonalizminde öne çıkan yanılabilirlik, yanlışlanabilirlik, çoğulculuk ve açık toplum vurgularıyla birlikte değerlendirilmiştir. Makalenin temel iddiası, Öner’in hürriyet anlayışının Poppercı eleştirel rasyonalizmle doğrudan bir özdeşlik veya etkilenme ilişkisi içinde değil; yanılabilir bilgi, eleştirel akıl ve hoşgörü fikri üzerinden kurulabilecek yorumlayıcı bir yakınlık içinde bulunduğudur. Bununla birlikte Öner, insan özgürlüğünü yalnızca epistemolojik ve toplumsal bir problem olarak değil; vicdan, manevi hürriyet ve Tanrı’nın sınırsız iradesiyle ilişkilendirerek teolojik-ahlaki bir zeminde temellendirir. Bu yönüyle çalışma, Öner’in düşüncesinin Türkiye bağlamında hürriyet, ahlaki sorumluluk ve hoşgörü ekseninde eleştirel rasyonalizmle ilişkilendirilebilecek özgün bir felsefi açılım sunduğunu ileri sürmektedir. Bu çerçeve, Öner’in determinizm eleştirisinin yalnızca fiziksel indeterminizmden değil, insanın ahlaki ve vicdani tecrübesinden de beslendiğini göstermektedir. Böylece makale, Öner’in hürriyet tartışmasına katkısını Popper’la ilişkisi ve ondan ayrıldığı noktalar üzerinden daha belirgin hale getirmektedir.",
+   "sayfa": "https://dergipark.org.tr/tr/pub/mjss/article/1890644",
+   "tur_ipucu": [
+    "Araştırma Makalesi"
+   ],
+   "yazarlar": [
+    "Sait Kar",
+    "Adem Öz"
+   ],
+   "yil": "2026"
   },
   "10.33227/auifd.1063244": {
    "baslik": "Teleolojik Argüman’ın Bayes Teoremiyle İmtihanı: Wesley Salmon’un Argümanına İlişkin Bir Değerlendirme",
@@ -11633,6 +11788,7 @@
     "Moral responsibility"
    ],
    "oa_tur": "article",
+   "ozet": "If you encounter a disagreement, what makes you think you are the right party? You may think you know better. What if your opponent is someone you considered epistemically equal to yourself? Someone who is your peer. Peer disagreement, as a relatively recent topic in epistemology, has attracted increasing attention. Thus, there are some gaps in the field. In this research, I aim to address one aspect of it, which is the individuality of epistemic responsibility. In the first part, key concepts of the discussion and various attitudes derived from the systematization of these concepts, such as peerness standards, rationality, permissiveness, uniqueness thesis, and principle of independence will be examined and then the new position will be introduced. A number of positions have been developed through different systematizations of these concepts. In the second part of the article, those different approaches; steadfast view, conciliatory view, justificationist view, equal weight view and total evidence view of peer disagreement with pros and cons in solution and explanatory power will be explained. After setting the tone of the discussion, the justification of why personal responsibility matters and what is special to it will be discussed. Briefly, the responsibility view provides a steadfast position while not rejecting the principle of independence and uniqueness thesis and, by not breaking the ideal peer disagreement. Finally, the application of this position will be demonstrated on religious and non-religious beliefs, and it will be shown that even in an ideal peer disagreement on religious beliefs, individuals can keep their position.",
    "sayfa": "https://dergipark.org.tr/tr/pub/auifd/article/1733366",
    "tur_ipucu": [
     "Araştırma Makalesi"
@@ -13755,6 +13911,20 @@
    ],
    "yil": "2025"
   },
+  "10.36922/bijp95057": {
+   "baslik": "",
+   "dergi": "",
+   "dil": "",
+   "kaynak": "bulunamadi",
+   "kelimeler": [],
+   "konu_adlari": [],
+   "oa_tur": "",
+   "ozet": "",
+   "sayfa": "",
+   "tur_ipucu": [],
+   "yazarlar": [],
+   "yil": ""
+  },
   "10.37609/akya.3945": {
    "baslik": "Biyoetik Açıdan İnsan Doğası",
    "dergi": "Akademisyen Kitabevi eBooks",
@@ -14222,6 +14392,53 @@
     "Ekrem Yaşar Akçay"
    ],
    "yil": "2023"
+  },
+  "10.4324/9781003176671-2": {
+   "baslik": "The Māturīdī Tradition",
+   "dergi": "Routledge eBooks",
+   "dil": "en",
+   "kaynak": "openalex",
+   "kelimeler": [
+    "al-Maturidi",
+    "Maturidi school",
+    "divine wisdom",
+    "epistemology",
+    "natural law",
+    "divine command theory",
+    "divine attributes",
+    "teleology",
+    "miracles",
+    "hermeneutics",
+    "free will",
+    "microcosm",
+    "methodological naturalism",
+    "prime matter"
+   ],
+   "konu_adlari": [
+    "Islamic Thought and Society Studies",
+    "Medieval and Classical Philosophy",
+    "Qur’anic Interpretation Studies",
+    "Philosophy",
+    "Epistemology",
+    "Meaning (existential)",
+    "Divine law",
+    "Naturalism",
+    "Teleology",
+    "Natural law",
+    "Obligation",
+    "Realm",
+    "Hermeneutics",
+    "Empiricism"
+   ],
+   "oa_tur": "book-chapter",
+   "ozet": "This chapter examines Abū Manṣūr al-Māturīdī (d. 333/944), the eponym of the Māturīdī school within Sunni kalām , whose theological system is centred on divine wisdom, real natures, and concurrent causation. Al-Māturīdī holds that knowledge arises from sense perception, reliable report, and reason, with reason capable of discerning moral truths such as belief in God and the obligation of showing gratitude to one's benefactor, situating his ethics more in the realm of natural law than of strict divine command theory. God is utterly unlike creation yet knowable through analogy, possessing real and eternal attributes such as knowledge, power, and speech and acting freely but always with purpose. Teleology pervades creation, with every entity possessing a purpose and existing within a network of opposites that make the world intelligible and morally meaningful. Miracles function as divine signs tied to prophetic endowment and serve as proofs of messengerhood. Al-Māturīdī 's hermeneutics distinguishes between explanation and interpretation, practising interpretive restraint and consigning ultimate meaning to God where necessary. Human beings are microcosms composed of enduring accidents with a perceptual spirit and rational intellect, capable of free acts when God creates a momentary capacity that they use to choose among real alternatives. Al- Māturīdī's empiricist and naturalist leanings affirm real natures and regular laws of causation, reject the notion of prime matter, and support a practical form of methodological naturalism while maintaining divine wisdom as the ultimate ground of explanation.",
+   "sayfa": "https://doi.org/10.4324/9781003176671-2",
+   "tur_ipucu": [],
+   "yazarlar": [
+    "Ramon Harvey",
+    "Kayhan Ali Özaykal"
+   ],
+   "yil": "2026"
   },
   "10.46353/k7auifd.1743741": {
    "baslik": "ARNOLD GEULINCX’İN ONTOLOJİK VE ETİK KABULLERİ BAĞLAMINDA OKAZYONALİST GÖRÜŞLERİ",
@@ -18312,9 +18529,9 @@
    "yil": "2025"
   },
   "10.70458/fcr.9786255536617": {
-   "baslik": "Dusunme Bicimleri",
+   "baslik": "Düşünme Biçimleri",
    "dergi": "",
-   "dil": "",
+   "dil": "en",
    "kaynak": "openalex",
    "kelimeler": [
     "ways of thinking",
@@ -18350,6 +18567,7 @@
     "Parallel thinking"
    ],
    "oa_tur": "book",
+   "ozet": "Ways of Thinking Thinking points to a field that is far too broad to be reduced to creating a list that distinguishes right from wrong. Thinking takes place in a cognitive space where the relationship we establish with life, the questions we ask, and the answers we give manifest themselves in different forms. This book, entitled Ways of Thinking, sheds light on the multifaceted workings of the human mind by bringing together different styles of thinking. The book examines various fundamental approaches to ways of thinking, such as critical, philosophical, scientific, theological, religious, mythological, technological, virtual and political thinking. Each chapter confronts the reader with original questions from different perspectives: critical thinking questions the reliability of evidence, while philosophical thinking discusses the meaning of knowledge and the question itself. Scientific thinking emphasises experimentation and falsifiability criteria, while theological and religious thinking focuses on the relationship between reason and the dimensions of faith, ritual, and social identity. Mythological thinking reveals the world of symbols and collective narratives, while technological thinking opens up a discussion on the ethical and political consequences of the tools that transform modern life. Artistic thinking conveys the worlds precariousness, while political thinking draws attention to the effort arising from the necessity of people living together. These texts aim to cultivate in the reader a habit of evaluating different perspectives together, rather than absolutising a single way of thinking. For real-life problems are often multi-layered; a claim or issue requires consideration in its moral, epistemological, and social dimensions. The book encourages recognising this plurality and asking the right questions where necessary. Ways of Thinking is a roadmap that goes beyond being an academic work and invites the reader to a more attentive, responsible, and meaningful practice of thinking. Through the questions posed at the end of each chapter, the reader will achieve a clearer understanding and a broader intellectual horizon. Keywords: Critical Thinking; Philosophical Thinking; Scientific Thinking; Theological Thinking; Religious Thinking; Mythological Thinking; Technological Thinking; Artistic Thinking; Political Thinking.",
    "sayfa": "https://doi.org/10.70458/fcr.9786255536617",
    "tur_ipucu": [],
    "yazarlar": [
@@ -18488,6 +18706,34 @@
    ],
    "yil": "2024"
   },
+  "10.70458/fcr.9786256781818": {
+   "baslik": "Şili’den Gibeah’a Kutsal Kitap Arkeolojisi",
+   "dergi": "",
+   "dil": "en",
+   "kaynak": "openalex",
+   "kelimeler": [
+    "Saul",
+    "Old Testament",
+    "Gibeah",
+    "biblical archaeology",
+    "Methodism",
+    "history of religions",
+    "archaeological excavation"
+   ],
+   "konu_adlari": [
+    "Biblical Studies and Interpretation",
+    "Ancient Near East History",
+    "Study and Philosophy of Religion"
+   ],
+   "oa_tur": "book",
+   "ozet": "From Chile to Gibeah Biblical Archaeology -A Methodist Approach-rnBased on a 2024 master’s thesis submitted to Ibn Haldun University’s Graduate School of Graduate Studies, this book is an interdisciplinary study of biblical archaeology, which brings together the sciences of archaeology and the history of religions, and the archaeological excavations at Tell el-Fūl/Gibeah of Saul (1922- 23 and 1933) by William Foxwell Albright (d.1971), who gave this field its “golden age” with his important studies, from a Methodist perspective. The aim of the study is to demonstrate how Albright, from a Methodist perspective, utilized the science of archaeology to determine the accuracy of the biblical narrative through the example of his archaeological excavations at Tell el-Fūl/Gibeah of Saul. As a matter of fact, archaeology is one of the sciences from which the discipline of the history of religions makes the most use of its knowledge. Archaeology is a branch of science that investigates, records and tries to interpret the social, cultural and social life and order of human communities that lived in the past by focusing on the material remains that have survived to the present day. In its most general form, the term Bible refers to the books of the Old Testament and the New Testament, which are considered sacred by Jews and Christians. The term biblical archaeology, on the other hand, refers to the study of the peoples, cultures and eras described in the narratives of the Old and New Testaments through archaeological remains. This research, which examines biblical archaeology from a Methodist perspective through the example of the archaeological excavations conducted by W. Foxwell Albright at Tell el- Fūl/Gibeah of Saul, consists of an introduction and two chapters. The introduction deals with the purpose, significance, methodology, limitations, and sources of the study. The first part describes the Albright-centered archaeology of biblical archaeology. In other words, this chapter deals with the theoretical background of biblical archaeology, its historical development centered on Albright, the problem of nomenclature and its important schools. The second part of the book deals with William Foxwel Albrigt’s Methodist religious background, the biblical narrative of Gibeah, Albright’s archaeological excavations in the case of Tell el- Fūl/Gibeah of Saul in order to verify the accuracy of this narrative, and the subsequent criticisms of these archaeological studies.rnKeywords: Archaeological Excavation; Gibeah; Biblical Archaeology; Methodist; Tell el-Fūl; William Foxwell Albright",
+   "sayfa": "https://doi.org/10.70458/fcr.9786256781818",
+   "tur_ipucu": [],
+   "yazarlar": [
+    "Aslan Bilkay"
+   ],
+   "yil": "2024"
+  },
   "10.70458/fcr.9786256781955": {
    "baslik": "Tanrı-Âlem İlişkisi -Monizm ve Monoteizm-",
    "dergi": "",
@@ -18515,6 +18761,7 @@
     "Psychology"
    ],
    "oa_tur": "book",
+   "ozet": "The God-World Relationship -Monism and Monotheism-rnIn this study, the approaches of monism and monotheism to the God and the world relationship and the concepts of God revealed by this approach are examined comparatively. This study consists of an introduction, two chapters, and a conclusion. In the introduction, the problem related to the causality relationship between God and the world is revealed in the context of monism and monotheism through the discussions of whether there is a reason for the existence of the world. The first chapter focuses primarily on what monism means conceptually within philosophical debates and how it is presented as an ontological thesis with reference to some historical examples. Later, the concepts of God put forward on the basis of monism are explained with reference to the views of three philosophers who have historically embraced monism: Plotinus, Spinoza and Hegel. In this context, first of all, the monistic arguments of the above-mentioned philosophers and the God-world identity views based on this approach are included, and it is concluded that an immanent causal understanding established between God and the world, which is common in these approaches, is insufficient to explain the God-world relationship. In the second chapter, in the context of the God-world relationship of monotheism as opposed to monism, first of all, the conceptual and doctrinal meaning of monotheism is emphasized. For this purpose, firstly, the idea of transcendence, being the main determinant of the God-world relationship in monotheism, is put forward and solutions are sought for the philosophical problems stemming from this idea. Secondly, in monotheism, the immanent dimension of the God-world relationship is defined with reference to the omnipresence and the creativity of God, in a way that does not contradict the idea of transcendence. At this point, the focus is especially on the creation doctrine of monotheism; the immanent dimension of God’s relationship with the world is analyzed in depth through the relationship of creation and will as well as the relationship of creation and conservation, and thus, solutions are sought for the arising problems. As a result, in the context of monotheism, the importance of defining the immanent dimension of the God-world relationship in a consistent manner that would not contradict the transcendence is underlined.rnKeywords: Monism; Monotheism; Pantheism; Panentheism; Transcendence; Immanence; Creation.",
    "sayfa": "https://doi.org/10.70458/fcr.9786256781955",
    "tur_ipucu": [],
    "yazarlar": [
@@ -19174,6 +19421,20 @@
    ],
    "yil": "2016"
   },
+  "10.9761/jass95367": {
+   "baslik": "",
+   "dergi": "",
+   "dil": "",
+   "kaynak": "bulunamadi",
+   "kelimeler": [],
+   "konu_adlari": [],
+   "oa_tur": "",
+   "ozet": "",
+   "sayfa": "",
+   "tur_ipucu": [],
+   "yazarlar": [],
+   "yil": ""
+  },
   "10.9761/jasss3049": {
    "baslik": "KÖTÜLÜK SORUNU VE TEODİSE",
    "dergi": "The journal of academic social science studies/The journal of academic social science",
@@ -19369,5 +19630,5 @@
    "yil": "2017"
   }
  },
- "tarih": "2026-12-04"
+ "tarih": "2026-12-11"
 }
