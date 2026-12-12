@@ -1389,6 +1389,29 @@
   "gun": "2026-12-21"
  },
  {
+  "date": "2025-05-28",
+  "title_tr": "Pastoral Görüşün Felsefi Temelleri: Doğal Düzen ve Hayvan Istırabı",
+  "title_en": "Philosophical Foundations of the Idyllic View: Natural Order and Animal Suffering",
+  "lang": "tr",
+  "authors": "Atilla Akalın",
+  "journal": "FLSF Felsefe ve Sosyal Bilimler Dergisi",
+  "year": "2025",
+  "doi": "",
+  "url": "https://dergipark.org.tr/en/pub/flsf/article/1590689",
+  "open_access": "evet",
+  "lead": "Pastoral görüş, vahşi doğanın hayvanlara mutlu ve sorunsuz bir yaşam alanı sunduğuna dair idealize edilmiş bir düşünce kalıbıdır.",
+  "summary_tr": "Pastoral görüş, vahşi doğanın hayvanlara mutlu ve sorunsuz bir yaşam alanı sunduğuna dair idealize edilmiş bir düşünce kalıbıdır. Bu bakış açısına göre, doğal ortamlarında insan müdahalesi olmadan yaşayan hayvanlar özgür ve uyumlu bir yaşam sürer; karşılaştıkları zorluklar ise \"doğal kötülükler\" olarak kabul edilir ve bu durum doğal düzenin bir parçası sayılarak gerekçelendirilir. Bu romantize edilmiş algının güçlenmesinde iki temel sebep öne çıkar. İlk olarak, doğanın rastlantısal değil, düzenli ve sistemli bir yapıya sahip olduğuna dair inanç pastoral görüşü besler. Özellikle akıllı tasarım ve hassas ayar gibi teleolojik yaklaşımlar, doğadaki düzenin bilinçli bir iradenin ürünü olduğu fikrini destekleyerek bu algıyı pekiştirir.\n\nİkinci etken ise hayvanların bireysel acılarının göz ardı edilmesidir. Hayvanların deneyimlediği acılar, genellikle türler veya ekosistemler düzeyinde genelleştirilerek önemsizleştirilir. Bu yaklaşım hem doğadaki acıların boyutunu küçümser hem de gerçekçi olmayan bir mutluluk algısını teşvik eder. Dolayısıyla pastoral görüş, doğanın düzenine duyulan güçlü inanç ile hayvanların bireysel acılarına yönelik indirgemeci bir tavırdan beslenir ve insanlarda doğanın mutlulukla dolu olduğu yanılgısını oluşturur. Bu iki etken temel olarak insanlarda doğadaki yaşamın mutluluk ve uyumla dolu olduğuna dair yanıltıcı bir algının oluşmasına neden olmaktadır.",
+  "why_tr": "",
+  "tags": [
+   "pastoral görüş",
+   "hayvan etiği",
+   "evrim",
+   "eleştirel hayvan çalışmaları"
+  ],
+  "otomatik": true,
+  "gun": "2026-12-22"
+ },
+ {
   "date": "2024-06-30",
   "title_tr": "Mâtürîdî'de Ahlaki Mükellefiyet ve Tabiî Hukuk",
   "title_en": "Moral Obligation and Natural Law in al-Māturīdī",
@@ -1407,7 +1430,7 @@
    "tabiî hukuk",
    "vahiy ve akıl"
   ],
-  "gun": "2026-12-22",
+  "gun": "2026-12-23",
   "lang": "tr"
  }
 ]
