@@ -1412,6 +1412,29 @@
   "gun": "2026-12-22"
  },
  {
+  "date": "2025-03-28",
+  "title_tr": "Biyolojik Doğalcılık Bağlamında John Searle'ün Özgürlük Açıklaması",
+  "title_en": "John Searle’s Explanation of Freedom: A Biological Naturalist Perspective",
+  "lang": "tr",
+  "authors": "Şeymatül Rabia Akıcı, Mehmet Ata Az",
+  "journal": "Tetkik",
+  "year": "2025",
+  "doi": "",
+  "url": "https://dergipark.org.tr/en/pub/tetkik/article/1334728",
+  "open_access": "evet",
+  "lead": "İnsanın ne olduğu sorusuna bağlı olarak ruh-beden ilişkisi, insanın kendilik bilincini nasıl ve ne zaman kazandığı meselesi erken dönemden itibaren filozoflar tarafından ontolojik açıdan olduğu kadar epistemolojik açıdan da tartışılagelmiştir.",
+  "summary_tr": "İnsanın ne olduğu sorusuna bağlı olarak ruh-beden ilişkisi, insanın kendilik bilincini nasıl ve ne zaman kazandığı meselesi erken dönemden itibaren filozoflar tarafından ontolojik açıdan olduğu kadar epistemolojik açıdan da tartışılagelmiştir. Modern dönemde; zihin felsefesi alanında, nöro-biyoloji ve nöro-fizyolojinin verilerine bağlı olarak yapılan çalışmalarda zihin kavramıyla bağlantılı olarak bilincin doğası, gerçekliği, özgür iradenin mahiyeti ve imkânı gibi problemler de açıklığa kavuşturulmaya çalışılmıştır. Zihin felsefesinin önemli isimlerinden John Rogers Searle insan özgürlüğü probleminin zihin-beden düalizminde kurulan kavramsal ikiliğin ortadan kaldırılmasıyla çözülebileceği düşüncesindedir.\n\nFilozof hem materyalizmin hem de düalizmin neden olduğu kavramsal düalizmi aşarak, bilincin vücudun biyolojik fenomenlerinden biri olduğunu kabul etmemiz gerektiğini ileri sürmüştür. Çalışmamızda, Searle’ün, bilinci bizzat beynin işleyişine ve özelliğine indirgeyen, ancak bilinci ortaya çıkaran zihinsel hallerin salt beyne indirgenemeyeceğini savunan görüşünü irdeleyeceğiz. Biyolojik doğalcılık bağlamında zihinsel durumları açıklamada nedensel indirgemeyi savunan Searle’ün, “öznel” ve “yönelimsel” olarak tanımladığı bilince dair tezinin kabul edilebilirliğini eleştiriler bağlamında ele alacağız. Ayrıca Searle’ün nörobiyoloji bağlamında özgür iradenin mahiyeti ve imkânına dair görüşünü değerlendireceğiz.\n\nBir eylemin başlaması ile gerçekleştirilmesi arasında bir aralıklar serisi olduğunu savunan Searle, eylemlerimizde gözlemlediğimiz düşünme ile karar verme arasında bulunan bu aralıkların, özgür iradeye işaret ettiğini iddia eder. Bu aralıklar serisi tezinden hareketle Searle, insanın eylemlerinde özgür olduğunu ileri sürer. Ona göre bu aralıklar, bir K kişisinin bir E edimini bir S sebebi temelinde gerçekleştirdiğine yönelik açıklamayı rasyonel kılar. Bu tür bir açıklama indirgemeci materyalist açıklamayla aynı değildir. Zira sebeple açıklama, davranışımızın temeli olan sebebi belirterek rasyonel bir ben'in niçin başka bir eylemi değil de o eylemi yaptığını gerekçelendirmektedir.\n\nEyleme dair bu rasyonel açıklama, isteme bağlı insan davranışlarını kapsamaktadır. Searle beynin işleyişine, zihin-beden düalizmi probleminin çözümüne ve bilincin niteliğine yönelik ortaya koyduğu nörobiyoloji tezinin, özgür iradeyi içerdiğini savunmaktadır.",
+  "why_tr": "",
+  "tags": [
+   "Zihin Felsefesi",
+   "Özgürlük",
+   "Düalizm",
+   "Zihin"
+  ],
+  "otomatik": true,
+  "gun": "2026-12-23"
+ },
+ {
   "date": "2024-06-30",
   "title_tr": "Mâtürîdî'de Ahlaki Mükellefiyet ve Tabiî Hukuk",
   "title_en": "Moral Obligation and Natural Law in al-Māturīdī",
@@ -1430,7 +1453,7 @@
    "tabiî hukuk",
    "vahiy ve akıl"
   ],
-  "gun": "2026-12-23",
+  "gun": "2026-12-24",
   "lang": "tr"
  }
 ]
