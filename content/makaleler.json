@@ -1458,6 +1458,29 @@
   "gun": "2026-12-24"
  },
  {
+  "date": "2025-03-21",
+  "title_tr": "Bilimsel Gerçekçilik ve Kelâm: Gözlemlenemeyen Hakikatleri Mâtürîdî ile Keşfetmek",
+  "title_en": "Scientific Realism and Kalām: Discovering Unobservable Truths with al-Māturīdī",
+  "lang": "tr",
+  "authors": "Kayhan Özaykal",
+  "journal": "Diyanet İlmi Dergi",
+  "year": "2025",
+  "doi": "",
+  "url": "https://dergipark.org.tr/en/pub/did/article/1514932",
+  "open_access": "evet",
+  "lead": "Bu makale, bilimsel gerçekçiliğin kelâm ilminin mühim bir yaklaşımıyla uyuştuğu ve bu yaklaşımı desteklediği iddiasını doğrulamayı amaçlamaktadır.",
+  "summary_tr": "Bu makale, bilimsel gerçekçiliğin kelâm ilminin mühim bir yaklaşımıyla uyuştuğu ve bu yaklaşımı desteklediği iddiasını doğrulamayı amaçlamaktadır. Bu gerekçelendirme ise bilimde ve kelâmda teorileştirmenin ortak prensiplerinin tanımlanmasına dayanmaktadır. Bu açıdan çalışma, görünmeyen varlıklarla ilgili kelâmî soruların bilim felsefesindeki sorularla örtüştüğünü ve kelâmda benimsenen pozisyonun, bilimsel gerçekçilik konusundaki duruşu büyük ölçüde belirleyeceğini savunmaktadır. Bu iddiayı temellendirmek için kelâm ilminin en önemli isimlerinden biri olan Ebû Mansûr el-Mâtürîdî’nin yaklaşımı ele alınmaktadır.\n\nÖncelikle, Mâtürîdî’nin benimsemiş olduğu tecrübi yaklaşım, ilk olarak mahiyetler ve cevherler gibi görünmeyen varlıkların varlığına yönelik şüpheciliğiyle ve ikinci olarak, Tanrı ispatları ve insanın hür iradesini tasdik eden argümanlarıyla gösterilmektedir. Son olarak, hem bilimde hem de kelâmda kullanılan en iyi açıklama çıkarımı prensibi, İslâm kelâmında bilimsel gerçekçilikle bir paralellik bulunduğu iddiasını temellendirmektedir. Neticede, kelâmda örneklendiği gibi, Allah’ın varlığını ispat etmek için kullanılan yaklaşım kabul edilirse, gözlemlenemez tabii varlıklara yönelik gerçekçi bir yaklaşımın da kabul edilmesi gerekir.",
+  "why_tr": "",
+  "tags": [
+   "Bilimsel Gerçekçilik",
+   "Kelâm",
+   "Mâtürîdî",
+   "Enİyi Açıklama Çıkarımı"
+  ],
+  "otomatik": true,
+  "gun": "2026-12-25"
+ },
+ {
   "date": "2024-06-30",
   "title_tr": "Mâtürîdî'de Ahlaki Mükellefiyet ve Tabiî Hukuk",
   "title_en": "Moral Obligation and Natural Law in al-Māturīdī",
@@ -1476,7 +1499,7 @@
    "tabiî hukuk",
    "vahiy ve akıl"
   ],
-  "gun": "2026-12-25",
+  "gun": "2026-12-26",
   "lang": "tr"
  }
 ]
