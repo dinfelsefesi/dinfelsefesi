@@ -1481,6 +1481,29 @@
   "gun": "2026-12-25"
  },
  {
+  "date": "2025-03-21",
+  "title_tr": "Kötülüğün Sıradanlaşması: Gazze Soykırımı Örneği",
+  "title_en": "The Banalization of Evil: The Case of the Gaza Genocide",
+  "lang": "tr",
+  "authors": "Hande Nur Bozbuğa",
+  "journal": "Diyanet İlmi Dergi",
+  "year": "2025",
+  "doi": "",
+  "url": "https://dergipark.org.tr/en/pub/did/article/1578346",
+  "open_access": "evet",
+  "lead": "20. yüzyılın ikinci çeyreğinde başlayan İsrail’in Filistin halkına yönelik şiddet eylemleri hala artarak devam etmektedir.",
+  "summary_tr": "20. yüzyılın ikinci çeyreğinde başlayan İsrail’in Filistin halkına yönelik şiddet eylemleri hala artarak devam etmektedir. 7 Ekim 2023’te Hamas’a bağlı grupların başlattığı Aksa Tufanı’nın ardından İsrail, Gazze’ye yönelik yoğun saldırılar gerçekleştirmiştir. Bu çalışma, İsrail’in Gazze’deki eylemlerini kötülük problemi bağlamında ele alarak Hannah Arendt’in (ö. 1975) radikal kötülük ve kötülüğün sıradanlığı kavramları çerçevesinde değerlendirmeyi amaçlamaktadır. Çalışmanın önemi, İsrail’in Gazze’de yürüttüğü şiddet eylemlerinin felsefî ve ahlâkî boyutlarını inceleyerek çağdaş bir soykırım örneğinin düşünsel bir değerlendirmesini sunmasıdır.\n\nBu bağlamda çalışma, İsrail’in eylemlerinin nasıl bir ahlâkî kötülük biçimi oluşturduğunu, bu eylemlerin hangi söylemlerle meşrulaştırıldığını ve fâillerin şiddeti nasıl normalleştirdiğini tartışmaktadır. Arendt’in kötülük kuramı doğrultusunda Gazze’de yaşanan şiddet olaylarının fâillerinin bireysel niyetlerinden ziyade yapısal süreçler içinde nasıl şekillendiği ve bu durumun ahlâkî sorumluluk açısından ne anlama geldiği değerlendirilmektedir. Çalışmada güncel verilerden yararlanılarak Gazze olaylarının kötülük problemi açısından analizi yapılmaktadır.\n\nSonuç olarak Gazze’de yaşananlar kötülüğün yalnızca bireysel eylemlerle sınırlı olmadığını, kurumsal ve sistematik bir biçimde inşa edildiğini göstermesi açısından önemli bir örnek sunmaktadır.",
+  "why_tr": "",
+  "tags": [
+   "Radikal Kötülük",
+   "Kötülüğün Sıradanlığı",
+   "Hannah Arendt",
+   "Filistin"
+  ],
+  "otomatik": true,
+  "gun": "2026-12-26"
+ },
+ {
   "date": "2024-06-30",
   "title_tr": "Mâtürîdî'de Ahlaki Mükellefiyet ve Tabiî Hukuk",
   "title_en": "Moral Obligation and Natural Law in al-Māturīdī",
@@ -1499,7 +1522,7 @@
    "tabiî hukuk",
    "vahiy ve akıl"
   ],
-  "gun": "2026-12-26",
+  "gun": "2026-12-27",
   "lang": "tr"
  }
 ]
