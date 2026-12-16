@@ -590,11 +590,18 @@
   "unvan": "Doç. Dr."
  },
  "Mehmet Alperen Saz": {
-  "degisiklikler": [],
+  "degisiklikler": [
+   {
+    "kaynak": "YÖK Akademik",
+    "onceki": "Arş. Gör. Dr.",
+    "tarih": "2026-12-16",
+    "yeni": "Dr. Öğr. Üyesi"
+   }
+  ],
   "kaynaklar": {
-   "YÖK Akademik": "Arş. Gör. Dr."
+   "YÖK Akademik": "Dr. Öğr. Üyesi"
   },
-  "unvan": "Arş. Gör. Dr."
+  "unvan": "Dr. Öğr. Üyesi"
  },
  "Mehmet Ata Az": {
   "degisiklikler": [],
