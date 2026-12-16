@@ -1580,10 +1580,10 @@
    "tarandi": "2026-11-02"
   },
   "2026-12": {
-   "eslesen": 3,
-   "kayit": 301,
-   "sure_sn": 13,
-   "tarandi": "2026-12-02"
+   "eslesen": 4,
+   "kayit": 2297,
+   "sure_sn": 113,
+   "tarandi": "2026-12-16"
   }
  },
  "yazar_adlari": [
@@ -2012,8 +2012,8 @@
    "tarandi": "2026-11-02"
   },
   "2026-12": {
-   "eslesen": 1,
-   "tarandi": "2026-12-02"
+   "eslesen": 4,
+   "tarandi": "2026-12-16"
   }
  }
 }
