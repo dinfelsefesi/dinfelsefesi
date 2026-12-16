@@ -7,7 +7,7 @@
 # kimlik (isteğe bağlı: kişinin fişi yazıldığında content/kisiler/ içindeki kimliği).
 # Yalnızca kamuya açık bilgiler. E-posta ve fotoğraf konmaz.
 kaynak: YÖK Akademik Arama
-tarih: '2026-11-09'
+tarih: '2026-12-16'
 kisiler:
 - ad: Rahim Acar
   unvan: Prof. Dr.
@@ -674,7 +674,7 @@ kisiler:
   orcid: '0000-0002-4438-8209'
   yok_alan: Din Felsefesi
 - ad: Mehmet Alperen Saz
-  unvan: Arş. Gör. Dr.   # doktora 2025, YÖK Tez Merkezi ("Benlik, Bilinç ve Tanrı", Ankara Üniversitesi, danışman Prof. Dr. Engin Erdem)
+  unvan: Dr. Öğr. Üyesi   # doktora 2025, YÖK Tez Merkezi ("Benlik, Bilinç ve Tanrı", Ankara Üniversitesi, danışman Prof. Dr. Engin Erdem)
   universite: Ankara Hacı Bayram Veli Üniversitesi
   fakulte: İlahiyat Fakültesi
   yok: B7B4B3BD1562BB62
