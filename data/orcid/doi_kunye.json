@@ -15735,6 +15735,42 @@
    ],
    "yil": "2021"
   },
+  "10.51917/dialogo.2026.13.1.23": {
+   "baslik": "Book Review: Hanna Pickard, What Would You Do Alone in a Cage with Nothing but Cocaine? A Philosophy of Addiction",
+   "dergi": "Dialogo",
+   "dil": "en",
+   "kaynak": "openalex",
+   "kelimeler": [
+    "addiction",
+    "drug use",
+    "self-concern",
+    "commitment",
+    "rationality",
+    "philosophy of addiction",
+    "ethics of drug use"
+   ],
+   "konu_adlari": [
+    "Philosophical Ethics and Theory",
+    "Substance Abuse Treatment and Outcomes",
+    "Mental Health and Psychiatry",
+    "Nothing",
+    "Addiction",
+    "Psychoanalysis",
+    "Psychology",
+    "Philosophy of mind",
+    "Task (project management)",
+    "Epistemology",
+    "Philosophy"
+   ],
+   "oa_tur": "book-review",
+   "ozet": "Hanna Pickard’s What Would You Do Alone in a Cage with Nothing but Cocaine? A Philosophy of Addiction examines a conceptual problem with substantial clinical and ethical consequences: why people persist in using drugs despite evident and severe costs to their own good. Pickard calls this the “puzzle of addiction”. The puzzle arises because continued drug use appears to conflict with the concern for oneself and one’s commitments through which we ordinarily understand human behavior. Making such behavior psychologically intelligible, however, does not establish that it is rational or beneficial. Understanding why someone uses drugs is a different task from showing that using them serves their interests.",
+   "sayfa": "https://doi.org/10.51917/dialogo.2026.13.1.23",
+   "tur_ipucu": [],
+   "yazarlar": [
+    "Osman Murat Deniz"
+   ],
+   "yil": "2026"
+  },
   "10.52115/apjir.948264": {
    "baslik": "Sudûr Nazariyesini Savunan İlk Dönem İslam Filozoflarının Kötülük Problemi Bağlamında Başvurdukları Temel Kavramlar",
    "dergi": "Akademik Platform İslami Araştırmalar Dergisi",
@@ -17144,6 +17180,36 @@
     "Hülya Çatal"
    ],
    "yil": "2025"
+  },
+  "10.55143/alkad.2081072": {
+   "baslik": "Kierkegaard’da Bireyin Trajedisi: Anonimleşme, Umutsuzluk ve İmanın Diyalektiği Üzerine Bir Din Felsefesi Okuması",
+   "dergi": "Alman Dili ve Kültürü Araştırmaları Dergisi",
+   "dil": "tr",
+   "kaynak": "dergipark",
+   "kelimeler": [
+    "Kierkegaard",
+    "Anonimleşme",
+    "Öznel Hakikat",
+    "İman Sıçraması",
+    "Din Felsefesi"
+   ],
+   "konu_adlari": [
+    "Kierkegaardian Philosophy and Influence",
+    "Nietzsche, Schopenhauer, and Hegel",
+    "Philosophy, Ethics, and Existentialism",
+    "Philosophy",
+    "Humanities"
+   ],
+   "oa_tur": "article",
+   "ozet": "Bu çalışma, Søren Kierkegaard’ın felsefesinde merkezî bir yer tutan anonimleşme (sıradanlaşma, kitle içinde kaybolma) kavramını din felsefesi perspektifinden ele almaktadır. Kierkegaard’a göre modern çağın bireyi tehdit eden en köklü tehlikesi, öznenin kalabalığın, kamuoyunun ve basının yarattığı soyut bir “hiç kimse”ye dönüşmesidir. Bu dönüşüm, salt sosyolojik bir olgu değil, bireyin Tanrı karşısındaki tekil sorumluluğunu ortadan kaldıran bir din felsefesi problemi olarak okunmaktadır. Şimdiki Çağ’daki çözümlemeler, varoluş aşamaları, umutsuzluk (Fortvivlelse) analizi ve “öznellik hakikattir” ilkesiyle birlikte dört eksende incelenmektedir: kalabalık ve kamu (Publikum) illüzyonu, basının düzleştirici (levelling) etkisi, taklit yoluyla benliğin nesneleşmesi ve tutku kaybı, öznel hakikatin temellük edilmesi (Tilegnelse) ve iman sıçraması yoluyla kurtuluş. Kierkegaard’ın Hegel eleştirisi ile düzleştirmenin Heidegger’in “das Man” kavramıyla yakınlığı tartışılmakta, “kalabalık hakikatsizliktir” tezi deindividuasyon araştırmalarıyla sınanmakta ve Sevginin İşleri’ndeki komşu sevgisi ışığında dinî cemaatin imkânı sorgulanmaktadır. Güncel Türkçe literatür ve Kierkegaard’ın birincil metinleri taranarak, anonimleşme eleştirisinin, dinî varoluşu Tanrı karşısındaki tekil bireyde konumlandıran, güncelliğini koruyan bir din felsefesi projesi olduğu savunulmaktadır.",
+   "sayfa": "https://dergipark.org.tr/tr/pub/alkad/article/2081072",
+   "tur_ipucu": [
+    "Araştırma Makalesi"
+   ],
+   "yazarlar": [
+    "Yasin Gökhan"
+   ],
+   "yil": "2026"
   },
   "10.55256/temasa.1170298": {
    "baslik": "Bir Faaliyet Olarak Felsefe ve Düşünce",
@@ -19630,5 +19696,5 @@
    "yil": "2017"
   }
  },
- "tarih": "2026-12-11"
+ "tarih": "2026-12-16"
 }

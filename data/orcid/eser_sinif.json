@@ -2181,6 +2181,23 @@
   ],
   "yil": "2018"
  },
+ "10.30460/118613": {
+  "baslik": "A Pluralist Approach to Merleau-Pontian Cognitive Science",
+  "basliklar": [],
+  "dergi": "Paradigmi",
+  "durum": "kelime-yok",
+  "elle": false,
+  "eslesen": [],
+  "ilgili": [],
+  "kaynak": "bulunamadi",
+  "kelimeler": [],
+  "sahipler": [
+   "Beyza Nur Çavuş"
+  ],
+  "tur": "",
+  "yazarlar": [],
+  "yil": "2025"
+ },
  "10.31820/ejap.18.2.10": {
   "baslik": "Is God Perfectly Good In Islam",
   "basliklar": [
@@ -2580,6 +2597,39 @@
   "tur": "",
   "yazarlar": [
    "Muammer İskenderoğlu"
+  ],
+  "yil": "2026"
+ },
+ "10.51917/dialogo.2026.13.1.23": {
+  "baslik": "Book Review: Hanna Pickard, What Would You Do Alone in a Cage with Nothing but Cocaine? A Philosophy of Addiction",
+  "basliklar": [],
+  "dergi": "Dialogo",
+  "durum": "konulu",
+  "elle": false,
+  "eslesen": [
+   "rationality → din-epistemolojisi",
+   "ethics of drug use → din-ve-ahlak"
+  ],
+  "ilgili": [
+   "din-epistemolojisi",
+   "din-ve-ahlak"
+  ],
+  "kaynak": "openalex",
+  "kelimeler": [
+   "addiction",
+   "drug use",
+   "self-concern",
+   "commitment",
+   "rationality",
+   "philosophy of addiction",
+   "ethics of drug use"
+  ],
+  "sahipler": [
+   "Osman Murat Deniz"
+  ],
+  "tur": "kitap-tanitimi",
+  "yazarlar": [
+   "Osman Murat Deniz"
   ],
   "yil": "2026"
  },
@@ -3247,7 +3297,7 @@
   "yil": "2025"
  },
  "10.70458/fcr.9786255536617": {
-  "baslik": "Dusunme Bicimleri",
+  "baslik": "Düşünme Biçimleri",
   "basliklar": [],
   "dergi": "",
   "durum": "kapsam-disi",
