@@ -27,7 +27,7 @@ Aylık:
 |---|---|---|
 | 2 | DergiPark hasadı, makale yayım tarihleri | Yeni çıkan dergi sayıları |
 | 3 | ORCID toplama, yazar doğrulaması ve sınıflandırma | Günün makalesinin yeni listesi |
-| 9 | AVESİS toplama, unvan izleme | Unvanlar, yayın listeleri |
+| 9 | AVESİS toplama, unvan izleme; ardından YÖK Akademik liste taraması (yeni hoca, YÖK unvanı; canlı oturum, Chrome açık) | Unvanlar, yayın listeleri, Türkiye akademisi listesi |
 | 10 | YÖK/AVESİS künyeleri, DOI'siz makale araması | Hoca ve başlık sayfalarındaki eserler |
 | 16 | Tez taraması (canlı oturum, hatırlatmayla) | Tezler sayfası |
 
@@ -45,3 +45,8 @@ Yabancı dergi taraması (`tara.yml`, `content/adaylar.json`) 2 Aralık 2026'da 
 
 "web ofis" veya ajan adı ("tez taraması", "denetçi", "içerik taslağı") yazılınca koordinatör bekleyen işleri özetler
 ve hangi ajanın çalışacağını sorar.
+
+## YÖK liste taraması (16 Aralık 2026'da eklendi)
+
+Yöntem: YÖK Akademik'te `api/akademisyen/list` üç bilim alanı kimliğiyle (Din Felsefesi; Felsefe ve Din Bilimleri; Felsefe) sorgulanır. Felsefe ve Felsefe ve Din Bilimleri yollarında ilk anahtar kelimesi "Din Felsefesi" olanlar alınır. Listedeki kimliklerle karşılaştırılıp yeni kişi ve unvan farkı bulunur; unvan farkı kişinin YÖK sayfasından teyit edilir. Çelişen kayıtlara (YÖK ile AVESİS ya da liste ayrışırsa) dokunulmaz, Abdullah Bey'e sorulur. Ardından `scripts/unvan_izle.py` çalıştırılır. Ayrı dal ve PR.
+Açık kalan kayıtlar (16.12.2026, olduğu gibi kalacak): Ali Yıldırım, Atilla Akalın, Seher Yılmaz.
