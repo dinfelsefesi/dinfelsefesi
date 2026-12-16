@@ -3311,8 +3311,9 @@ def dp_veri() -> list:
             continue
         _DP.append(dp_kaydi(r, x, duzeltme, dps))
     # Türkiye akademisi listesindeki kişilerin öteki DergiPark makaleleri: yazarı doğrulanmış ve konusu belli olanlar
+    gorulen_ = {m["id"] for m in _DP}  # aynı makale iki DergiPark dosyasında da olabilir; ikinci kez eklenmez
     for r, x in akademisyen_dp():
-        if x["durum"] == "konulu":
+        if x["durum"] == "konulu" and r["id"] not in gorulen_:
             _DP.append(dp_kaydi(r, {"basliklar": x["basliklar"], "ilgili_basliklar": x["ilgili"], "yayin_turu": x["tur"]},
                                 duzeltme, dps) | {"kaynak": "dergipark-akademisyen"})
     _DP += orcid_eserleri()
