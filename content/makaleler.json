@@ -1320,6 +1320,29 @@
   "gun": "2026-12-18"
  },
  {
+  "date": "2026-10-21",
+  "title_tr": "Kant’tan Hegel’e Özgürlüğün Tarihselleşmesi",
+  "title_en": "The Historicization of Freedom from Kant to Hegel",
+  "lang": "tr",
+  "authors": "Hanifi Laçin",
+  "journal": "Kalemname",
+  "year": "2026",
+  "doi": "10.66912/kalemname.2066859",
+  "url": "",
+  "open_access": "evet",
+  "lead": "Tarihselci geleneğin Kant felsefesiyle sistematik ve çok yönlü bir hesaplaşmaya girişerek metafizik bir dizge esasında felsefenin merkezine yerleşmesinde Hegel belirleyici bir rol oynamıştır.",
+  "summary_tr": "Tarihselci geleneğin Kant felsefesiyle sistematik ve çok yönlü bir hesaplaşmaya girişerek metafizik bir dizge esasında felsefenin merkezine yerleşmesinde Hegel belirleyici bir rol oynamıştır. Hegel temelde Kant’ın teorik akıl ve yargı yetisinin reflektif faaliyeti açısından aklı düzenleyici bir yeti hâline getirmesine ve aklın tesis ettiği yegâne nesne-İdea olan özgürlüğü öznenin içsel rasyonalitesinde gerekçelendirmesine itiraz eder. Özellikle Kant’ın özgürlüğün toplumsal dünyayla bağını yeterince iyi kuramadığını düşünen Hegel, özgürlüğün metafiziksel ve akli zeminini de ortaya koyarak onun ancak belirli kurumsal ve toplumsal yapılarda nesnelleştiği takdirde hakiki edimsellik kazanabileceğini savunur.\n\nHegel’in bütün felsefi çabası, Kant’ın dogmatik metafiziğe yönelik eleştirilerini gözeterek, “İdea”yı dolaysız ve sabit bir düşünce nesnesi olmaktan kurtarmaya ve “İdea”nın aktüalitesi için zorunlu koşulları sistematik olarak temellendirmeye yönelir. Bu amacı gerçekleştirebilmek için Hegel, “İdea”yı kendi etkinliğinde ve kendi başkalığında -yani doğada ve tarihte- aktüalitesini kazanan ve kendini gerçekleştiren dinamik bir kavram olarak yeniden inşa eder. Bu aynı zamanda özgürlüğün tarihsel dünyanın dolayımında kurulması anlamına gelir.\n\nHegel’in özgürlüğün gerçekleşmesi için toplumsal-tarihsel bağlamı ve nesnel organizmaları yapısal bir zorunluluk hâline getirmesi ile Kant’ın özgürlüğü temelde öznenin rasyonalitesinde temellendirmesi modern dünyada rasyonalitenin ve toplumsal gerçekliğin yapısına dair iki farklı yaklaşımı temsil eder.",
+  "why_tr": "",
+  "tags": [
+   "Idea",
+   "Freedom",
+   "Historicity",
+   "Kant"
+  ],
+  "otomatik": true,
+  "gun": "2026-12-19"
+ },
+ {
   "date": "2025-06-20",
   "title_tr": "Ahlâk için din gerekli midir? Babanzâde Ahmed Nâim Merkezli Bir İnceleme",
   "title_en": "Is Religion Necessary for Ethics?: An Analysis Centered on Babanzade Ahmed Naim",
@@ -1340,7 +1363,7 @@
    "Akıl"
   ],
   "otomatik": true,
-  "gun": "2026-12-19"
+  "gun": "2026-12-20"
  },
  {
   "date": "2025-06-15",
@@ -1363,7 +1386,7 @@
    "Kanıt"
   ],
   "otomatik": true,
-  "gun": "2026-12-20"
+  "gun": "2026-12-21"
  },
  {
   "date": "2025-06-15",
@@ -1386,7 +1409,7 @@
    "Kâmil İnsan"
   ],
   "otomatik": true,
-  "gun": "2026-12-21"
+  "gun": "2026-12-22"
  },
  {
   "date": "2025-05-28",
@@ -1409,7 +1432,7 @@
    "eleştirel hayvan çalışmaları"
   ],
   "otomatik": true,
-  "gun": "2026-12-22"
+  "gun": "2026-12-23"
  },
  {
   "date": "2025-03-28",
@@ -1432,7 +1455,7 @@
    "Zihin"
   ],
   "otomatik": true,
-  "gun": "2026-12-23"
+  "gun": "2026-12-24"
  },
  {
   "date": "2025-03-25",
@@ -1455,7 +1478,7 @@
    "Öz"
   ],
   "otomatik": true,
-  "gun": "2026-12-24"
+  "gun": "2026-12-25"
  },
  {
   "date": "2025-03-21",
@@ -1478,7 +1501,7 @@
    "Enİyi Açıklama Çıkarımı"
   ],
   "otomatik": true,
-  "gun": "2026-12-25"
+  "gun": "2026-12-26"
  },
  {
   "date": "2025-03-21",
@@ -1501,7 +1524,7 @@
    "Filistin"
   ],
   "otomatik": true,
-  "gun": "2026-12-26"
+  "gun": "2026-12-27"
  },
  {
   "date": "2024-06-30",
@@ -1522,7 +1545,7 @@
    "tabiî hukuk",
    "vahiy ve akıl"
   ],
-  "gun": "2026-12-27",
+  "gun": "2026-12-28",
   "lang": "tr"
  }
 ]
