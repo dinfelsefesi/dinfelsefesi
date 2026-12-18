@@ -1550,6 +1550,29 @@
   "gun": "2026-12-28"
  },
  {
+  "date": "2025-01-03",
+  "title_tr": "Paul Tillich'te İnsan-Günah İlişkisi",
+  "title_en": "The Relationship Between Human and Sin in Paul Tillich",
+  "lang": "tr",
+  "authors": "Habib Şener",
+  "journal": "Kafkas Üniversitesi İlahiyat Fakültesi Dergisi",
+  "year": "2025",
+  "doi": "",
+  "url": "https://dergipark.org.tr/en/pub/kafkasilahiyat/article/1534811",
+  "open_access": "evet",
+  "lead": "İnsan; akıllı, düşünen, konuşan, özgür ve sorumlu bir varlıktır.",
+  "summary_tr": "İnsan; akıllı, düşünen, konuşan, özgür ve sorumlu bir varlıktır. İnsan-günah ilişkisi özellikle ilâhî dinleri ilgilendiren bir konudur. İnsan-günah ilişkisini özgürlük ve kaderden hareketle açıklayan Tillich’e göre insan özgür bir varlıktır. Hatta insan, özgürlüğe sahip olduğu için insandır. Ancak insanın özgürlüğü sonlu bir özgürlüktür. Çünkü insandaki özgürlük ve kader birbirini sınırlandırmaktadır. Bu durum insanda özgürlük ve kaderin birbirinden ayrılması imkânsız bir şekilde birleştiğini göstermektedir. Kader, insanın özgürlüğünün temelini teşkil ederken, insanın özgürlüğü ise kaderini şekillendirmeye iştirak eder.\n\nAslî varlıkta uyum hâlinde olan özgürlük ve kader arasındaki gerilim sonlu özgürlüğün kendi bilincine vardığı ve fiilî hâle gelmeye çalıştığı anda ortaya çıkar. Böylece özgürlük kendisini ait olduğu kaderden ayırır ve keyfîliğe dönüşür. Sonuçta insan kaderini kaybeder. Kaderin kaybı, özgürlüğün kaybını da içerir. Tillich, günah kavramını Tanrı, evren ve insan ilişkisi bağlamında ele alarak din ile insan varoluşunun derinlikleri arasında bağ kurmaya çalışmıştır. Bunun yanı sıra o, günahın hem kişisel özgürlük hem de evrensel kader sorunu olduğunu ileri sürerek insanın günahkârlığını ontolojik bir kader olarak kabul etmiştir.\n\nBu makalede yirminci yüzyılın en önemli varoluşçu filozoflarından olan Paul Tillich’in insan-günah ilişkisi hakkındaki görüşleri incelenecektir.",
+  "why_tr": "",
+  "tags": [
+   "Paul Tillich",
+   "Tanrı",
+   "İnsan",
+   "Kader"
+  ],
+  "otomatik": true,
+  "gun": "2026-12-29"
+ },
+ {
   "date": "2024-06-30",
   "title_tr": "Mâtürîdî'de Ahlaki Mükellefiyet ve Tabiî Hukuk",
   "title_en": "Moral Obligation and Natural Law in al-Māturīdī",
@@ -1568,7 +1591,7 @@
    "tabiî hukuk",
    "vahiy ve akıl"
   ],
-  "gun": "2026-12-29",
+  "gun": "2026-12-30",
   "lang": "tr"
  }
 ]
