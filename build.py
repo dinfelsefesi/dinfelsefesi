@@ -47,7 +47,7 @@ AKADEMI_DIZIN_TARIHI = date(2026, 10, 31)
 AKADEMI_ACIK = datetime.now(timezone(timedelta(hours=3))).date() >= AKADEMI_DIZIN_TARIHI
 TASLAK_GOSTER = os.environ.get("TASLAK_GOSTER") == "1"
 SITE_NAME = "Din Felsefesi"
-SITE_TAGLINE = "Din felsefesinin başlıkları, terimleri, kişileri ve eserleri; Türkçe ve uluslararası literatürden seçilmiş tanıtımlar"
+SITE_TAGLINE = "Din felsefesinin problemleri, kavramları, düşünürleri ve eserleri; Türkçe ve uluslararası literatürden seçilmiş tanıtımlar"
 EDITOR = "Abdullah Akgül"
 ILETISIM = "dinfelsefesi@gmail.com"
 YIL = datetime.now().year
@@ -5503,8 +5503,8 @@ def render_ana(items) -> str:
           "inLanguage": "tr", "description": "Din felsefesi için Türkçe başvuru kaynağı", "publisher": ld_yayinci(),
           "editor": {"@type": "Person", "name": EDITOR, "url": "https://abdullahakgul.com",
                      "sameAs": ["https://orcid.org/0000-0001-9660-9424"]}}
-    return page(f"{SITE_NAME} · Türkçe Başvuru Kaynağı", body, "", canonical=SITE_URL + "/", gorsel=gorsel, jsonld=jl,
-                desc="Din felsefesinin başlıkları, terimleri, kişileri ve eserleri. Türkiye'deki din felsefesi akademisyenleri, "
+    return page(f"{SITE_NAME} · Din Felsefesinin Problemleri ve Türkçe Başvuru Kaynağı", body, "", canonical=SITE_URL + "/", gorsel=gorsel, jsonld=jl,
+                desc="Din felsefesinin problemleri, kavramları, düşünürleri ve eserleri. Türkiye'deki din felsefesi akademisyenleri, "
                      "DergiPark'taki din felsefesi makaleleri ve her gün bir makale tanıtımı.")
 
 
