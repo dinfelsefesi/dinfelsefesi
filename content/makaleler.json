@@ -1573,6 +1573,29 @@
   "gun": "2026-12-29"
  },
  {
+  "date": "2024-12-31",
+  "title_tr": "Teknoloji ve Teolojinin Kesişimi: Yapay Zeka Çağında Kimlik Ve Ölümsüzlük",
+  "title_en": "The Intersection of Technology and Theology: Identity and Immortality in the Age of Artificial Intelligence",
+  "lang": "tr",
+  "authors": "Gülsüm Turhan",
+  "journal": "Dinbilimleri Akademik Araştırma Dergisi",
+  "year": "2024",
+  "doi": "",
+  "url": "https://dergipark.org.tr/en/pub/daad/article/1592645",
+  "open_access": "evet",
+  "lead": "Bu çalışmada, din felsefesindeki ruh, kimlik ve ölümsüzlük kavramlarının, yapay zeka ve dijital bilinç aktarımı gibi modern teknolojik gelişmeler bağlamında nasıl yeniden yorumlanabileceği ele alınmaktadır.",
+  "summary_tr": "Bu çalışmada, din felsefesindeki ruh, kimlik ve ölümsüzlük kavramlarının, yapay zeka ve dijital bilinç aktarımı gibi modern teknolojik gelişmeler bağlamında nasıl yeniden yorumlanabileceği ele alınmaktadır. Bu çalışma, analitik ve karşılaştırmalı bir yöntem kullanarak dijital bilinç aktarımının kimlik ve ruh kavramları üzerindeki etkilerini tartışmayı amaçlamaktadır. Klasik felsefe, ruhun ölümsüzlüğü ve kimlik sürekliliğini metafizik bir çerçevede ele alır. Modern felsefe ise, bu kavramları hafıza ve beden gibi somut unsurlarla ilişkilendirerek inceler.\n\nYapay zeka, bütün beyin emüsyonu, dijital ölümsüzlük ve transhümanizm gibi dijital bilinç aktarımını öngören yaklaşımlar, bilincin fiziksel bedene bağlı olmaksızın devam edebileceği iddiasını ortaya atarak ruh ve bilinç arasındaki sınırları bulanıklaştırmaktadır. Çalışma, bu teknolojilerin kimlik sürekliliği ve bilinç kavramları üzerindeki etkilerini analitik bir yaklaşımla değerlendirmektedir. Çalışmada, ruhun ölümsüzlüğü ve kimlik sürekliliği, genellikle metafizik ve dini bir çerçevede ele alınan klasik görüşe sahip filozofların yaklaşımları ile kimlik sürekliliğini hafıza ve beden gibi daha somut unsurlarla ilişkilendiren modern filozofların görüşleri değerlendirilecektir.\n\nSonuç olarak, dijital bilinç aktarımı, aynı benlik ile yeni bir varlık arasındaki ayrımı sorgulatırken, insan kimliğini ve varoluşunu yeniden tanımlamayı gerektiren etik ve metafizik sorunları gündeme getirmektedir.",
+  "why_tr": "",
+  "tags": [
+   "Zihin Aktarımı",
+   "Dijital Ölümsüzlük",
+   "Transhümanizm",
+   "Ruhun Ölümsüzlüğü"
+  ],
+  "otomatik": true,
+  "gun": "2026-12-30"
+ },
+ {
   "date": "2024-06-30",
   "title_tr": "Mâtürîdî'de Ahlaki Mükellefiyet ve Tabiî Hukuk",
   "title_en": "Moral Obligation and Natural Law in al-Māturīdī",
@@ -1591,7 +1614,7 @@
    "tabiî hukuk",
    "vahiy ve akıl"
   ],
-  "gun": "2026-12-30",
+  "gun": "2026-12-31",
   "lang": "tr"
  }
 ]
