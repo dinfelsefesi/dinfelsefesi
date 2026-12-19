@@ -5503,7 +5503,7 @@ def render_ana(items) -> str:
           "inLanguage": "tr", "description": "Din felsefesi için Türkçe başvuru kaynağı", "publisher": ld_yayinci(),
           "editor": {"@type": "Person", "name": EDITOR, "url": "https://abdullahakgul.com",
                      "sameAs": ["https://orcid.org/0000-0001-9660-9424"]}}
-    return page(f"{SITE_NAME} · Din Felsefesinin Problemleri ve Türkçe Başvuru Kaynağı", body, "", canonical=SITE_URL + "/", gorsel=gorsel, jsonld=jl,
+    return page(f"{SITE_NAME} · Türkçe Başvuru Kaynağı", body, "", canonical=SITE_URL + "/", gorsel=gorsel, jsonld=jl,
                 desc="Din felsefesinin problemleri, kavramları, düşünürleri ve eserleri. Türkiye'deki din felsefesi akademisyenleri, "
                      "DergiPark'taki din felsefesi makaleleri ve her gün bir makale tanıtımı.")
 
