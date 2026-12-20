@@ -1596,6 +1596,28 @@
   "gun": "2026-12-30"
  },
  {
+  "date": "2024-12-31",
+  "title_tr": "Antik Doğal Teoloji Üzerine Bir İnceleme: Miletliler",
+  "title_en": "An Inquiry on Ancient Natural Theology: The Milesians",
+  "lang": "en",
+  "authors": "Adem İrmak",
+  "journal": "Milel ve Nihal",
+  "year": "2024",
+  "doi": "",
+  "url": "https://dergipark.org.tr/en/pub/milel/article/1549785",
+  "open_access": "evet",
+  "lead": "Doğal teoloji; Tanrı ve sıfatlarını deneye dayalı ve mantıkî düşünce aracılığıyla anlamaya çabalayan bir felsefe dalıdır.",
+  "summary_tr": "Doğal teoloji; Tanrı ve sıfatlarını deneye dayalı ve mantıkî düşünce aracılığıyla anlamaya çabalayan bir felsefe dalıdır. Doğal teoloji ana çerçevesini dinden alır ve bir felsefe branşı olan metafiziğin en temel kaygısı Tanrı’nın varlığı lehine serdedilen deliller ise dinin en temel boyutunu oluşturur. Bu bakımdan doğal teoloji dinin ve felsefenin kesiştiği alanda yapılmaktadır. Tanrı’nın doğası üzerine çalışmak en az insanlık tarihi kadar eskidir, ancak Batı felsefesi söz konusu olduğunda bunun kökenlerini Antik Yunan düşüncesinde aramak gerekir. Geçtiğimiz yüzyılda Pre-sokratiklerle ilgili olarak yanlı bir okuma yapılagelmekteydi.\n\nBu filozoflar ya nebevi yolunun müjdecileri ya da yalnızca doğaya odaklanan, herhangi bir teolojik iddiada bulunmayan bilim insanları olarak kabul ediliyordu. Bu çalışmanın amacı onların felsefi çabalarının doğal teoloji perspektifinden alternatif bir okumasının imkânını tartışmaktır. Böylesi tarih okumasının hem felsefe hem de din çalışmalarına yeni bakış açıları temin edeceği düşünülmektedir. Milet okulundan arda kalan fragmanların müsaade ettiği ölçüde onlarda bir doğal teoloji düşüncesinin izleğini takip etmek hem din felsefecilerine hem de felsefe tarihçilerine yeni bakış açıları kazandırabilir.",
+  "why_tr": "",
+  "tags": [
+   "Studies in Religious Traditions (Excl. Eastern",
+   "Jewish",
+   "Christian and Islamic Traditions)"
+  ],
+  "otomatik": true,
+  "gun": "2026-12-31"
+ },
+ {
   "date": "2024-06-30",
   "title_tr": "Mâtürîdî'de Ahlaki Mükellefiyet ve Tabiî Hukuk",
   "title_en": "Moral Obligation and Natural Law in al-Māturīdī",
@@ -1614,7 +1636,7 @@
    "tabiî hukuk",
    "vahiy ve akıl"
   ],
-  "gun": "2026-12-31",
+  "gun": "2027-01-01",
   "lang": "tr"
  }
 ]
