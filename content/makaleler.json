@@ -1618,6 +1618,29 @@
   "gun": "2026-12-31"
  },
  {
+  "date": "2024-12-31",
+  "title_tr": "Charles Hartshorne’nun Felsefesinde Determinizm ve İnsanın Özgür İradesi",
+  "title_en": "Determinism and Human Free Will in the Philosophy of Charles Hartshorne",
+  "lang": "tr",
+  "authors": "Tuncay Akgün",
+  "journal": "Türkiye İlahiyat Araştırmaları Dergisi",
+  "year": "2024",
+  "doi": "",
+  "url": "https://dergipark.org.tr/en/pub/tiad/article/1576315",
+  "open_access": "evet",
+  "lead": "İnsan gerçekten özgür bir varlık mıdır?",
+  "summary_tr": "İnsan gerçekten özgür bir varlık mıdır? Yoksa insanın eylemleri geçmiş şartlar ya da gelecek tarafından mı belirleniyor? İnsanın özgürlüğü ve determinizm arasındaki ilişki hakkında verilecek herhangi bir cevap birçok bakımdan önem arz eder. Bu cevap bir yandan hayatın anlamını sorgulayan insanı varoluşsal anlamda derinden etkilerken diğer taraftan insanın ahlak bakımından sorumlu varlık olduğu varsayımını ya güçlendirecek ya da çürütecektir. Bir ahlak sorunu olarak determinizm ve insan iradesi arasındaki ilişki düşünce tarihi boyunca hem felsefe hem de teolojide ele alınmış ve tartışılmıştır.\n\nSüreç Teizminin önde gelen isimlerinden biri olan Charles Hartshorne mutlak determinizmi reddederken diğer yandan da Bağdaşırcı düşünceye karşı çıkmaktır. Evrenin doğasında olumsal bir nitelik olduğu için tüm evrende göreceli bir indeterminizm/belirlenimsizlik olduğunu düşünür. Determinist ve Bağdaşırcı düşüncelerin hem doğayı hem de insanın dünyasını teorik ve pratik açıdan tutarlı ve anlamlı bir şekilde açıklayamadığını düşünen Hartshorne, mutlak determinizmin teorik temellerinin yanlış olduğuna ve bunun yanlışlığının kolaylıkla gösterilebileceğine inanır.",
+  "why_tr": "",
+  "tags": [
+   "Charles Hartshorne",
+   "Determinizm",
+   "İndeterminizm",
+   "Bağdaşımcılık"
+  ],
+  "otomatik": true,
+  "gun": "2027-01-01"
+ },
+ {
   "date": "2024-06-30",
   "title_tr": "Mâtürîdî'de Ahlaki Mükellefiyet ve Tabiî Hukuk",
   "title_en": "Moral Obligation and Natural Law in al-Māturīdī",
@@ -1636,7 +1659,7 @@
    "tabiî hukuk",
    "vahiy ve akıl"
   ],
-  "gun": "2027-01-01",
+  "gun": "2027-01-02",
   "lang": "tr"
  }
 ]
