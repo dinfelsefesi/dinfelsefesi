@@ -1698,12 +1698,12 @@ def baslik_secici() -> str:
 
 
 def render_basliklar() -> str:
-    body = ('<h1>Din Felsefesinin Problemleri</h1>'
+    body = ('<h1>Din Felsefesinin Temel Problemleri</h1>'
             '<details class="acik-not"><summary>Açıklamayı oku</summary><p class="aciklama-kisa">Ana başlıklar din felsefesi literatürünün problem alanlarını gösterir ve beş tematik küme altında sıralanır. '
             'Kartlardaki çizimler başlıkların konusunu simgeler. '
             f'Başlıklarda geçen kavramların tanımları <a href="{SITE_URL}/terimler/">terimler</a> dizinindedir.</p></details>'
             + baslik_secici() + harita_html() + BASLIK_SEC_JS)
-    return page("Din Felsefesinin Problemleri: Konular ve Ana Başlıklar", body, "basliklar", canonical=f"{SITE_URL}/basliklar/",
+    return page("Din Felsefesinin Temel Problemleri ve Konuları", body, "basliklar", canonical=f"{SITE_URL}/basliklar/",
                 desc="Din felsefesinin temel problemleri: Tanrı'nın varlığının delilleri, kötülük problemi, dinî tecrübe, özgürlük, ibadet ve diğer konular. Her başlıkta kişiler, eserler ve makaleler.")
 
 
