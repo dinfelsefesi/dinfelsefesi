@@ -37,7 +37,7 @@ YAZAR = VERI / "akademisyen_makaleleri.jsonl"
 ILERLEME = VERI / "ilerleme.json"
 
 OAI = "https://dergipark.org.tr/api/public/oai/"
-UA = {"User-Agent": "dinfelsefesi-hasat/1.0 (+https://dinfelsefesi.com.tr; mailto:dinfelsefesi@gmail.com)"}
+UA = {"User-Agent": "dinfelsefesi-hasat/1.0 (+https://dinfelsefesi.com.tr)"}
 BEKLEME = 1.5          # istekler arası saniye
 EN_ESKI = "2005-01"    # geriye doğru taramanın son ayı
 

@@ -49,7 +49,8 @@ TASLAK_GOSTER = os.environ.get("TASLAK_GOSTER") == "1"
 SITE_NAME = "Din Felsefesi"
 SITE_TAGLINE = "Din felsefesinin problemleri, kavramları, düşünürleri ve eserleri; Türkçe ve uluslararası literatürden seçilmiş tanıtımlar"
 EDITOR = "Abdullah Akgül"
-ILETISIM = "dinfelsefesi@gmail.com"
+ILETISIM = "dinfelsefesi@gmail.com"  # yalnız Hakkında sayfasında görünür (22 Aralık 2026)
+DUZELTME_NOTU = f'Düzeltme ve önerilerinizi <a href="{SITE_URL}/hakkinda/">Hakkında</a> sayfasındaki adrese iletebilirsiniz.'
 YIL = datetime.now().year
 X_HESABI = "dinfelsefesi_tr"
 # 3 Aralık 2026: X hesabı askıya alındı, itiraz bekleniyor. Askı kalkınca True yapılır;
@@ -1338,7 +1339,7 @@ def page(title: str, body: str, aktif: str = "", desc: str = SITE_TAGLINE, canon
 </div></main>
 <footer class="site"><div class="wrap">
   <p>© {YIL} <span class="alan"><a href="{SITE_URL}/">dinfelsefesi.com.tr</a> · </span>Din felsefesi için Türkçe başvuru kaynağı</p>
-  <p class="iletisim"><a class="ilt-simge" href="mailto:{ILETISIM}" title="E-posta: {ILETISIM}" aria-label="E-posta: {ILETISIM}"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5.5" width="18" height="13" rx="2" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M3.8 7l8.2 6.2L20.2 7" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg></a>{X_SIMGE_HTML}</p>
+  {f'<p class="iletisim">{X_SIMGE_HTML}</p>' if X_SIMGE_HTML else ''}
 </div></footer>
 <script>
 (function(){{var b=document.body,son=window.scrollY,tel=window.matchMedia('(max-width:760px)');
@@ -2256,8 +2257,8 @@ def render_kavram_tarihi() -> str:
         '<details class="acik-not"><summary>Açıklamayı oku</summary><p class="aciklama-kisa">Türkiye\'de yayımlanan din felsefesi çalışmalarında kavramların ve düşünürlerin yıllar içindeki yeri. '
         f'Sayım, sitedeki <a href="{SITE_URL}/eserler/">eserlerin</a> ve <a href="{SITE_URL}/tezler/">tezlerin</a> başlıklarına ve, '
         'bulunduğu yerde, yazarların verdiği anahtar kelimelere dayanır. Değerler, çalışmaların yüzde kaçında kavramın geçtiğini gösterir. '
-        'Yöntem ve sınırlılıklar sayfanın sonunda açıklanmıştır. Düzeltme önerileri için: '
-        f'<a href="mailto:{ILETISIM}">{ILETISIM}</a></p></details>'
+        'Yöntem ve sınırlılıklar sayfanın sonunda açıklanmıştır. '
+        f'{DUZELTME_NOTU}</p></details>'
         '<div class="kt-cizim-kap"><div class="kt-secili" aria-live="polite"></div>'
         '<svg class="kt-cizim" viewBox="0 0 720 320" role="img" aria-label="Seçili kavramların yıllara göre oranı"></svg>'
         '<p class="kt-ipucu"></p></div>'
@@ -2910,7 +2911,7 @@ def render_tezler() -> str:
             f'Kayıtlar, akademisyenlerin YÖK Akademik profillerinde yer alan yönetilen tezler listesinden alınmış ve YÖK Ulusal Tez Merkezi kayıtlarıyla karşılaştırılmıştır. '
             f'Öğrenci adları yazılmaz. Danışman adıyla ya da tez adında geçen bir kelimeyle arama yapılabilir. '
             f'Tez konularının yıllar içindeki seyri <a href="{SITE_URL}/kavram-tarihi/">Kavram tarihi</a> sayfasında izlenebilir. '
-            f'Düzeltme önerileri için: <a href="mailto:{ILETISIM}">{ILETISIM}</a></p></details>'
+            f'{DUZELTME_NOTU}</p></details>'
             '<label class="secim-etiket" for="tez-ara">Ara</label>'
             '<div class="eser-konu-kap eser-ara-kap"><input type="search" id="tez-ara" class="eser-konu-sec" placeholder="Tez adı, danışman ya da üniversite" autocomplete="off"></div>'
             f'<p class="secim-etiket secim-ayrac">Tür</p><div class="tur-secici tez-sec secim-kutu" data-grup="tur" role="group" aria-label="Tez türü">{turler}</div>'
@@ -3028,7 +3029,7 @@ def render_eserler() -> str:
             f'makaleler yeniden eskiye sıralanır. Makalelerin konuları anahtar kelimelerine göre atanmıştır'
             f'{" (son tarama " + tr_date(tarih) + ")" if tarih else ""}. '
             f'Kavramların yıllar içindeki seyri <a href="{SITE_URL}/kavram-tarihi/">Kavram tarihi</a> sayfasında izlenebilir. '
-            f'Düzeltme önerileri için: <a href="mailto:{ILETISIM}">{ILETISIM}</a></p></details>'
+            f'{DUZELTME_NOTU}</p></details>'
             f'<label class="secim-etiket" for="eser-konu">Konu</label><div class="eser-konu-kap"><select id="eser-konu" class="eser-konu-sec">{"".join(konular)}</select></div>'
             '<label class="secim-etiket eser-ara-etiket" for="eser-ara">Başlık ara</label>'
             '<div class="eser-konu-kap eser-ara-kap"><input type="search" id="eser-ara" class="eser-konu-sec" placeholder="Eser adı" autocomplete="off"></div>'
@@ -4480,7 +4481,7 @@ def render_akademisyen(s: str, items=None) -> str:
   </div>
   <aside class="yan">{"".join(yan)}</aside>
 </div>
-<p class="aciklama-kisa akademi-not">{"Listeye elle eklenmiştir. " + ("Tanıtım, unvan" if p.get("tanitim") else "Unvan") + " ve kurum bilgisi " + e(p.get("kurum_kaynagi") or "kamuya açık kaynaklara") + " göre, makaleler ve başlıklar" if p.get("elle") else "Unvan ve kurum bilgisi YÖK Akademik kaydına, makaleler ve başlıklar"} DergiPark taramasına{" (" + tr_date(tarih) + ")" if tarih else ""}, ORCID kaydındaki DOI'li yayınlara ve AVESİS ya da YÖK Akademik sayfasına göredir. Çalışmaların konuları anahtar kelimelerine göre atanmıştır; AVESİS ve YÖK'ten gelen yayınlardan anahtar kelimesine ulaşılamayanlarınki adlarına bakılarak elle verilmiştir.{" ORCID numarası " + v["orcid_kaynak"] + " alınmıştır." if v["orcid"] and not p.get("elle") else ""} Düzeltme için: <a href="mailto:{ILETISIM}">{ILETISIM}</a></p>"""
+<p class="aciklama-kisa akademi-not">{"Listeye elle eklenmiştir. " + ("Tanıtım, unvan" if p.get("tanitim") else "Unvan") + " ve kurum bilgisi " + e(p.get("kurum_kaynagi") or "kamuya açık kaynaklara") + " göre, makaleler ve başlıklar" if p.get("elle") else "Unvan ve kurum bilgisi YÖK Akademik kaydına, makaleler ve başlıklar"} DergiPark taramasına{" (" + tr_date(tarih) + ")" if tarih else ""}, ORCID kaydındaki DOI'li yayınlara ve AVESİS ya da YÖK Akademik sayfasına göredir. Çalışmaların konuları anahtar kelimelerine göre atanmıştır; AVESİS ve YÖK'ten gelen yayınlardan anahtar kelimesine ulaşılamayanlarınki adlarına bakılarak elle verilmiştir.{" ORCID numarası " + v["orcid_kaynak"] + " alınmıştır." if v["orcid"] and not p.get("elle") else ""} {DUZELTME_NOTU}</p>"""
     desc = f'{p["ad"]}, {p.get("unvan", "")}, {p.get("universite", "")}. Din felsefesi alanındaki makaleleri ve çalıştığı konular.'
     kisi = {"@type": "Person", "name": p["ad"], "url": akademi_url(s)}
     if p.get("unvan"):
@@ -5058,7 +5059,7 @@ def render_dergiler() -> str:
             f'Büyük rakam, derginin DergiPark\'ta yayımladığı din felsefesi makalelerini gösterir ({len(dergiler)} dergide toplam {toplam}). '
             f'Anahtar kelimelerinde din felsefesi geçen araştırma makaleleri ile Türkiye\'deki din felsefesi öğretim elemanlarının makaleleri birlikte sayılır. '
             f'Kitap tanıtımı ve çeviriler sayılmaz. '
-            f'Düzeltme ve dergi önerileri için: <a href="mailto:{ILETISIM}">{ILETISIM}</a></p></details>'
+            f'{DUZELTME_NOTU}</p></details>'
             f'<p class="secim-etiket">Ara ve süz</p>'
             f'<div class="d-arac"><label class="k-ara"><span>Ara</span><input type="search" id="dergi-ara" placeholder="Dergi, kurum ya da eski ad" autocomplete="off"></label>'
             f'<div class="tur-secici d-dizin-sec secim-kutu" role="group" aria-label="Dizin">{dizinler}</div></div>'

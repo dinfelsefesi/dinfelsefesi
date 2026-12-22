@@ -21,7 +21,6 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 MAKALELER = ROOT / "content" / "makaleler.json"
 ADAYLAR = ROOT / "content" / "adaylar.json"
-MAILTO = "dinfelsefesi@gmail.com"
 
 # Dergi adı -> ISSN listesi, anahtar kelime filtresi gerekip gerekmediği
 DERGILER = {
@@ -69,11 +68,11 @@ def tarih(item: dict) -> str:
 def sorgula(issn: str, baslangic: str) -> list[dict]:
     q = urllib.parse.urlencode({
         "filter": f"issn:{issn},from-pub-date:{baslangic},type:journal-article",
-        "rows": 100, "sort": "published", "order": "desc", "mailto": MAILTO,
+        "rows": 100, "sort": "published", "order": "desc",
     })
     req = urllib.request.Request(
         f"https://api.crossref.org/works?{q}",
-        headers={"User-Agent": f"dinfelsefesi-tarayici/1.0 (mailto:{MAILTO})"})
+        headers={"User-Agent": "dinfelsefesi-tarayici/1.0 (+https://dinfelsefesi.com.tr)"})
     for deneme in range(3):
         try:
             with urllib.request.urlopen(req, timeout=60) as r:

@@ -25,7 +25,7 @@ import yaml
 
 ROOT = Path(__file__).resolve().parent.parent
 VERI = ROOT / "data" / "orcid"
-UA = {"User-Agent": "dinfelsefesi.com.tr (dinfelsefesi@gmail.com)"}
+UA = {"User-Agent": "dinfelsefesi.com.tr (+https://dinfelsefesi.com.tr)"}
 ORCID_DESEN = re.compile(r"^\d{4}-\d{4}-\d{4}-\d{3}[\dX]$")
 
 

@@ -16,7 +16,7 @@ jobs:
     steps:
       - run: |
           mkdir out && cd out && git init -q && git checkout -q -b hata-ayiklama
-          curl -sSL --max-time 90 -A "dinfelsefesi.com.tr (dinfelsefesi@gmail.com)" -w "\nHTTP %{http_code} %{url_effective}\n" "$ADRES" -o sayfa.html > durum.txt 2>&1 || echo "curl hata kodu $?" >> durum.txt
+          curl -sSL --max-time 90 -A "dinfelsefesi.com.tr (+https://dinfelsefesi.com.tr)" -w "\nHTTP %{http_code} %{url_effective}\n" "$ADRES" -o sayfa.html > durum.txt 2>&1 || echo "curl hata kodu $?" >> durum.txt
           touch sayfa.html; cat durum.txt
           ls -la
           git config user.name "github-actions[bot]"; git config user.email "github-actions[bot]@users.noreply.github.com"

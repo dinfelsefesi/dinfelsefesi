@@ -29,7 +29,7 @@ jobs:
       - name: Kaydet
         run: |
           git config user.name "gunun-makalesi"
-          git config user.email "dinfelsefesi@gmail.com"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
           git add content/makaleler.json
           git diff --cached --quiet && exit 0
           git commit -m "Günün makalesi kuyruğu ($(date -u +%Y-%m-%d))"
