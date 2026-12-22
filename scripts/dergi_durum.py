@@ -31,7 +31,7 @@ import yaml
 ROOT = Path(__file__).resolve().parent.parent
 LISTE = ROOT / "data" / "dergiler" / "dergiler.yaml"
 DURUM = ROOT / "data" / "dergiler" / "durum.json"
-UA = {"User-Agent": "dinfelsefesi.com.tr dergi durumu (+https://dinfelsefesi.com.tr/dergiler/; dinfelsefesi@gmail.com)"}
+UA = {"User-Agent": "dinfelsefesi.com.tr dergi durumu (+https://dinfelsefesi.com.tr/dergiler/)"}
 BEKLEME = 1.5
 TR = timezone(timedelta(hours=3))
 

@@ -82,8 +82,7 @@ def openalex_ara(y: dict):
     f = "title.search:" + t
     if y["yil"]:
         f += f",publication_year:{int(y['yil']) - 1}-{int(y['yil']) + 1}"
-    govde = al("https://api.openalex.org/works?per-page=5&filter=" + urllib.parse.quote(f, safe=":,-") +
-               "&mailto=dinfelsefesi@gmail.com", deneme=2)
+    govde = al("https://api.openalex.org/works?per-page=5&filter=" + urllib.parse.quote(f, safe=":,-"), deneme=2)
     try:
         sonuc = json.loads(govde or "{}").get("results") or []
     except ValueError:
