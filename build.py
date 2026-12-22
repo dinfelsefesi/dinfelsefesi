@@ -85,8 +85,9 @@ TR_SIRA = {c: i for i, c in enumerate("aâbcçdefgğhıiîjklmnoöprsştuüûvyz
 
 
 def tr_anahtar(s: str):
+    """Türkçe alfabe sırası. Boşluk ve noktalama harflerden önce gelir: Ali Osman, Aliye'den; Nur Betül, Nurullah'tan öncedir."""
     s = (s or "").replace("İ", "i").replace("I", "ı").lower()
-    return [TR_SIRA.get(c, 100 + ord(c)) for c in s]
+    return [TR_SIRA[c] if c in TR_SIRA else -2 if c.isspace() else 100 + ord(c) if c.isalnum() else -1 for c in s]
 
 
 def tr_kucuk(s: str) -> str:
@@ -1170,6 +1171,18 @@ aside.yan .eser-ad{font-style:italic;font-weight:400}
 .icindekiler li.kume-ad:first-child{padding-top:0}
 h2.kume-ad{font-family:var(--display);font-style:italic;font-weight:500;font-size:1.15rem;color:var(--gold);margin:2rem 0 .7rem;padding-bottom:.25rem;border-bottom:1px solid var(--gold-logo)}
 h2.kume-ad:first-of-type{margin-top:1.2rem}
+.kume h2.kume-ad{margin-top:1.5rem}
+.kume .harita-kartlar.sabit{margin:.9rem 0}
+@media (min-width:761px){
+  .kume-tek .harita-kartlar.sabit{grid-template-columns:1fr}
+  .kume-tek .harita-kart{display:flex;align-items:stretch}
+  .kume-tek .hk-resim{flex:0 0 10.65rem;border-bottom:0;border-right:1px solid var(--rule)}
+  .kume-tek .harita-kartlar.sabit .hk-ad{align-self:center;font-size:1.35rem;padding:.5rem 1.4rem}
+}
+@media (min-width:1080px){
+  .kume-ikili{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.8rem}
+  .kume-ikili .harita-kartlar.sabit{grid-template-columns:repeat(3,minmax(0,1fr))}
+}
 @media (max-width:760px){
   html{font-size:100%}
   .acilis,.fis-duzen,.karsilama{grid-template-columns:1fr;gap:1.5rem}
@@ -1581,14 +1594,25 @@ BASLIK_RESIM = {
 
 
 def harita_html() -> str:
-    bolumler = []
+    """Başlık kartları, kümelere göre. Geniş ekranda satır altı sütundur: tek kartlı küme yatay bir banda dönüşür,
+    art arda gelen üçer kartlı iki küme aynı satırı paylaşır. Telefonda kümeler alt alta, kartlar iki sütundur."""
+    kumeler = []
     for kad, ks in kumeli_basliklar():
         kartlar = "".join(
             f'<a class="harita-kart harita-gorsel" href="{fis_url("baslik", k)}">'
             f'<span class="hk-resim">{BASLIK_RESIM.get(k, "")}</span>'
             f'<span class="hk-ad">{e(FIS[("baslik", k)]["ad"])}</span></a>' for k in ks)
-        bolumler.append(f'<h2 class="kume-ad">{e(kad)}</h2><div class="harita-kartlar sabit">{kartlar}</div>')
-    return "".join(bolumler)
+        kumeler.append((len(ks), f'<section class="kume{" kume-tek" if len(ks) == 1 else ""}"><h2 class="kume-ad">{e(kad)}</h2>'
+                                 f'<div class="harita-kartlar sabit">{kartlar}</div></section>'))
+    out, i = [], 0
+    while i < len(kumeler):
+        if kumeler[i][0] == 3 and i + 1 < len(kumeler) and kumeler[i + 1][0] == 3:
+            out.append(f'<div class="kume-ikili">{kumeler[i][1]}{kumeler[i + 1][1]}</div>')
+            i += 2
+        else:
+            out.append(kumeler[i][1])
+            i += 1
+    return "".join(out)
 
 
 def harita_kartlari(anas, en_cok) -> str:
@@ -5452,10 +5476,14 @@ def ana_notlar_html(items) -> str:
         """Liste kutunun içinde kayar (ince çubuk, altta solma); kutular eşit boyda kalır."""
         return f'<div class="gn-kaydir"><ul class="gn-liste">{"".join(lis)}</ul></div>'
     tb = tebrikler()
-    t_lis = [
-        f'<li><a href="{akademi_url(slugify(x["ad"]))}">{e(x["ad"])}</a> '
-        + ("doktorasını tamamladı" if x["unvan"] == "doktora" else e(UNVAN_ADI[x["unvan"]]))
-        + f'<span class="gn-alt">{e(x["tez_univ"] if x["unvan"] == "doktora" else (x["p"].get("universite") or ""))}</span></li>' for x in tb[:30]]
+    # Üst satırda yalnız ad, alt satırda yeni unvan ve kurum durur; unvanların hepsi aynı biçimde yazılır.
+    olay = {"Prof. Dr.": "Profesör oldu", "Doç. Dr.": "Doçent oldu", "Dr. Öğr. Üyesi": "Doktor öğretim üyesi oldu",
+            "Öğr. Gör.": "Öğretim görevlisi oldu", "doktora": "Doktorasını tamamladı"}
+    t_lis = []
+    for x in tb[:30]:
+        kurum = x["tez_univ"] if x["unvan"] == "doktora" else x["p"].get("universite")
+        alt_ = " · ".join(filter(None, [olay.get(x["unvan"]) or UNVAN_ADI[x["unvan"]], kurum]))
+        t_lis.append(f'<li><a href="{akademi_url(slugify(x["ad"]))}">{e(x["ad"])}</a><span class="gn-alt">{e(alt_)}</span></li>')
     satir = acilir_liste(t_lis, ne="tebrik") if t_lis else ""
     tebrik = (f'<h3>Tebrikler <span class="gn-ay">{bugun_.year}</span></h3>{satir}'
               if satir
