@@ -1641,6 +1641,29 @@
   "gun": "2027-01-01"
  },
  {
+  "date": "2024-12-31",
+  "title_tr": "Kötü-Tanrı İtirazı",
+  "title_en": "The Evil-God Challenge",
+  "lang": "tr",
+  "authors": "Aykut Alper Yılmaz",
+  "journal": "Kader",
+  "year": "2024",
+  "doi": "",
+  "url": "https://dergipark.org.tr/en/pub/kaderdergi/article/1543298",
+  "open_access": "evet",
+  "lead": "Muhtemelen her teist, Tanrı’nın iyi bir varlık olduğu konusunda hemfikirdir.",
+  "summary_tr": "Muhtemelen her teist, Tanrı’nın iyi bir varlık olduğu konusunda hemfikirdir. Ancak kimilerine göre, Tanrı’nın iyi olduğu iddiası delilsiz bir varsayımdan ibarettir. Ne Tanrı’nın varlığına ilişkin argümanlar ne de başka gerekçeler, Tanrı varsa bile O’nun iyi olduğu sonucuna rasyonel bir yolla ulaşmak için yeterli değildir. Hatta bazı ateistlere göre, kötü bir tanrıya inanmak da iyi bir tanrıya inanmak kadar makuldür. Stephen Law, bu noktadan hareketle teizme karşı bir argüman geliştirir. İyi veya kötü tanrıya inanmak aynı oranda makulse, bunlardan birinin saçma olması durumunda diğeri de saçma olmalıdır. Çünkü her iki tanrı anlayışı da aynı ya da benzer argümanlarla desteklenebilir.\n\nÖrneğin, kozmolojik argüman veya tasarım kanıtı, iyi bir tanrının varlığını kanıtlamak için kullanılabileceği gibi, kötü bir tanrının varlığına delil olarak da kullanılabilir. Benzer şekilde, eğer dünyadaki iyiliklerden hareketle Tanrı’nın kötü olamayacağı iddia edilirse, dünyadaki kötülüklerden yola çıkarak O’nun iyi olamayacağı da iddia edilebilir. Kötülük probleminin hâlâ tartışmalı olduğu göz önünde bulundurulursa, evrenden hareketle Tanrı’nın iyi olduğu henüz ikna edici bir biçimde gösterilememiştir. Kısacası, iyi tanrı için geçerli olan argümanlar benzer şekilde kötü tanrı için de kurgulanabilir. Law, benzer argümanlarla desteklenen iki tezin aynı ölçüde rasyonel olması gerektiği iddiasını “simetri tezi” olarak adlandırır.\n\nO, kötü tanrı fikrini kimsenin makul bulmayacağını, bir diğer ifadeyle bu fikrin saçma olduğunu öne sürer. Dolayısıyla, onun simetriği olan ve benzer argümanlardan beslenen iyi tanrı fikri de makul görülemez. Bu argüman, Law’un isimlendirmesiyle, kötü tanrı itirazı (the evil-god challenge) olarak bilinir. Law’dan sonra da birçok düşünür tarafından geliştirilerek teizme karşı kullanılan bu itiraz, özellikle son on beş yılda din felsefesinin önemli meselelerinden biri hâline gelmiştir. Bu çalışmada, kötü tanrı itirazına karşı geliştirilen çeşitli çözümleri değerlendireceğim ve onun teizm açısından kayda değer bir sorun teşkil etmediğini öne süreceğim.\n\nKötü tanrı itirazına yönelik burada ele alınacak çözüm önerilerini ana hatlarıyla sıralarsam; öncelikle iyi ve kötü tanrı inançlarının simetrik olduğu iddiasını tartışmaya açarak, dünyadaki düzenin kötü bir tanrıya işaret etmediğini öne süreceğim. Ardından, bir simetriden bahsedilecek olsa bile kötü-tanrı fikrinin saçma olmadığını, dolayısıyla simetriği olan iyi-tanrı anlayışının da bir çırpıda reddedilemeyeceğini iddia edeceğim. Son olarak, iyi-tanrı fikrinin temel inanç (basic belief) olabileceğini, ancak kötü-tanrı inancı için aynı durumun geçerli olmadığını savunacağım.",
+  "why_tr": "",
+  "tags": [
+   "Kötü-Tanrı itirazı",
+   "Tanrı",
+   "Teizm",
+   "İlahi sıfatlar"
+  ],
+  "otomatik": true,
+  "gun": "2027-01-02"
+ },
+ {
   "date": "2024-06-30",
   "title_tr": "Mâtürîdî'de Ahlaki Mükellefiyet ve Tabiî Hukuk",
   "title_en": "Moral Obligation and Natural Law in al-Māturīdī",
@@ -1659,7 +1682,7 @@
    "tabiî hukuk",
    "vahiy ve akıl"
   ],
-  "gun": "2027-01-02",
+  "gun": "2027-01-03",
   "lang": "tr"
  }
 ]
