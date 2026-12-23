@@ -1879,7 +1879,7 @@ def render_fis(tur, k) -> str:
 def render_dizin(tur) -> str:
     kimlikler = sorted([k for (t, k) in FIS if t == tur], key=lambda k: tr_anahtar(ad(tur, FIS[(tur, k)])))
     basliklar = {"terim": ("Terimler", "Din felsefesi terimlerinin Türkçe ve İngilizce karşılıkları, kısa tanımları ve bağlantıları."),
-                 "kisi": ("Kişiler", "Türkiye akademisinde ve uluslararası literatürde din felsefesi alanında çalışan düşünürler ve araştırmacılar."),
+                 "kisi": ("Din Felsefesi Akademisyenleri", "Türkiye akademisinde ve uluslararası literatürde din felsefesi alanında çalışan düşünürler ve araştırmacılar."),
                  "eser": ("Eserler", "Din felsefesinin temel kitap ve makaleleri, Türkçe çevirileri ve düzeyleriyle.")}[tur]
     satirlar, son_harf = [], ""
     for k in kimlikler:
@@ -2755,13 +2755,13 @@ def render_harita() -> str:
         ("sayilar", "Sayılarla alan", "Yıllara göre yayın ve tez sayıları, en çok yayın yapılan dergiler ve en çok tez verilen üniversiteler."),
     ]
     url = {k: u for k, _, u in HARITA_BOLUMLER}
-    body = ('<h1>Harita</h1>'
+    body = ('<h1>Din Felsefesi Alan Haritası</h1>'
             '<details class="acik-not"><summary>Açıklamayı oku</summary><p class="aciklama-kisa">Türkiye\'deki din felsefesi literatürüne dört açıdan bakış: ilişkiler, zaman içindeki seyir, sık kullanılan kelimeler ve sayılar. '
             'Hepsi sitede listelenen eserlere ve tezlere dayanır.</p></details>'
             '<div class="harita-kartlar">'
             + "".join(f'<a class="harita-kart harita-gorsel" href="{SITE_URL}{url[k]}" title="{e(t)}"><span class="hk-resim">{HARITA_RESIM[k]}</span><span class="hk-ad">{e(a)}</span></a>'
                       for k, a, t in kartlar) + '</div>')
-    return page(f"Harita · {SITE_NAME}", body, "harita", canonical=f"{SITE_URL}/harita/",
+    return page("Din Felsefesi Alan Haritası", body, "harita", canonical=f"{SITE_URL}/harita/",
                 desc="Türkiye'deki din felsefesi literatürünün haritası: ilişki ağı, kavram tarihi, kelime bulutu ve sayılar.")
 
 
@@ -2906,7 +2906,7 @@ def render_tezler() -> str:
     siralama = ('<div class="eser-sirala" role="group" aria-label="Sıralama"><span>Sırala</span>'
                 + "".join(f'<button type="button" class="sirala" data-alan="{k}" aria-sort="none">{a}<span class="ok" aria-hidden="true"></span></button>'
                           for k, a in [("yil", "Yıl"), ("danisman", "Danışman"), ("ad", "Tez adı")]) + '</div>')
-    body = (f'<h1>Tezler</h1>'
+    body = (f'<h1>Din Felsefesi Tezleri</h1>'
             f'<details class="acik-not"><summary>Açıklamayı oku</summary><p class="aciklama-kisa">Listedeki akademisyenlerin danışmanlığını yaptığı ya da yürüttüğü yüksek lisans ve doktora tezleri. '
             f'Kayıtlar, akademisyenlerin YÖK Akademik profillerinde yer alan yönetilen tezler listesinden alınmış ve YÖK Ulusal Tez Merkezi kayıtlarıyla karşılaştırılmıştır. '
             f'Öğrenci adları yazılmaz. Danışman adıyla ya da tez adında geçen bir kelimeyle arama yapılabilir. '
@@ -3021,7 +3021,7 @@ def render_eserler() -> str:
                 + "".join(f'<button type="button" class="sirala" data-alan="{k}" aria-sort="none">{a}<span class="ok" aria-hidden="true"></span></button>'
                           for k, a in [("yil", "Yıl"), ("yazar", "Yazar"), ("ad", "Eser adı")]) + '</div>')
     tarih = dp_tarama_tarihi()
-    body = (f'<h1>Eserler</h1>'
+    body = (f'<h1>Din Felsefesi Eserleri</h1>'
             f'<details class="acik-not"><summary>Açıklamayı oku</summary><p class="aciklama-kisa">Türkiye akademisindeki din felsefecilerinin eserleri ile Türkiye\'de yayımlanan din felsefesi çalışmaları. '
             f'Liste, sitede fişi bulunan eserlerden, DergiPark\'ta anahtar kelimelerinde din felsefesi geçen makalelerden, hocaların ORCID kayıtlarındaki DOI\'li çalışmalardan '
             f've AVESİS ya da YÖK Akademik sayfalarında yer alıp konusu açıkça bir başlığa giren yayınlardan oluşur. '
@@ -5051,7 +5051,7 @@ def render_dergiler() -> str:
                           f'<span class="ok" aria-hidden="true"></span></button>'
                           for k, a in [("df", "Makale sayısı"), ("son5", "Son beş yıl"), ("sure", "Değerlendirme süresi"), ("ad", "Ad")])
                 + "</div>")
-    body = (f'<h1>Dergiler</h1>'
+    body = (f'<h1>Din Felsefesi Makalesi Yayımlayan Dergiler</h1>'
             f'<details class="acik-not"><summary>Açıklamayı oku</summary><p class="aciklama-kisa">Türkiye\'de din felsefesi makalesi yayımlayan dergiler. Her derginin dizinleri, yayın ayları, '
             f'makale gönderim durumu ve yayımladığı din felsefesi makaleleri bir arada gösterilir. Gönderim durumu, yayın modeli, ortalama süreler ve dizinler her akşam derginin DergiPark sayfasından okunur'
             f'{" (son okuma " + tr_date(tarama) + ")" if tarama else ""}. Dizin bilgisi derginin kendi beyanıdır. '
@@ -5072,7 +5072,7 @@ def render_dergiler() -> str:
             f'<ul class="d-liste">{satirlar}</ul><p class="giris d-bos" hidden>Seçime uyan dergi bulunamadı. Bir süzgeci kaldırmayı deneyin.</p>')
     gorsel = paylasim_gorseli("dergiler", "dinfelsefesi.com.tr", "Türkiye'de din felsefesi makalesi yayımlayan dergiler",
                               "Dizinler, yayın ayları, gönderim durumu ve makaleler")
-    return page("Türkiye'de Din Felsefesi Dergileri", body + DERGI_JS, "dergiler", canonical=f"{SITE_URL}/dergiler/",
+    return page("Din Felsefesi Makalesi Yayımlayan Dergiler", body + DERGI_JS, "dergiler", canonical=f"{SITE_URL}/dergiler/",
                 desc="Türkiye'de din felsefesi makalesi yayımlayan dergiler: dizinler, yayın ayları, gönderim durumu ve yayımlanan makaleler.",
                 gorsel=gorsel)
 
