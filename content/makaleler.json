@@ -1710,6 +1710,29 @@
   "gun": "2027-01-04"
  },
  {
+  "date": "2024-12-30",
+  "title_tr": "İbn Sînâ Metafiziğinde Tanrı’nın Varlığı Lehine Argümanlar: İlahi Basitlik ve Modal Çöküş Problemleri Bağlamında Bir Değerlendirme",
+  "title_en": "Arguments for the Existence of God in Ibn Sīnā’s Metaphysics: An Evaluation of the Problems of Divine Simplicity and Modal Collapse",
+  "lang": "en",
+  "authors": "Tugay Taşçı",
+  "journal": "Marifetname",
+  "year": "2024",
+  "doi": "",
+  "url": "https://dergipark.org.tr/en/pub/marifetname/article/1554592",
+  "open_access": "evet",
+  "lead": "Bu makale, Tanrı’nın varlığının ispatını İbn Sînâ’nın metafizik çerçevesi içinde, özellikle ilahî basitlik ve modal çöküş problemi kavramlarını ele alarak incelemektedir.",
+  "summary_tr": "Bu makale, Tanrı’nın varlığının ispatını İbn Sînâ’nın metafizik çerçevesi içinde, özellikle ilahî basitlik ve modal çöküş problemi kavramlarını ele alarak incelemektedir. Makale, İbn Sînâ’nın metafiziğinin Aristoteles’in metafizik anlayışından farklı bir pozisyonda olduğunu iddia etmektedir. Bunun yanında, İbn Sînâ’nın metafiziksel sorgulamasının dinamik bir doğası olduğu vurgulamaktadır. Ayrıca, İbn Sînâ’nın metafiziksel araştırmayı fizikalist ön kabullerin ötesinde yeniden tanımlama ve metafiziği diğer bilimsel disiplinler için temel olarak kurma konusundaki farklılığını vurgulamaktadır.\n\nİbn Sînâ’nın Tanrı’nın varlığı lehine argümanlarının, öncelikle zorunlu, mümkün ve imkânsızı kapsayan modalite formları ve burhânü’s-sıddıkîn olarak bilinen argümanı aracılığıyla açıklığa kavuşturulması yer almaktadır. Bu argümanlar, İbn Sînâ metafiziğinde Zorunlu Varlık’ta varlık ve mahiyet özdeşliği olduğu fikrinden yola çıkarak Kant’ın analitik-sentetik önerme ayrımı üzerinden eleştirilerine varlığın ontolojik temelini vurgulayarak karşı çıkar. Bununla birlikte, Zorunlu Varlık’taki varlık ve mahiyet özdeşliği iddiası, ilahi basitlik meselesini ve modal çöküş problemini ortaya çıkarır.\n\nSöz konusu probleme İbn Sînâ’nın genel ve özel varlık arasında yaptığı ayrım ve teşkîku’l-vücûd (varlığın derecelenmesi) teorisi üzerinden cevap verilmeye çalışılacaktır. Ayrıca, Frege’nin anlam ve referans arasındaki ayrımının tartışmayı daha da aydınlatabileceğini öne sürülmektedir. Sonuç bölümünde, İbn Sînâ’nın Tanrı'nın varlığına ilişkin argümanlarının önemli bir ikna gücü sergilediği, ancak aynı zamanda ilahi basitlik ve modal çöküşe ilişkin daha fazla sorgulamayı da beraberinde getirdiği öne sürülmektedir.\n\nBu temaların araştırılması, İbn Sînâ'nın metafiziğe katkılarının, çağdaş felsefi tartışmalarla ilişkisinin altını çizmekte ve bu katkıların, metafiziğin geleneksel Aristotelesçi veya Kartezyen yorumların ötesinde incelikli bir şekilde anlaşılmasını sağladığı savunulmaktadır.",
+  "why_tr": "",
+  "tags": [
+   "İbn Sînâ",
+   "Metafizik",
+   "Burhânü’s-Sıddıkîn",
+   "İlahi Basitlik"
+  ],
+  "otomatik": true,
+  "gun": "2027-01-05"
+ },
+ {
   "date": "2024-06-30",
   "title_tr": "Mâtürîdî'de Ahlaki Mükellefiyet ve Tabiî Hukuk",
   "title_en": "Moral Obligation and Natural Law in al-Māturīdī",
@@ -1728,7 +1751,7 @@
    "tabiî hukuk",
    "vahiy ve akıl"
   ],
-  "gun": "2027-01-05",
+  "gun": "2027-01-06",
   "lang": "tr"
  }
 ]
