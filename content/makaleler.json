@@ -1733,6 +1733,29 @@
   "gun": "2027-01-05"
  },
  {
+  "date": "2024-12-27",
+  "title_tr": "Onto-teoloji ve Kavramsal Putperestlik",
+  "title_en": "Onto-theology and Conceptual Idolatry",
+  "lang": "tr",
+  "authors": "Bilal Bekalp",
+  "journal": "Uludağ İlahiyat Dergisi",
+  "year": "2024",
+  "doi": "",
+  "url": "https://dergipark.org.tr/en/pub/uluid/article/1541164",
+  "open_access": "evet",
+  "lead": "Bu çalışma Fransız filozof Luc Marion’nun (1946-), Heidegger’in onto-teoloji kavramından hareketle metafiziğin hem Varlık hem de varolanlar arasındaki ilişkiyi nasıl düşündüğünü ve Tanrı’nın bu düşünceye nasıl dahil edildiğinden hareketle de…",
+  "summary_tr": "Bu çalışma Fransız filozof Luc Marion’nun (1946-), Heidegger’in onto-teoloji kavramından hareketle metafiziğin hem Varlık hem de varolanlar arasındaki ilişkiyi nasıl düşündüğünü ve Tanrı’nın bu düşünceye nasıl dahil edildiğinden hareketle de onto-teolojinin putperestlik içerdiği düşüncesinin haklılığını tartışmaktadır. Marion’a göre her ne kadar felsefe, Tanrı’yı en yüksek ya da mükemmel ve sonsuz varlık olarak ele almış olsa da tam da bu ele alış nedeniyle aslında putperestlik sınırları içine dahil olur. Ona göre bu, Skolastik düşünceden başlamak üzere Heidegger’e kadar süren ve Tanrı’yı metafiziksel bir tasavvur nesnesi olarak gören düşüncenin ortak özelliğidir.\n\nOnto-teoloji eleştirisini Hiedegger’den alan Marion, buna rağmen onun da Varlık söz konusu olduğunda putperest bir çizgide kaldığını iddia eder. Varlık, bir varolan aracılığıyla düşünülür ve bu da ontolojik farkı) ifade eder. Marion bu farkın görmezden gelindiğini ifade ederken, Tanrı’nın ölümünün bu durumda bir fırsat yarattığını söyler. Bu da Tanrı’nın onto-teolojik ve putperest eğiliminin ortaya çıkması anlamına gelmektedir. Onto-teoloji eleştirisini Nietzsche ve Heidegger gibi düşünürler üzerinden temellendiren Marion, onto-teolojinin ve putperest eğilimin nedenleri açıklayarak, bundan nasıl kaçınılabileceğine yönelik kendi alternatifini sunmaktadır.",
+  "why_tr": "",
+  "tags": [
+   "Teoloji",
+   "Causa Sui",
+   "Put",
+   "Tanrı'nın Ölümü"
+  ],
+  "otomatik": true,
+  "gun": "2027-01-06"
+ },
+ {
   "date": "2024-06-30",
   "title_tr": "Mâtürîdî'de Ahlaki Mükellefiyet ve Tabiî Hukuk",
   "title_en": "Moral Obligation and Natural Law in al-Māturīdī",
@@ -1751,7 +1774,7 @@
    "tabiî hukuk",
    "vahiy ve akıl"
   ],
-  "gun": "2027-01-06",
+  "gun": "2027-01-07",
   "lang": "tr"
  }
 ]
