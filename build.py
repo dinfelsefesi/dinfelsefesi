@@ -1190,6 +1190,7 @@ h2.kume-ad:first-of-type{margin-top:1.2rem}
   .okuma{padding:1.4rem 1.2rem}
   .karsilama h1{font-size:2.05rem}
   h1{font-size:1.85rem}
+  h1:has(+ details.acik-not){font-size:min(1.85rem,6.4vw)}  /* bölüm sayfalarının başlığı telefonda tek satır */
   aside.yan{border-left:0;border-top:1px solid var(--gold);padding:1rem 0 0}
   .acilis h1{font-size:2rem}
   aside.yan{position:static}
@@ -1780,7 +1781,8 @@ def baslik_halkasi() -> str:
         orta = (TR + c * TD + sqrt(tr_ * tr_ - TD * TD * s * s)) / 2
         x, y = f"{TX + orta * s:.1f}", f"{TY - orta * c:.1f}"
         ozet = re.split(r"(?<=\.)\s", " ".join(str(FIS[("baslik", k)].get("ozet") or "").split()))[0]
-        return (f'<a class="hd" aria-label="{ad_(k)}" data-ozet="{e(ozet)}" href="{fis_url("baslik", k)}">'
+        kesme = lambda t: t.replace("&#x27;", "’")  # öznitelikteki kesme işareti de sayfadaki gibi kıvrık olsun
+        return (f'<a class="hd" aria-label="{kesme(ad_(k))}" data-ozet="{kesme(e(ozet))}" href="{fis_url("baslik", k)}">'
                 f'<circle class="hb" cx="{x}" cy="{y}" r="20"/><circle class="hk" cx="{x}" cy="{y}" r="{8 if k == HALKA_ALT else 6}"/></a>')
 
     kucukler = ("".join(kucuk(k, -(24 + i * 22)) for i, k in enumerate(sol)) + kucuk(HALKA_ALT, 180)
@@ -1980,15 +1982,13 @@ def render_dizin(tur) -> str:
     elif not kimlikler:
         icerik = '<p class="giris">Henüz fiş eklenmedi.</p>'
     say = "" if tur == "kisi" else f' <span class="say">{len(kimlikler)} fiş</span>'
-    giris = f'<p class="giris">{e(KISI_GIRIS)}</p>' if tur == "kisi" and KISI_GIRIS else ""
-    body = f'<h1>{basliklar[0]}</h1>{giris}<details class="acik-not"><summary>Açıklamayı oku</summary><p class="aciklama-kisa">{basliklar[1]}{say}{" " + KISI_ACIKLAMA if tur == "kisi" else ""}</p></details>{icerik}'
+    body = f'<h1>{basliklar[0]}</h1><details class="acik-not"><summary>Açıklamayı oku</summary><p class="aciklama-kisa">{basliklar[1]}{say}{" " + KISI_ACIKLAMA if tur == "kisi" else ""}</p></details>{icerik}'
     if tur == "kisi":
         return page("Türkiye'de Din Felsefesi Akademisyenleri", body, KLASOR[tur], canonical=f"{SITE_URL}/{KLASOR[tur]}/",
                     desc=f"Türkiye'deki üniversitelerde din felsefesi alanında çalışan {KISI_SAYI} akademisyenin listesi. Unvan, üniversite, fakülte, yayınlar ve çalışma konuları.")
     return page(f"{basliklar[0]} · {SITE_NAME}", body, KLASOR[tur], canonical=f"{SITE_URL}/{KLASOR[tur]}/")
 
 KISI_ACIKLAMA = ""
-KISI_GIRIS = ""
 KISI_SAYI = 0
 KAPSAM = [("turkiye", "Türkiye akademisi"), ("uluslararasi", "Uluslararası akademi")]
 YOK_PROFIL = "https://akademik.yok.gov.tr/academician-details?authorGuidId="
@@ -2016,13 +2016,11 @@ def turkiye_listesi() -> tuple[str, int]:
                         f'<td data-etiket="Üniversite">{e(p.get("universite"))}</td>'
                         f'<td data-etiket="Fakülte">{e(p.get("fakulte"))}</td></tr>')
     tarih = tr_date(str(veri.get("tarih"))) if veri.get("tarih") else ""
-    global KISI_ACIKLAMA, KISI_GIRIS, KISI_SAYI
+    global KISI_ACIKLAMA, KISI_SAYI
     n_uni = len({p.get("universite") for p in kisiler if p.get("universite")})
     KISI_SAYI = len(kisiler)
-    KISI_GIRIS = (f"Bu sayfada Türkiye'deki üniversitelerde din felsefesi alanında çalışan {len(kisiler)} akademisyen yer alıyor. "
-                  f"Akademisyenler {n_uni} farklı üniversitede görev yapıyor. Her birinin sayfasında unvanı, bağlı olduğu fakülte, "
-                  f"din felsefesi alanındaki yayınları ve çalıştığı konular bulunuyor.")
-    KISI_ACIKLAMA = (f'Türkiye\'deki üniversitelerde din felsefesi alanında çalışan öğretim elemanları. '
+    KISI_ACIKLAMA = (f'Türkiye akademisi listesinde {n_uni} üniversiteden {len(kisiler)} akademisyen yer alır; her birinin sayfasında unvanı, '
+           f'fakültesi, din felsefesi alanındaki yayınları ve çalıştığı konular bulunur. '
            f'Liste, YÖK Akademik\'te bilim alanı olarak İlahiyat Temel Alanı\'nda Din Felsefesi\'ni işaretlemiş akademisyenler ile '
            f'İlahiyat Temel Alanı\'nda Felsefe ve Din Bilimleri ya da Sosyal, Beşeri ve İdari Bilimler Temel Alanı\'nda Felsefe alanında '
            f'ilk anahtar kelimesi Din Felsefesi olan akademisyenlerden oluşmaktadır'
@@ -5592,7 +5590,6 @@ def render_ana(items) -> str:
     body = f"""
 <section class="pano-ust">
   <h1>Din felsefesi için Türkçe başvuru kaynağı</h1>
-  <p>Din felsefesinin temel problemleri okuma metinleriyle, terimler, düşünürler ve eserler de bu metinlere bağlı fişlerle sunulur.</p>
   <p class="durum-satiri">{len(ana_basliklar())} başlık · {say["terim"]} terim · {say["kisi"]} düşünür · {say["eser"]} eser · {tr_say} akademisyen</p>
   <details class="acik-not"><summary>Açıklamayı oku</summary>
   <p class="aciklama-kisa">Din felsefesinin temel problemleri birer okuma metniyle ele alınır, terimler, düşünürler ve eserler de bu metinlere bağlı fişlerle sunulur. Sitede ayrıca Türkiye'deki <a href="{SITE_URL}/kisiler/">din felsefesi akademisyenlerinin</a> listesi, din felsefesi makalesi yayımlayan <a href="{SITE_URL}/dergiler/">dergiler</a> ve DergiPark'ta yayımlanmış <a href="{SITE_URL}/eserler/">çalışmalar</a> yer alır. <a href="{SITE_URL}/gunun-makalesi/">Günün makalesi</a> bölümünde her gün bir makale, kendi özetine dayanan kısa bir tanıtımla öne çıkarılır. {durum}</p></details>
