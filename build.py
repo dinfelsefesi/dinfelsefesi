@@ -564,8 +564,8 @@ table.kisiler tbody tr:target{background:var(--accent-soft)}
 .tr-makaleler .m-liste a:hover{color:var(--accent);text-decoration:underline}
 .tr-makaleler h3{font-family:var(--display);font-style:italic;font-weight:500;color:var(--gold);font-size:1.1rem;margin:1.2rem 0 .2rem}
 .m-hepsi{margin:.3rem 0 0;font-size:.95rem}
-.tr-makaleler h2 a{color:inherit;text-decoration-color:var(--gold-logo)}
-.tr-makaleler h2 a:hover{color:var(--accent)}
+.bk-alt{display:grid;justify-items:start;gap:.45rem;margin-top:2rem;padding-top:.9rem;border-top:1px solid var(--rule);font-family:var(--sans);font-size:.9rem}
+.bk-alt a{text-decoration-color:var(--gold-logo)}
 /* Eserler sayfası: açılır yazar listesi, konu kutusuyla aynı görünümde */
 .yz-kutu{margin:0 0 .4rem}
 .yz-kutu summary{position:relative;max-width:26rem;list-style:none;cursor:pointer;font-family:var(--sans);font-size:.92rem;line-height:1.5;color:var(--ink);background:#fff;border:1px solid #c8cdd5;border-radius:4px;padding:.5rem 2.4rem .5rem .75rem}
@@ -1731,9 +1731,10 @@ def render_baslik(k) -> str:
   </div>
 </section>
 <div class="fis-duzen">
-  <div class="metin">{giris}{icindekiler}{metin}{f'<h2>Tartışma soruları</h2><ol class="sorular">{sorular}</ol>' if sorular else ''}{baslik_makaleleri(k)}{baslik_calisanlari(k)}</div>
+  <div class="metin">{giris}{icindekiler}{metin}{f'<h2>Tartışma soruları</h2><ol class="sorular">{sorular}</ol>' if sorular else ''}</div>
   <aside class="yan">{yan or '<h2>Fişler</h2><p>Henüz fiş yok.</p>'}<a class="ag-git" href="{ag_adresi('baslik', k)}">Bu başlığın ağı →</a></aside>
-</div>"""
+</div>
+{baslik_makaleleri(k)}"""
     gorsel = paylasim_gorseli(f"baslik-{k}", "Başlık", h["ad"], "")
     jl = {"@type": "Article" if h.get("_govde") else "WebPage", "headline": h["ad"], "name": h["ad"],
           "description": h.get("ozet") or "", "url": fis_url("baslik", k), "inLanguage": "tr",
@@ -2176,10 +2177,20 @@ def konu_yazarlari(k) -> Counter:
     """Bir başlıkta eseri olan akademisyenler ve eser sayıları. Eserler sayfasındaki Yazar süzgeciyle aynı veriden
     sayılır; başlık sayfasındaki sayı ile o sayfadaki sayı böylece birbirini tutar."""
     if not _KONU_YAZAR:
-        for o in eser_ogeleri():
+        for o in eser_ogeleri_():
             for b in o["konu"]:
                 _KONU_YAZAR.setdefault(b, Counter()).update(o["uye"])
     return _KONU_YAZAR.get(k, Counter())
+
+
+_ESER_OGELERI = []
+
+
+def eser_ogeleri_() -> list:
+    """eser_ogeleri() sonucunu bir kez hesaplayıp saklar; başlık sayfaları aynı listeyi yeniden kurmaz."""
+    if not _ESER_OGELERI:
+        _ESER_OGELERI.extend(eser_ogeleri())
+    return _ESER_OGELERI
 
 
 def eser_ogeleri() -> list:
@@ -4056,35 +4067,21 @@ def dp_yazar_sayilari() -> dict:
 
 def dp_kunye(m, yazar_bag=True) -> str:
     yazar = ", ".join(akademisyen_bag(y) if yazar_bag else e(y) for y in m["yazarlar"])
-    dergi = f'<i class="dergi-ad">{e(m["dergi"])}</i>' + (f", {e(m['cilt_sayi'])}" if m["cilt_sayi"] else "")
+    dergi = ", ".join(x for x in (f'<i class="dergi-ad">{e(m["dergi"])}</i>' if m["dergi"] else "", e(m["cilt_sayi"] or "")) if x)
     return yazar, dergi
 
 
 def baslik_makaleleri(k) -> str:
-    """Başlık sayfasındaki Türkçe makaleler bölümü: en yeni beş makale ve listenin tamamına bağlantı."""
-    veri = dp_veri()
-    hedef = soy(k)
-    ms = [m for m in veri if set(m["konular"]) & hedef]
-    tc = [m for m in veri if m["tur"] and set(m["ilgili"]) & hedef]
-    if not ms and not tc:
+    """Başlık sayfasının en altındaki iki bağlantı: konunun eserleri ve bu konuda eseri olan akademisyenler."""
+    satirlar = []
+    if any(k in o["konu"] for o in eser_ogeleri_()):
+        satirlar.append(("", "Türkiye akademisinden çalışmalar"))
+    if konu_yazarlari(k):
+        satirlar.append(("&amp;gor=yazar", "Türkiye'de bu konuda çalışanlar"))
+    if not satirlar:
         return ""
-
-    def satir(m):
-        yazar, dergi = dp_kunye(m)
-        tur = f' <span class="m-tur">{e(DP_TUR_AD[m["tur"]])}</span>' if m["tur"] else ""
-        tur += kaynak_isareti(m)
-        return ("<li>" + eser_adi(m["baglanti"], m["baslik"], "") + f'{tur}'
-                f'<span class="m-dergi">{yazar} · {dergi}, {e(m["yil"])}</span></li>')
-    baslik_ = "Türkiye akademisinden çalışmalar"
-    if ms:  # başlığın kendisi listenin tamamına götürür
-        baslik_ = (f'<a href="{SITE_URL}/eserler/?konu={k}" title="Bu başlıktaki bütün eserler ({len(ms)} çalışma)">{baslik_} '
-                   '<span aria-hidden="true">→</span></a>')
-    out = f'<section class="tr-makaleler"><h2>{baslik_}</h2>'
-    if ms:
-        out += f'<ul class="m-liste">{"".join(satir(m) for m in ms[:5])}</ul>'
-    if tc:
-        out += f'<h3>Kitap tanıtımları ve çeviriler</h3><ul class="m-liste">{"".join(satir(m) for m in tc)}</ul>'
-    return out + '</section>'
+    return ('<nav class="bk-alt" aria-label="Türkiye akademisi">'
+            + "".join(f'<a href="{SITE_URL}/eserler/?konu={k}{ek}">{ad_} <span aria-hidden="true">→</span></a>' for ek, ad_ in satirlar) + '</nav>')
 
 
 
@@ -4179,21 +4176,6 @@ def akademisyen_bag(ad_: str) -> str:
     if v and ad_anahtari(v["p"]["ad"]) == ad_anahtari(ad_):
         return f'<a href="{akademi_url(s)}">{e(ad_)}</a>'
     return e(ad_)
-
-
-def baslik_calisanlari(k) -> str:
-    """Başlık sayfasındaki 'Türkiye'de bu konuda çalışanlar' bölümü. Başlığı, Eserler sayfasındaki yazar listesine götürür."""
-    say = [(n, s, akademi_verisi()[s]) for s, n in konu_yazarlari(k).items()]
-    if not say:
-        return ""
-    say.sort(key=lambda x: (-x[0], tr_anahtar(x[2]["p"]["ad"])))
-    def oge(n, s, v):
-        return f'<li><a href="{akademi_url(s)}">{e(v["p"]["ad"])}</a> <span class="say">{n}</span></li>'
-    ILK = 12  # ilk 12 kişi görünür; tam liste Eserler sayfasındaki Yazar kısmındadır
-    ust = "".join(oge(*x) for x in say[:ILK])
-    return (f'<section class="calisanlar tr-makaleler"><h2><a href="{SITE_URL}/eserler/?konu={k}&amp;gor=yazar" title="Bu konuda eseri olan {len(say)} akademisyen">'
-            f'Türkiye\'de bu konuda çalışanlar <span aria-hidden="true">→</span></a></h2>'
-            f'<ul class="calisan-liste">{ust}</ul></section>')
 
 
 ORCID_TUR = {"journal-article": "Makale", "book": "Kitap", "book-chapter": "Kitap bölümü", "conference-paper": "Bildiri",
