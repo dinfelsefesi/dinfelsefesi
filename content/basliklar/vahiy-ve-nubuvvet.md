@@ -2,7 +2,7 @@
 tur: baslik
 kimlik: vahiy-ve-nubuvvet
 ad: Vahiy ve Nübüvvet
-ingilizce: Revelation and prophecy
+ingilizce: "Revelation and prophecy"
 diger_adlari: [Vahiy ve peygamberlik]
 sira: 8
 ust_baslik: ''

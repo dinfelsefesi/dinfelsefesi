@@ -2,6 +2,7 @@
 tur: baslik
 kimlik: olum-ve-otesi
 ad: Ölüm ve Ötesi
+ingilizce: "Death and the afterlife"
 sira: 13
 ust_baslik: ''
 kume: insan-deger

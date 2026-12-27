@@ -1664,14 +1664,11 @@ def render_baslik(k) -> str:
     ])
     sorular = "".join(f"<li>{satir_ici(s)}</li>" for s in liste(h.get("tartisma_sorulari")))
     metin = govde(h["_govde"], ("baslik", k))
-    if not metin:
-        metin = ('<p class="giris">Başlığın tanıtım metni henüz yazılmadı. '
-                 'Başlığa bağlı fişler yandaki listede yer almaktadır.</p>' if b else
-                 '<p class="giris">Bu başlık için henüz fiş eklenmedi.</p>')
+    # Okuma metni olmayan başlıkta "henüz yazılmadı" gibi bir not gösterilmez; sayfa tanım ve çalışmalarla açılır.
     ust_k = h.get("ust_baslik")
     kv_tur = ("Alt başlık · " + e(FIS[("baslik", ust_k)]["ad"])) if ust_k and ("baslik", ust_k) in FIS else "Ana başlık"
-    kv_kars = "<br>".join(x for x in [("İng. " + e(h["ingilizce"])) if h.get("ingilizce") else "",
-                                      ("Diğer adı: " + ", ".join(e(str(a)) for a in liste(h.get("diger_adlari")))) if liste(h.get("diger_adlari")) else ""] if x)
+    # Künye bütün başlıklarda aynıdır: tür, Türkçe ad, italik İngilizce karşılık, son güncelleme.
+    kv_kars = f'<em lang="en">{e(h["ingilizce"])}</em>' if h.get("ingilizce") else ""
     kv_resim = (f'<div class="kv-monogram kv-resim" aria-hidden="true">{BASLIK_RESIM[k]}</div>' if k in BASLIK_RESIM
                 else f'<div class="kv-monogram" aria-hidden="true">{e(bas_harfler(h["ad"]))}</div>')
     body = f"""
@@ -1680,9 +1677,8 @@ def render_baslik(k) -> str:
   {kv_resim}
   <div class="kv-govde">
     <p class="kv-unvan">{kv_tur}</p>
-    <h1>{e(h['ad'])}{taslak_etiketi(h)}</h1>
+    <h1>{e(h['ad'])}</h1>
     {f'<p class="kv-kurum">{kv_kars}</p>' if kv_kars else ''}
-    <p class="kv-bag"><span>{sayim_metni(b)}</span></p>
     {f'<p class="kv-guncel">Son güncelleme: {tr_date(str(h["guncelleme"]))}</p>' if h.get("guncelleme") else ''}
   </div>
 </section>

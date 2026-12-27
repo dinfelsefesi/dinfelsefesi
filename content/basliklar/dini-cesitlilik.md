@@ -2,6 +2,7 @@
 tur: baslik
 kimlik: dini-cesitlilik
 ad: Dinî Çeşitlilik
+ingilizce: "Religious diversity"
 sira: 16
 ust_baslik: ''
 kume: din-bilim-kultur

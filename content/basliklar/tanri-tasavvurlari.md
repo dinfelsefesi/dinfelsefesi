@@ -2,6 +2,7 @@
 tur: baslik
 kimlik: tanri-tasavvurlari
 ad: Tanrı Tasavvurları
+ingilizce: "Concepts of God"
 sira: 2
 ust_baslik: ''
 kume: tanri

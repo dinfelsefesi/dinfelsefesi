@@ -2,6 +2,7 @@
 tur: baslik
 kimlik: dini-tecrube
 ad: Dinî Tecrübe
+ingilizce: "Religious experience"
 sira: 9
 ust_baslik: ''
 kume: bilgi-dil

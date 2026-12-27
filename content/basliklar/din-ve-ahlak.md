@@ -2,6 +2,7 @@
 tur: baslik
 kimlik: din-ve-ahlak
 ad: Din ve Ahlak
+ingilizce: "Religion and morality"
 sira: 12
 ust_baslik: ''
 kume: insan-deger

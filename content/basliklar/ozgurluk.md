@@ -2,6 +2,7 @@
 tur: baslik
 kimlik: ozgurluk
 ad: Özgürlük
+ingilizce: "Human freedom"
 sira: 1
 ust_baslik: 'insan-tasavvurlari'
 ozet: İnsanın özgür iradesi ile Tanrı'nın bilgisi, kudreti ve takdiri arasındaki ilişki.

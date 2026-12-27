@@ -2,6 +2,7 @@
 tur: baslik
 kimlik: dini-pratik
 ad: Dinî Pratik
+ingilizce: "Religious practice"
 sira: 17
 ust_baslik: ''
 kume: din-bilim-kultur

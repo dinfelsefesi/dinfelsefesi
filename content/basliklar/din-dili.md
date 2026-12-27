@@ -2,6 +2,7 @@
 tur: baslik
 kimlik: din-dili
 ad: Din Dili
+ingilizce: "Religious language"
 sira: 10
 ust_baslik: ''
 kume: bilgi-dil

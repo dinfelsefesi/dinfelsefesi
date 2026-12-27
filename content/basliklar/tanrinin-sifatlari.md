@@ -2,6 +2,7 @@
 tur: baslik
 kimlik: tanrinin-sifatlari
 ad: Tanrı'nın Sıfatları
+ingilizce: "Divine attributes"
 sira: 3
 ust_baslik: ''
 kume: tanri
