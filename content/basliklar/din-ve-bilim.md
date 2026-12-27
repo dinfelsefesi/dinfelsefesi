@@ -2,6 +2,7 @@
 tur: baslik
 kimlik: din-ve-bilim
 ad: Din ve Bilim
+ingilizce: "Religion and science"
 sira: 14
 ust_baslik: ''
 kume: din-bilim-kultur

@@ -2,6 +2,7 @@
 tur: baslik
 kimlik: din-epistemolojisi
 ad: Din Epistemolojisi
+ingilizce: "Religious epistemology"
 sira: 8
 ust_baslik: ''
 kume: bilgi-dil

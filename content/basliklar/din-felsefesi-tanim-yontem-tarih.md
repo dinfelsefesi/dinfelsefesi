@@ -2,6 +2,7 @@
 tur: baslik
 kimlik: din-felsefesi-tanim-yontem-tarih
 ad: "Din Felsefesi: Tanım, Yöntem, Tarih"
+ingilizce: "Philosophy of religion: definition, method, history"
 sira: 1
 ust_baslik: ''
 kume: disiplin

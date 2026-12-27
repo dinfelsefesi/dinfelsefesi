@@ -2,6 +2,7 @@
 tur: baslik
 kimlik: teizme-yonelik-itirazlar
 ad: Teizme Yönelik İtirazlar
+ingilizce: "Objections to theism"
 sira: 6
 ust_baslik: ''
 kume: tanri

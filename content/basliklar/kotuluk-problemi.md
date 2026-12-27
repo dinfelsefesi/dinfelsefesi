@@ -2,7 +2,7 @@
 tur: baslik
 kimlik: kotuluk-problemi
 ad: Kötülük Problemi
-ingilizce: Problem of evil
+ingilizce: "The problem of evil"
 diger_adlari: [Kötülük sorunu]
 sira: 7
 ust_baslik: ''

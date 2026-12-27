@@ -2,6 +2,7 @@
 tur: baslik
 kimlik: insan-tasavvurlari
 ad: İnsan Tasavvurları
+ingilizce: "Conceptions of the human being"
 sira: 11
 ust_baslik: ''
 kume: insan-deger

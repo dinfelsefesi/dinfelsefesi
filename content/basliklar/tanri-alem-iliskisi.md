@@ -2,6 +2,7 @@
 tur: baslik
 kimlik: tanri-alem-iliskisi
 ad: Tanrı-Âlem İlişkisi
+ingilizce: "God and the world"
 sira: 4
 ust_baslik: ''
 kume: tanri

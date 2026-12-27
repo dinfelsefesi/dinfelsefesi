@@ -2,6 +2,7 @@
 tur: baslik
 kimlik: tanrinin-varliginin-delilleri
 ad: Tanrı'nın Varlığının Delilleri
+ingilizce: "Arguments for the existence of God"
 sira: 5
 ust_baslik: ''
 kume: tanri

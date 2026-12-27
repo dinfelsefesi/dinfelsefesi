@@ -2,6 +2,7 @@
 tur: baslik
 kimlik: din-ve-sanat
 ad: Din ve Sanat
+ingilizce: "Religion and art"
 sira: 15
 ust_baslik: ''
 kume: din-bilim-kultur
