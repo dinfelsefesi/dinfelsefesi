@@ -304,6 +304,7 @@
   not: 'Aydın Topaloğlu: Mehmet S. Aydın ve ”Tanrı Hakkında Konuşmak: Felsefi Bir Tahlil” Başlıklı Makalesi Üzerine'
 179f01f9-2411-4cd6-baae-571667b3edca:
   karar:
+  - vahiy-ve-nubuvvet
   - tanri-alem-iliskisi
   not: 'Fatih Topaloğlu: Felsefî ve Teolojik Açıdan Mucize'
 17a58cd9-4d61-4c21-a653-b531e2b8d858:
@@ -465,6 +466,7 @@
   not: 'Mehmet Sait Reçber: Plantinga, Bilgi ve Doğru İşlevselcilik'
 244109e0-af87-453d-bf3d-a0cd1d7983cd:
   karar:
+  - vahiy-ve-nubuvvet
   - tanri-alem-iliskisi
   not: 'Rahim Acar: A Naturalistic Explanation of Miracles: The Case of Ibn Sina'
 24bf7e73-d0c0-48bc-b46c-274a44c2f5c0:
@@ -590,6 +592,7 @@
   not: 'Rahim Acar: Teolojik Dilin Husûsiyeti ve Ateist Argümanların Sınırı İstanbul 2013'
 2d07ea11-cf5e-4912-a778-fc6fe7994d1e:
   karar:
+  - vahiy-ve-nubuvvet
   - tanri-alem-iliskisi
   not: 'Osman Karaağaç: Nedensellik Bağlamında Gazâli ve David Hume’da Mucize'
 2d8ae53f-9ae5-4c62-acfd-d1db10472ec0:
@@ -948,6 +951,7 @@
   not: 'Zikri Yavuz: İbn Sina Ezelilik ve Özgür İrade'
 4c5d5ec2-f090-40eb-8afe-0cf41bdf2222:
   karar:
+  - vahiy-ve-nubuvvet
   - din-dili
   not: 'Fatih Topaloğlu: Ebu Zeyd E Göre Vahyin Metin Kültür İlişkisi Açısından İncelenmesinde Dilin Rolü'
 4d8c0e27-ce58-48b5-a2d6-0fa424d5c95f:
@@ -1186,7 +1190,7 @@
   not: 'Saim Gündoğan: Doğal Teoloji Nedir?'
 62b44f7f-f7a5-4893-83de-091fab71a4cc:
   karar:
-  - din-epistemolojisi
+  - vahiy-ve-nubuvvet
   not: 'Mehmet Sait Reçber: Kur''an Metafiziği: Vahyin İmkanı'
 631a2f5a-f8dc-4552-a2a1-6e167eeed9f9:
   karar:
@@ -1203,7 +1207,7 @@
   not: 'Tugay Taşçı: Is Theism Really Coherent? Theism as a Cumulative Hypothesis and the Evaluation of the Pro'
 6446f859-71d6-4623-8416-a5d947afb1c5:
   karar:
-  - din-epistemolojisi
+  - vahiy-ve-nubuvvet
   not: 'Özcan Akdağ: Gersonides’in Nübüvvet Anlayışı ve Temelleri'
 64d23288-b206-4ae4-b35b-d5df65951b3c:
   karar:
@@ -1360,8 +1364,8 @@
   not: 'Mustafa Emre Dorman: Modern Bilim Tanrı Var'
 799682e6-5601-4fec-ae5c-e27a10f41adf:
   karar:
+  - vahiy-ve-nubuvvet
   - din-dili
-  - din-epistemolojisi
   not: 'Okan Bağcı: Anlamın Neliği ve İslam Vahyi'
 79c033b8-79c7-405e-a5a9-5683d5359868:
   karar:
@@ -1603,6 +1607,7 @@
   not: 'Rıfat Atay: God Between Reason and Experience'
 960776fd-ef17-4d03-b190-c70d5bdc93b2:
   karar:
+  - vahiy-ve-nubuvvet
   - din-epistemolojisi
   not: 'Eyüp Aktürk: “Akıl-Vahiy-Bilgi-İlişkisi: Maturidi Üzerine Bir İnceleme”,'
 962ab155-48cb-4b4d-b921-813b36c419a4:
@@ -1655,10 +1660,12 @@
   not: 'Mehmet Ata Az: Tanrı’nın Sıfatları'
 9a303892-cbce-4cd5-a912-11577b631a85:
   karar:
+  - vahiy-ve-nubuvvet
   - din-epistemolojisi
   not: 'Mehmet Sait Reçber: Prophecy and the Justification of Revelation: An Islamic Outline'
 9a95e29d-642b-4733-930a-4f4af29e0b0c:
   karar:
+  - vahiy-ve-nubuvvet
   - tanri-alem-iliskisi
   - tanrinin-sifatlari
   not: 'Tuncay İmamoğlu: Tanrı''nın Doğası ve Mucizenin İmkanı'
@@ -1734,7 +1741,7 @@ a213ec74-a546-4a7d-abcb-b6e78b26f4d2:
   not: 'Aydın Topaloğlu: Erigena and Ibn Arabi on Mystical Experience'
 a25ba411-1a06-45c7-9035-7c90d3e679ca:
   karar:
-  - din-epistemolojisi
+  - vahiy-ve-nubuvvet
   not: 'Mehmet Ata Az: İslam’da Nübüvvet'
 a29244fa-9f24-4159-a1e3-45739da3376c:
   karar:
@@ -1888,6 +1895,7 @@ aee79b45-29b4-4eaa-bce1-1bfe02fd55f7:
 af11375d-04e3-4950-a415-06b260652435:
   baslik: John Locke'da Akıl ve Vahiy İlişkisi
   karar:
+  - vahiy-ve-nubuvvet
   - din-epistemolojisi
   not: 'Ayşe Sıdıka Oktay: John Locke Da Akıl Ve Vahiy İlişkisi Süleyman Demirel Üniversitesi Sosyal Bilimler Enstitü'
 af1bf6f3-86d2-42a8-a8ed-60124493e8a8:
@@ -1979,8 +1987,8 @@ b686a3a0-7651-4f0c-8595-f4c036db313e:
   not: 'Osman Caner Taslaman: Evren\''den Allah\''a: Modern Bilimin ve Felsefenin Verileriyle Tasarım Delilinin Savunulmas'
 b7834669-3aea-4409-81cc-44dddd8ad46a:
   karar:
+  - vahiy-ve-nubuvvet
   - din-dili
-  - din-epistemolojisi
   not: 'Okan Bağcı: Dil Felsefesi Ekseninde Vahiy ve Anlam'
 b85e7c1b-3a80-4249-a214-106c99fb6312:
   karar:
@@ -2017,7 +2025,7 @@ bb1a66b8-c656-468f-8f2b-9a322136ff57:
 bb578311-b730-4f7d-8058-731b02ade97f:
   baslik: Din Felsefesinde Vahiy ve Mucize Kavramları
   karar:
-  - din-epistemolojisi
+  - vahiy-ve-nubuvvet
   - tanri-alem-iliskisi
   not: 'Ayşe Sıdıka Oktay: Oktay A S Din Felsefesinde Vahiy ve Mucize Kavramları Nokta Digital Yayınları Isparta 2013'
 bb934dd0-a205-4a51-afe8-0680064c4375:
@@ -2075,6 +2083,7 @@ bffaf55a-be3d-498f-8b26-bcc5f644e4e2:
   not: 'Metin Yasa: Eflatuncu Mağara Alegorisini Yeniden Yorumlama Gereksinimi Dinsel Bilgiyi Anlama ve Gelişt'
 c0137ec0-6eb7-48a8-917e-0eebe034ede4:
   karar:
+  - vahiy-ve-nubuvvet
   - tanri-alem-iliskisi
   not: 'Metin Pay: Mucizeler ve Tasarım'
 c0bf35f5-7197-4bfe-b170-9569f0b54080:
@@ -2172,7 +2181,7 @@ c9014184-0a98-46d2-baf0-e57fbb24f9f6:
   not: 'Aydın Topaloğlu: Metafizik Kötülük ve Sanat'
 c9325cf7-6371-43b9-8cfa-f92ac7844bed:
   karar:
-  - din-epistemolojisi
+  - vahiy-ve-nubuvvet
   not: 'Mehmet Sait Reçber: Watt ve İslam Vahyi''nin Kaynağı: Eleştirel Bir Analiz'
 c9740979-6bf1-49c2-bed0-0916c23c49bc:
   karar:
@@ -2269,6 +2278,7 @@ d122cd06-c123-4e2f-8a38-8034c425b28e:
   not: 'Mustafa Emre Dorman: Modern Çağda Deizmin Popülerleşmesi ve Sebepleri'
 d14dffcc-18a4-4bf2-984a-df4eb92b2c62:
   karar:
+  - vahiy-ve-nubuvvet
   - tanri-alem-iliskisi
   not: 'Metin Pay: İslam Düşüncesinde Bazı Mucize Telakkileri'
 d1f5e23b-4c2e-48a5-a59c-e326497be76b:
@@ -2488,6 +2498,7 @@ e6a7bd58-015c-4fc6-ae5e-4cd0460d70d5:
   not: 'Zeynep Gemuhluoğlu: Sanat Felsefe İlişkisinde Güzelin Güncelliği'
 e6b83993-0951-46f3-807f-f4c71cb52095:
   karar:
+  - vahiy-ve-nubuvvet
   - din-epistemolojisi
   not: 'Engin Erdem: Akıl Vahiy İlişkisi İbn Rüşd ve Kant'
 e717ed0b-7666-4137-8b34-190b0a174561:
@@ -2758,11 +2769,11 @@ kisisel-ahlakin-dini-temeli-1992:
   not: 'Recep Kılıç (kişisel site): Ahlakın Dini Temeli'
 kisisel-bati-dusuncesindeki-modern-tartismalarin-isiginda-islam-vahy-2010:
   karar:
-  - din-epistemolojisi
+  - vahiy-ve-nubuvvet
   not: 'Recep Kılıç (kişisel site): Batı Düşüncesindeki Modern Tartışmaların Işığında İslam Vahyi'
 kisisel-bati-felsefesinde-vahiy-ve-peygamberlik-2018:
   karar:
-  - din-epistemolojisi
+  - vahiy-ve-nubuvvet
   not: 'Recep Kılıç (kişisel site): Batı Felsefesinde Vahiy ve Peygamberlik'
 kisisel-bunalim-donemlerinde-ahlakin-dini-temelinin-onemi-2009:
   karar:
@@ -2802,11 +2813,11 @@ kisisel-kuranda-uluhiyet-anlayisi-uzerine-2017:
   not: 'Recep Kılıç (kişisel site): Kur’an’da Ulûhiyet Anlayışı Üzerine'
 kisisel-kuresellesen-dunyada-islam-vahyi-uzerine-2008:
   karar:
-  - din-epistemolojisi
+  - vahiy-ve-nubuvvet
   not: 'Recep Kılıç (kişisel site): Küreselleşen Dünyada İslam Vahyi Üzerine'
 kisisel-modern-bati-dusuncesinde-vahiy-2002:
   karar:
-  - din-epistemolojisi
+  - vahiy-ve-nubuvvet
   not: 'Recep Kılıç (kişisel site): Modern Batı Düşüncesinde Vahiy'
 kisisel-peygamberligin-gerekliligi-ve-peygamberimizin-ornekligi-1998:
   karar:
@@ -2814,7 +2825,7 @@ kisisel-peygamberligin-gerekliligi-ve-peygamberimizin-ornekligi-1998:
   not: 'Recep Kılıç (kişisel site): Peygamberliğin Gerekliliği ve Peygamberimizin Örnekliği'
 kisisel-tanrinin-tarihe-ve-tabiata-mudahalesi-vahiy-ve-mucize-2013:
   karar:
-  - din-epistemolojisi
+  - vahiy-ve-nubuvvet
   - tanri-alem-iliskisi
   not: 'Recep Kılıç (kişisel site): Tanrı’nın Tarihe ve Tabiata Müdahalesi: Vahiy ve Mucize'
 kisisel-the-relationship-between-technology-and-religion-in-the-proc-:
@@ -2823,20 +2834,22 @@ kisisel-the-relationship-between-technology-and-religion-in-the-proc-:
   not: 'Recep Kılıç (kişisel site): The Relationship between Technology and Religion in the process of Cultural Interaction: M'
 kisisel-vahiy-iman-ve-mucize-kavramlari-2006:
   karar:
+  - vahiy-ve-nubuvvet
   - din-epistemolojisi
   - tanri-alem-iliskisi
   not: 'Recep Kılıç (kişisel site): Vahiy, İman ve Mucize Kavramları'
 kisisel-vahiy-mahiyeti-imkani-ve-dogrulanmasi-uzerine-2011:
   karar:
+  - vahiy-ve-nubuvvet
   - din-epistemolojisi
   not: 'Recep Kılıç (kişisel site): Vahiy: Mahiyeti, İmkânı ve Doğrulanması Üzerine'
 kisisel-vahiy-urunu-bir-metin-olarak-kuran-i-kerim-tabiati-ve-anlasi-2021:
   karar:
-  - din-epistemolojisi
+  - vahiy-ve-nubuvvet
   not: 'Recep Kılıç (kişisel site): Vahiy Ürünü Bir Metin Olarak Kur’an-ı Kerim: Tabiatı ve Anlaşılması Üzerine'
 kisisel-vahiy-ve-mucize-2014:
   karar:
-  - din-epistemolojisi
+  - vahiy-ve-nubuvvet
   - tanri-alem-iliskisi
   not: 'Recep Kılıç (kişisel site): Vahiy ve Mucize'
 yok--6-EHv6kE8BvreRqIED5dg:
@@ -3077,6 +3090,7 @@ yok-7SU6_PXEZMDBbOD-zMJ4Uw:
   not: 'Sait Kar (YÖK): A Religious and Philosophical Evaluation of the Concept of Immortality'
 yok-7_W16YhkrSR0PJKyCEgc3Q:
   karar:
+  - vahiy-ve-nubuvvet
   - tanri-tasavvurlari
   not: 'Ferhat Yöney (YÖK): Open Theism and Prophecy'
 yok-7qi4w5d_m3Pe9N_6psWDbg:
@@ -3093,6 +3107,7 @@ yok-7yIdLl-Tmisaq0swPVfWoQ:
   not: 'Fatma Yüce (YÖK): Büyük Mistikler ve Mistisizm Kuramcıları II'
 yok-84X_dKmEVOGHswV5fBOPLg:
   karar:
+  - vahiy-ve-nubuvvet
   - tanri-tasavvurlari
   not: 'Ferhat Yöney (YÖK): Prophesied to be a prophet: A special problem for Open Theism'
 yok-8G1vsFU4ULO5-zrIFHGOoA:
@@ -3252,8 +3267,8 @@ yok-CmSqLZAxg5Ur0uKNdpMliw:
   not: 'Mehmet Ulukütük (YÖK): Hac ı Bektâşî Velî Mâkâlât ında Akıl İman İlişkisinin Din Felsefesi Açısından Analizi'
 yok-D2gUPoeQUb4XFt7LeIuF7A:
   karar:
+  - vahiy-ve-nubuvvet
   - tanri-alem-iliskisi
-  - din-epistemolojisi
   not: 'Mehmet Demirtaş (YÖK): Tanrı-Âlem İlişkisi Açısından Vahye Bakış(frederıck Robert Tennant Örneği)'
 yok-D8XjHFiPWs7BHacfiIG3zg:
   karar:
@@ -3346,7 +3361,7 @@ yok-EmYDRkkoOmNak9BMW6Bb9w:
   not: 'Naim Şahin (YÖK): Sadrettin Konevi de Yaratma Sevgi İlişkisi'
 yok-EwHHv-yQfxLfxyuI0di3Gg:
   karar:
-  - din-epistemolojisi
+  - vahiy-ve-nubuvvet
   not: 'Celal Büyük (YÖK): Wilfred Cantwell Smith in Vahiy Anlayışı'
 yok-F53RhFo2gLy230sgX1yNEA:
   karar:
@@ -3362,7 +3377,7 @@ yok-FoDZUjr5zcZ87qiqF3xaDQ:
   not: 'İsmail Şimşek (YÖK): Nurettin Topçu Felsefesinde Özgürlük Düşüncesi'
 yok-G-OIn-0OZyc1WzumYIRltA:
   karar:
-  - din-epistemolojisi
+  - vahiy-ve-nubuvvet
   - din-dili
   not: 'Muharrem Şahiner (YÖK): İbn Sînâ’ya Göre Peygamberin Gerekliliği ve Din Dili'
 yok-GFbymfCpnJYfAIjNFcq62Q:
@@ -3408,7 +3423,7 @@ yok-H3VL8l99Du6mTkKrxot2Mg:
   not: 'Latif Tokat (YÖK): Din Felsefesi İlahiyata Ne Katar?'
 yok-H8HDsoi0tdKLQWFL4ypu2w:
   karar:
-  - din-epistemolojisi
+  - vahiy-ve-nubuvvet
   not: 'İbrahim Bor (YÖK): Vahiy Kültür İlişkisi'
 yok-H8yB6aXjV-N_RxWB7Ew_8g:
   karar:
@@ -3440,7 +3455,7 @@ yok-IBz9bM7aNO5VzIOtq4ykTA:
   not: 'Mustafa Çakmak (YÖK): Foundations of Religious Inclusiveness in Muslim Thought'
 yok-IDyzCo_ouionVAAu8YjqMA:
   karar:
-  - din-epistemolojisi
+  - vahiy-ve-nubuvvet
   not: 'Celal Büyük (YÖK): Wilfred Cantwell Smith''de Vahyin Neliği Sorunu'
 yok-IJ8gWgkmsLDJYOBuinTvAg:
   karar:
@@ -3889,7 +3904,7 @@ yok-VAxELGYIHI5oPPKtRYpyvw:
   not: 'Muhsin Akbaş (YÖK): Rumi on Evil and Suffering'
 yok-VRgUvMZ1iqJflpONVWpJNg:
   karar:
-  - din-epistemolojisi
+  - vahiy-ve-nubuvvet
   not: 'Hasan Tanrıverdi (YÖK): İbn Haldun un Vahiy Anlayışı'
 yok-V_wG8-Qp0tD3O2F7yercuQ:
   karar:
@@ -3939,7 +3954,7 @@ yok-XM03ZrLAP9K5DGY3cqli6w:
   not: 'Mehmet Fatih Kalın (YÖK): Ebu’l-Hasan el-Harakânî’de Varlık-Allah İlişkisi'
 yok-XNJdU1MPDnoBdhxY6UEBAg:
   karar:
-  - din-epistemolojisi
+  - vahiy-ve-nubuvvet
   not: 'Bülent Sönmez (YÖK): Peygamber ve Filozof'
 yok-XQNWHzxhLwa6QgNESj7gdA:
   karar:
@@ -3951,7 +3966,7 @@ yok-Xp3McmpMpGbqM81sqTXuSQ:
   not: 'Gülsüm Turhan (YÖK): Paul Tıllıch''te Temel Dini-Ahlaki Kavramların Çözümlemesi ve Din Ahlak İlişkisi'
 yok-XpaOI1gHxkiu3ZOXUer2pA:
   karar:
-  - din-epistemolojisi
+  - vahiy-ve-nubuvvet
   not: 'Yaşar Türkben (YÖK): Richard Swinburne''ün Vahiy Anlayışı'
 yok-Xq9s6FUTkB-Zc9fb2vumOA:
   karar:
@@ -4280,6 +4295,7 @@ yok-gB7AZZLVS_l1xKMHsVC94A:
   not: 'Naim Şahin (YÖK): Kur an ı Kerim de Akıl ve Aklın Değeri Meselesi'
 yok-gWubSOb5_sUuAUG279uCFg:
   karar:
+  - vahiy-ve-nubuvvet
   - din-epistemolojisi
   not: 'Sait Kar (YÖK): John Toland’da Aklın Vahiy Üzerindeki Hakimiyeti'
 yok-giigtEx6MB__nu6ygFj5Wg:
@@ -4302,6 +4318,7 @@ yok-hjZJzRS8O8aATv6bsFLQWQ:
   not: 'Asım Kaya (YÖK): Çağdaş Din Felsefesi Açısından Zemahşeri''de Din Dili ve Tenzîhî Tanrı Tasavvuru'
 yok-hlWWur3wAQSsYIqKBL20rw:
   karar:
+  - vahiy-ve-nubuvvet
   - tanri-alem-iliskisi
   not: 'Habib Şener (YÖK): John Locke’un Mucize Anlayışı'
 yok-hyT3wxV3zxeKMpivR0GvJQ:
@@ -4405,6 +4422,7 @@ yok-lXE1qgdcuHMMpzBYUXFe2g:
   not: 'Hüsamettin Yıldırım (YÖK): Tanrı Anlamlı Hür Müdür'
 yok-lY7iGRjFUcpj0qoJySVz_g:
   karar:
+  - vahiy-ve-nubuvvet
   - din-epistemolojisi
   not: 'Hasan Tanrıverdi (YÖK): Mâtürîdî, Kâdî Abdülcebbâr ve İbn Rüşd''de Akıl-Vahiy İlişkisi'
 yok-lb5FCfMNpaZfmfeK6AeVTw:
@@ -4429,6 +4447,7 @@ yok-mCnA2souKDrzDHcfx_hgdg:
   not: 'Hatice Kübra Ömeroğlu (YÖK): İnanma Üzerine Felsefi Bir Karşılaştırma: Clifford''ın İnanma Ahlakı ve James''in İnanma İra'
 yok-mDeShtawyiHae-wYW9Dl4A:
   karar:
+  - vahiy-ve-nubuvvet
   - tanri-alem-iliskisi
   not: 'Abdullah Kartal (YÖK): Mucizelere İnanmanın Rasyonelliği Üzerine'
 yok-mFpPFtv6-Vfpo3ab6S6goQ:
@@ -4574,7 +4593,7 @@ yok-rHRB_o1RO953Kl9FkW0DCg:
   not: 'Ömer Faruk Erdem (YÖK): Mevlânâ''da Allah-Âlem İlişkisi ve Dinî Tecrübe Çeşitleri'
 yok-rLbQGHEop0NxG_k_7Na2vQ:
   karar:
-  - din-epistemolojisi
+  - vahiy-ve-nubuvvet
   not: 'Bayram Dalkılıç (YÖK): Hz. Muhammedin Peygamberliği Aleyhinde İleri Sürülen Gerekçelerin Özel’likleri Üzerine'
 yok-rRqxiuOePmcylbCLIbZ-sA:
   karar:
@@ -4659,6 +4678,7 @@ yok-tQUn2BH-zddRCTgSB4nTvg:
   not: 'Muammer İskenderoğlu (YÖK): Fakhr-al-Dīn al-Rāzī and Thomas Aquinas on the Question of the Eternity of the World'
 yok-tUQEg02olOcrOeYyyRsHcg:
   karar:
+  - vahiy-ve-nubuvvet
   - tanri-alem-iliskisi
   not: 'İsmail Şimşek (YÖK): Spinoza Düşüncesinde Mucize Anlayışı'
 yok-tWaFDCUqxP-sNDR5m_BzBw:
@@ -4764,6 +4784,7 @@ yok-xefoOOx_PuNHhMMoPsTutQ:
   not: 'Münteha Beki (YÖK): Hartshorne ve Ontolojik Kanıtın Neo-Klasik Yorumu'
 yok-xgBR4nNBfo9R43n1leINAg:
   karar:
+  - vahiy-ve-nubuvvet
   - tanri-tasavvurlari
   not: 'Ferhat Yöney (YÖK): Open Theism and Prophecy'
 yok-xk6G_tDoHaj877rvla8tmg:
@@ -5043,6 +5064,7 @@ yok-OQGfSrFS0661zBeXWaX9pQ:
   not: 'Eyüp Aktürk: Religious Pluralism The Problem of Philosophical and Theological Possibility (adına göre)'
 yok-M6RiITYcfyHkbLLi2ZnMqQ:
   karar:
+  - vahiy-ve-nubuvvet
   - tanri-alem-iliskisi
   not: 'Fatih Topaloğlu: Mucize Nedir Ne Değildir? (adına göre)'
 yok-pFnyjdnhqcYvhZpbEqkWsQ:
@@ -5160,6 +5182,7 @@ da84830c-410b-492b-b99b-dd6bd87677f3:
   not: 'Rahim Acar: Ibn Sīnā’s Conception of Divine Omniscience (adına göre)'
 25c2d1cd-582f-4da8-b52c-ddfe3517ed9f:
   karar:
+  - vahiy-ve-nubuvvet
   - din-epistemolojisi
   not: 'Rahim Acar: Why Miracles are not Enough: Epistemic Circularity in the Early Ashʿarite Approach to True Prophecy (adına göre)'
 yok-8xAe5mg7PfdyypoxNXweGQ:
@@ -5224,6 +5247,7 @@ yok-Jh-E7UOl-Y_A0KymNfZR6g:
   not: 'Vahdettin Başcı: 17 ve 18 Yüzyıl Aydınlanma Döneminde Rasyonel Din Anlayışları ve Deizm (adına göre)'
 yok-7-kgrvIttdUg9EbJ9n93Ww:
   karar:
+  - vahiy-ve-nubuvvet
   - tanri-alem-iliskisi
   not: 'Vahdettin Başcı: Felsefi Bir Problem Olarak Mucize (adına göre)'
 yok-Vi8rAoWfYlIq_6cHtjHaag:
@@ -5232,6 +5256,7 @@ yok-Vi8rAoWfYlIq_6cHtjHaag:
   not: 'Vahdettin Başcı: Gazali de İbadet Anlayışının Felsefi Bir Tahlili (adına göre)'
 yok-kQ8bPW7U4bhAaYkh71hM1A:
   karar:
+  - vahiy-ve-nubuvvet
   - din-epistemolojisi
   not: 'Vahdettin Başcı: Akıl ve Vahiy Yönünden Doğru Düşünme (adına göre)'
 yok-ODs1PxLb84E8ptIXMDdn0A:
@@ -5260,6 +5285,7 @@ yok-FIWL7509qK1IsxEsmJNC-A:
   not: 'Şahin Efil: Düşünce Tarihinde ve Modern Tıpta Ölümsüzlük Arayışı ve Eleştirisi (adına göre)'
 yok-87-chdO_PT5UYwi2ktbtDw:
   karar:
+  - vahiy-ve-nubuvvet
   - tanri-alem-iliskisi
   not: 'Şahin Efil: Mucizenin Bilimsel Yorum unda Meşruiyet Krizi (adına göre)'
 yok-q0qOdndnEnTN1zl9SMUviQ:
@@ -5390,6 +5416,7 @@ yok-NZ8HMUEDsHJV8C_zfyUdQg:
   not: 'Mehmet Şükrü Özkan: Din, Bilim ve Felsefe Arasında Yapay Zeka, Transhümanizm ve Dijitalleşme (adına göre)'
 yok-rTn0bzu65dcRVFNLUDA9lA:
   karar:
+  - vahiy-ve-nubuvvet
   - din-epistemolojisi
   not: 'Sevcan Öztürk: Dini Bilginin Yegane Temeli olarak Vahiy: Karl Barth''ın Teolojik Epistemolojisi Üzerine bir İnceleme (adına göre)'
 yok-IprbEZ7R8U5ykoiqVkMMVQ:
@@ -5458,7 +5485,7 @@ yok-wXsmhnK94Dtg8siv-vqs8w:
   not: 'Latif Tokat: Metafizik Belirsizlik ve Anlam Sorunu Açısından Din ve Felsefe (TR Dizin özetine göre)'
 e7151f06-3fe8-4fec-bc2e-182e7eb61441:
   karar:
-  - din-epistemolojisi
+  - vahiy-ve-nubuvvet
   not: 'Şahin Efil: The Relation to Prophethood and Medicine and the Problem the Source of Medicine (TR Dizin özetine göre)'
 d76878b9-f399-468e-8d0d-14d030494cc8:
   karar:
@@ -5539,10 +5566,12 @@ yok-8mYshhHgoP_zqIX8vMIw0Q:
   not: 'Ayşe Sıdıka Oktay: Kutbüddîn Şîrâzî’nin Tanrı Anlayışı'
 f675f7a5-ad62-4644-96ce-e30dc7dca8c7:
   karar:
+  - vahiy-ve-nubuvvet
   - din-felsefesi-tanim-yontem-tarih
   not: 'Ayşe Sıdıka Oktay: Fârâbî nin Sisteminde Din Felsefe Peygamber Filozof İlişkisi ve Karşıl'
 yok-Jsmg_bPFYGBXzbbFaCiJXw:
   karar:
+  - vahiy-ve-nubuvvet
   - din-felsefesi-tanim-yontem-tarih
   not: 'Ayşe Sıdıka Oktay: Fârâbî nin Sisteminde Din Felsefe Peygamber Filozof İlişkisi ve Karşıl'
 238ecb37-9c36-4800-819f-17b9fc70954f:
@@ -5555,10 +5584,12 @@ yok-lPZ6M-AvE2eUpnG0tJcIaw:
   not: 'Ayşe Sıdıka Oktay: İbn Sina nın İlim Felsefe Anlayışı ve Din Felsefe İlişkilerine Yaklaşı'
 499a2e18-1648-4fd5-be00-0bb8776aefd4:
   karar:
+  - vahiy-ve-nubuvvet
   - tanri-alem-iliskisi
   not: 'Ayşe Sıdıka Oktay: İbn Rüşd Düşüncesinde Mucizenin Kanıtlanması Sorunu Felsefe Dünyası De'
 yok-IPxiPId_v-k2pYuU2dagYw:
   karar:
+  - vahiy-ve-nubuvvet
   - tanri-alem-iliskisi
   not: 'Ayşe Sıdıka Oktay: İbn Rüşd Düşüncesinde Mucizenin Kanıtlanması Sorunu Felsefe Dünyası De'
 8c250095-1d07-4be2-966d-9b2e58f40f17:
@@ -5579,10 +5610,12 @@ yok-pgJ109eWXKS3sGAY-CfQVQ:
   not: 'Ayşe Sıdıka Oktay: OKTAY Ayşe Sıdıka Farabi Düşüncesinde Medeniyeti Kuran İki Unsur Felse'
 9e19f543-8e33-4b39-8667-2ab71f8211d1:
   karar:
+  - vahiy-ve-nubuvvet
   - din-epistemolojisi
   not: 'Ayşe Sıdıka Oktay: Oktay A S St Thomas Aquinas da Akıl Vahiy İlişkisi Uluslararası 13 yy '
 yok-0S_06gviggexaevQc48jMg:
   karar:
+  - vahiy-ve-nubuvvet
   - din-epistemolojisi
   not: 'Ayşe Sıdıka Oktay: Oktay A S St Thomas Aquinas da Akıl Vahiy İlişkisi Uluslararası 13 yy '
 991ca3bc-dde8-4018-9aca-8aadb82a16d0:
@@ -5730,11 +5763,11 @@ yok-YgBVkNBhyzhwW2w4qtAFpA:
   not: 'Engin Erdem: Ebû Hanîfe''nin İman Anlayışı Üzerine Bazı Felsefî Mülahazalar'
 e1fbb850-1164-4fa9-ac83-9e2ca2c2694f:
   karar:
-  - din-epistemolojisi
+  - vahiy-ve-nubuvvet
   not: 'Engin Erdem: Kant ın Vahiy Anlayışı Üzerine'
 yok-K4SuBgNUD-JFIu-xJFRP6w:
   karar:
-  - din-epistemolojisi
+  - vahiy-ve-nubuvvet
   not: 'Engin Erdem: Kant ın Vahiy Anlayışı Üzerine'
 d10301d5-8d7e-41d2-8ba1-f07024de92f8:
   karar:
@@ -6199,10 +6232,12 @@ yok-t5Z89Xn_dz6XCXwaEMBEhg:
   not: 'Okan Bağcı: Dinî Çoğulculuğun Semantik Temelleri -İnanç Deklarasyonu Olarak Önerme'
 389b4c12-91d9-4586-8bbe-895a78b8480f:
   karar:
+  - vahiy-ve-nubuvvet
   - din-dili
   not: 'Okan Bağcı: Vahiy Bağlamında Edimsöz Edimleri ve Dil-Dünya Arasındaki Uyumun Yönü'
 yok-ghpAmhYQU7J61MmlBmibqg:
   karar:
+  - vahiy-ve-nubuvvet
   - din-dili
   not: 'Okan Bağcı: Vahiy Bağlamında Edimsöz Edimleri ve Dil-Dünya Arasındaki Uyumun Yönü'
 5d921624-e893-46f4-8070-60e6f2447031:
@@ -6486,10 +6521,12 @@ yok-2z3qwS88AKsbC1Wm9bNBAg:
   not: 'Yasin Ramazan Başaran: İbn Sînâ’nın Tanrısı: Değişmez ama Karşılık Verir'
 9280f645-5e73-4ba7-8054-87eb790b8414:
   karar:
+  - vahiy-ve-nubuvvet
   - din-ve-ahlak
   not: 'Zafer Çaylı: Vahiyden Bağımsız Ahlakın İmkânı: Deistik Ahlakın Ontolojik ve Epistem'
 yok-M-Tc8MQUS-j-UucYQaCLlg:
   karar:
+  - vahiy-ve-nubuvvet
   - din-ve-ahlak
   not: 'Zafer Çaylı: Vahiyden Bağımsız Ahlakın İmkânı: Deistik Ahlakın Ontolojik ve Epistem'
 1801421f-0cf3-4492-b76b-eb8c0d3b8c52:
@@ -6603,6 +6640,7 @@ yok-n_46Qpb_DdsgUaMdc4OYaw:
   not: 'Rahim Acar: The Routledge Companion to Philosophy of Religion'
 yok-G-RcK5G3PoUQm_935Fghzg:
   karar:
+  - vahiy-ve-nubuvvet
   - din-epistemolojisi
   not: 'Rahim Acar: “Epistemic Circularity in Identification of the True Prophet: the Case'
 yok-sJrAZYppOAG1qNQzjaRiiA:
@@ -6623,6 +6661,7 @@ yok-n5tOpE1CtaI52YWpglHKfQ:
   not: 'Rahim Acar: İnsânî Sınırlarımız İçinde Dinî Çeşitliliği Yorumlamak'
 yok-MmrolQ8_eQzY8KjvLxp_Ag:
   karar:
+  - vahiy-ve-nubuvvet
   - din-epistemolojisi
   not: 'Rahim Acar: Possibility of Equation between Reason and Revelation Remarks on Ibn S'
 yok-y10119204:
@@ -6988,6 +7027,7 @@ yok-93msq9Ht3KCYtHK1eDfpNw:
   not: 'Vahdettin Başcı: Erzurum lu İbrahim Hakkı nın Din Felsefesinde Uluhiyet Anlayışı'
 yok-pfTWmNVkOqQVjmmvx2FQdQ:
   karar:
+  - vahiy-ve-nubuvvet
   - tanri-alem-iliskisi
   not: 'Kemal Batak: DOĞA YASALARININ ZORUNLULUĞU, İLAHİ FİİL VE MUCİZE'
 yok-VFTPu3wapUQ58OLhw4U0qg:
@@ -7004,6 +7044,7 @@ yok-xTpN_vLvnSbHEbstV5hbYQ:
   not: 'Kemal Batak: Averroesian Religious Common Sense Natural Theology as Reflective Know'
 yok-M9qKomEDnSjEvM8NbsUICg:
   karar:
+  - vahiy-ve-nubuvvet
   - tanri-alem-iliskisi
   not: 'Kemal Batak: Doğa Yasalarının Zorunluluğu İlahi Fiil ve Mucize Tanrı Dünyada Fiilde'
 yok-LLoF1l_owAzXpUZVhrqynA:
@@ -7111,7 +7152,7 @@ yok-rQU0qZmSsEDlmSbxsWl19g:
   not: 'Emine Arslan Özkan: Tanrı-Âlem İlişkisi -Monizm ve Monoteizm'
 yok-dUfthiRdqHDvhxwvk1TkQg:
   karar:
-  - din-epistemolojisi
+  - vahiy-ve-nubuvvet
   not: 'İbrahim Bor: Deizm, Vahiy ve Kant'
 yok-jEk3H1Aqxx-hF8UnY-evXA:
   karar:
@@ -7374,7 +7415,7 @@ yok-Kih4EEED_ixg0CGuFoGPyw:
   not: 'Osman Murat Deniz: Din Dili'
 yok-dnnQiSwh1GKA3MKCtUClMQ:
   karar:
-  - din-epistemolojisi
+  - vahiy-ve-nubuvvet
   not: 'Osman Murat Deniz: John Calvin’in Vahiy ve Kutsal Kitap Anlayışı'
 yok-kxeOMFUQP-yepC-gD_1csg:
   karar:
@@ -7403,6 +7444,7 @@ yok-Ag_8FO--86qW7H54-nIzPg:
   not: 'Haydar Dölek: Malebranche da Tanrı nın Varlığı Ve Delillendirilmesi Sorunu'
 yok-y8285681:
   karar:
+  - vahiy-ve-nubuvvet
   - din-epistemolojisi
   not: 'Haydar Dölek: İhvân-ı Safâ Felsefesinde Akıl - Vahiy İlişkisi'
 yok-wNPKwq9o6Ohvxt3cCUlwDQ:
@@ -7416,6 +7458,7 @@ yok-LKlghh8V1S3oV6iZsJRMRA:
   not: 'Şahin Efil: İnsan-Allah İlişkisinin Varoluşsallığı Üzerine Dini ve Felsefi Notlar'
 yok-_u50r-jgTWTcPeCKUMY90g:
   karar:
+  - vahiy-ve-nubuvvet
   - tanri-alem-iliskisi
   - din-ve-bilim
   not: 'Şahin Efil: Mucizenin Pozitivist Yorumu: Bilimsel Mucize Anlayışının Eleştirisi'
@@ -7508,7 +7551,7 @@ yok-kiySd37oD1CLiTi1oD9NpA:
   not: 'Mustafa Eren: John Hickt’ te Dini Çoğulculuk'
 yok-dZ8bMJpmgQ0xtFpSIy8vyQ:
   karar:
-  - din-epistemolojisi
+  - vahiy-ve-nubuvvet
   not: 'Ahmet Erkan: Fârâbî ve İbn Sînâ’da Nübüvvet Teorisi: Metafizikten Siyasete Vahyin K'
 yok-jA6y0HZOiBKgwwq6-yvVgQ:
   karar:
@@ -7587,7 +7630,7 @@ yok-nHdnyQOdZ9DEq1TysyzQIA:
   not: 'Muammer İskenderoğlu: Whether God’s Reality Can Be Known'
 yok-CW7yNr7tVkWVqRdjdXYdjQ:
   karar:
-  - din-epistemolojisi
+  - vahiy-ve-nubuvvet
   not: 'Muammer İskenderoğlu: Felsefi Nübüvvet Teorisi'
 yok-e4v92PUAHEc5U07QKBRTUw:
   karar:
@@ -7600,7 +7643,7 @@ yok-C2ZC3wkMtF1zIcNLv1S6FQ:
   not: 'Muammer İskenderoğlu: Fahreddin er-Râzî’de İsbâtı Vâcib ve Tanrı-Âlem İlişkisi'
 yok-tCCATkcjYKGLP1A8zb9n0A:
   karar:
-  - din-epistemolojisi
+  - vahiy-ve-nubuvvet
   not: 'Muammer İskenderoğlu: Fahreddin er-Râzî’de Nübüvvet Teorisi'
 yok-3KHhy_lVTy5tbWcVz7CvDw:
   karar:
@@ -7640,7 +7683,7 @@ yok-gtddUxJZlUo7OzITVPSXSA:
   not: 'Muammer İskenderoğlu: Hüsameddin Erdem. Problematik Olarak Din-Felsefe Münasebeti'
 yok-3w5N9Ib8XEl5OHWxIIqs1Q:
   karar:
-  - din-epistemolojisi
+  - vahiy-ve-nubuvvet
   not: 'Muammer İskenderoğlu: Fahreddin Râzî''nin el-Metâlibu''l Âliye''sinde Peygamberliğin İspatı'
 yok-KxwsNJKUj1HAgo36Ig7kmQ:
   karar:
@@ -7692,6 +7735,7 @@ yok-cGF1taOZlOs7H5606ZSIiw:
   not: 'Sait Kar: Akıl Din Kurabilir Mi? Matthew Tindal’in Doğal Din Anlayışı Üzerine El'
 yok-9y-jeNXjadAUNqCggELy1Q:
   karar:
+  - vahiy-ve-nubuvvet
   - tanri-alem-iliskisi
   not: 'Sait Kar: MUCİZE, GERÇEKTEN FELSEFİ-TEOLOJİK BİR PROBLEM MİDİR?'
 yok-aL0YbOcLG2p4zGp0LnmJIw:
@@ -7728,12 +7772,12 @@ yok-UXXJJmEsOLP5UBPg4ZNMxA:
   not: 'Abdullah Kartal: Din Felsefesine Giriş'
 yok-BB7Yl1wFMceM4GwAsvWb0A:
   karar:
-  - din-epistemolojisi
+  - vahiy-ve-nubuvvet
   not: 'Recep Kılıç: Batı Felsefesinde Vahiy ve Peygamberlik'
 yok-6rUbXGsMsczdQ9bMGYh2_A:
   karar:
+  - vahiy-ve-nubuvvet
   - tanri-alem-iliskisi
-  - din-epistemolojisi
   not: 'Recep Kılıç: Vahiy ve Mucize'
 yok-P7lfBVAZpLCmeJhFHghj0g:
   karar:
@@ -7765,24 +7809,26 @@ yok-RowZRabYxQ9TtUiMKRPsxg:
   not: 'Recep Kılıç: İslam Kelam Düşüncesinde Ahlak Anlayışı'
 yok-gllrstxjX6K5tvCtctb1RQ:
   karar:
+  - vahiy-ve-nubuvvet
   - din-epistemolojisi
   - tanri-alem-iliskisi
   not: 'Recep Kılıç: Vahiy, İman ve Mucize Kavramları'
 yok-IBewQHpQMWOA8vOR5DAXxQ:
   karar:
-  - din-epistemolojisi
+  - vahiy-ve-nubuvvet
   not: 'Recep Kılıç: Modern Batı Düşüncesinde Vahiy'
 yok-n9_GUjBpqp_TqmQzpXcJkQ:
   karar:
+  - vahiy-ve-nubuvvet
   - din-epistemolojisi
   not: 'Recep Kılıç: Vahiy Mahiyeti İmkânı ve Doğrulanması Üzerine'
 yok-3XhAls4SzIGRWwoGoZczKg:
   karar:
-  - din-epistemolojisi
+  - vahiy-ve-nubuvvet
   not: 'Recep Kılıç: Batı Düşüncesindeki Modern Tartışmaların Işığında İslam Vahyi'
 yok-dIeyjs4AZKIXpx_s9KHoTg:
   karar:
-  - din-epistemolojisi
+  - vahiy-ve-nubuvvet
   not: 'Recep Kılıç: Küreselleşen Dünyada İslam Vahyi Üzerine'
 yok-E4P2NPHrE-JdcNT2XasRGg:
   karar:
@@ -7885,7 +7931,7 @@ yok-X71oGQQTZyVGbQIYJqGXGg:
   not: 'Hasan Ocak: Klasik İslam Düşüncesinde İki Farklı Tanrı Tasavvuru'
 yok-0rcw2haFArp5qCnGZmNRdw:
   karar:
-  - din-epistemolojisi
+  - vahiy-ve-nubuvvet
   - tanri-alem-iliskisi
   not: 'Ayşe Sıdıka Oktay: Din Felsefesinde Vahiy ve Mucize Kavramları'
 yok-9YhZ77K6Z4sIZUc443hnYA:
@@ -7918,6 +7964,7 @@ yok-JNcoJufuJqQfSXAapeQNeg:
   not: 'Ergin Ögcem: ATEİZMDEN AKLIN TANRISINA'
 yok-kIQk5s-27RR_txNawFU5RA:
   karar:
+  - vahiy-ve-nubuvvet
   - din-epistemolojisi
   not: 'Ergin Ögcem: Akıl-Vahiy İlişkisinde Bir Denge Filozofu (Aydınlanma Çağının Farklı B'
 yok-QggPeTzYdDTngJs88GdVNg:
@@ -7955,6 +8002,7 @@ yok-yYCqF-yscrMRtF8fnd0JFg:
   not: 'Kayhan Özaykal: Al-Māturīdī. Divine Names and Attributes Do Not Require Similarity to '
 yok-UxZ7OL6zlujYng3WCw0Ugg:
   karar:
+  - vahiy-ve-nubuvvet
   - din-epistemolojisi
   not: 'Kayhan Özaykal: Al-Māturīdī. Sources of Knowledge and the Necessity of the Prophet'
 yok-uXmFpkIiHiiTUelHN5Flew:
@@ -8145,6 +8193,7 @@ yok-5Mko3vFTdIBHkJvXumHM8w:
   not: 'Mehmet Sait Reçber: Describing God?'
 yok-rsa-nIuXwkZt7uq2soFTdA:
   karar:
+  - vahiy-ve-nubuvvet
   - din-epistemolojisi
   not: 'Mehmet Sait Reçber: God''s Own Mouthpieces: Prophecy and Reason in Judaism, Christianity an'
 yok-OAYJ-NjYhME3tnHH2L9awQ:
@@ -8153,7 +8202,7 @@ yok-OAYJ-NjYhME3tnHH2L9awQ:
   not: 'Mehmet Sait Reçber: Din Felsefesi: El Kitabı'
 yok-prD8sOHiUe4vdrCmippgFA:
   karar:
-  - din-epistemolojisi
+  - vahiy-ve-nubuvvet
   not: 'Mehmet Sait Reçber: Vahiy ve Peygamberlik'
 yok-CFQx_O6hV0P7sdCKkdoHsw:
   karar:
@@ -8236,7 +8285,7 @@ yok-y3417950:
   not: 'Mehmet Sait Reçber: Farabi ve Tanrı''nın Basitliği Meselesi'
 yok-y3417939:
   karar:
-  - din-epistemolojisi
+  - vahiy-ve-nubuvvet
   not: 'Mehmet Sait Reçber: Watt ve İslam Vahyinin Kaynağı: Eleştirel Bir Analiz'
 yok-z50YHL71FrZLGp9vYj3t3Q:
   karar:
@@ -8276,7 +8325,7 @@ yok-y250805:
   not: 'Naim Şahin: Din Felsfesi Yazıları'
 yok-NTxA7zbR8BzHSXvtiWFmrQ:
   karar:
-  - din-epistemolojisi
+  - vahiy-ve-nubuvvet
   - din-dili
   not: 'Muharrem Şahiner: İslam Meşşâî Filozoflarında Peygamber ve Vahiy-Dil İlişkisi'
 yok-M5FjuLso0aXjf42ateQsww:
@@ -8310,7 +8359,7 @@ yok-sgBDWYQgcbKhJKuUFPNe5w:
   not: 'Habib Şener: JOHN LOCKE VE DAVID HUME DİN FELSEFESİ ÜZERİNE KARŞILAŞTIRMALI BİR İNC'
 yok--0U8bO13A-sBbhj4ZvT88g:
   karar:
-  - din-epistemolojisi
+  - vahiy-ve-nubuvvet
   not: 'Habib Şener: Paul Tillich’in Vahiy Anlayışı'
 yok-A2168nsCWNUiqOHVIhj8aQ:
   karar:
@@ -8358,18 +8407,18 @@ yok-ZPnEuo5PjVRalBZSDN-MCA:
   not: 'Necmettin Tan: Sanma Bilme ve İman Kant ın İman Anlayışının Kavramsal Çerçevesi'
 yok-oo0P5eAUZ7VhA5QNcLP_8Q:
   karar:
+  - vahiy-ve-nubuvvet
   - dini-tecrube
-  - din-epistemolojisi
   not: 'Hasan Tanrıverdi: Vahyin ve Kutsal Kitapların Oluşumunda Dinî Tecrübenin Rolü'
 yok-GqDxKBzqXOKY5_Ua0uj-Ng:
   karar:
+  - vahiy-ve-nubuvvet
   - dini-tecrube
-  - din-epistemolojisi
   not: 'Hasan Tanrıverdi: Vahyin ve Kutsal Kitapların Oluşumunda Dinî Tecrübenin Rolü'
 yok-A09J8vSxqqXky4Du8cNyLg:
   karar:
+  - vahiy-ve-nubuvvet
   - dini-tecrube
-  - din-epistemolojisi
   not: 'Hasan Tanrıverdi: Vahyin ve Kutsal Kitapların Oluşumunda Dinî Tecrübenin Rolü'
 yok-B_sIb-hwNSkoKsjfFUV0mQ:
   karar:
@@ -8378,11 +8427,11 @@ yok-B_sIb-hwNSkoKsjfFUV0mQ:
   not: 'Hasan Tanrıverdi: Gümüşhanevî de Allah ın Varlığının Bilinmesi Meselesi'
 yok-S3bZFrDqydICvllJ7AKD2g:
   karar:
-  - din-epistemolojisi
+  - vahiy-ve-nubuvvet
   not: 'Hasan Tanrıverdi: İbn Haldun un Vahiy Anlayışı Önermesel ve Önermesel Olmayan Vahiy Bağl'
 yok-dI9lpgIdZmQW-Jw_Fz0tRQ:
   karar:
-  - din-epistemolojisi
+  - vahiy-ve-nubuvvet
   not: 'Nusret Taş: Vahyin Bâtınî Yorumu: İhvân-ı Safâ Örneği'
 yok-nKtgF35N6RTThNib1oJIfQ:
   karar:
@@ -8390,6 +8439,7 @@ yok-nKtgF35N6RTThNib1oJIfQ:
   not: 'Nusret Taş: DİN FELSEFESİ VE MANTIK BİLİMİNİN TEMEL KAVRAMLARI: Klasik Dönem İslam'
 yok-i7EkP8DSBmeygZ7A5H2COg:
   karar:
+  - vahiy-ve-nubuvvet
   - din-epistemolojisi
   not: 'Nusret Taş: İHVÂN-I SAFÂ FELSEFESİNDE AKIL-VAHİYİLİŞKİSİ'
 yok-y3u9lBXA7NAan3VRzq67ZQ:
@@ -8399,7 +8449,7 @@ yok-y3u9lBXA7NAan3VRzq67ZQ:
   not: 'Nusret Taş: İHVÂN-I SAFÂ RİSÂLELERİNDE TANRI VE ÂLEM ANLAYIŞI'
 yok-yPNzlrrzA56a5m3J5MExQQ:
   karar:
-  - din-epistemolojisi
+  - vahiy-ve-nubuvvet
   - din-dili
   not: 'Nusret Taş: Vahyin Dilini Vahiyle Özdeşleştirme Çabalarına Din Felsefesi Bağlamınd'
 yok-y10255484:
@@ -8627,6 +8677,7 @@ yok-9Laih-F9wBG1JJKImo4KiA:
   not: 'Semra Tüfenkci: İbn Meymûn''da Tanrı''nın İlmi ve İnâyet İlişkisi Problemine Eleştirel B'
 yok-luetHqADu1kBXauf2UidRQ:
   karar:
+  - vahiy-ve-nubuvvet
   - tanri-alem-iliskisi
   not: 'Yaşar Türkben: GAZALİ VE R. SWINBURNE’E GÖRE MUCİZENİN MAHİYETİ'
 yok-foS9EgYsnr-tpYTXB4XOcA:
@@ -8990,6 +9041,7 @@ yok-cp37g4SEQUqtaumoL4YOfg:
   not: 'Musa Kazım Arıcan: Batı Düşüncesinde Dini Dışlayıcılık/Tekelcilik Paradigması ve Eleştiri'
 yok-N9G0fhhnKV_ewT22Xz2AnA:
   karar:
+  - vahiy-ve-nubuvvet
   - din-epistemolojisi
   not: 'Musa Kazım Arıcan: Yalnız Aklın Sınırları İçerisinde Din: Parerga, Vahiy ve İnayet'
 yok-dc4kfTyauv-cv3HdAqmeug:
@@ -9002,8 +9054,8 @@ yok-7jwGZBGTQMLUEQAjMma-rA:
   not: 'Mevlüt Albayrak: DİNİ GELENEĞİN HÂKİMİYET ALANI/MÜSLÜMAN GELENEK İÇİNDE DİN FELSEFESİ Y'
 yok-KtQf88r3EtXk3JW6CglOfA:
   karar:
+  - vahiy-ve-nubuvvet
   - tanri-alem-iliskisi
-  - din-epistemolojisi
   not: 'Mevlüt Albayrak: İbn Sina Açısından Dünyaya Müdahale olarak Nübüvvet'
 yok-51u9HJFGvAZR-8Peh6Nx-g:
   karar:

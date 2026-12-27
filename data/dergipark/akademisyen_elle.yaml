@@ -255,7 +255,7 @@
 '447271':  # Sartre'ın Tanrı tanımazlık tasarımı
   karar: [teizme-yonelik-itirazlar]
 '695621':  # Fârâbî'de din-felsefe, peygamber-filozof ilişkisi
-  karar: [din-epistemolojisi]
+  karar: [vahiy-ve-nubuvvet]
 '108251':  # Teosentrik çevre etiği
   karar: [din-ve-ahlak]
 '219817':  # İbn Sina ve Aquinas'ta kötülük problemi
@@ -279,7 +279,7 @@
 '1312496':  # Ahlâk ve Demokrasi
   karar: kapsam-disi
 '623394':  # Akıl-Vahiy İlişkisinde Bir Denge Filozofu (Aydınlanma Çağının Farklı B
-  karar: [din-epistemolojisi]
+  karar: [vahiy-ve-nubuvvet, din-epistemolojisi]
 '805172':  # An Introduction to the Quranic Hermeneutic of Dr. Irfan A. Khan
   karar: kapsam-disi
 '364620':  # Anlama ve Gelenek: Hans-Georg Gadamer’in Felsefî Hermeneutiğinde Anlam
@@ -313,7 +313,7 @@
 '36818':  # ÖĞRETMENLERE GÖRE İLKÖĞRETİM DİN KÜLTÜRÜ VE AHLAK BİLGİSİ PROGRAMINDA 
   karar: kapsam-disi
 '237973':  # İbn Haldun’un Vahiy Anlayışı
-  karar: [din-epistemolojisi]
+  karar: [vahiy-ve-nubuvvet]
 '1953111':  # İdeal Ahlak ile Reel Ahlak Arasındaki Çatışmayı Aşma Denemesi: Erdem T
   karar: kapsam-disi
 '1414477':  # Şer‘İyye Mahkemeleri Araştırmalarında Değişen Bakış Açıları: Metodoloj

@@ -146,14 +146,15 @@
   "baslik": "Purified proper function: Sufi epistemology and the possibility of Islamic Reformed Epistemology",
   "basliklar": [
    "din-epistemolojisi",
-   "dini-cesitlilik"
+   "dini-cesitlilik",
+   "vahiy-ve-nubuvvet"
   ],
   "dergi": "International Journal for Philosophy of Religion",
   "durum": "konulu",
   "elle": false,
   "eslesen": [
    "sufi epistemology → din-epistemolojisi",
-   "revelation → din-epistemolojisi",
+   "revelation → vahiy-ve-nubuvvet",
    "religious knowledge → din-epistemolojisi",
    "religious pluralism → dini-cesitlilik"
   ],
@@ -242,13 +243,15 @@
   "baslik": "Open Theism and Prophecy",
   "basliklar": [
    "tanri-tasavvurlari",
-   "tanrinin-sifatlari"
+   "tanrinin-sifatlari",
+   "vahiy-ve-nubuvvet"
   ],
   "dergi": "Sophia",
   "durum": "konulu",
   "elle": false,
   "eslesen": [
    "open theism → tanri-tasavvurlari",
+   "biblical prophecy → vahiy-ve-nubuvvet",
    "divine foreknowledge → tanrinin-sifatlari"
   ],
   "ilgili": [],
@@ -759,14 +762,15 @@
   "baslik": "Is the Distinction between Revealed and Natural Theology Applicable to Ibn Rushd’s Islamic Theism? Aristotelian Deistic Theism in Ibn Rushd",
   "basliklar": [
    "din-epistemolojisi",
-   "tanrinin-varliginin-delilleri"
+   "tanrinin-varliginin-delilleri",
+   "vahiy-ve-nubuvvet"
   ],
   "dergi": "Islam and Christian–Muslim Relations",
   "durum": "konulu",
   "elle": false,
   "eslesen": [
    "natural theology → tanrinin-varliginin-delilleri",
-   "revelation → din-epistemolojisi",
+   "revelation → vahiy-ve-nubuvvet",
    "epistemology of religion → din-epistemolojisi"
   ],
   "ilgili": [],
@@ -1077,10 +1081,10 @@
   "baslik": "John Hick'te Din Dili",
   "basliklar": [
    "din-dili",
-   "din-epistemolojisi",
    "dini-cesitlilik",
    "dini-tecrube",
-   "tanri-tasavvurlari"
+   "tanri-tasavvurlari",
+   "vahiy-ve-nubuvvet"
   ],
   "dergi": "Bursa Uludag University - AVESIS",
   "durum": "konulu",
@@ -1089,7 +1093,7 @@
    "john hick → dini-cesitlilik",
    "religious language → din-dili",
    "religious experience → dini-tecrube",
-   "revelation → din-epistemolojisi",
+   "revelation → vahiy-ve-nubuvvet",
    "divine transcendence → tanri-tasavvurlari",
    "religious pluralism → dini-cesitlilik"
   ],
@@ -2572,7 +2576,7 @@
    "eternity of the world → tanrinin-sifatlari",
    "creation ex nihilo → tanri-alem-iliskisi",
    "divine attributes → tanrinin-sifatlari",
-   "revelation → din-epistemolojisi"
+   "revelation → vahiy-ve-nubuvvet"
   ],
   "ilgili": [],
   "kaynak": "openalex",
@@ -2893,7 +2897,8 @@
    "dini-cesitlilik",
    "olum-ve-otesi",
    "tanri-alem-iliskisi",
-   "tanri-tasavvurlari"
+   "tanri-tasavvurlari",
+   "vahiy-ve-nubuvvet"
   ],
   "dergi": "Oku Okut Yayınları eBooks",
   "durum": "konulu",
@@ -2903,7 +2908,8 @@
    "theism → tanri-tasavvurlari",
    "pantheism → tanri-alem-iliskisi",
    "panentheism → tanri-alem-iliskisi",
-   "revelation → din-epistemolojisi",
+   "revelation → vahiy-ve-nubuvvet",
+   "prophecy → vahiy-ve-nubuvvet",
    "afterlife → olum-ve-otesi",
    "rationality of faith → din-epistemolojisi",
    "natural law → din-ve-ahlak",
@@ -3228,7 +3234,7 @@
   "elle": true,
   "eslesen": [
    "transcendence → tanri-tasavvurlari",
-   "revelation → din-epistemolojisi"
+   "revelation → vahiy-ve-nubuvvet"
   ],
   "ilgili": [],
   "kaynak": "openalex",
