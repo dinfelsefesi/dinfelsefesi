@@ -10,7 +10,14 @@ ozet: Dinî inançlar ile bilimsel bilgi arasındaki ilişki.
 alt_basliklar: ["yapay-zeka-ve-teknoloji"]
 ilgili_basliklar:
 - tanri-alem-iliskisi
+icindekiler:
+- Din ve bilim ilişkisinin modelleri
+- Evrenin başlangıcı ve kozmoloji
+- Evrim ve yaratılış
+- Tabiat kanunları ve ilahî fiil
+- Bilimcilik ve natüralizm
+- yapay-zeka-ve-teknoloji
 imza: dinfelsefesi.com.tr
 durum: taslak
-guncelleme: '2026-10-20'
+guncelleme: '2026-12-27'
 ---

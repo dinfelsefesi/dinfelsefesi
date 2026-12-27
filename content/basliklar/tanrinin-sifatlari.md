@@ -14,6 +14,18 @@ alt_basliklar:
 - Ezelîlik
 - İyilik
 ilgili_basliklar: ["tanri-tasavvurlari", "tanri-alem-iliskisi", "ozgurluk"]
+icindekiler:
+- Zât ve sıfat ilişkisi
+- Basitlik
+- İlim:
+  - İlahî bilgi ve tikeller
+  - İlahî bilgi ve insan özgürlüğü
+- Kudret:
+  - Kudretin kapsamı
+  - Kudret paradoksları
+- Ezelîlik ve zaman
+- İyilik
+- Fiilî sıfatlar
 imza: dinfelsefesi.com.tr
 durum: taslak
 guncelleme: '2026-12-27'

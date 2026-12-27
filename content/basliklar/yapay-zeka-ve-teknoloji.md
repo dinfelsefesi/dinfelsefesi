@@ -8,7 +8,13 @@ ust_baslik: 'din-ve-bilim'
 ozet: Yapay zekâ, dijitalleşme ve transhümanizmin din, insan ve Tanrı tasavvurları açısından doğurduğu sorular.
 alt_basliklar: []
 ilgili_basliklar: ["insan-tasavvurlari", "din-ve-ahlak"]
+icindekiler:
+- Teknoloji ve insan anlayışı
+- Yapay zekâ, zihin ve bilinç
+- Transhümanizm ve ölümsüzlük arayışı
+- Dijitalleşme ve dinî hayat
+- Yapay zekâ ve ahlakî sorumluluk
 imza: dinfelsefesi.com.tr
 durum: taslak
-guncelleme: '2026-10-24'
+guncelleme: '2026-12-27'
 ---

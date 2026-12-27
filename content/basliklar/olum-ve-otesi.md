@@ -12,7 +12,18 @@ alt_basliklar:
 - Ölümsüzlük
 - Ahiret
 ilgili_basliklar: ["insan-tasavvurlari"]
+icindekiler:
+- Ölümün anlamı
+- Ruh:
+  - Ruhun mahiyeti
+  - Düalizm ve materyalizm
+- Kişisel kimlik
+- Ölümsüzlük
+- Ahiret:
+  - Bedenin dirilişi
+  - Cennet ve cehennem
+- Reenkarnasyon
 imza: dinfelsefesi.com.tr
 durum: taslak
-guncelleme: '2026-10-20'
+guncelleme: '2026-12-27'
 ---

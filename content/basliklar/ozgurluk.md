@@ -9,7 +9,13 @@ ozet: İnsanın özgür iradesi ile Tanrı'nın bilgisi, kudreti ve takdiri aras
 alt_basliklar: []
 ilgili_basliklar: ["tanrinin-sifatlari", "kotuluk-problemi"]
 otomatik_bag: false
+icindekiler:
+- İrade özgürlüğü ve determinizm
+- İlahî bilgi ve insan özgürlüğü
+- İlahî kudret ve insan fiilleri
+- Kelâmda kader, kesb ve ihtiyâr
+- Özgürlük ve sorumluluk
 imza: dinfelsefesi.com.tr
 durum: taslak
-guncelleme: '2026-10-21'
+guncelleme: '2026-12-27'
 ---

@@ -564,6 +564,17 @@ table.kisiler tbody tr:target{background:var(--accent-soft)}
 .tr-makaleler .m-liste a:hover{color:var(--accent);text-decoration:underline}
 .tr-makaleler h3{font-family:var(--display);font-style:italic;font-weight:500;color:var(--gold);font-size:1.1rem;margin:1.2rem 0 .2rem}
 .m-hepsi{margin:.3rem 0 0;font-size:.95rem}
+.tr-makaleler h2 a{color:inherit;text-decoration-color:var(--gold-logo)}
+.tr-makaleler h2 a:hover{color:var(--accent)}
+/* Başlık sayfası: giriş paragrafları ve İçindekiler (1. / a. düzeni) */
+.bk-giris{margin-bottom:1.4rem}
+.metin .bk-ic{margin:1.4rem 0 2rem}
+.metin .bk-ic h2{margin-top:0;scroll-margin-top:6rem}
+.bk-ic ol{margin:0;padding-left:1.5rem;line-height:1.5}
+.bk-ic li{padding:.14rem 0}
+.bk-ic li::marker{color:var(--gold);font-variant-numeric:tabular-nums}
+.bk-ic ol ol{list-style:lower-alpha;color:var(--ink-soft);font-size:.96em}
+.metin h2[id]{scroll-margin-top:6rem}
 .m-yil-tel{display:none}
 /* Akademisyen sayfasının künyesi: kartvizit */
 .kartvizit{position:relative;display:flex;gap:1.4rem;align-items:flex-start;width:fit-content;max-width:100%;margin:.4rem 0 1.3rem;
@@ -1648,12 +1659,41 @@ def fis_grubu(fisler, tur, baslik) -> str:
     return f"<h2>{baslik}</h2><ul>" + "".join(f"<li>{eser_satiri(k) if tur == 'eser' else bag(tur, k)}</li>" for k in secili) + "</ul>"
 
 
+def baslik_metni(k) -> tuple[str, str, str]:
+    """Başlık sayfasının standart düzeni: (giriş, içindekiler, bölümler).
+    Giriş, metnin ilk "## " bölümünden önceki paragraflardır; yoksa özet gösterilir. İçindekiler `icindekiler`
+    alanından, o yoksa metnin bölümlerinden gelir. Bir maddenin metni yazıldığında (aynı adla "## " bölümü) madde
+    o bölüme, bir başlığın kimliği yazılmışsa o başlığın sayfasına bağlanır; ötekiler düz yazı kalır."""
+    h = FIS[("baslik", k)]
+    ham = h["_govde"]
+    i = 0 if ham.startswith("## ") else ham.find("\n## ")
+    on, kalan = (ham, "") if i < 0 else (ham[:i].strip(), ham[i:].strip())
+    giris = f'<div class="metin bk-giris">{govde(on, ("baslik", k))}</div>' if on else f'<p class="giris">{satir_ici(h.get("ozet"))}</p>'
+    bolumler = [b.strip() for b in re.findall(r"^## (.+)$", kalan, re.M)]
+    metin = re.sub(r"<h2>(.*?)</h2>", lambda m: f'<h2 id="{slugify(html.unescape(re.sub(r"<[^>]+>", "", m.group(1))))}">{m.group(1)}</h2>',
+                   govde(kalan, ("baslik", k)))
+
+    def madde(x) -> str:
+        if ("baslik", x) in FIS:
+            return bag("baslik", x)
+        return f'<a href="#{slugify(x.replace("*", ""))}">{satir_ici(x)}</a>' if x in bolumler else satir_ici(x)
+
+    satirlar = []
+    for x in liste(h.get("icindekiler")) or bolumler:
+        ust, altlar = next(iter(x.items())) if isinstance(x, dict) else (x, [])
+        alt = f'<ol>{"".join(f"<li>{madde(a)}</li>" for a in liste(altlar))}</ol>' if altlar else ""
+        satirlar.append(f"<li>{madde(ust)}{alt}</li>")
+    ic = f'<nav class="bk-ic" aria-labelledby="icindekiler"><h2 id="icindekiler">İçindekiler</h2><ol>{"".join(satirlar)}</ol></nav>' if satirlar else ""
+    return giris, ic, metin
+
+
 def render_baslik(k) -> str:
     h = FIS[("baslik", k)]
+    alt_sayfalar = [a for a in liste(h.get("alt_basliklar")) if ("baslik", a) in FIS]  # sayfası olmayan alt konular İçindekiler'dedir
     b = bagli_fisler(k)
     ok = h.get("okuma_listesi") or {}
     yan = "".join([
-        f"<h2>Alt başlıklar</h2><ul>{''.join(f'<li>{bag("baslik", a)}</li>' for a in liste(h.get('alt_basliklar')))}</ul>" if liste(h.get("alt_basliklar")) else "",
+        f"<h2>Alt başlıklar</h2><ul>{''.join(f'<li>{bag("baslik", a)}</li>' for a in alt_sayfalar)}</ul>" if alt_sayfalar else "",
         fis_grubu(b, "terim", "Terimler"),
         fis_grubu(b, "kisi", "Kişiler"),
         (f"<h2>Okuma listesi · giriş</h2><ul>{''.join(f'<li>{eser_satiri(x) if ("eser", x) in FIS else bag("eser", x)}</li>' for x in liste(ok.get('giris')))}</ul>" if liste(ok.get("giris")) else ""),
@@ -1664,7 +1704,7 @@ def render_baslik(k) -> str:
         (f"<h2>İlgili başlıklar</h2><ul>{''.join(f'<li>{bag("baslik", x)}</li>' for x in liste(h.get('ilgili_basliklar')))}</ul>" if liste(h.get("ilgili_basliklar")) else ""),
     ])
     sorular = "".join(f"<li>{satir_ici(s)}</li>" for s in liste(h.get("tartisma_sorulari")))
-    metin = govde(h["_govde"], ("baslik", k))
+    giris, icindekiler, metin = baslik_metni(k)
     # Okuma metni olmayan başlıkta "henüz yazılmadı" gibi bir not gösterilmez; sayfa tanım ve çalışmalarla açılır.
     ust_k = h.get("ust_baslik")
     kv_tur = ("Alt başlık · " + e(FIS[("baslik", ust_k)]["ad"])) if ust_k and ("baslik", ust_k) in FIS else "Ana başlık"
@@ -1683,9 +1723,8 @@ def render_baslik(k) -> str:
     {f'<p class="kv-guncel">Son güncelleme: {tr_date(str(h["guncelleme"]))}</p>' if h.get("guncelleme") else ''}
   </div>
 </section>
-<p class="giris">{satir_ici(h.get('ozet'))}</p>
 <div class="fis-duzen">
-  <div class="metin">{metin}{f'<h2>Tartışma soruları</h2><ol class="sorular">{sorular}</ol>' if sorular else ''}{baslik_makaleleri(k)}{baslik_calisanlari(k)}</div>
+  <div class="metin">{giris}{icindekiler}{metin}{f'<h2>Tartışma soruları</h2><ol class="sorular">{sorular}</ol>' if sorular else ''}{baslik_makaleleri(k)}{baslik_calisanlari(k)}</div>
   <aside class="yan">{yan or '<h2>Fişler</h2><p>Henüz fiş yok.</p>'}<a class="ag-git" href="{ag_adresi('baslik', k)}">Bu başlığın ağı →</a></aside>
 </div>"""
     gorsel = paylasim_gorseli(f"baslik-{k}", "Başlık", h["ad"], "")
@@ -3983,10 +4022,13 @@ def baslik_makaleleri(k) -> str:
         tur += kaynak_isareti(m)
         return ("<li>" + eser_adi(m["baglanti"], m["baslik"], "") + f'{tur}'
                 f'<span class="m-dergi">{yazar} · {dergi}, {e(m["yil"])}</span></li>')
-    out = '<section class="tr-makaleler"><h2>Türkiye akademisinden çalışmalar</h2>'
+    baslik_ = "Türkiye akademisinden çalışmalar"
+    if ms:  # başlığın kendisi listenin tamamına götürür
+        baslik_ = (f'<a href="{SITE_URL}/eserler/?konu={k}" title="Bu başlıktaki bütün eserler ({len(ms)} çalışma)">{baslik_} '
+                   '<span aria-hidden="true">→</span></a>')
+    out = f'<section class="tr-makaleler"><h2>{baslik_}</h2>'
     if ms:
-        out += (f'<ul class="m-liste">{"".join(satir(m) for m in ms[:5])}</ul>'
-                f'<p class="m-hepsi"><a href="{SITE_URL}/eserler/?konu={k}">Bu başlıktaki bütün eserler ({len(ms)} çalışma) →</a></p>')
+        out += f'<ul class="m-liste">{"".join(satir(m) for m in ms[:5])}</ul>'
     if tc:
         out += f'<h3>Kitap tanıtımları ve çeviriler</h3><ul class="m-liste">{"".join(satir(m) for m in tc)}</ul>'
     return out + '</section>'
