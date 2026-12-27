@@ -9,9 +9,6 @@ basliklar:
   din-epistemolojisi:
     - kanıtlan
     - provability
-    - nübüvvet
-    - peygamberlik
-    - prophethood
     - haber bilgisi
     - bilgi$
     - knowledge$
@@ -46,11 +43,19 @@ basliklar:
     - skepticism
     - şüphe$
     - doubt$
-    - vahiy
-    - revelation
     - bilgi değeri
     - temel inanç
     - properly basic
+  vahiy-ve-nubuvvet:
+    - vahiy
+    - vahy
+    - revelation
+    - nübüvvet
+    - peygamberlik
+    - prophethood
+    - prophecy
+    - mucize
+    - miracle
   dini-tecrube:
     - mistis
     - tasavvuf tecrübesi

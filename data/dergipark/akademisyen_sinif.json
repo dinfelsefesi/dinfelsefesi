@@ -917,12 +917,13 @@
   ],
   "baslik": "Vahyin Dilini Vahiyle Özdeşleştirme Çabalarına Din Felsefesi Bağlamında Eleştirel Bir Değerlendirme",
   "basliklar": [
-   "din-epistemolojisi"
+   "vahiy-ve-nubuvvet"
   ],
   "durum": "konulu",
   "elle": false,
   "eslesen": [
-   "language of revelation → din-epistemolojisi"
+   "language of revelation → vahiy-ve-nubuvvet",
+   "vahyin dili → vahiy-ve-nubuvvet"
   ],
   "ilgili": [],
   "kanit": {
@@ -1220,17 +1221,20 @@
   "basliklar": [
    "din-felsefesi-tanim-yontem-tarih",
    "din-ve-bilim",
-   "tanri-alem-iliskisi"
+   "tanri-alem-iliskisi",
+   "vahiy-ve-nubuvvet"
   ],
   "durum": "konulu",
   "elle": false,
   "eslesen": [
    "methodological naturalism → din-ve-bilim",
    "philosopohical naturalism → din-ve-bilim",
+   "miracles → vahiy-ve-nubuvvet",
    "miracles → tanri-alem-iliskisi",
    "criticism against causation → tanri-alem-iliskisi",
    "deism → tanri-alem-iliskisi",
    "metodolojik tabiatcilik → din-felsefesi-tanim-yontem-tarih",
+   "mucize → vahiy-ve-nubuvvet",
    "mucize → tanri-alem-iliskisi",
    "nedensellik elestirisi → tanri-alem-iliskisi",
    "deizm → tanri-alem-iliskisi"
@@ -2159,16 +2163,17 @@
   ],
   "baslik": "Vahiy: Mahiyeti, İmkânı ve Doğrulanması Üzerine",
   "basliklar": [
-   "din-epistemolojisi",
-   "tanri-alem-iliskisi"
+   "tanri-alem-iliskisi",
+   "vahiy-ve-nubuvvet"
   ],
   "durum": "konulu",
   "elle": false,
   "eslesen": [
-   "onermesel vahiy → din-epistemolojisi",
-   "kisisel vahiy → din-epistemolojisi",
-   "feyezan olarak vahiy → din-epistemolojisi",
-   "tabii vahiy → din-epistemolojisi",
+   "onermesel vahiy → vahiy-ve-nubuvvet",
+   "kisisel vahiy → vahiy-ve-nubuvvet",
+   "feyezan olarak vahiy → vahiy-ve-nubuvvet",
+   "tabii vahiy → vahiy-ve-nubuvvet",
+   "mucize → vahiy-ve-nubuvvet",
    "mucize → tanri-alem-iliskisi"
   ],
   "ilgili": [],
@@ -2851,8 +2856,8 @@
   "durum": "kapsam-disi",
   "elle": true,
   "eslesen": [
-   "revelation → din-epistemolojisi",
-   "vahiy → din-epistemolojisi"
+   "revelation → vahiy-ve-nubuvvet",
+   "vahiy → vahiy-ve-nubuvvet"
   ],
   "ilgili": [],
   "kanit": {
@@ -3526,12 +3531,12 @@
   ],
   "baslik": "Fahreddin Râzî’nin el-Metâlibu’l-Âliye’sinde Peygamberliğin İspatı",
   "basliklar": [
-   "din-epistemolojisi"
+   "vahiy-ve-nubuvvet"
   ],
   "durum": "konulu",
   "elle": false,
   "eslesen": [
-   "peygamberlik → din-epistemolojisi"
+   "peygamberlik → vahiy-ve-nubuvvet"
   ],
   "ilgili": [],
   "kanit": {
@@ -4459,14 +4464,17 @@
   "baslik": "DOĞA YASALARININ ZORUNLULUĞU, İLAHİ FİİL VE MUCİZE -TANRI DÜNYADA FİİLDE BULUNABİLİR Mİ?-",
   "basliklar": [
    "din-ve-bilim",
-   "tanri-alem-iliskisi"
+   "tanri-alem-iliskisi",
+   "vahiy-ve-nubuvvet"
   ],
   "durum": "konulu",
   "elle": false,
   "eslesen": [
+   "mucize → vahiy-ve-nubuvvet",
    "mucize → tanri-alem-iliskisi",
    "nedensellik → tanri-alem-iliskisi",
    "kuantum teorisi → din-ve-bilim",
+   "miracle → vahiy-ve-nubuvvet",
    "miracle → tanri-alem-iliskisi",
    "causality → tanri-alem-iliskisi",
    "quantum theory → din-ve-bilim"
@@ -4614,12 +4622,12 @@
   ],
   "baslik": "İbn Haldun’un Vahiy Anlayışı",
   "basliklar": [
-   "din-epistemolojisi"
+   "vahiy-ve-nubuvvet"
   ],
   "durum": "konulu",
   "elle": true,
   "eslesen": [
-   "vahiy → din-epistemolojisi",
+   "vahiy → vahiy-ve-nubuvvet",
    "bilgi → din-epistemolojisi",
    "akil → din-epistemolojisi",
    "nefs → olum-ve-otesi"
@@ -4699,13 +4707,14 @@
   ],
   "baslik": "İbn Sînâ’nın İlim, Felsefe Anlayışı ve Din Felsefe İlişkilerine Yaklaşımı",
   "basliklar": [
-   "din-epistemolojisi"
+   "din-epistemolojisi",
+   "vahiy-ve-nubuvvet"
   ],
   "durum": "konulu",
   "elle": false,
   "eslesen": [
    "akil → din-epistemolojisi",
-   "vahiy → din-epistemolojisi"
+   "vahiy → vahiy-ve-nubuvvet"
   ],
   "ilgili": [],
   "kanit": {
@@ -4749,10 +4758,12 @@
   "elle": true,
   "eslesen": [
    "bilgi → din-epistemolojisi",
+   "mucize → vahiy-ve-nubuvvet",
    "mucize → tanri-alem-iliskisi",
    "nedensellik → tanri-alem-iliskisi",
    "causality → tanri-alem-iliskisi",
    "knowledge → din-epistemolojisi",
+   "miracle → vahiy-ve-nubuvvet",
    "miracle → tanri-alem-iliskisi"
   ],
   "ilgili": [],
@@ -5602,14 +5613,15 @@
   ],
   "baslik": "John Locke’un Mucize Anlayışı",
   "basliklar": [
-   "din-epistemolojisi",
    "tanri-alem-iliskisi",
-   "tanrinin-varliginin-delilleri"
+   "tanrinin-varliginin-delilleri",
+   "vahiy-ve-nubuvvet"
   ],
   "durum": "konulu",
   "elle": false,
   "eslesen": [
-   "vahiy → din-epistemolojisi",
+   "vahiy → vahiy-ve-nubuvvet",
+   "mucize → vahiy-ve-nubuvvet",
    "mucize → tanri-alem-iliskisi",
    "delil → tanrinin-varliginin-delilleri"
   ],
@@ -5626,13 +5638,14 @@
   "baslik": "John Hick'in Dinî Tecrübe Anlayışı",
   "basliklar": [
    "din-epistemolojisi",
-   "dini-tecrube"
+   "dini-tecrube",
+   "vahiy-ve-nubuvvet"
   ],
   "durum": "konulu",
   "elle": false,
   "eslesen": [
    "dini tecrube → dini-tecrube",
-   "vahiy → din-epistemolojisi",
+   "vahiy → vahiy-ve-nubuvvet",
    "bilgi → din-epistemolojisi"
   ],
   "ilgili": [],
@@ -6330,12 +6343,12 @@
   ],
   "baslik": "PAUL TİLLİCH’İN VAHİY ANLAYIŞI",
   "basliklar": [
-   "din-epistemolojisi"
+   "vahiy-ve-nubuvvet"
   ],
   "durum": "konulu",
   "elle": false,
   "eslesen": [
-   "vahiy → din-epistemolojisi"
+   "vahiy → vahiy-ve-nubuvvet"
   ],
   "ilgili": [],
   "kanit": {
@@ -7154,13 +7167,13 @@
   ],
   "baslik": "John Calvin’in Vahiy ve Kutsal Kitap Anlayışı",
   "basliklar": [
-   "din-epistemolojisi"
+   "vahiy-ve-nubuvvet"
   ],
   "durum": "konulu",
   "elle": false,
   "eslesen": [
-   "revelation → din-epistemolojisi",
-   "vahiy → din-epistemolojisi"
+   "revelation → vahiy-ve-nubuvvet",
+   "vahiy → vahiy-ve-nubuvvet"
   ],
   "ilgili": [],
   "kanit": {
@@ -7259,12 +7272,13 @@
   "baslik": "Kant'ın Vahiy Anlayışı Üzerine",
   "basliklar": [
    "din-epistemolojisi",
-   "din-ve-ahlak"
+   "din-ve-ahlak",
+   "vahiy-ve-nubuvvet"
   ],
   "durum": "konulu",
   "elle": false,
   "eslesen": [
-   "revelation → din-epistemolojisi",
+   "revelation → vahiy-ve-nubuvvet",
    "reason → din-epistemolojisi",
    "divine command → din-ve-ahlak"
   ],
@@ -7498,7 +7512,7 @@
   "durum": "kapsam-disi",
   "elle": true,
   "eslesen": [
-   "revelation → din-epistemolojisi"
+   "revelation → vahiy-ve-nubuvvet"
   ],
   "ilgili": [],
   "kanit": {
@@ -7708,7 +7722,8 @@
   "basliklar": [
    "din-epistemolojisi",
    "din-ve-ahlak",
-   "tanri-alem-iliskisi"
+   "tanri-alem-iliskisi",
+   "vahiy-ve-nubuvvet"
   ],
   "durum": "konulu",
   "elle": false,
@@ -7716,12 +7731,12 @@
    "belief → din-epistemolojisi",
    "deism → tanri-alem-iliskisi",
    "reason → din-epistemolojisi",
-   "revelation → din-epistemolojisi",
+   "revelation → vahiy-ve-nubuvvet",
    "morality → din-ve-ahlak",
    "inanc → din-epistemolojisi",
    "deizm → tanri-alem-iliskisi",
    "akil → din-epistemolojisi",
-   "vahiy → din-epistemolojisi",
+   "vahiy → vahiy-ve-nubuvvet",
    "ahlak → din-ve-ahlak"
   ],
   "ilgili": [],
@@ -7947,13 +7962,16 @@
   ],
   "baslik": "Akıl-Vahiy İlişkisinde Bir Denge Filozofu (Aydınlanma Çağının Farklı Bir Yüzü Olarak John Toland)",
   "basliklar": [
-   "din-epistemolojisi"
+   "din-epistemolojisi",
+   "vahiy-ve-nubuvvet"
   ],
   "durum": "konulu",
   "elle": true,
   "eslesen": [
    "reason → din-epistemolojisi",
+   "miracle → vahiy-ve-nubuvvet",
    "miracle → tanri-alem-iliskisi",
+   "mucize → vahiy-ve-nubuvvet",
    "mucize → tanri-alem-iliskisi",
    "akil → din-epistemolojisi"
   ],
@@ -8243,7 +8261,7 @@
   ],
   "baslik": "Fârâbî’nin Sisteminde Din-Felsefe, Peygambe r-Filozof ilişkisi ve Karşılıklı İşlevleri",
   "basliklar": [
-   "din-epistemolojisi"
+   "vahiy-ve-nubuvvet"
   ],
   "durum": "konulu",
   "elle": true,
@@ -9211,15 +9229,17 @@
   ],
   "baslik": "IBN RÜŞD DÜŞÜNCESİNDE MUCİZENİN KANITLANMASI SORUNU",
   "basliklar": [
-   "din-epistemolojisi",
-   "tanri-alem-iliskisi"
+   "tanri-alem-iliskisi",
+   "vahiy-ve-nubuvvet"
   ],
   "durum": "konulu",
   "elle": false,
   "eslesen": [
-   "vahiy → din-epistemolojisi",
+   "vahiy → vahiy-ve-nubuvvet",
    "nedensellik → tanri-alem-iliskisi",
+   "miracle → vahiy-ve-nubuvvet",
    "miracle → tanri-alem-iliskisi",
+   "prophecy → vahiy-ve-nubuvvet",
    "causality → tanri-alem-iliskisi"
   ],
   "ilgili": [],

@@ -1571,6 +1571,8 @@ BASLIK_RESIM = {
         "<svg viewBox=\"0 0 320 160\" role=\"img\" aria-hidden=\"true\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"160\" cy=\"80\" r=\"38\" fill=\"var(--accent)\" fill-opacity=\"0.9\"/><path d=\"M118 118 L202 42\" stroke=\"var(--gold)\" stroke-width=\"9\" stroke-linecap=\"round\"/><circle cx=\"160\" cy=\"80\" r=\"56\" fill=\"none\" stroke=\"var(--ink-soft)\" stroke-width=\"1.3\" stroke-opacity=\"0.4\"/><circle cx=\"62\" cy=\"80\" r=\"6\" fill=\"var(--ink-soft)\" fill-opacity=\"0.5\"/><circle cx=\"258\" cy=\"80\" r=\"6\" fill=\"var(--ink-soft)\" fill-opacity=\"0.5\"/></svg>"),
     "kotuluk-problemi": (
         "<svg viewBox=\"0 0 320 160\" role=\"img\" aria-hidden=\"true\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M160 30 V132 M120 132 H200\" stroke=\"var(--ink-soft)\" stroke-opacity=\"0.7\" stroke-width=\"2.4\" fill=\"none\" /><path d=\"M84 52 L236 38\" stroke=\"var(--accent)\" stroke-width=\"3\" stroke-linecap=\"round\"/><circle cx=\"160\" cy=\"45\" r=\"5\" fill=\"var(--gold)\" fill-opacity=\"1\"/><path d=\"M84 52 L66 96 M84 52 L102 96 M236 38 L218 82 M236 38 L254 82\" stroke=\"var(--ink-soft)\" stroke-opacity=\"0.55\" stroke-width=\"1.2\" fill=\"none\" /><path d=\"M62 96 H106 A22 14 0 0 1 62 96Z\" fill=\"var(--accent)\"/><path d=\"M214 82 H258 A22 14 0 0 1 214 82Z\" fill=\"var(--gold)\"/><circle cx=\"84\" cy=\"88\" r=\"6\" fill=\"var(--gold)\" fill-opacity=\"1\"/></svg>"),
+    "vahiy-ve-nubuvvet": (
+        "<svg viewBox=\"0 0 320 160\" role=\"img\" aria-hidden=\"true\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"160\" cy=\"26\" r=\"11\" fill=\"var(--gold)\"/><path d=\"M160 44 V86 M138 42 L118 80 M182 42 L202 80\" stroke=\"var(--gold)\" stroke-opacity=\"0.75\" stroke-width=\"2\" fill=\"none\" stroke-dasharray=\"5 5\"/><path d=\"M160 104 Q122 86 84 98 V138 Q122 126 160 142 Z\" fill=\"var(--accent)\"/><path d=\"M160 104 Q198 86 236 98 V138 Q198 126 160 142 Z\" fill=\"var(--accent)\" fill-opacity=\"0.75\"/><path d=\"M160 104 V142\" stroke=\"#fff\" stroke-opacity=\"0.9\" stroke-width=\"2\" fill=\"none\"/></svg>"),
     "din-epistemolojisi": (
         "<svg viewBox=\"0 0 320 160\" role=\"img\" aria-hidden=\"true\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"60\" y=\"122\" width=\"38\" height=\"18\" rx=\"2\" fill=\"var(--accent)\" fill-opacity=\"0.9\"/><rect x=\"102\" y=\"122\" width=\"38\" height=\"18\" rx=\"2\" fill=\"var(--accent)\" fill-opacity=\"0.9\"/><rect x=\"144\" y=\"122\" width=\"38\" height=\"18\" rx=\"2\" fill=\"var(--accent)\" fill-opacity=\"0.9\"/><rect x=\"186\" y=\"122\" width=\"38\" height=\"18\" rx=\"2\" fill=\"var(--accent)\" fill-opacity=\"0.9\"/><rect x=\"228\" y=\"122\" width=\"38\" height=\"18\" rx=\"2\" fill=\"var(--accent)\" fill-opacity=\"0.9\"/><rect x=\"81\" y=\"100\" width=\"38\" height=\"18\" rx=\"2\" fill=\"var(--accent)\" fill-opacity=\"0.7\"/><rect x=\"123\" y=\"100\" width=\"38\" height=\"18\" rx=\"2\" fill=\"var(--accent)\" fill-opacity=\"0.7\"/><rect x=\"165\" y=\"100\" width=\"38\" height=\"18\" rx=\"2\" fill=\"var(--accent)\" fill-opacity=\"0.7\"/><rect x=\"207\" y=\"100\" width=\"38\" height=\"18\" rx=\"2\" fill=\"var(--accent)\" fill-opacity=\"0.7\"/><rect x=\"102\" y=\"78\" width=\"38\" height=\"18\" rx=\"2\" fill=\"var(--accent)\" fill-opacity=\"0.5\"/><rect x=\"144\" y=\"78\" width=\"38\" height=\"18\" rx=\"2\" fill=\"var(--accent)\" fill-opacity=\"0.5\"/><rect x=\"186\" y=\"78\" width=\"38\" height=\"18\" rx=\"2\" fill=\"var(--accent)\" fill-opacity=\"0.5\"/><rect x=\"123\" y=\"56\" width=\"38\" height=\"18\" rx=\"2\" fill=\"var(--gold)\" fill-opacity=\"0.85\"/><rect x=\"165\" y=\"56\" width=\"38\" height=\"18\" rx=\"2\" fill=\"var(--gold)\" fill-opacity=\"0.85\"/><rect x=\"144\" y=\"34\" width=\"38\" height=\"18\" rx=\"2\" fill=\"var(--gold)\" fill-opacity=\"0.55\"/></svg>"),
     "dini-tecrube": (
@@ -1700,34 +1702,81 @@ def render_baslik(k) -> str:
                 canonical=fis_url("baslik", k), gorsel=gorsel, og_tur="article", jsonld=jl)
 
 
-BASLIK_SEC_JS = """<script>
-(function(){var g=document.getElementById('baslik-sec');if(!g)return;
-g.addEventListener('change',function(){if(g.value)location.href=g.value});
-window.addEventListener('pageshow',function(){g.value=''});
-})();
+# Başlıklar sayfasındaki halka: sol taraf yukarıdan aşağı, alt nokta, sağ taraf aşağıdan yukarı sıralanır.
+HALKA_ORTA = "din-felsefesi-tanim-yontem-tarih"
+HALKA_SOL = ["tanri-tasavvurlari", "tanrinin-varliginin-delilleri", "teizme-yonelik-itirazlar", "tanrinin-sifatlari",
+             "tanri-alem-iliskisi", "kotuluk-problemi", "vahiy-ve-nubuvvet"]
+HALKA_ALT = "insan-tasavvurlari"
+HALKA_SAG = ["din-epistemolojisi", "din-dili", "din-ve-bilim", "din-ve-sanat", "dini-cesitlilik", "din-ve-ahlak",
+             "dini-pratik", "dini-tecrube", "olum-ve-otesi"]
+HALKA_CSS = """<style>
+#halka{display:block;width:100%;max-width:940px;margin:4px auto 0}#halka text{font:22px var(--display);fill:var(--ink)}#halka a{outline:0}
+#halka .hn circle{fill:#c9a14a;stroke:var(--accent);stroke-width:2.5;transition:.2s}
+#halka .hn:hover text,#halka .hn:focus-visible text{fill:var(--accent);text-decoration:underline;text-decoration-color:#c9a14a;text-underline-offset:5px}
+#halka .hn:hover circle,#halka .hn:focus-visible circle{fill:#fff;r:10px}
+#halka-orta{height:100%;display:flex;flex-direction:column;justify-content:center;text-align:center;color:var(--ink);text-decoration:none;border:0}
+#halka-orta b{font:400 33px/1.1 var(--display)}#halka-orta span{font:17px/1.4 var(--sans);color:var(--ink-soft);margin-top:10px}
+@media(prefers-reduced-motion:no-preference){#halka .hn{animation:halka-gir .5s both;animation-delay:calc(var(--i)*70ms)}#halka .hay{animation:halka-gir .9s both}@keyframes halka-gir{from{opacity:0}}}
+#halka-dar{display:none}
+@media(max-width:640px){#halka{display:none}#halka-dar{display:grid;grid-template-columns:1fr 1fr;border:3px solid var(--accent);border-top:0;border-bottom-width:20px;border-radius:0 0 50% 50%/0 0 150px 150px;margin:20px 7px 0;font:18px/1.2 var(--display)}
+#halka-dar div{display:flex;flex-direction:column;justify-content:space-between;min-width:0}#halka-dar .hsag{flex-direction:column-reverse}
+#halka-dar a{position:relative;color:var(--ink);text-decoration:none;border:0;padding:12px 6px 12px 16px;min-height:44px}#halka-dar .hsag a{text-align:right;padding:12px 16px 12px 6px}
+#halka-dar a::before{content:"";position:absolute;box-sizing:border-box;width:13px;height:13px;border-radius:50%;background:#c9a14a;border:2.5px solid var(--accent);left:-8px;top:16px}#halka-dar .hsag a::before{left:auto;right:-8px}
+#halka-dar .halt{grid-column:1/3;text-align:center;padding:20px 0 24px}#halka-dar .halt::before{left:calc(50% - 7px);top:auto;bottom:-17px}
+#halka-dar .hic{grid-column:1/3;text-align:center;padding:16px 50px 4px;color:var(--ink-soft)}#halka-dar .hic::before{display:none}}
+</style>"""
+HALKA_JS = """<script>
+(function(){var o=document.getElementById('halka-orta');if(!o)return;var b=o.children[0],s=o.children[1],b0=b.textContent,s0=s.textContent;
+document.querySelectorAll('#halka .hn').forEach(function(a){
+function g(){b.textContent=a.querySelector('text').textContent;s.textContent=a.getAttribute('data-ozet')}
+function c(){b.textContent=b0;s.textContent=s0}
+a.addEventListener('mouseenter',g);a.addEventListener('focus',g);a.addEventListener('mouseleave',c);a.addEventListener('blur',c)})})();
 </script>"""
 
 
-def baslik_secici() -> str:
-    """Eserler sayfasındaki konu listesiyle aynı düzen: kümelere ayrılmış başlıklar, alt başlıklar girintili. Seçilen başlığın sayfası açılır."""
-    oge = ['<option value="">Bir başlık seçin</option>']
-    for kad, ks in kumeli_basliklar():
-        oge.append(f'<optgroup label="{e(kad)}">')
-        for k in ks:
-            oge.append(f'<option value="{fis_url("baslik", k)}">{e(FIS[("baslik", k)]["ad"])}</option>')
-            for c in sorted(COCUK.get(k, []), key=lambda x: FIS[("baslik", x)].get("sira", 99)):
-                oge.append(f'<option value="{fis_url("baslik", c)}">\u00a0\u00a0\u00a0{e(FIS[("baslik", c)]["ad"])}</option>')
-        oge.append('</optgroup>')
-    return (f'<label class="secim-etiket" for="baslik-sec">Başlık</label>'
-            f'<div class="eser-konu-kap"><select id="baslik-sec" class="eser-konu-sec">{"".join(oge)}</select></div>')
+def baslik_halkasi() -> str:
+    """Ana başlıklar, altı kalın üstü ince bir halka üzerinde. Telefonda aynı sıra, üstü açık bir U biçimini alır.
+    Halkada yeri belirlenmemiş yeni bir ana başlık varsa halkanın altında liste olarak gösterilir."""
+    from math import cos, hypot, radians, sin, sqrt
+    X, Y, R, D = 440, 270, 235, 24  # merkez, dış yarıçap, iç dairenin yukarı kayması
+    ux, uy = R * sin(radians(13)), R * cos(radians(13))
+    r = hypot(ux, uy - D)
+    ad_ = lambda k: e(FIS[("baslik", k)]["ad"])
+
+    def nokta(k, aci, hiza, i):
+        s, c = sin(radians(aci)), cos(radians(aci))
+        orta = (R + c * D + sqrt(r * r - D * D * s * s)) / 2
+        ozet = re.split(r"(?<=\.)\s", " ".join(str(FIS[("baslik", k)].get("ozet") or "").split()))[0]
+        return (f'<a class="hn" style="--i:{i}" data-ozet="{e(ozet)}" href="{fis_url("baslik", k)}">'
+                f'<circle cx="{X + orta * s:.1f}" cy="{Y - orta * c:.1f}" r="{10 if hiza == "middle" else 7.5}"/>'
+                f'<text x="{X + (R + 17) * s:.1f}" y="{Y - (R + 17) * c + (18 if hiza == "middle" else 7):.1f}" text-anchor="{hiza}">{ad_(k)}</text></a>')
+
+    sol = [k for k in HALKA_SOL if ("baslik", k) in FIS]
+    sag = [k for k in HALKA_SAG if ("baslik", k) in FIS]
+    noktalar = ("".join(nokta(k, -(24 + i * 22), "end", i) for i, k in enumerate(sol)) + nokta(HALKA_ALT, 180, "middle", len(sol))
+                + "".join(nokta(k, 158 - i * 16.75, "start", len(sol) + 1 + i) for i, k in enumerate(sag)))
+    x1, x2, y1 = f"{X - ux:.1f}", f"{X + ux:.1f}", f"{Y - uy:.1f}"
+    ic = f"A{r:.1f} {r:.1f} 0 1 1 {x1} {y1}"
+    genis = (f'<svg id="halka" viewBox="-25 0 930 580" role="group" aria-label="Din felsefesi başlıkları">'
+             f'<path class="hay" d="M{x1} {y1}A{R} {R} 0 1 0 {x2} {y1}{ic}Z" fill="var(--accent)"/>'
+             f'<path class="hay" d="M{x2} {y1}{ic}" fill="none" stroke="#c9a14a" stroke-width="2"/>{noktalar}'
+             f'<foreignObject x="{X - 150}" y="{Y - 125}" width="300" height="220"><a xmlns="http://www.w3.org/1999/xhtml" id="halka-orta" '
+             f'href="{fis_url("baslik", HALKA_ORTA)}"><b>Din Felsefesi</b><span>Tanım, Yöntem, Tarih</span></a></foreignObject></svg>')
+    bagla = lambda k, sinif="": f'<a{sinif} href="{fis_url("baslik", k)}">{ad_(k)}</a>'
+    dar = (f'<nav id="halka-dar" aria-label="Din felsefesi başlıkları"><div>{"".join(map(bagla, sol))}</div>'
+           f'<div class="hsag">{"".join(map(bagla, sag))}</div>'
+           + bagla(HALKA_ORTA, ' class="hic"') + bagla(HALKA_ALT, ' class="halt"') + '</nav>')
+    kalan = [k for k in ana_basliklar() if k not in {HALKA_ORTA, HALKA_ALT, *sol, *sag}]
+    ek = f'<ul class="liste">{"".join(f"<li>{bagla(k)}</li>" for k in kalan)}</ul>' if kalan else ""
+    return HALKA_CSS + genis + dar + ek + HALKA_JS
 
 
 def render_basliklar() -> str:
     body = ('<h1>Din Felsefesinin Temel Problemleri</h1>'
-            '<details class="acik-not"><summary>Açıklamayı oku</summary><p class="aciklama-kisa">Ana başlıklar din felsefesi literatürünün problem alanlarını gösterir ve beş tematik küme altında sıralanır. '
-            'Kartlardaki çizimler başlıkların konusunu simgeler. '
+            '<details class="acik-not"><summary>Açıklamayı oku</summary><p class="aciklama-kisa">Ana başlıklar din felsefesi literatürünün problem alanlarını gösterir. '
+            'Bir başlığa tıklandığında o konunun kişileri, eserleri ve makaleleri açılır. '
             f'Başlıklarda geçen kavramların tanımları <a href="{SITE_URL}/terimler/">terimler</a> dizinindedir.</p></details>'
-            + baslik_secici() + harita_html() + BASLIK_SEC_JS)
+            + baslik_halkasi())
     return page("Din Felsefesinin Temel Problemleri ve Konuları", body, "basliklar", canonical=f"{SITE_URL}/basliklar/",
                 desc="Din felsefesinin temel problemleri: Tanrı'nın varlığının delilleri, kötülük problemi, dinî tecrübe, özgürlük, ibadet ve diğer konular. Her başlıkta kişiler, eserler ve makaleler.")
 

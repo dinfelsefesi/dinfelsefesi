@@ -1,37 +1,37 @@
 {
- "makale": 401,
- "siniflandirilamayan": 0,
+ "makale": 410,
+ "siniflandirilamayan": 2,
  "durumlar": {
-  "kapsam-disi": 21,
-  "anahtar-kelime-yok": 70,
-  "tanitim-ceviri": 17
+  "kapsam-disi": 22,
+  "anahtar-kelime-yok": 72,
+  "tanitim-ceviri": 23
  },
  "yayin_turleri": {
-  "kitap-tanitimi": 15,
-  "ceviri": 1,
-  "ceviri-degerlendirmesi": 1
+  "kitap-tanitimi": 19,
+  "ceviri": 4
  },
  "baslik_sayilari": {
-  "din-epistemolojisi": 50,
-  "din-ve-ahlak": 40,
+  "din-epistemolojisi": 46,
+  "din-ve-ahlak": 39,
   "din-ve-bilim": 38,
   "tanri-alem-iliskisi": 34,
   "tanri-tasavvurlari": 31,
   "din-dili": 30,
   "kotuluk-problemi": 28,
   "tanrinin-varliginin-delilleri": 27,
-  "tanrinin-sifatlari": 23,
   "olum-ve-otesi": 23,
   "insan-tasavvurlari": 22,
-  "teizme-yonelik-itirazlar": 20,
-  "din-felsefesi-tanim-yontem-tarih": 20,
+  "tanrinin-sifatlari": 22,
+  "teizme-yonelik-itirazlar": 21,
+  "din-felsefesi-tanim-yontem-tarih": 17,
   "ozgurluk": 16,
-  "dini-tecrube": 16,
+  "dini-tecrube": 15,
   "dini-cesitlilik": 14,
-  "dini-pratik": 7,
+  "dini-pratik": 8,
+  "vahiy-ve-nubuvvet": 8,
   "yapay-zeka-ve-teknoloji": 5,
-  "ibadet": 3,
-  "din-ve-sanat": 2
+  "ibadet": 4,
+  "din-ve-sanat": 3
  },
  "makaleler": [
   {
@@ -196,8 +196,8 @@
    "id": "1836682",
    "yil": "2025",
    "basliklar": [
-    "din-epistemolojisi",
-    "din-ve-ahlak"
+    "din-ve-ahlak",
+    "vahiy-ve-nubuvvet"
    ],
    "kaynak": "anahtar"
   },
@@ -682,7 +682,7 @@
     "din-epistemolojisi",
     "tanri-alem-iliskisi"
    ],
-   "kaynak": "anahtar"
+   "kaynak": "elle"
   },
   {
    "id": "1667222",
@@ -944,7 +944,7 @@
     "din-ve-bilim",
     "tanri-alem-iliskisi"
    ],
-   "kaynak": "anahtar"
+   "kaynak": "elle"
   },
   {
    "id": "1534611",
@@ -1480,10 +1480,12 @@
   {
    "id": "1353150",
    "yil": "2023",
-   "basliklar": [
+   "basliklar": [],
+   "durum": "tanitim-ceviri",
+   "yayin_turu": "kitap-tanitimi",
+   "ilgili_basliklar": [
     "din-felsefesi-tanim-yontem-tarih"
-   ],
-   "kaynak": "elle"
+   ]
   },
   {
    "id": "1379557",
@@ -1636,7 +1638,8 @@
    "yil": "2023",
    "basliklar": [
     "tanri-alem-iliskisi",
-    "tanrinin-varliginin-delilleri"
+    "tanrinin-varliginin-delilleri",
+    "vahiy-ve-nubuvvet"
    ],
    "kaynak": "anahtar"
   },
@@ -1734,7 +1737,7 @@
     "din-epistemolojisi",
     "dini-cesitlilik"
    ],
-   "kaynak": "anahtar"
+   "kaynak": "elle"
   },
   {
    "id": "1318885",
@@ -1808,7 +1811,7 @@
    "id": "1253340",
    "yil": "2023",
    "basliklar": [
-    "din-epistemolojisi"
+    "vahiy-ve-nubuvvet"
    ],
    "kaynak": "anahtar"
   },
@@ -1986,8 +1989,8 @@
    "id": "1123348",
    "yil": "2022",
    "basliklar": [
-    "din-epistemolojisi",
-    "dini-tecrube"
+    "dini-tecrube",
+    "vahiy-ve-nubuvvet"
    ],
    "kaynak": "anahtar"
   },
@@ -2215,17 +2218,20 @@
    "id": "1064379",
    "yil": "2022",
    "basliklar": [
-    "tanri-alem-iliskisi"
+    "tanri-alem-iliskisi",
+    "vahiy-ve-nubuvvet"
    ],
    "kaynak": "anahtar"
   },
   {
    "id": "1136208",
    "yil": "2022",
-   "basliklar": [
+   "basliklar": [],
+   "durum": "tanitim-ceviri",
+   "yayin_turu": "ceviri",
+   "ilgili_basliklar": [
     "din-felsefesi-tanim-yontem-tarih"
-   ],
-   "kaynak": "elle"
+   ]
   },
   {
    "id": "1094234",
@@ -2325,7 +2331,7 @@
    "yil": "2021",
    "basliklar": [
     "din-dili",
-    "din-epistemolojisi"
+    "vahiy-ve-nubuvvet"
    ],
    "kaynak": "anahtar"
   },
@@ -2658,7 +2664,8 @@
    "id": "732328",
    "yil": "2020",
    "basliklar": [
-    "tanri-alem-iliskisi"
+    "tanri-alem-iliskisi",
+    "vahiy-ve-nubuvvet"
    ],
    "kaynak": "anahtar"
   },
@@ -2795,10 +2802,12 @@
   {
    "id": "601928",
    "yil": "2019",
-   "basliklar": [
+   "basliklar": [],
+   "durum": "tanitim-ceviri",
+   "yayin_turu": "kitap-tanitimi",
+   "ilgili_basliklar": [
     "din-ve-ahlak"
-   ],
-   "kaynak": "anahtar"
+   ]
   },
   {
    "id": "636847",
@@ -2947,7 +2956,7 @@
    "basliklar": [
     "olum-ve-otesi"
    ],
-   "kaynak": "anahtar"
+   "kaynak": "elle"
   },
   {
    "id": "484553",
@@ -2964,7 +2973,7 @@
     "din-epistemolojisi",
     "dini-tecrube"
    ],
-   "kaynak": "anahtar"
+   "kaynak": "elle"
   },
   {
    "id": "467738",
@@ -3038,7 +3047,7 @@
    "basliklar": [
     "din-epistemolojisi"
    ],
-   "kaynak": "anahtar"
+   "kaynak": "elle"
   },
   {
    "id": "506426",
@@ -3053,12 +3062,14 @@
   {
    "id": "439624",
    "yil": "2018",
-   "basliklar": [
+   "basliklar": [],
+   "durum": "tanitim-ceviri",
+   "yayin_turu": "kitap-tanitimi",
+   "ilgili_basliklar": [
     "insan-tasavvurlari",
     "ozgurluk",
     "tanrinin-sifatlari"
-   ],
-   "kaynak": "elle"
+   ]
   },
   {
    "id": "446444",
@@ -3089,10 +3100,12 @@
   {
    "id": "422191",
    "yil": "2018",
-   "basliklar": [
+   "basliklar": [],
+   "durum": "tanitim-ceviri",
+   "yayin_turu": "ceviri",
+   "ilgili_basliklar": [
     "din-epistemolojisi"
-   ],
-   "kaynak": "anahtar"
+   ]
   },
   {
    "id": "389180",
@@ -3123,20 +3136,19 @@
    "id": "356998",
    "yil": "2017",
    "basliklar": [],
-   "durum": "tanitim-ceviri",
-   "yayin_turu": "ceviri-degerlendirmesi",
-   "ilgili_basliklar": [
-    "tanrinin-varliginin-delilleri"
-   ]
+   "durum": "kapsam-disi",
+   "kaynak": "elle"
   },
   {
    "id": "363797",
    "yil": "2017",
-   "basliklar": [
+   "basliklar": [],
+   "durum": "tanitim-ceviri",
+   "yayin_turu": "kitap-tanitimi",
+   "ilgili_basliklar": [
     "din-felsefesi-tanim-yontem-tarih",
     "dini-tecrube"
-   ],
-   "kaynak": "anahtar"
+   ]
   },
   {
    "id": "311053",
@@ -3237,7 +3249,8 @@
     "din-ve-bilim",
     "insan-tasavvurlari",
     "ozgurluk",
-    "tanri-alem-iliskisi"
+    "tanri-alem-iliskisi",
+    "vahiy-ve-nubuvvet"
    ],
    "kaynak": "anahtar"
   },
@@ -3250,7 +3263,7 @@
     "ozgurluk",
     "tanri-alem-iliskisi"
    ],
-   "kaynak": "anahtar"
+   "kaynak": "elle"
   },
   {
    "id": "183985",
@@ -3259,7 +3272,7 @@
     "din-ve-bilim",
     "tanri-alem-iliskisi"
    ],
-   "kaynak": "anahtar"
+   "kaynak": "elle"
   },
   {
    "id": "851597",
@@ -3306,11 +3319,13 @@
   {
    "id": "15512",
    "yil": "2012",
-   "basliklar": [
+   "basliklar": [],
+   "durum": "tanitim-ceviri",
+   "yayin_turu": "ceviri",
+   "ilgili_basliklar": [
     "din-epistemolojisi",
     "tanrinin-varliginin-delilleri"
-   ],
-   "kaynak": "anahtar"
+   ]
   },
   {
    "id": "846636",
@@ -3343,6 +3358,76 @@
     "dini-pratik"
    ],
    "kaynak": "anahtar"
+  },
+  {
+   "id": "1958072",
+   "yil": "2026",
+   "basliklar": [
+    "din-epistemolojisi"
+   ],
+   "kaynak": "elle"
+  },
+  {
+   "id": "1890644",
+   "yil": "2026",
+   "basliklar": [
+    "insan-tasavvurlari",
+    "ozgurluk"
+   ],
+   "kaynak": "anahtar"
+  },
+  {
+   "id": "1956808",
+   "yil": "2026",
+   "basliklar": [],
+   "durum": "anahtar-kelime-yok",
+   "kaynak": "tarama"
+  },
+  {
+   "id": "1963886",
+   "yil": "2026",
+   "basliklar": [],
+   "durum": "anahtar-kelime-yok",
+   "kaynak": "tarama"
+  },
+  {
+   "id": "2022930",
+   "yil": "2026",
+   "basliklar": [
+    "dini-pratik",
+    "ibadet"
+   ],
+   "kaynak": "anahtar"
+  },
+  {
+   "id": "1907811",
+   "yil": "2026",
+   "basliklar": [
+    "din-epistemolojisi",
+    "tanrinin-varliginin-delilleri",
+    "teizme-yonelik-itirazlar"
+   ],
+   "kaynak": "anahtar"
+  },
+  {
+   "id": "1948215",
+   "yil": "2026",
+   "basliklar": [
+    "din-ve-sanat"
+   ],
+   "kaynak": "anahtar"
+  },
+  {
+   "id": "2081072",
+   "yil": "2026",
+   "basliklar": [],
+   "kaynak": ""
+  },
+  {
+   "id": "1854369",
+   "yil": "2026",
+   "basliklar": [],
+   "kaynak": ""
   }
  ]
 }
