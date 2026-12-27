@@ -12,7 +12,6 @@ alt_basliklar:
 - Yaratma
 - İnayet
 - Mucize
-ilgili_basliklar: ["tanri-tasavvurlari", "din-ve-bilim"]
 icindekiler:
 - Yaratma:
   - Yoktan yaratma
@@ -24,6 +23,9 @@ icindekiler:
   - Mucizenin tanımı ve imkânı
   - Hume'un eleştirisi
 - Aşkınlık ve içkinlik
+temel_terimler: [Yaratma, Sudûr, Hudûs, İnayet, Mucize]
+temel_kisiler: [Fârâbî, İbn Sînâ, Gazâlî, İbn Rüşd, David Hume]
+ilgili_basliklar: [tanri-tasavvurlari, vahiy-ve-nubuvvet, din-ve-bilim]
 imza: dinfelsefesi.com.tr
 durum: taslak
 guncelleme: '2026-12-27'

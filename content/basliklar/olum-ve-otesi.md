@@ -11,7 +11,6 @@ alt_basliklar:
 - Ruh
 - Ölümsüzlük
 - Ahiret
-ilgili_basliklar: ["insan-tasavvurlari"]
 icindekiler:
 - Ölümün anlamı
 - Ruh:
@@ -23,6 +22,9 @@ icindekiler:
   - Bedenin dirilişi
   - Cennet ve cehennem
 - Reenkarnasyon
+temel_terimler: [Ruh, Ölümsüzlük, Haşir, Kişisel kimlik, Düalizm]
+temel_kisiler: [Platon, İbn Sînâ, Gazâlî, John Locke, john-hick]
+ilgili_basliklar: [insan-tasavvurlari, din-epistemolojisi, dini-cesitlilik]
 imza: dinfelsefesi.com.tr
 durum: taslak
 guncelleme: '2026-12-27'

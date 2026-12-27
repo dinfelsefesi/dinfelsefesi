@@ -8,7 +8,6 @@ ust_baslik: ''
 kume: disiplin
 ozet: Din felsefesinin konusu, yöntemi ve tarihî gelişimi ile Türkiye'deki din felsefesi çalışmaları.
 alt_basliklar: []
-ilgili_basliklar: []
 icindekiler:
 - Din felsefesinin konusu
 - Komşu disiplinlerle ilişkisi:
@@ -23,6 +22,9 @@ icindekiler:
   - Hume, Kant ve modern dönem
   - Yirminci yüzyıl ve sonrası
 - Türkiye'de din felsefesi
+temel_terimler: [Akıl ve vahiy, Tabiî teoloji, Kelâm, Analitik felsefe, Fenomenoloji]
+temel_kisiler: [Fârâbî, İbn Rüşd, David Hume, Immanuel Kant, Mehmet S. Aydın]
+ilgili_basliklar: [din-epistemolojisi, din-dili, tanrinin-varliginin-delilleri]
 imza: dinfelsefesi.com.tr
 durum: taslak
 guncelleme: '2026-12-27'
