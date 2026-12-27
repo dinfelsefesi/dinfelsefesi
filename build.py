@@ -3155,9 +3155,7 @@ def render_eserler() -> str:
             for c in sorted(COCUK.get(k, []), key=lambda x: FIS[("baslik", x)].get("sira", 99)):
                 konular.append(f'<option value="{c}">\u00a0\u00a0\u00a0{e(FIS[("baslik", c)]["ad"])}</option>')
         konular.append('</optgroup>')
-    turler = ['<button type="button" data-tur="" aria-pressed="true">Tümü <span class="say"></span></button>']
-    turler += [f'<button type="button" data-tur="{t}" aria-pressed="false">{a} <span class="say"></span></button>'
-               for t, a in ESER_TURLERI]
+    turler = ['<option value="">Bütün türler</option>'] + [f'<option value="{t}">{a}</option>' for t, a in ESER_TURLERI]
     siralama = ('<div class="eser-sirala" role="group" aria-label="Sıralama"><span>Sırala</span>'
                 + "".join(f'<button type="button" class="sirala" data-alan="{k}" aria-sort="none">{a}<span class="ok" aria-hidden="true"></span></button>'
                           for k, a in [("yil", "Yıl"), ("yazar", "Yazar"), ("ad", "Eser adı")]) + '</div>')
@@ -3175,10 +3173,9 @@ def render_eserler() -> str:
             '<p class="secim-etiket eser-ara-etiket">Yazar</p><details class="yz-kutu" id="eser-yazar"><summary></summary>'
             f'<div class="tur-secici secim-kutu secim-izgara yz-liste" role="group" aria-label="Yazar">'
             f'<button type="button" data-uye="" aria-pressed="true">Bütün yazarlar <span class="say"></span></button>{yazar_dugme}</div></details>'
+            f'<label class="secim-etiket eser-ara-etiket" for="eser-tur">Eser türü</label><div class="eser-konu-kap"><select id="eser-tur" class="eser-konu-sec">{"".join(turler)}</select></div>'
             '<label class="secim-etiket eser-ara-etiket" for="eser-ara">Başlık ara</label>'
             '<div class="eser-konu-kap eser-ara-kap"><input type="search" id="eser-ara" class="eser-konu-sec" placeholder="Eser adı" autocomplete="off"></div>'
-            f'<p class="secim-etiket secim-ayrac">Eser türü</p>'
-            f'<div class="eser-arac"><div class="tur-secici eser-tur-sec secim-kutu secim-izgara" role="group" aria-label="Eser türü">{"".join(turler)}</div></div>'
             f'<div class="eser-ust"><p class="eser-sayi"><span id="eser-say"></span></p>{siralama}</div>'
             f'<ul class="eser-liste eser-numarali">{temel}{turkce}</ul>'
             f'<p class="giris eser-bos" hidden>Seçime uyan eser bulunamadı.</p>'
@@ -3190,7 +3187,11 @@ def render_eserler() -> str:
 ESER_JS = """<script>
 (function(){
   var uls=[].slice.call(document.querySelectorAll('ul.eser-liste')), lis=[].slice.call(document.querySelectorAll('ul.eser-liste > li'));
-  var ks=document.getElementById('eser-konu'), tb=document.querySelectorAll('.eser-tur-sec button');
+  var ks=document.getElementById('eser-konu'), tk=document.getElementById('eser-tur');
+  /* seçenek adlarının yanında eser sayısı: "Tanrı Tasavvurları (222 eser)" */
+  var ko=[].slice.call(ks.querySelectorAll('option')), to=[].slice.call(tk.options);
+  ko.concat(to).forEach(function(o){o._ad=o.textContent;});
+  function sayiYaz(o,c){o.textContent=o._ad+' ('+(c||0)+' eser)';}
   var sb=document.querySelectorAll('.eser-sirala button');
   var g=document.getElementById('eser-ara');
   var konu='', tur='', alan='', yon=1;
@@ -3207,9 +3208,11 @@ ESER_JS = """<script>
     yo.textContent=yazar&&sec?sec._ad+' ('+sec._c+')':'Bütün yazarlar ('+kisi+' kişi)';
   }
   function uygula(yaz){
-    var q=kucuk(g.value.trim()), n=0, ts={'':0}, ys={}, top=0;
+    var q=kucuk(g.value.trim()), n=0, ts={'':0}, ys={}, top=0, kk={'':0};
     lis.forEach(function(li){
-      var uy=(!q||li.dataset.ara.indexOf(q)>-1)&&(!konu||li.dataset.konu.indexOf(' '+konu+' ')>-1);
+      var uy=!q||li.dataset.ara.indexOf(q)>-1;
+      if(uy){ kk['']++; li.dataset.konu.trim().split(' ').forEach(function(k){if(k)kk[k]=(kk[k]||0)+1;}); }
+      uy=uy&&(!konu||li.dataset.konu.indexOf(' '+konu+' ')>-1);
       var us=li.dataset.uye?li.dataset.uye.split(' '):[];
       if(uy){ top++; us.forEach(function(u){ys[u]=(ys[u]||0)+1;}); }
       uy=uy&&(!yazar||us.indexOf(yazar)>-1);
@@ -3218,12 +3221,11 @@ ESER_JS = """<script>
       li.hidden=!v; if(v)n++;
     });
     yazarlar(ys,top);
+    ko.forEach(function(o){sayiYaz(o,kk[o.value]);});
     ks.value=konu; if(ks.value!==konu){ks.value='';}
-    tb.forEach(function(b){
-      var c=ts[b.dataset.tur]||0; b.querySelector('.say').textContent=c;
-      b.hidden = !c && b.dataset.tur!=='' && b.dataset.tur!==tur;
-      b.setAttribute('aria-pressed', b.dataset.tur===tur?'true':'false');
-    });
+    tk.textContent='';  /* bu seçimde eseri olmayan türler kutuda yer almaz */
+    to.forEach(function(o){if(!o.value||ts[o.value]||o.value===tur){sayiYaz(o,ts[o.value]); tk.appendChild(o);}});
+    tk.value=tur;
     document.getElementById('eser-say').textContent=n+' eser';
     document.querySelector('ul.eser-numarali').style.setProperty('--nog',(String(n).length*0.4+0.55).toFixed(2)+'rem');
     uls.forEach(function(u){var c=[].filter.call(u.children,function(li){return !li.hidden;}).length, h=u.previousElementSibling, nt=null;
@@ -3283,7 +3285,7 @@ ESER_JS = """<script>
   yl.addEventListener('click',function(ev){var b=ev.target.closest('button'); if(!b)return;
     yazar=b.dataset.uye; tur=''; uygula(true); yk_.open=false;
     document.querySelector('.eser-ust').scrollIntoView({behavior:'smooth',block:'start'});});
-  tb.forEach(function(b){b.addEventListener('click',function(){tur=b.dataset.tur; uygula(true);});});
+  tk.addEventListener('change',function(){tur=tk.value; uygula(true);});
   sb.forEach(function(b){b.addEventListener('click',function(){
     if(alan===b.dataset.alan){yon=-yon;} else {alan=b.dataset.alan; yon = alan==='yil' ? -1 : 1;}
     sirala(); uygula(true);
@@ -3291,6 +3293,7 @@ ESER_JS = """<script>
   g.addEventListener('input',function(){uygula(true);});
   var p=new URLSearchParams(location.search);
   konu=p.get('konu')||''; tur=p.get('tur')||''; g.value=p.get('ara')||'';
+  if(!to.some(function(o){return o.value===tur;}))tur='';
   yazar=p.get('yazar')||''; if(!yb.some(function(b){return b.dataset.uye===yazar;}))yazar='';
   if(p.get('gor')==='yazar')yk_.open=true;  // başlık sayfasındaki "bu konuda çalışanlar" bağlantısı yazar listesini açık getirir
   alan=p.get('sirala')||''; yon = p.get('yon')==='azalan' ? -1 : 1;
