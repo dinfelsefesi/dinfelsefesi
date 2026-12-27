@@ -1714,23 +1714,31 @@ HALKA_CSS = """<style>
 #halka-orta b{font:400 33px/1.1 var(--display)}#halka-orta span{font:17px/1.4 var(--sans);color:var(--ink-soft);margin-top:10px}
 @media(prefers-reduced-motion:no-preference){#halka .hn{animation:halka-gir .5s both;animation-delay:calc(var(--i)*70ms)}#halka .hay{animation:halka-gir .9s both}@keyframes halka-gir{from{opacity:0}}}
 #halka-dar{display:none}
-@media(max-width:640px){#halka{display:none}#halka-dar{display:block;max-width:420px;margin:6px 0 0}
-#halka-dar svg{display:block;width:100%;height:auto}#halka-dar text{font:20px var(--display);fill:var(--ink)}
-#halka-dar circle{fill:#c9a14a;stroke:var(--accent);stroke-width:2}#halka-dar svg a{outline:0;-webkit-tap-highlight-color:transparent}
-#halka-dar svg a:active circle,#halka-dar svg a:focus-visible circle{fill:#fff}#halka-dar svg a:active text,#halka-dar svg a:focus-visible text{fill:var(--accent);text-decoration:underline}
-#halka-dar .hic{display:block;margin-top:14px;padding:12px 0;border-top:1px solid var(--rule);font:19px/1.3 var(--display);color:var(--ink);text-decoration:none}}
+@media(max-width:640px){#halka{display:none}#halka-dar{display:block;margin:6px 0 0}
+#halka-dar svg{display:block;width:100%;max-width:400px;height:auto;margin:0 auto}#halka-dar svg .hd{outline:0;-webkit-tap-highlight-color:transparent}
+#halka-dar .hd .hb{fill:transparent}#halka-dar .hd .hk{fill:#c9a14a;stroke:var(--accent);stroke-width:2;transition:.2s}
+#halka-dar .hd.secili .hk,#halka-dar .hd:focus-visible .hk{fill:#fff;r:9.5px}
+#halka-sec{height:100%;display:flex;flex-direction:column;justify-content:center;gap:6px;text-align:center;color:var(--ink);text-decoration:none;border:0}
+#halka-sec b{font:400 23px/1.05 var(--display)}#halka-sec span{font:13px/1.35 var(--sans);color:var(--ink-soft)}#halka-sec i{font:normal 14px/1.3 var(--sans);color:var(--accent);text-decoration:underline;text-underline-offset:3px}
+#halka-dar .hliste{display:grid;grid-template-columns:1.3fr 1fr;gap:0 16px;margin-top:16px}#halka-dar .hliste div{min-width:0}
+#halka-dar .hliste a{display:flex;align-items:center;min-height:44px;padding:4px 0;border:0;border-bottom:1px solid var(--rule);font:17px/1.15 var(--display);color:var(--ink);text-decoration:none}
+#halka-dar .hliste a:active{color:var(--accent)}}
 </style>"""
 HALKA_JS = """<script>
 (function(){var o=document.getElementById('halka-orta');if(!o)return;var b=o.children[0],s=o.children[1],b0=b.textContent,s0=s.textContent;
 document.querySelectorAll('#halka .hn').forEach(function(a){
 function g(){b.textContent=a.querySelector('text').textContent;s.textContent=a.getAttribute('data-ozet')}
 function c(){b.textContent=b0;s.textContent=s0}
-a.addEventListener('mouseenter',g);a.addEventListener('focus',g);a.addEventListener('mouseleave',c);a.addEventListener('blur',c)})})();
+a.addEventListener('mouseenter',g);a.addEventListener('focus',g);a.addEventListener('mouseleave',c);a.addEventListener('blur',c)});
+var t=document.getElementById('halka-sec'),d=document.querySelectorAll('#halka-dar .hd');
+d.forEach(function(a){a.addEventListener('click',function(ev){if(a.classList.contains('secili'))return;ev.preventDefault();
+d.forEach(function(x){x.classList.remove('secili')});a.classList.add('secili');
+t.children[0].textContent=a.getAttribute('aria-label');t.children[1].textContent=a.getAttribute('data-ozet');t.setAttribute('href',a.getAttribute('href'))})})})();
 </script>"""
 
 
 def baslik_halkasi() -> str:
-    """Ana başlıklar, altı kalın üstü ince bir halka üzerinde. Telefonda aynı sıra, sola yaslanan bir hilalin yanında tek sütun olur.
+    """Ana başlıklar, altı kalın üstü ince bir halka üzerinde. Telefonda halka küçülür, adlar altındaki listede yer alır.
     Halkada yeri belirlenmemiş yeni bir ana başlık varsa halkanın altında liste olarak gösterilir."""
     from math import cos, hypot, radians, sin, sqrt
     X, Y, R, D = 440, 270, 235, 24  # merkez, dış yarıçap, iç dairenin yukarı kayması
@@ -1758,29 +1766,29 @@ def baslik_halkasi() -> str:
              f'<foreignObject x="{X - 150}" y="{Y - 125}" width="300" height="220"><a xmlns="http://www.w3.org/1999/xhtml" id="halka-orta" '
              f'href="{fis_url("baslik", HALKA_ORTA)}"><b>Din Felsefesi</b><span>Tanım, Yöntem, Tarih</span></a></foreignObject></svg>')
     bagla = lambda k, sinif="": f'<a{sinif} href="{fis_url("baslik", k)}">{ad_(k)}</a>'
-    # Telefon: sola yaslanan hilal, başlıklar kavisin yanında tek sütun
-    sira = [*sol, HALKA_ALT, *sag]
-    GEN, YUK, RD, UC, KAL = 328, 640, 560, 8, 24  # çizim ölçüsü, dış yarıçap, sol uç, en kalın yer
-    yc, yh = YUK / 2, YUK / 2 - 2
-    dxm = UC + RD  # dış dairenin merkezi (x)
-    xt = dxm - sqrt(RD * RD - yh * yh)
-    k_ = xt - (UC + KAL)
-    ri = (yh * yh + k_ * k_) / (2 * k_)
-    ixm = UC + KAL + ri
-    satirlar = []
-    for i, k in enumerate(sira):
-        y = 14 + i * (YUK - 28) / (len(sira) - 1)
-        xd = dxm - sqrt(RD * RD - (y - yc) ** 2)
-        xi = ixm - sqrt(ri * ri - (y - yc) ** 2)
-        xo = (xd + xi) / 2
-        satirlar.append(f'<a href="{fis_url("baslik", k)}"><rect x="{xd - 6:.1f}" y="{y - 18:.1f}" width="{GEN - xd + 6:.1f}" height="36" fill="transparent"/>'
-                        f'<circle cx="{xo:.1f}" cy="{y:.1f}" r="{8 if k == HALKA_ALT else 6}"/>'
-                        f'<text x="{max(xi, xo + 6) + 14:.1f}" y="{y + 6:.1f}">{ad_(k)}</text></a>')
-    ust, alt_ = f"{xt:.1f} {yc - yh:.1f}", f"{xt:.1f} {yc + yh:.1f}"
-    dar = (f'<nav id="halka-dar" aria-label="Din felsefesi başlıkları"><svg viewBox="0 0 {GEN} {YUK}">'
-           f'<path d="M{ust}A{RD} {RD} 0 0 0 {alt_}A{ri:.1f} {ri:.1f} 0 0 1 {ust}Z" fill="var(--accent)"/>'
-           f'<path d="M{ust}A{ri:.1f} {ri:.1f} 0 0 0 {alt_}" fill="none" stroke="#c9a14a" stroke-width="1.5"/>{"".join(satirlar)}</svg>'
-           + bagla(HALKA_ORTA, ' class="hic"') + '</nav>')
+    # Telefon: aynı halkanın küçüğü. Noktaya dokununca adı ve tanımı ortada çıkar; bütün başlıklar altta listedir.
+    TX, TY, TR, TD = 164, 152, 146, 16
+    tx, ty = TR * sin(radians(13)), TR * cos(radians(13))
+    tr_ = hypot(tx, ty - TD)
+
+    def kucuk(k, aci):
+        s, c = sin(radians(aci)), cos(radians(aci))
+        orta = (TR + c * TD + sqrt(tr_ * tr_ - TD * TD * s * s)) / 2
+        x, y = f"{TX + orta * s:.1f}", f"{TY - orta * c:.1f}"
+        ozet = re.split(r"(?<=\.)\s", " ".join(str(FIS[("baslik", k)].get("ozet") or "").split()))[0]
+        return (f'<a class="hd" aria-label="{ad_(k)}" data-ozet="{e(ozet)}" href="{fis_url("baslik", k)}">'
+                f'<circle class="hb" cx="{x}" cy="{y}" r="20"/><circle class="hk" cx="{x}" cy="{y}" r="{8 if k == HALKA_ALT else 6}"/></a>')
+
+    kucukler = ("".join(kucuk(k, -(24 + i * 22)) for i, k in enumerate(sol)) + kucuk(HALKA_ALT, 180)
+                + "".join(kucuk(k, 158 - i * 16.75) for i, k in enumerate(sag)))
+    a1, a2, b1 = f"{TX - tx:.1f}", f"{TX + tx:.1f}", f"{TY - ty:.1f}"
+    tic = f"A{tr_:.1f} {tr_:.1f} 0 1 1 {a1} {b1}"
+    dar = (f'<nav id="halka-dar" aria-label="Din felsefesi başlıkları"><svg viewBox="0 0 328 306">'
+           f'<path d="M{a1} {b1}A{TR} {TR} 0 1 0 {a2} {b1}{tic}Z" fill="var(--accent)"/>'
+           f'<path d="M{a2} {b1}{tic}" fill="none" stroke="#c9a14a" stroke-width="1.5"/>{kucukler}'
+           f'<foreignObject x="{TX - 102}" y="{TY - 98}" width="204" height="180"><a xmlns="http://www.w3.org/1999/xhtml" id="halka-sec" '
+           f'href="{fis_url("baslik", HALKA_ORTA)}"><b>Din Felsefesi</b><span>Tanım, Yöntem, Tarih</span><i>Sayfayı aç →</i></a></foreignObject></svg>'
+           f'<div class="hliste"><div>{"".join(map(bagla, [*sol, HALKA_ALT]))}</div><div>{"".join(map(bagla, sag))}</div></div></nav>')
     kalan = [k for k in ana_basliklar() if k not in {HALKA_ORTA, HALKA_ALT, *sol, *sag}]
     ek = f'<ul class="liste">{"".join(f"<li>{bagla(k)}</li>" for k in kalan)}</ul>' if kalan else ""
     return HALKA_CSS + genis + dar + ek + HALKA_JS
