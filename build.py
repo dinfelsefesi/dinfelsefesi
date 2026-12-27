@@ -566,6 +566,13 @@ table.kisiler tbody tr:target{background:var(--accent-soft)}
 .m-hepsi{margin:.3rem 0 0;font-size:.95rem}
 .tr-makaleler h2 a{color:inherit;text-decoration-color:var(--gold-logo)}
 .tr-makaleler h2 a:hover{color:var(--accent)}
+/* Eserler sayfası: açılır yazar listesi, konu kutusuyla aynı görünümde */
+.yz-kutu{margin:0 0 .4rem}
+.yz-kutu summary{position:relative;max-width:26rem;list-style:none;cursor:pointer;font-family:var(--sans);font-size:.92rem;line-height:1.5;color:var(--ink);background:#fff;border:1px solid #c8cdd5;border-radius:4px;padding:.5rem 2.4rem .5rem .75rem}
+.yz-kutu summary::-webkit-details-marker{display:none}
+.yz-kutu summary::after{content:"";position:absolute;right:.9rem;top:50%;width:.4rem;height:.4rem;border-right:1.5px solid var(--ink-soft);border-bottom:1.5px solid var(--ink-soft);transform:translateY(-70%) rotate(45deg)}
+.yz-kutu[open] summary::after{transform:translateY(-20%) rotate(-135deg)}
+.yz-kutu .yz-liste{margin:.6rem 0 1rem}
 /* Başlık sayfası: giriş paragrafları ve İçindekiler (1. / a. düzeni) */
 .bk-giris{margin-bottom:1.4rem}
 .metin .bk-ic{margin:1.4rem 0 2rem}
@@ -2154,6 +2161,27 @@ def atalar(b) -> set:
     return out
 
 
+_UYE_ANAHTAR = {}
+_KONU_YAZAR = {}
+
+
+def liste_uyeleri(yazarlar) -> list:
+    """Yazarlardan Türkiye akademisi listesinde olanların adres kısaltmaları (slug)."""
+    if not _UYE_ANAHTAR:
+        _UYE_ANAHTAR.update({ad_anahtari(v["p"]["ad"]): s for s, v in akademi_verisi().items()})
+    return list(dict.fromkeys(_UYE_ANAHTAR[ad_anahtari(y)] for y in yazarlar if ad_anahtari(y) in _UYE_ANAHTAR))
+
+
+def konu_yazarlari(k) -> Counter:
+    """Bir başlıkta eseri olan akademisyenler ve eser sayıları. Eserler sayfasındaki Yazar süzgeciyle aynı veriden
+    sayılır; başlık sayfasındaki sayı ile o sayfadaki sayı böylece birbirini tutar."""
+    if not _KONU_YAZAR:
+        for o in eser_ogeleri():
+            for b in o["konu"]:
+                _KONU_YAZAR.setdefault(b, Counter()).update(o["uye"])
+    return _KONU_YAZAR.get(k, Counter())
+
+
 def eser_ogeleri() -> list:
     """Eserler sayfasındaki bütün öğeler: önce eser fişleri, ardından DergiPark makaleleri (yeniden eskiye)."""
     ogeler = []
@@ -2180,7 +2208,7 @@ def eser_ogeleri() -> list:
                   + (f' <span class="m-tur">{tur_ad_}</span>' if tur_ad_ else "")
                   + f'<span class="eser-bilgi">{yazar_html + " · " if yazar_html else ""}{kunye_f}'
                   + (f'<span class="eser-konu"> · {konu_bag_}</span>' if konu_bag_ else "") + '</span>')
-        ogeler.append({"html": html_f, "tur": h.get("eser_turu", ""), "konu": konu, "grup": "temel",
+        ogeler.append({"html": html_f, "tur": h.get("eser_turu", ""), "konu": konu, "grup": "temel", "uye": liste_uyeleri(yazar_ad),
                        "yil": str(h.get("yil") or ""), "yazar": yazar_ad[0] if yazar_ad else "", "ad": h["baslik"],
                        "ara": ara_norm(h["baslik"])})
     for m in dp_veri():
@@ -2201,7 +2229,7 @@ def eser_ogeleri() -> list:
         html_ = (eser_adi(m["baglanti"], m["baslik"]) + f'{etiket}'
                  f'<span class="eser-bilgi">{yazar + " · " if yazar else ""}{kunye_}'
                  + (f'<span class="eser-konu"> · {konu_bag}</span>' if konu_bag else "") + '</span>')
-        ogeler.append({"html": html_, "tur": tur, "konu": konu, "grup": "tr",
+        ogeler.append({"html": html_, "tur": tur, "konu": konu, "grup": "tr", "uye": liste_uyeleri(m["yazarlar"]),
                        "yil": m["yil"], "yazar": m["yazarlar"][0] if m["yazarlar"] else "", "ad": m["baslik"],
                        "ara": ara_norm(m["baslik"])})
     return ogeler
@@ -3112,13 +3140,13 @@ TEZ_JS = """<script>
 def render_eserler() -> str:
     ogeler = eser_ogeleri()
     def satir_(i, o):
-        return (f'<li data-tur="{e(o["tur"])}" data-konu=" {e(" ".join(sorted(o["konu"])))} " data-ara="{e(o["ara"])}" '
+        return (f'<li data-tur="{e(o["tur"])}" data-konu=" {e(" ".join(sorted(o["konu"])))} " data-uye="{e(" ".join(o["uye"]))}" data-ara="{e(o["ara"])}" '
                 f'data-sira="{i}" data-yil="{e(o["yil"])}" data-yazar="{e(o["yazar"])}" data-ad="{e(o["ad"])}">{o["html"]}</li>')
     temel = "".join(satir_(i, o) for i, o in enumerate(ogeler) if o.get("grup") == "temel")
     turkce = "".join(satir_(i, o) for i, o in enumerate(ogeler) if o.get("grup") != "temel")
-    satirlar = "".join(f'<li data-tur="{e(o["tur"])}" data-konu=" {e(" ".join(sorted(o["konu"])))} " data-ara="{e(o["ara"])}" '
-                       f'data-sira="{i}" data-yil="{e(o["yil"])}" data-yazar="{e(o["yazar"])}" data-ad="{e(o["ad"])}">{o["html"]}</li>'
-                       for i, o in enumerate(ogeler))
+    uyeler = sorted({s for o in ogeler for s in o["uye"]}, key=lambda s: tr_anahtar(akademi_verisi()[s]["p"]["ad"]))
+    yazar_dugme = "".join(f'<button type="button" data-uye="{s}" aria-pressed="false">{e(akademi_verisi()[s]["p"]["ad"])} <span class="say"></span></button>'
+                          for s in uyeler)
     konular = ['<option value="">Bütün konular</option>']
     for kad, ks in kumeli_basliklar():
         konular.append(f'<optgroup label="{e(kad)}">')
@@ -3138,12 +3166,15 @@ def render_eserler() -> str:
             f'<details class="acik-not"><summary>Açıklamayı oku</summary><p class="aciklama-kisa">Türkiye akademisindeki din felsefecilerinin eserleri ile Türkiye\'de yayımlanan din felsefesi çalışmaları. '
             f'Liste, sitede fişi bulunan eserlerden, DergiPark\'ta anahtar kelimelerinde din felsefesi geçen makalelerden, hocaların ORCID kayıtlarındaki DOI\'li çalışmalardan '
             f've AVESİS ya da YÖK Akademik sayfalarında yer alıp konusu açıkça bir başlığa giren yayınlardan oluşur. '
-            f'Bir konu seçildiğinde o konudaki bütün eserler listelenir. Sitede fişi bulunan eserler başta yer alır, '
+            f'Bir konu seçildiğinde o konudaki bütün eserler listelenir. Yazar kısmı, seçilen konuda eseri olan akademisyenleri eser sayılarıyla gösterir. Sitede fişi bulunan eserler başta yer alır, '
             f'makaleler yeniden eskiye sıralanır. Makalelerin konuları anahtar kelimelerine göre atanmıştır'
             f'{" (son tarama " + tr_date(tarih) + ")" if tarih else ""}. '
             f'Kavramların yıllar içindeki seyri <a href="{SITE_URL}/kavram-tarihi/">Kavram tarihi</a> sayfasında izlenebilir. '
             f'{DUZELTME_NOTU}</p></details>'
             f'<label class="secim-etiket" for="eser-konu">Konu</label><div class="eser-konu-kap"><select id="eser-konu" class="eser-konu-sec">{"".join(konular)}</select></div>'
+            '<p class="secim-etiket eser-ara-etiket">Yazar</p><details class="yz-kutu" id="eser-yazar"><summary></summary>'
+            f'<div class="tur-secici secim-kutu secim-izgara yz-liste" role="group" aria-label="Yazar">'
+            f'<button type="button" data-uye="" aria-pressed="true">Bütün yazarlar <span class="say"></span></button>{yazar_dugme}</div></details>'
             '<label class="secim-etiket eser-ara-etiket" for="eser-ara">Başlık ara</label>'
             '<div class="eser-konu-kap eser-ara-kap"><input type="search" id="eser-ara" class="eser-konu-sec" placeholder="Eser adı" autocomplete="off"></div>'
             f'<p class="secim-etiket secim-ayrac">Eser türü</p>'
@@ -3165,14 +3196,28 @@ ESER_JS = """<script>
   var konu='', tur='', alan='', yon=1;
   var kucuk=function(s){return s.replace(/I/g,'ı').replace(/İ/g,'i').toLowerCase().replace(/[âäāàá]/g,'a').replace(/[êēëè]/g,'e').replace(/[îïīìı]/g,'i').replace(/[ôōòö]/g,'o').replace(/[ûūùü]/g,'u').replace(/ş/g,'s').replace(/ğ/g,'g').replace(/ç/g,'c').replace(/[\'`´‘’ʻʼʽʾʿ]/g,'').replace(/[-‐–]/g,' ').replace(/([a-z])\\1+/g,'$1').replace(/\\bibn[iu]l?\\b/g,'ibn').replace(/\\bibnul/g,'ibn ').replace(/\\bibn [iu]\\b/g,'ibn');};
   var kar=function(a,b){return a.localeCompare(b,'tr',{sensitivity:'base'});};
+  var yk_=document.getElementById('eser-yazar'), yo=yk_.querySelector('summary'), yl=yk_.querySelector('.yz-liste');
+  var yb=[].slice.call(yl.querySelectorAll('button')), yazar='';
+  yb.forEach(function(b){b._ad=b.firstChild.nodeValue.trim();});
+  function yazarlar(ys,top){
+    var kisi=0, sec=null;
+    yb.forEach(function(b){var u=b.dataset.uye, c=u?(ys[u]||0):top; b._c=c; b.querySelector('.say').textContent=c;
+      if(u&&c)kisi++; b.hidden=!!u&&!c&&u!==yazar; b.setAttribute('aria-pressed',u===yazar?'true':'false'); if(u===yazar)sec=b;});
+    yb.slice().sort(function(a,b){return !a.dataset.uye?-1:!b.dataset.uye?1:(b._c-a._c)||kar(a._ad,b._ad);}).forEach(function(b){yl.appendChild(b);});
+    yo.textContent=yazar&&sec?sec._ad+' ('+sec._c+')':'Bütün yazarlar ('+kisi+' kişi)';
+  }
   function uygula(yaz){
-    var q=kucuk(g.value.trim()), n=0, ts={'':0};
+    var q=kucuk(g.value.trim()), n=0, ts={'':0}, ys={}, top=0;
     lis.forEach(function(li){
       var uy=(!q||li.dataset.ara.indexOf(q)>-1)&&(!konu||li.dataset.konu.indexOf(' '+konu+' ')>-1);
+      var us=li.dataset.uye?li.dataset.uye.split(' '):[];
+      if(uy){ top++; us.forEach(function(u){ys[u]=(ys[u]||0)+1;}); }
+      uy=uy&&(!yazar||us.indexOf(yazar)>-1);
       if(uy){ ts['']++; ts[li.dataset.tur]=(ts[li.dataset.tur]||0)+1; }
       var v=uy&&(!tur||li.dataset.tur===tur);
       li.hidden=!v; if(v)n++;
     });
+    yazarlar(ys,top);
     ks.value=konu; if(ks.value!==konu){ks.value='';}
     tb.forEach(function(b){
       var c=ts[b.dataset.tur]||0; b.querySelector('.say').textContent=c;
@@ -3187,7 +3232,7 @@ ESER_JS = """<script>
     document.querySelector('.eser-bos').hidden=n>0;
     vurgula(q);
     if(yaz){
-      var p=new URLSearchParams(); if(konu)p.set('konu',konu); if(tur)p.set('tur',tur); if(g.value.trim())p.set('ara',g.value.trim());
+      var p=new URLSearchParams(); if(konu)p.set('konu',konu); if(yazar)p.set('yazar',yazar); if(tur)p.set('tur',tur); if(g.value.trim())p.set('ara',g.value.trim());
       if(alan){p.set('sirala',alan); if(yon<0)p.set('yon','azalan');}
       try{history.replaceState(null,'',location.pathname+(p.toString()?'?'+p:''));}catch(_){}
     }
@@ -3234,7 +3279,10 @@ ESER_JS = """<script>
     r.forEach(function(x){x.parentNode.appendChild(x);});
     sb.forEach(function(b){b.setAttribute('aria-sort', b.dataset.alan===alan ? (yon>0?'ascending':'descending') : 'none');});
   }
-  ks.addEventListener('change',function(){konu=ks.value; tur=''; uygula(true);});
+  ks.addEventListener('change',function(){konu=ks.value; yazar=''; tur=''; uygula(true);});
+  yl.addEventListener('click',function(ev){var b=ev.target.closest('button'); if(!b)return;
+    yazar=b.dataset.uye; tur=''; uygula(true); yk_.open=false;
+    document.querySelector('.eser-ust').scrollIntoView({behavior:'smooth',block:'start'});});
   tb.forEach(function(b){b.addEventListener('click',function(){tur=b.dataset.tur; uygula(true);});});
   sb.forEach(function(b){b.addEventListener('click',function(){
     if(alan===b.dataset.alan){yon=-yon;} else {alan=b.dataset.alan; yon = alan==='yil' ? -1 : 1;}
@@ -3243,12 +3291,14 @@ ESER_JS = """<script>
   g.addEventListener('input',function(){uygula(true);});
   var p=new URLSearchParams(location.search);
   konu=p.get('konu')||''; tur=p.get('tur')||''; g.value=p.get('ara')||'';
+  yazar=p.get('yazar')||''; if(!yb.some(function(b){return b.dataset.uye===yazar;}))yazar='';
+  if(p.get('gor')==='yazar')yk_.open=true;  // başlık sayfasındaki "bu konuda çalışanlar" bağlantısı yazar listesini açık getirir
   alan=p.get('sirala')||''; yon = p.get('yon')==='azalan' ? -1 : 1;
   if(alan) sirala();
   uygula(false);
   document.querySelector('ul.eser-numarali').addEventListener('click',function(ev){
     var a=ev.target.closest&&ev.target.closest('a.konu-bag'); if(!a) return;
-    ev.preventDefault(); konu=a.dataset.konu; tur=''; uygula(true);
+    ev.preventDefault(); konu=a.dataset.konu; yazar=''; tur=''; uygula(true);
     var u=document.querySelector('.eser-ust'); if(u) u.scrollIntoView({behavior:'smooth',block:'start'});
   });
   var yk=document.querySelector('button.yukari-cik');
@@ -4129,25 +4179,18 @@ def akademisyen_bag(ad_: str) -> str:
 
 
 def baslik_calisanlari(k) -> str:
-    """Başlık sayfasındaki 'Türkiye'de bu konuda çalışanlar' bölümü (DergiPark makalelerine göre)."""
-    hedef = soy(k)
-    say = []
-    for s, v in akademi_verisi().items():
-        n = sum(1 for m in v["makaleler"] if set(m["konular"]) & hedef)
-        if n:
-            say.append((n, s, v))
+    """Başlık sayfasındaki 'Türkiye'de bu konuda çalışanlar' bölümü. Başlığı, Eserler sayfasındaki yazar listesine götürür."""
+    say = [(n, s, akademi_verisi()[s]) for s, n in konu_yazarlari(k).items()]
     if not say:
         return ""
     say.sort(key=lambda x: (-x[0], tr_anahtar(x[2]["p"]["ad"])))
     def oge(n, s, v):
         return f'<li><a href="{akademi_url(s)}">{e(v["p"]["ad"])}</a> <span class="say">{n}</span></li>'
-    ILK = 12  # ilk 12 kişi görünür, kalanlar "Diğer N kişi" açılır kutusundadır
+    ILK = 12  # ilk 12 kişi görünür; tam liste Eserler sayfasındaki Yazar kısmındadır
     ust = "".join(oge(*x) for x in say[:ILK])
-    devam = (f'<details class="calisan-devam"><summary>Diğer {len(say) - ILK} kişiyi göster</summary>'
-             f'<ul class="calisan-liste">{"".join(oge(*x) for x in say[ILK:])}</ul></details>') if len(say) > ILK else ""
-    return (f'<section class="calisanlar"><h2>Türkiye\'de bu konuda çalışanlar</h2>'
-            f'<p class="aciklama-kisa">Türkiye akademisi listesindeki akademisyenler, bu başlığa giren çalışmalarının sayısıyla (DergiPark taraması, ORCID kaydındaki DOI\'li yayınlar, AVESİS ve YÖK Akademik sayfaları).</p>'
-            f'<ul class="calisan-liste">{ust}</ul>{devam}</section>')
+    return (f'<section class="calisanlar tr-makaleler"><h2><a href="{SITE_URL}/eserler/?konu={k}&amp;gor=yazar" title="Bu konuda eseri olan {len(say)} akademisyen">'
+            f'Türkiye\'de bu konuda çalışanlar <span aria-hidden="true">→</span></a></h2>'
+            f'<ul class="calisan-liste">{ust}</ul></section>')
 
 
 ORCID_TUR = {"journal-article": "Makale", "book": "Kitap", "book-chapter": "Kitap bölümü", "conference-paper": "Bildiri",
