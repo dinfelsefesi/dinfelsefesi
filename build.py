@@ -1722,7 +1722,8 @@ HALKA_CSS = """<style>
 #halka-sec b{font:400 23px/1.05 var(--display)}#halka-sec span{font:13px/1.35 var(--sans);color:var(--ink-soft)}#halka-sec i{font:normal 14px/1.3 var(--sans);color:var(--accent);text-decoration:underline;text-underline-offset:3px}
 #halka-dar .hliste{display:grid;grid-template-columns:1.3fr 1fr;gap:0 16px;margin-top:16px}#halka-dar .hliste div{min-width:0}
 #halka-dar .hliste a{display:flex;align-items:center;min-height:44px;padding:4px 0;border:0;border-bottom:1px solid var(--rule);font:17px/1.15 var(--display);color:var(--ink);text-decoration:none}
-#halka-dar .hliste a:active{color:var(--accent)}}
+#halka-dar .hliste a:active,#halka-dar .hliste a.secili{color:var(--accent);border-bottom-color:#c9a14a;box-shadow:0 1px 0 #c9a14a}
+#halka-dar svg{scroll-margin-top:120px}}
 </style>"""
 HALKA_JS = """<script>
 (function(){var o=document.getElementById('halka-orta');if(!o)return;var b=o.children[0],s=o.children[1],b0=b.textContent,s0=s.textContent;
@@ -1730,10 +1731,13 @@ document.querySelectorAll('#halka .hn').forEach(function(a){
 function g(){b.textContent=a.querySelector('text').textContent;s.textContent=a.getAttribute('data-ozet')}
 function c(){b.textContent=b0;s.textContent=s0}
 a.addEventListener('mouseenter',g);a.addEventListener('focus',g);a.addEventListener('mouseleave',c);a.addEventListener('blur',c)});
-var t=document.getElementById('halka-sec'),d=document.querySelectorAll('#halka-dar .hd');
-d.forEach(function(a){a.addEventListener('click',function(ev){if(a.classList.contains('secili'))return;ev.preventDefault();
-d.forEach(function(x){x.classList.remove('secili')});a.classList.add('secili');
-t.children[0].textContent=a.getAttribute('aria-label');t.children[1].textContent=a.getAttribute('data-ozet');t.setAttribute('href',a.getAttribute('href'))})})})();
+/* Telefon: noktaya ya da listedeki ada dokununca bilgi ortada çıkar; sayfa "Sayfayı aç" ile açılır */
+var t=document.getElementById('halka-sec'),k=document.querySelector('#halka-dar svg'),d=document.querySelectorAll('#halka-dar .hd,#halka-dar .hliste a');
+t.setAttribute('aria-live','polite');
+d.forEach(function(a){a.addEventListener('click',function(ev){if(ev.ctrlKey||ev.metaKey||ev.shiftKey)return;ev.preventDefault();var h=a.getAttribute('href');
+d.forEach(function(x){var e=x.getAttribute('href')===h;x.classList.toggle('secili',e);
+if(e&&x.hasAttribute('data-ozet')){t.children[0].textContent=x.getAttribute('aria-label');t.children[1].textContent=x.getAttribute('data-ozet');t.setAttribute('href',h)}});
+if(k.getBoundingClientRect().top<90)k.scrollIntoView({block:'start',behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})})})})();
 </script>"""
 
 
