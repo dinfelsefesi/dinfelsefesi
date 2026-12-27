@@ -11,8 +11,6 @@ alt_basliklar:
 - ibadet
 - Dua
 - Ritüel ve litürji
-ilgili_basliklar:
-- din-ve-ahlak
 icindekiler:
 - Dinî pratiğin felsefi önemi
 - ibadet
@@ -21,6 +19,9 @@ icindekiler:
   - İstek duası ve ilahî bilgi
 - Ritüel ve litürji
 - Dinî pratik ve inanç
+temel_terimler: [İbadet, Dua, Ritüel, Litürji, Niyet]
+temel_kisiler: [Gazâlî, Søren Kierkegaard, Ludwig Wittgenstein, Nicholas Wolterstorff]
+ilgili_basliklar: [ibadet, din-ve-ahlak, dini-tecrube]
 imza: dinfelsefesi.com.tr
 durum: taslak
 guncelleme: '2026-12-27'

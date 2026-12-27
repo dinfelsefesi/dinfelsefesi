@@ -13,7 +13,6 @@ alt_basliklar:
 - Kudret
 - Ezelîlik
 - İyilik
-ilgili_basliklar: ["tanri-tasavvurlari", "tanri-alem-iliskisi", "ozgurluk"]
 icindekiler:
 - Zât ve sıfat ilişkisi
 - Basitlik
@@ -26,6 +25,9 @@ icindekiler:
 - Ezelîlik ve zaman
 - İyilik
 - Fiilî sıfatlar
+temel_terimler: [Zât ve sıfat, Basitlik, İlim, Kudret, Ezelîlik]
+temel_kisiler: [Eş'arî, Mâtürîdî, Boethius, Anselmus, Thomas Aquinas]
+ilgili_basliklar: [tanri-tasavvurlari, tanri-alem-iliskisi, ozgurluk]
 imza: dinfelsefesi.com.tr
 durum: taslak
 guncelleme: '2026-12-27'

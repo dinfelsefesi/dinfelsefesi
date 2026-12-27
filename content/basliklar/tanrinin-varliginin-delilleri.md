@@ -12,7 +12,6 @@ alt_basliklar:
 - Kozmolojik delil
 - Teleolojik delil
 - Ahlak delili
-ilgili_basliklar: ["teizme-yonelik-itirazlar", "din-ve-ahlak"]
 icindekiler:
 - Delil kavramı ve delillerin değeri
 - Ontolojik delil
@@ -25,6 +24,9 @@ icindekiler:
 - Ahlak delili
 - Dinî tecrübe delili
 - Delillere yöneltilen eleştiriler
+temel_terimler: [Zorunlu varlık, İmkân, Hudûs, Gayelilik, Hassas ayar]
+temel_kisiler: [İbn Sînâ, Anselmus, Immanuel Kant, alvin-plantinga, Richard Swinburne]
+ilgili_basliklar: [teizme-yonelik-itirazlar, din-epistemolojisi, din-ve-ahlak]
 imza: dinfelsefesi.com.tr
 durum: taslak
 guncelleme: '2026-12-27'

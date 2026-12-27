@@ -564,8 +564,11 @@ table.kisiler tbody tr:target{background:var(--accent-soft)}
 .tr-makaleler .m-liste a:hover{color:var(--accent);text-decoration:underline}
 .tr-makaleler h3{font-family:var(--display);font-style:italic;font-weight:500;color:var(--gold);font-size:1.1rem;margin:1.2rem 0 .2rem}
 .m-hepsi{margin:.3rem 0 0;font-size:.95rem}
-.bk-alt{display:grid;justify-items:start;gap:.45rem;margin-top:2rem;padding-top:.9rem;border-top:1px solid var(--rule);font-family:var(--sans);font-size:.9rem}
-.bk-alt a{text-decoration-color:var(--gold-logo)}
+ul.bk-oku{list-style:none;margin:0 0 1rem;padding:0;font-size:.98rem}
+.bk-oku li{padding:.45rem 0;border-bottom:1px solid var(--rule)}
+.bk-oku .eser-ad{font-style:italic;font-weight:400}
+.metin > p.giris:first-child::first-letter{float:none;font-family:inherit;font-size:inherit;line-height:inherit;padding:0;color:inherit}  /* tek cümlelik tanımda büyük ilk harf kullanılmaz */
+.bk-ic{clear:both}
 /* Eserler sayfası: açılır yazar listesi, konu kutusuyla aynı görünümde */
 .yz-kutu{margin:0 0 .4rem}
 .yz-kutu summary{position:relative;max-width:26rem;list-style:none;cursor:pointer;font-family:var(--sans);font-size:.92rem;line-height:1.5;color:var(--ink);background:#fff;border:1px solid #c8cdd5;border-radius:4px;padding:.5rem 2.4rem .5rem .75rem}
@@ -1696,22 +1699,27 @@ def baslik_metni(k) -> tuple[str, str, str]:
 
 def render_baslik(k) -> str:
     h = FIS[("baslik", k)]
-    alt_sayfalar = [a for a in liste(h.get("alt_basliklar")) if ("baslik", a) in FIS]  # sayfası olmayan alt konular İçindekiler'dedir
-    b = bagli_fisler(k)
-    ok = h.get("okuma_listesi") or {}
+
+    def yan_bolum(baslik_, ic) -> str:
+        return f"<h2>{baslik_}</h2><ul>{ic}</ul>" if ic else ""
+
+    # Sağ sütun bütün başlıklarda aynı dört bölümden, aynı sırayla oluşur (27 Aralık 2026). Fişi olan kavram ve
+    # düşünür sayfasına bağlanır, ötekiler düz yazıdır. Okuma önerileri ana sütunda, metnin sonundadır.
     yan = "".join([
-        f"<h2>Alt başlıklar</h2><ul>{''.join(f'<li>{bag("baslik", a)}</li>' for a in alt_sayfalar)}</ul>" if alt_sayfalar else "",
-        fis_grubu(b, "terim", "Terimler"),
-        fis_grubu(b, "kisi", "Kişiler"),
-        (f"<h2>Okuma listesi · giriş</h2><ul>{''.join(f'<li>{eser_satiri(x) if ("eser", x) in FIS else bag("eser", x)}</li>' for x in liste(ok.get('giris')))}</ul>" if liste(ok.get("giris")) else ""),
-        (f"<h2>Okuma listesi · ileri</h2><ul>{''.join(f'<li>{eser_satiri(x) if ("eser", x) in FIS else bag("eser", x)}</li>' for x in liste(ok.get('ileri')))}</ul>" if liste(ok.get("ileri")) else ""),
-        fis_grubu(b, "eser", "Eserler") if not ok else
-        fis_grubu({(x, y) for x, y in b if not (x == "eser" and y in set(liste(ok.get("giris"))) | set(liste(ok.get("ileri"))))},
-                  "eser", "Başlığa bağlı diğer eserler"),
-        (f"<h2>İlgili başlıklar</h2><ul>{''.join(f'<li>{bag("baslik", x)}</li>' for x in liste(h.get('ilgili_basliklar')))}</ul>" if liste(h.get("ilgili_basliklar")) else ""),
+        yan_bolum("Temel kavramlar", "".join(f'<li>{bag("terim", x)}</li>' for x in liste(h.get("temel_terimler")))),
+        yan_bolum("Başlıca düşünürler", "".join(f'<li>{bag("kisi", x)}</li>' for x in liste(h.get("temel_kisiler")))),
+        yan_bolum("İlgili başlıklar", "".join(f'<li>{bag("baslik", x)}</li>' for x in liste(h.get("ilgili_basliklar")))),
+        yan_bolum("Araştırmalar", baslik_makaleleri(k) + f'<li><a href="{ag_adresi("baslik", k)}">Bu başlığın ilişki ağı</a></li>'),
     ])
+    ok = h.get("okuma_listesi") or {}
+    oku = list(dict.fromkeys([*liste(ok.get("giris")), *liste(ok.get("ileri")),
+                              *sorted((y for x, y in bagli_fisler(k) if x == "eser"), key=lambda y: tr_anahtar(FIS[("eser", y)]["baslik"]))]))
+    okuma = ('<h2 id="okuma-onerileri">Okuma önerileri</h2><ul class="bk-oku">'
+             + "".join(f'<li>{eser_satiri(x) if ("eser", x) in FIS else bag("eser", x)}</li>' for x in oku) + "</ul>") if oku else ""
     sorular = "".join(f"<li>{satir_ici(s)}</li>" for s in liste(h.get("tartisma_sorulari")))
     giris, icindekiler, metin = baslik_metni(k)
+    if okuma:
+        icindekiler = icindekiler.replace("</ol></nav>", '<li><a href="#okuma-onerileri">Okuma önerileri</a></li></ol></nav>')
     # Okuma metni olmayan başlıkta "henüz yazılmadı" gibi bir not gösterilmez; sayfa tanım ve çalışmalarla açılır.
     ust_k = h.get("ust_baslik")
     kv_tur = ("Alt başlık · " + e(FIS[("baslik", ust_k)]["ad"])) if ust_k and ("baslik", ust_k) in FIS else "Ana başlık"
@@ -1731,10 +1739,9 @@ def render_baslik(k) -> str:
   </div>
 </section>
 <div class="fis-duzen">
-  <div class="metin">{giris}{icindekiler}{metin}{f'<h2>Tartışma soruları</h2><ol class="sorular">{sorular}</ol>' if sorular else ''}</div>
-  <aside class="yan">{yan or '<h2>Fişler</h2><p>Henüz fiş yok.</p>'}<a class="ag-git" href="{ag_adresi('baslik', k)}">Bu başlığın ağı →</a></aside>
-</div>
-{baslik_makaleleri(k)}"""
+  <div class="metin">{giris}{icindekiler}{metin}{f'<h2>Tartışma soruları</h2><ol class="sorular">{sorular}</ol>' if sorular else ''}{okuma}</div>
+  <aside class="yan">{yan}</aside>
+</div>"""
     gorsel = paylasim_gorseli(f"baslik-{k}", "Başlık", h["ad"], "")
     jl = {"@type": "Article" if h.get("_govde") else "WebPage", "headline": h["ad"], "name": h["ad"],
           "description": h.get("ozet") or "", "url": fis_url("baslik", k), "inLanguage": "tr",
@@ -4072,16 +4079,13 @@ def dp_kunye(m, yazar_bag=True) -> str:
 
 
 def baslik_makaleleri(k) -> str:
-    """Başlık sayfasının en altındaki iki bağlantı: konunun eserleri ve bu konuda eseri olan akademisyenler."""
+    """Başlık sayfasının sağ sütunundaki iki bağlantı: konunun eserleri ve bu konuda eseri olan akademisyenler."""
     satirlar = []
     if any(k in o["konu"] for o in eser_ogeleri_()):
         satirlar.append(("", "Türkiye akademisinden çalışmalar"))
     if konu_yazarlari(k):
         satirlar.append(("&amp;gor=yazar", "Türkiye'de bu konuda çalışanlar"))
-    if not satirlar:
-        return ""
-    return ('<nav class="bk-alt" aria-label="Türkiye akademisi">'
-            + "".join(f'<a href="{SITE_URL}/eserler/?konu={k}{ek}">{ad_} <span aria-hidden="true">→</span></a>' for ek, ad_ in satirlar) + '</nav>')
+    return "".join(f'<li><a href="{SITE_URL}/eserler/?konu={k}{ek}">{ad_}</a></li>' for ek, ad_ in satirlar)
 
 
 

@@ -8,7 +8,6 @@ ust_baslik: ''
 kume: insan-deger
 ozet: İnsanın mahiyeti, Tanrı ile ilişkisi ve hayatın anlamı hakkındaki dinî ve felsefi anlayışlar.
 alt_basliklar: ["ozgurluk"]
-ilgili_basliklar: ["olum-ve-otesi", "din-ve-ahlak"]
 icindekiler:
 - İnsanın mahiyeti
 - Ruh ve beden
@@ -16,6 +15,9 @@ icindekiler:
 - ozgurluk
 - Hayatın anlamı
 - İslam düşüncesinde insan
+temel_terimler: [Fıtrat, Halife, Nefis, İnsan-ı kâmil, Şahsiyet]
+temel_kisiler: [İbn Sînâ, İbnü'l-Arabî, Blaise Pascal, Søren Kierkegaard, Muhammed İkbal]
+ilgili_basliklar: [ozgurluk, olum-ve-otesi, din-ve-ahlak]
 imza: dinfelsefesi.com.tr
 durum: taslak
 guncelleme: '2026-12-27'

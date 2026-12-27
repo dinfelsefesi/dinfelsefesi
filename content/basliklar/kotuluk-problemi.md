@@ -23,7 +23,7 @@ tartisma_sorulari:
   - Rowe'un argümanındaki anlamsız kötülük öncülüne şüpheci teizmin yönelttiği itiraz ne ölçüde ikna edicidir?
   - Klasik kelâmdaki aslah tartışması çağdaş kötülük problemine hangi bakımdan katkı sağlayabilir, hangi bakımdan bu problemin dışında kalmaktadır?
 alt_basliklar: []
-ilgili_basliklar: ["teizme-yonelik-itirazlar", "ozgurluk"]
+ilgili_basliklar: [teizme-yonelik-itirazlar, tanrinin-sifatlari, ozgurluk]
 imza: dinfelsefesi.com.tr
 durum: taslak
 guncelleme: 2026-10-20

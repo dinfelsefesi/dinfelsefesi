@@ -16,7 +16,6 @@ alt_basliklar:
 - Nübüvvetin imkânı ve gerekliliği
 - Vahyin doğrulanması ve mucize
 - Vahiy, dil ve anlam
-ilgili_basliklar: [tanri-alem-iliskisi, din-epistemolojisi, din-dili]
 tartisma_sorulari:
   - Vahiy, önermelerin bildirilmesi mi, yoksa Tanrı'nın kendisini açması mıdır?
   - Akıl ahlaki ve metafizik hakikatlere ulaşabiliyorsa nübüvvete neden ihtiyaç duyulur?
@@ -28,6 +27,9 @@ icindekiler:
 - Nübüvvetin imkânı ve gerekliliği
 - Vahyin doğrulanması ve mucize
 - Vahiy, dil ve anlam
+temel_terimler: [Vahiy, Nübüvvet, Mucize, Akıl ve nakil, Faal akıl]
+temel_kisiler: [Fârâbî, İbn Sînâ, Gazâlî, Kadî Abdülcebbâr, John Locke]
+ilgili_basliklar: [tanri-alem-iliskisi, din-epistemolojisi, din-dili]
 imza: dinfelsefesi.com.tr
 durum: taslak
 guncelleme: '2026-12-27'
