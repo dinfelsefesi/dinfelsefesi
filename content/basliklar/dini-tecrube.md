@@ -22,3 +22,7 @@ imza: dinfelsefesi.com.tr
 durum: taslak
 guncelleme: '2026-12-27'
 ---
+
+Dinî tecrübe, insanın Tanrı'yla, kutsalla ya da nihai gerçeklikle karşılaştığını düşündüğü tecrübelere verilen addır. Schleiermacher dinin özünü mutlak bağımlılık duygusunda, Rudolf Otto ise insanı hem ürperten hem kendine çeken kutsalın tecrübesinde bulur. William James *The Varieties of Religious Experience* (1902) eserinde mistik hâllerin ifadeye sığmadığını, buna rağmen yaşayana bir bilgi verdiğini belirtir. Geçicilik ve edilgenlik de James'in bu hâllerde gördüğü özelliklerdir.
+
+Böyle bir tecrübenin dinî inanç için gerekçe olup olamayacağı, konunun felsefi bakımdan en çok tartışılan yönüdür. William Alston, Tanrı'nın tecrübe edilmesini duyu algısına benzetir ve yerleşik bir inanç pratiği içinde gerekçe sağlayabileceğini savunur. Steven Katz ise tecrübenin, yaşayanın kavramları ve geleneği tarafından baştan şekillendirildiğini ileri sürer. Bu görüş farklı dinlerdeki mistiklerin aynı şeyi yaşayıp yaşamadığı sorusunu da beraberinde getirir. Tasavvuf geleneği hâl, keşf ve müşâhede kavramlarıyla bu tartışmaya zengin bir malzeme sunar.

@@ -28,3 +28,7 @@ imza: dinfelsefesi.com.tr
 durum: taslak
 guncelleme: '2026-12-27'
 ---
+
+Teizm, âlemin varlığını Tanrı'ya borçlu olduğunu kabul eder. Bu bağımlılığın nasıl anlaşılacağı ise İslam düşüncesinde kelâmcılarla filozofları karşı karşıya getirmiştir. Kelâmcılar âlemin yoktan ve zamanda bir başlangıçla yaratıldığını savunur. Fârâbî ve İbn Sînâ'ya göre âlem Tanrı'dan ezelî olarak sudûr eder, dolayısıyla başlangıcı olmadığı hâlde varlığını her an O'ndan alır. Gazâlî'nin *Tehâfütü'l-felâsife*'de filozoflara yönelttiği itirazların başında âlemin ezelîliği meselesi gelir.
+
+Yaratılmış âlemde Tanrı'nın nasıl etkin olduğu, meselenin ikinci yönüdür. Eş'arî gelenek tabiattaki düzeni Tanrı'nın âdetine bağlar ve her olayı doğrudan O'nun fiili sayar. Tabiî sebeplere gerçek bir etki tanıyan yaklaşımlar ise Tanrı'nın bu sebepler aracılığıyla etkin olduğunu düşünür. İnayet ve mucize tartışmaları bu zeminde yürür. Zira mucizenin ne olduğu sorusu, tabiat düzeninin neye dayandığı sorusuna verilen cevaba göre şekillenir.

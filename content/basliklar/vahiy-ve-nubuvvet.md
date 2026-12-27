@@ -32,3 +32,7 @@ imza: dinfelsefesi.com.tr
 durum: taslak
 guncelleme: '2026-12-27'
 ---
+
+İbrahimî dinler, Tanrı'nın insana hitap ettiği inancını paylaşır. Vahiy bu hitabın, nübüvvet ise onu alıp insanlara ulaştırmanın adıdır. Felsefi açıdan ilk soru vahyin mahiyetiyle ilgilidir. Vahiy, Tanrı'nın insana belirli hakikatleri bildirmesi olarak anlaşılabileceği gibi, kendisini tarihte açması olarak da yorumlanabilir. Fârâbî ve İbn Sînâ nübüvveti nefsin yetileriyle açıklamış, peygamberin faal akılla ilişkisini ve mütehayyile gücünü öne çıkarmıştır.
+
+Aklın iyiyi ve hakikati bilebildiği kabul edildiğinde, vahye neden ihtiyaç duyulduğu da açıklanmalıdır. Kelâmcılar nübüvvetin imkânını ve gerekliliğini bu itiraza karşı savunmuş, aklın ulaşamadığı ya da ayrıntısını belirleyemediği alanlara dikkat çekmiştir. Bir peygamberlik iddiasının nasıl doğrulanacağı ise mucize tartışmasını beraberinde getirir. Gazâlî *el-Münkız*'da peygamberi, getirdiği öğreti ve hayatı üzerinden tanımanın mucizeye dayanan bilgiden daha sağlam bir yol olduğunu savunur.
