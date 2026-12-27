@@ -13,7 +13,18 @@ alt_basliklar:
 - İnayet
 - Mucize
 ilgili_basliklar: ["tanri-tasavvurlari", "din-ve-bilim"]
+icindekiler:
+- Yaratma:
+  - Yoktan yaratma
+  - Sudûr
+  - Âlemin ezelîliği tartışması
+- Nedensellik ve ilahî fiil
+- İnayet
+- Mucize:
+  - Mucizenin tanımı ve imkânı
+  - Hume'un eleştirisi
+- Aşkınlık ve içkinlik
 imza: dinfelsefesi.com.tr
 durum: taslak
-guncelleme: '2026-10-20'
+guncelleme: '2026-12-27'
 ---

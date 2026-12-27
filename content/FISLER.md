@@ -38,6 +38,8 @@ Zorunlu: `ad`, `sira` (aynı düzeydeki başlıklar arasında gösterim sırası
 
 Ana başlıkta ayrıca `kume` (`disiplin` | `tanri` | `bilgi-dil` | `insan-deger` | `din-bilim-kultur`). Kümeler yalnızca görsel ayraçtır, kendi sayfaları yoktur.
 
+Sayfa düzeni bütün başlıklarda aynıdır: künye, giriş (metnin ilk `##` bölümünden önceki bir iki paragraf; yazılmamışsa `ozet`), İçindekiler, bölümler, çalışmalar. İçindekiler `icindekiler` alanından gelir (alt maddeler iç içe liste olarak yazılır, bir başlığın kimliği o sayfaya bağlanır). Bir maddeyle aynı adı taşıyan `##` bölümü yazıldığında madde kendiliğinden o bölüme bağlanır.
+
 İsteğe bağlı: metin (en az iki `##` bölümü), `alt_basliklar` (fişi henüz olmayan alt başlıklar düz metin olarak yazılabilir), `temel_terimler`, `temel_kisiler`, `okuma_listesi` (`giris` ve `ileri`), `tartisma_sorulari`, `ilgili_basliklar`.
 
 ## Türkçe makaleler (DergiPark)

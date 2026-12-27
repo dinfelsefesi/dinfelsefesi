@@ -13,7 +13,15 @@ alt_basliklar:
 - Ritüel ve litürji
 ilgili_basliklar:
 - din-ve-ahlak
+icindekiler:
+- Dinî pratiğin felsefi önemi
+- ibadet
+- Dua:
+  - Duanın mahiyeti
+  - İstek duası ve ilahî bilgi
+- Ritüel ve litürji
+- Dinî pratik ve inanç
 imza: dinfelsefesi.com.tr
 durum: taslak
-guncelleme: '2026-10-20'
+guncelleme: '2026-12-27'
 ---

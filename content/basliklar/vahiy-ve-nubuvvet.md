@@ -22,6 +22,12 @@ tartisma_sorulari:
   - Akıl ahlaki ve metafizik hakikatlere ulaşabiliyorsa nübüvvete neden ihtiyaç duyulur?
   - Mucize bir peygamberlik iddiasını tek başına doğrulayabilir mi?
   - İlahi hitap, insan dilinin ve tarihinin sınırları içinde nasıl anlaşılır?
+icindekiler:
+- Vahyin mahiyeti
+- Akıl ve vahiy
+- Nübüvvetin imkânı ve gerekliliği
+- Vahyin doğrulanması ve mucize
+- Vahiy, dil ve anlam
 imza: dinfelsefesi.com.tr
 durum: taslak
 guncelleme: '2026-12-27'

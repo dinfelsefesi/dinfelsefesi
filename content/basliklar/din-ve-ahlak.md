@@ -13,7 +13,13 @@ alt_basliklar:
 ilgili_basliklar:
 - tanrinin-varliginin-delilleri
 - dini-pratik
+icindekiler:
+- Euthyphron ikilemi
+- İlahi emir teorisi
+- Hüsün ve kubuh
+- Ahlakın özerkliği
+- Dinî inanç ve ahlakî hayat
 imza: dinfelsefesi.com.tr
 durum: taslak
-guncelleme: '2026-10-20'
+guncelleme: '2026-12-27'
 ---
