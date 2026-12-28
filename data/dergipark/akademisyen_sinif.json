@@ -3786,8 +3786,29 @@
   },
   "tur": ""
  },
+ "1815729": {
+  "akademisyenler": [
+   "Fırat Karadağ"
+  ],
+  "baslik": "George I. Mavrodes’te Mantık ve Bilgi Kuramı Açısından İnanç",
+  "basliklar": [
+   "din-epistemolojisi"
+  ],
+  "durum": "konulu",
+  "elle": false,
+  "eslesen": [
+   "dini epistemoloji → din-epistemolojisi",
+   "reformcu epistemoloji → din-epistemolojisi"
+  ],
+  "ilgili": [],
+  "kanit": {
+   "Fırat Karadağ": "profil-listesi"
+  },
+  "tur": ""
+ },
  "1817851": {
   "akademisyenler": [
+   "Fırat Karadağ",
    "Ruhattin Yazoğlu"
   ],
   "baslik": "Yapay Zekâ ve İnsan Aklı: Felsefî Açıdan Bir Karşılaştırma",
@@ -3801,6 +3822,7 @@
   ],
   "ilgili": [],
   "kanit": {
+   "Fırat Karadağ": "profil-listesi",
    "Ruhattin Yazoğlu": "profil-listesi"
   },
   "tur": ""
@@ -3948,6 +3970,29 @@
   "ilgili": [],
   "kanit": {
    "Zeynep Gemuhluoğlu": "profil-listesi"
+  },
+  "tur": ""
+ },
+ "1841162": {
+  "akademisyenler": [
+   "Fırat Karadağ"
+  ],
+  "baslik": "Akıl ve Vahiy Arasında Alternatif Yollar: George I. Mavrodes Düşüncesinde Vahiy Modelleri",
+  "basliklar": [
+   "tanrinin-varliginin-delilleri",
+   "vahiy-ve-nubuvvet"
+  ],
+  "durum": "konulu",
+  "elle": false,
+  "eslesen": [
+   "dogal teoloji → tanrinin-varliginin-delilleri",
+   "vahyedilmis teoloji → vahiy-ve-nubuvvet",
+   "akil-vahiy iliskisi → vahiy-ve-nubuvvet",
+   "vahiy modelleri → vahiy-ve-nubuvvet"
+  ],
+  "ilgili": [],
+  "kanit": {
+   "Fırat Karadağ": "profil-listesi"
   },
   "tur": ""
  },
