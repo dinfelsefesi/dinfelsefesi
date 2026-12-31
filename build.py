@@ -3669,7 +3669,10 @@ def baslik_standart(t: str) -> str:
     t0 = re.sub(r"(?<=\w)[`´](?=\w)", "'", t0)  # Gazali`de -> Gazali'de
     turkce = bool(re.search(r"[çğıöşüÇĞİÖŞÜâîûÂÎÛ]", t0))
     harfler = [c for c in t0 if c.isalpha()]
-    if harfler and sum(c.isupper() for c in harfler) / len(harfler) >= 0.85:
+    # Eski kayıtlarda "DELiLiN OLUŞUMU" gibi noktalı İ yerine küçük i yazılmış büyük harfli adlar da büyük harfli sayılır
+    noktali = [c for c in harfler if c != "i"]
+    if harfler and (sum(c.isupper() for c in harfler) / len(harfler) >= 0.85
+                    or (len(noktali) >= 8 and sum(c.isupper() for c in noktali) / len(noktali) >= 0.9)):
         t0 = harf_duzelt(t0.replace("i", "İ").upper() if turkce else t0.upper(), "tr-TR" if turkce else "en-US")
         if turkce:  # Türkçe büyük harfli kayıtta yabancı adlar (ERIC, WILLIAM) noktasız ı'ya dönmesin
             sozluk = baslik_sozlugu()
