@@ -1344,7 +1344,7 @@ main:has(.by){padding-block:1.6rem 3rem}
 }
 /* Dergiler, Harita ve akademisyen sayfaları (31 Aralık 2026) */
 .by aside.suzgec .d-arac{display:block;margin:0 0 .9rem}.by aside.suzgec .d-arac:last-child{margin-bottom:0}
-.by aside.suzgec .k-ara{display:block;margin:0 0 .8rem}.by aside.suzgec .k-ara span{display:none}.by aside.suzgec .k-ara input{width:100%}
+.by aside.suzgec .k-ara{display:block;margin:0 0 .8rem}.by aside.suzgec .k-ara span{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}.by aside.suzgec .k-ara input{width:100%}
 .by aside.suzgec .d-dizin-sec{display:grid;grid-template-columns:1fr 1fr}.by aside.suzgec .d-gonderim-sec{display:grid}
 .by aside.suzgec label.d-sec{display:block;margin-top:.7rem;font-size:.84375rem}.by aside.suzgec label.d-sec select{display:block;width:100%;margin-top:.25rem;border-radius:4px;background:#fff}
 .by ul.d-liste>li{padding:.8rem 0;grid-template-columns:minmax(0,1fr) 5.4rem;gap:.3rem 1rem}
@@ -1354,6 +1354,8 @@ main:has(.by){padding-block:1.6rem 3rem}
 .by .d-sirala{font-size:.84375rem}
 .by-genis .by-kagit{padding-inline:clamp(1rem,3vw,2.4rem)}
 .by-genis .harita-kartlar{margin:.4rem 0 0}
+@media (min-width:900px){.by-genis .harita-kartlar{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.by .d-aylar{display:grid;max-width:27rem;margin:0 0 .15rem}
 .by .harita-alt{margin-bottom:.8rem}.by .ust-etiket{margin-top:0}
 .by .kt-cizim-kap,.by .kb-kap,.by .ag-kap,.by .sy-ozet div{border-radius:2px}
 .by-genis h2{font-size:1.35rem}
