@@ -5018,9 +5018,9 @@ def onizleme_verisi(items) -> dict:
 
 def arama_kutusu(hepsi: bool = False) -> str:
     """Arama kutusu: Başlıklar sayfasında yalnız başlıkları, ana sayfada (hepsi) bütün siteyi arar."""
-    veri, etiket, ipucu = (("arama-hepsi", "Sitede ara", "Başlık, kavram, kişi ya da eser ara") if hepsi
+    veri, etiket, ipucu = (("arama-hepsi", "Sitede ara", "Başlık, kavram, kişi, eser ya da tez ara") if hepsi
                            else ("arama", "Başlıklarda ara", "Başlık, konu ya da kavram ara"))
-    ek = f' data-hepsi="{SITE_URL}/eserler/"' if hepsi else ""
+    ek = f' data-hepsi="{SITE_URL}/eserler/" data-tezler="{SITE_URL}/tezler/"' if hepsi else ""
     return (f'<form id="site-ara" role="search" action="{SITE_URL}/{"eserler" if hepsi else "basliklar"}/" method="get" '
             f'data-veri="{SITE_URL}/api/{veri}.json?v={bugun()}"{ek}>'
             '<svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="8.5" cy="8.5" r="5.5"/><path d="M12.8 12.8 17.5 17.5"/></svg>'
@@ -5068,6 +5068,9 @@ def arama_verisi(hepsi: bool = False) -> list:
             p = d["p"]
             ekle("p", p["ad"], " · ".join(x for x in [p.get("unvan", ""), p.get("universite", "")] if x), akademi_url(s_))
         satirlar += [["e", dizgi_tirnaklari(o["ad"]), " · ".join(x for x in [o["yazar"], o["yil"]] if x), "", ""] for o in eser_ogeleri_()]
+        if TEZ_DOSYA.exists():
+            satirlar += [["t", dizgi_tirnaklari(t["ad"]), " · ".join(x for x in [t.get("tur") or "", str(t.get("yil") or "")] if x), "", ""]
+                         for t in json.loads(TEZ_DOSYA.read_text(encoding="utf-8"))]
     return satirlar
 
 

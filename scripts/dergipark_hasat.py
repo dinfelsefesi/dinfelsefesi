@@ -39,7 +39,7 @@ ILERLEME = VERI / "ilerleme.json"
 OAI = "https://dergipark.org.tr/api/public/oai/"
 UA = {"User-Agent": "dinfelsefesi-hasat/1.0 (+https://dinfelsefesi.com.tr)"}
 BEKLEME = 1.5          # istekler arası saniye
-EN_ESKI = "2005-01"    # geriye doğru taramanın son ayı
+EN_ESKI = "1925-01"    # geriye doğru taramanın son ayı (31 Aralık 2026'ya kadar 2005-01 idi; eski sayılar da DergiPark'ta)
 
 NS = {
     "oai": "http://www.openarchives.org/OAI/2.0/",
