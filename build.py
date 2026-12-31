@@ -1801,6 +1801,9 @@ def fis_grubu(fisler, tur, baslik) -> str:
     return f"<h2>{baslik}</h2><ul>" + "".join(f"<li>{eser_satiri(k) if tur == 'eser' else bag(tur, k)}</li>" for k in secili) + "</ul>"
 
 
+BOLUM_GOSTER = False
+
+
 def baslik_metni(k) -> tuple[str, str, str]:
     """Başlık sayfasının standart düzeni: (giriş, içindekiler, bölümler).
     Giriş, metnin ilk "## " bölümünden önceki paragraflardır; yoksa özet gösterilir. İçindekiler `icindekiler`
@@ -1811,6 +1814,10 @@ def baslik_metni(k) -> tuple[str, str, str]:
     i = 0 if ham.startswith("## ") else ham.find("\n## ")
     on, kalan = (ham, "") if i < 0 else (ham[:i].strip(), ham[i:].strip())
     giris = f'<div class="metin bk-giris">{govde(on, ("baslik", k))}</div>' if on else f'<p class="giris">{satir_ici(h.get("ozet"))}</p>'
+    # Başlık sayfalarında yalnız giriş ve içindekiler durur (31 Aralık 2026). Yazılmış bölümler dosyada saklanır, sayfada
+    # gösterilmez; gösterilecekse BOLUM_GOSTER True yapılır.
+    if not BOLUM_GOSTER:
+        kalan = ""
     bolumler = [b.strip() for b in re.findall(r"^## (.+)$", kalan, re.M)]
     metin = re.sub(r"<h2>(.*?)</h2>", lambda m: f'<h2 id="{slugify(html.unescape(re.sub(r"<[^>]+>", "", m.group(1))))}">{m.group(1)}</h2>',
                    govde(kalan, ("baslik", k)))
@@ -1836,21 +1843,13 @@ def render_baslik(k) -> str:
         return f"<h2>{baslik_}</h2><ul>{ic}</ul>" if ic else ""
 
     # Sağ sütun bütün başlıklarda aynı dört bölümden, aynı sırayla oluşur (27 Aralık 2026). Fişi olan kavram ve
-    # düşünür sayfasına bağlanır, ötekiler düz yazıdır. Okuma önerileri ana sütunda, metnin sonundadır.
-    yan = "".join([
+    # düşünür sayfasına bağlanır, ötekiler düz yazıdır.    yan = "".join([
         yan_bolum("Temel kavramlar", "".join(f'<li>{bag("terim", x)}</li>' for x in liste(h.get("temel_terimler")))),
         yan_bolum("Başlıca düşünürler", "".join(f'<li>{bag("kisi", x)}</li>' for x in liste(h.get("temel_kisiler")))),
         yan_bolum("İlgili başlıklar", "".join(f'<li>{bag("baslik", x)}</li>' for x in liste(h.get("ilgili_basliklar")))),
         yan_bolum("Araştırmalar", baslik_makaleleri(k) + f'<li><a href="{ag_adresi("baslik", k)}">Bu başlığın ilişki ağı</a></li>'),
     ])
-    ok = h.get("okuma_listesi") or {}
-    oku = list(dict.fromkeys([*liste(ok.get("giris")), *liste(ok.get("ileri")),
-                              *sorted((y for x, y in bagli_fisler(k) if x == "eser"), key=lambda y: tr_anahtar(FIS[("eser", y)]["baslik"]))]))
-    okuma = ('<h2 id="okuma-onerileri">Okuma önerileri</h2><ul class="bk-oku">'
-             + "".join(f'<li>{eser_satiri(x) if ("eser", x) in FIS else bag("eser", x)}</li>' for x in oku) + "</ul>") if oku else ""
     giris, icindekiler, metin = baslik_metni(k)
-    if okuma:
-        icindekiler = icindekiler.replace("</ol></nav>", '<li><a href="#okuma-onerileri">Okuma önerileri</a></li></ol></nav>')
     # Okuma metni olmayan başlıkta "henüz yazılmadı" gibi bir not gösterilmez; sayfa tanım ve çalışmalarla açılır.
     ust_k = h.get("ust_baslik")
     # Künye bütün başlıklarda aynıdır: Türkçe ad, altında italik İngilizce karşılık ve güncelleme tarihi.
@@ -1862,7 +1861,7 @@ def render_baslik(k) -> str:
     {f'<p class="yol">{yol(k)}</p>' if ust_k else ''}
     <h1>{e(h['ad'])}</h1>
     <p class="by-alt">{alt}</p>
-    <div class="metin">{giris}{icindekiler}{metin}{okuma}</div>
+    <div class="metin">{giris}{icindekiler}{metin}</div>
   </article>
   <aside class="yan">{yan}</aside>
 </div>"""
