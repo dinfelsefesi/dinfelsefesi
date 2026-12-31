@@ -66,3 +66,7 @@ imza: dinfelsefesi.com.tr
 durum: taslak
 guncelleme: '2026-12-31'
 ---
+
+Vahiy kelimesi sözlükte gizlice bildirmek, fısıldamak ve işaret etmek gibi anlamlar taşır. Din felsefesinde ise Tanrı'nın kendisini ya da iradesini insana bilinir kılmasını anlatır. Nübüvvet, yani peygamberlik, bu bildirimi alıp insanlara ulaştırma görevidir. Vahiyde bildirilenin ne olduğu tartışmalıdır. Bir yaklaşıma göre vahiy, doğru önermelerin bildirilmesidir ve insana belirli bilgiler kazandırır. Başka bir yaklaşıma göre Tanrı vahiyde kendi zatını açar, insan da bu karşılaşmadan anladığını dile getirir. Benimsenen görüş, peygamberin vahiydeki rolünden kutsal metnin nasıl okunacağına kadar pek çok meseleyi etkiler.
+
+Vahye neden ihtiyaç duyulduğu, aklın gücü hakkındaki kanaate bağlıdır. Aklı yeterli görenler, Tanrı'nın varlığının ve ahlaki ödevlerin tabiata bakılarak bilinebileceğini, özel bir vahyin bu yüzden zorunlu olmadığını savunur. Nübüvveti gerekli görenlere göre ise akıl bazı hakikatlere geç ve hatayla karışık ulaşır, ölüm sonrası hayat gibi konularda da vahyin bilgisine muhtaçtır. Bu ihtiyaç kabul edilse bile, belirli bir peygamberlik iddiasının nasıl doğrulanacağı ayrı bir sorundur. Mucize, peygamberin kişiliği ve mesajın içeriği bu konuda başvurulan başlıca delillerdir. Ancak mucize sonraki nesillere tanıklık yoluyla ulaşır ve delil değeri bu tanıklığın güvenilirliğine bağlı kalır. İçeriğin değerlendirilmesi de yorum gerektirir, çünkü ilahî hitap belirli bir dilde ve tarihte dile gelmiştir.

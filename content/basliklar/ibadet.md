@@ -52,3 +52,7 @@ imza: dinfelsefesi.com.tr
 durum: taslak
 guncelleme: '2026-12-31'
 ---
+
+İnsan pek çok varlığa saygı duyar, onları sever ya da sözlerine uyar, ama hepsine ibadet etmez. Yaygın bir anlayış, ibadeti bu tutumlardan kişinin kendini bütünüyle adamasıyla ayırır. Dar anlamıyla ibadet, bu adanışı dile getiren belirli fiillerdir. Geniş anlamı ise kişinin bütün hayatını mâbuduna, yani ibadet ettiği varlığa yöneltmesini kapsar. İbadeti öncelikle tazim ve teslimiyet gibi bir iç tutum olarak anlayanlar bulunduğu gibi, onu bir eylem sayanlar da vardır. Niyet bu iki yönü birbirine bağlar, çünkü dışarıdan aynı görünen bir hareket ancak belirli bir yönelişle yapıldığında ibadet olur.
+
+Bir varlığı ibadete lâyık kılan nedir? Bir cevaba göre ibadet ancak mutlak yetkin bir varlığa yaraşır, zira daha üstünü düşünülebilen bir varlığa kayıtsız şartsız bağlanmak makul görünmez. Başka bir yaklaşım ibadeti, insanı var eden ve ona nimet veren Tanrı'ya karşı bir şükran borcu olarak temellendirir. Üçüncü bir yaklaşım ise ilahî emri esas alır. Eleştirenler, bu gerekçelerin ibadetin neden bir yükümlülük olduğunu göstermeye yetmediğini, mutlak itaatin de ahlaki özerkliği, yani kişinin kendi yargısıyla karar vermesini zedelediğini ileri sürer. Tanrı'nın ibadete muhtaç olmadığı kabul edildiğinde, ibadetin gayesi insanda aranır. Bu gayeyi ahlaki olgunlaşmada bulanlar vardır. Buna itiraz edenlere göre ibadet, ahlaken olgunlaşmış kişi için de anlamını korur, çünkü değerini Tanrı ile kurulan ilişkinin kendisinden alır.

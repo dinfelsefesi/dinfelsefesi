@@ -55,3 +55,7 @@ imza: dinfelsefesi.com.tr
 durum: taslak
 guncelleme: '2026-12-31'
 ---
+
+İnsanların çoğu ahlaki ilkeleri önce ailesinden, öğretmenlerinden ve dinî rehberlerden öğrenir. Dinler de inananlardan belirli bir ahlaki hayat bekler. Bu yakınlık, ahlakın dine ne ölçüde bağlı olduğu meselesini doğurur. Mesele iyinin ve kötünün kaynağıyla, bunların akılla mı vahiyle mi bilindiğiyle ve inancın kişiyi iyi davranmaya nasıl yönelttiğiyle ilgilidir. Bu yönleri ayırt etmek önemlidir. Zira ahlakın kaynağını Tanrı'da gören biri, inanmayanların da iyiyi bilebileceğini kabul edebilir.
+
+Tartışmanın düğüm noktası, ilahî buyruk ile iyilik arasındaki ilişkidir. Bir fiil Tanrı buyurduğu için mi iyidir, yoksa iyi olduğu için mi buyrulmuştur? Birinci görüşü savunanlar ahlaki yükümlülüğü Tanrı'nın iradesine dayandırır. Karşı çıkanlara göre bu temel ahlakı keyfî kılar, çünkü Tanrı zulmü buyursaydı zulmün de iyi sayılması gerekirdi. İyiliği buyruktan önce gelen bir ölçü saymak bu güçlüğü giderir, ancak bu defa Tanrı'nın kendisinden bağımsız bir ölçüye bağlı olduğu düşünülebilir. Buyrukların Tanrı'nın iyi tabiatından kaynaklandığını söyleyenler her iki güçlüğü birden aşmaya çalışır. Ahlakın özerkliğini savunanlar ise iyinin akılla ve insanın ortak tecrübesiyle temellendirilebileceğini düşünür. Dinî bir buyruk ile ahlaki kanaat çatışır göründüğünde hangisine öncelik verileceği de bu görüşlerden hangisinin benimsendiğine bağlıdır.

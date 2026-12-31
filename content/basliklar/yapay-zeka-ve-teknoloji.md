@@ -45,3 +45,7 @@ imza: dinfelsefesi.com.tr
 durum: taslak
 guncelleme: '2026-12-31'
 ---
+
+Bir makine düşünebilir mi, yoksa yalnızca düşünüyormuş gibi mi davranır? Akıl yürütme, konuşma ve karar verme gibi insana özgü sayılan yetiler makinelerde taklit edildikçe bu soru yeni bir önem kazanmıştır. Zayıf yapay zekâ görüşü, zihin sahibiymiş gibi davranan makineler yapılabileceğini söylemekle yetinir. Güçlü yapay zekâ görüşüne göre ise makineler bilinç dâhil insanın bütün zihinsel güçlerine sahip olabilir. Din felsefesi bu iddiaları ruh, yaratılış ve insanın âlemdeki konumu bakımından inceler, teknolojinin dinî hayattaki etkisini de sorgular.
+
+Zihni gördüğü işlevlerle tanımlayanlar, aynı işlevleri yerine getiren bir makinenin de düşünebileceğini savunur. Karşı çıkanlara göre sembolleri kurallarla işlemek, onların anlamını kavramak için yeterli değildir. Düşünmeyi maddi olmayan bir ruha bağlayanlar da makinenin bu ilkeden yoksun olduğunu ileri sürer. Ancak Tanrı'nın dilerse bir makineye de ruh verebileceği düşünülürse, teizm düşünen makine fikriyle bağdaşabilir. Tartışma ahlakı da ilgilendirir, zira bir varlığın sorumlu ya da hak sahibi sayılması genellikle bilinç ve özgür iradeyle ilişkilendirilir. İnsanın sınırlarını teknolojiyle aşmasını savunan transhümanizm ise meseleyi ölüm sonrasına taşır. Bazı savunucuları, zihnin bilgisayara aktarılmasıyla ölümsüzlüğe ulaşılabileceğini umar. Bu umut karşısında, aktarılan zihnin aynı kişi mi yoksa onun bir kopyası mı olacağı tartışılır.

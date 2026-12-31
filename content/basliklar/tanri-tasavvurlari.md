@@ -53,3 +53,7 @@ imza: dinfelsefesi.com.tr
 durum: taslak
 guncelleme: '2026-12-31'
 ---
+
+“Tanrı var mıdır?” sorusuna verilecek cevap, önce “Tanrı” kelimesinden ne anlaşıldığına bağlıdır. Kimi gelenekler tek bir Tanrı'ya, kimileri birçok ilahî varlığa inanır. Nihai gerçekliği kişisel nitelikleri aşan bir varlık olarak düşünenler de vardır. Felsefede en çok tartışılan tasavvur klasik teizmdir. Bu anlayışta Tanrı âlemi yaratan ve koruyan, her şeyi bilen, her şeye gücü yeten, zorunlu ve değişmez varlıktır. Öteki felsefi tasavvurlar çoğu zaman klasik teizmden ayrıldıkları noktayla tanınır.
+
+Ayrılıkların başında Tanrı ile âlem arasındaki ilişki gelir. Deizm, âlemi var eden fakat işleyişine müdahale etmeyen bir Tanrı düşünür. Panteizm Tanrı ile âlemi özdeş sayar. Panenteizme göre ise âlem Tanrı'dadır, Tanrı da âlemi aşar. Başka bir tartışma, Tanrı'nın yarattıklarından etkilenip etkilenmediğiyle ilgilidir. Açık teizm, geleceğin özgür seçimlere açık olduğunu ve Tanrı'nın onu bu açıklığıyla bildiğini savunur. Süreç teizmi daha ileri giderek Tanrı'nın âlemle birlikte değiştiğini, kudretini de ikna yoluyla kullandığını ileri sürer. Bu görüşlerin savunucularına göre duaya karşılık veren, kulunun acısını paylaşan bir Tanrı ancak böyle düşünülebilir. Klasik teizmi savunanlar, kudreti bu şekilde sınırlanan bir varlığın ibadete daha az lâyık olacağını söyler. Onlara göre Tanrı'nın mükemmelliği değişmezliğini de gerektirir. Bu yüzden bir Tanrı tasavvuru hem tutarlılığı hem de dua ve ibadete verdiği anlam bakımından değerlendirilir.

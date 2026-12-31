@@ -57,3 +57,7 @@ imza: dinfelsefesi.com.tr
 durum: taslak
 guncelleme: '2026-12-31'
 ---
+
+Dinî tecrübe, kişinin Tanrı'yla, kutsalla ya da nihai gerçeklikle karşılaştığını düşündüğü yaşantıları ifade eder. Dua sırasında Tanrı'nın yakınlığını hissetmekten ani bir aydınlanmaya, derin bir huşûdan mistik birlik hâline kadar çok farklı yaşantılar bu adla anılır. Bu çeşitlilik, kavramın sınırlarını çizmeyi güçleştirir. Bir yaşantıyı dinî yapan şey konusu mudur, uyandırdığı duygu mudur, yoksa kişinin onu dinî bir çerçevede yorumlaması mıdır? Dinî tecrübenin mahiyetine dair görüşler bu soruya verilen cevaplara göre ayrılır.
+
+Din felsefesinin asıl ilgisi, bu yaşantıların bilgi değerine yönelir. Duyu algısı, aksini gösteren bir sebep bulunmadıkça güvenilir kabul edilir. Dinî tecrübeye de aynı güveni duymak makul müdür? Olumlu cevap verenler onu dinî inancın meşru bir dayanağı sayar. Karşı çıkanlar ise bu yaşantıları denetlemenin güçlüğüne, farklı dinlerdeki çelişen içeriklere ve psikolojik açıklamalara dikkat çeker. Tecrübe ile yorum arasındaki ilişki de bu tartışmanın merkezindedir. Zira yaşanan şey kişinin içinde yetiştiği geleneğin kavramlarıyla şekilleniyorsa, farklı dinlerdeki tecrübelerin ortak bir özünden söz etmek güçleşir.

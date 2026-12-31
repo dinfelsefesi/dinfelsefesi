@@ -53,3 +53,7 @@ imza: dinfelsefesi.com.tr
 durum: taslak
 guncelleme: '2026-12-31'
 ---
+
+İnsanların çoğu, içinde doğdukları toplumun dinini benimser. Başka bir ülkede dünyaya gelen biri, aynı samimiyetle başka bir inancı savunuyor olabilirdi. Bu gözlem, dinlerin çokluğunu felsefi bir soruna dönüştürür. Zira dinler nihai gerçeklik ve insanın kurtuluşu hakkında birbirinden farklı, kimi zaman çelişen iddialar taşır. Söz gelimi biri nihai gerçekliği insana hitap eden bir Tanrı olarak, öteki kişisel nitelikleri aşan bir mutlak olarak anlatır. Burada iki ayrı soru vardır. Çelişen inançlardan hangisi doğrudur ve kurtuluş yalnızca doğru inanca sahip olanlara mı açıktır?
+
+Dışlayıcılık her iki soruya da tek bir dini esas alarak cevap verir. Bu yaklaşımın dayanağı, çelişen iddiaların birlikte doğru olamayacağıdır. Eleştirenler ise insanların çoğunu kurtuluştan mahrum saymayı ilahî merhametle bağdaştıramaz. Kapsayıcılık kendi dinini ölçü kabul eder, bununla birlikte kurtuluşun başka dinlerin mensuplarına da açık olduğunu savunur. Çoğulculuk büyük dinleri aynı gerçekliğe verilmiş farklı cevaplar olarak görür. Ona yöneltilen başlıca itiraz, dinlerin kendi hakikat iddialarını zayıflattığıdır. Son dönemde tartışma, anlaşmazlığın inanç üzerindeki etkisine de uzanmıştır. Kimine göre bilgili ve dürüst insanların farklı inanması, kişinin kendi inancına güvenini azaltmalıdır. Kimine göre ise gerekçesi sağlam bir inanç, bu farklılık bilinerek de korunabilir.
