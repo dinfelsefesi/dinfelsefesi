@@ -492,7 +492,6 @@ aside.yan h2{font-family:var(--display);font-style:italic;font-size:1.15rem;colo
 aside.yan ul{list-style:none;margin:0 0 1.1rem;padding:0;display:grid;gap:.3rem}
 aside.yan ul:last-child{margin-bottom:0}
 aside.yan .tur-k{font-style:italic;font-size:.82rem;color:var(--ink-soft);margin-right:.35rem}
-.sorular{padding-left:1.3rem;max-width:var(--measure)}.sorular li{margin-bottom:.5rem}
 .kutu{background:var(--card);border:1px solid var(--rule);padding:.9rem 1.1rem;margin:1.2rem 0;font-size:.95rem;max-width:var(--measure)}
 .kutu dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:.25rem 1rem}
 .kutu dt{color:var(--ink-soft)}.kutu dd{margin:0}
@@ -1849,7 +1848,6 @@ def render_baslik(k) -> str:
                               *sorted((y for x, y in bagli_fisler(k) if x == "eser"), key=lambda y: tr_anahtar(FIS[("eser", y)]["baslik"]))]))
     okuma = ('<h2 id="okuma-onerileri">Okuma önerileri</h2><ul class="bk-oku">'
              + "".join(f'<li>{eser_satiri(x) if ("eser", x) in FIS else bag("eser", x)}</li>' for x in oku) + "</ul>") if oku else ""
-    sorular = "".join(f"<li>{satir_ici(s)}</li>" for s in liste(h.get("tartisma_sorulari")))
     giris, icindekiler, metin = baslik_metni(k)
     if okuma:
         icindekiler = icindekiler.replace("</ol></nav>", '<li><a href="#okuma-onerileri">Okuma önerileri</a></li></ol></nav>')
@@ -1864,7 +1862,7 @@ def render_baslik(k) -> str:
     {f'<p class="yol">{yol(k)}</p>' if ust_k else ''}
     <h1>{e(h['ad'])}</h1>
     <p class="by-alt">{alt}</p>
-    <div class="metin">{giris}{icindekiler}{metin}{f'<h2>Tartışma soruları</h2><ol class="sorular">{sorular}</ol>' if sorular else ''}{okuma}</div>
+    <div class="metin">{giris}{icindekiler}{metin}{okuma}</div>
   </article>
   <aside class="yan">{yan}</aside>
 </div>"""

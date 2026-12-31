@@ -16,11 +16,6 @@ alt_basliklar:
 - Nübüvvetin imkânı ve gerekliliği
 - Vahyin doğrulanması ve mucize
 - Vahiy, dil ve anlam
-tartisma_sorulari:
-  - Vahiy, önermelerin bildirilmesi mi, yoksa Tanrı'nın kendisini açması mıdır?
-  - Akıl ahlaki ve metafizik hakikatlere ulaşabiliyorsa nübüvvete neden ihtiyaç duyulur?
-  - Mucize bir peygamberlik iddiasını tek başına doğrulayabilir mi?
-  - İlahi hitap, insan dilinin ve tarihinin sınırları içinde nasıl anlaşılır?
 icindekiler:
 - Vahiy kavramı:
   - Genel ve özel vahiy

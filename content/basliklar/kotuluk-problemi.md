@@ -55,11 +55,6 @@ temel_kisiler: [john-l-mackie, alvin-plantinga, william-l-rowe, john-hick]
 okuma_listesi:
   giris: [peterson-1991-reason-and-religious-belief, yaran-1997-kotuluk-ve-teodise, plantinga-1974-god-freedom-and-evil]
   ileri: [mackie-1955-evil-and-omnipotence, rowe-1979-problem-of-evil, wykstra-1984-humean-obstacle, hick-1966-evil-and-the-god-of-love, ormsby-1984-theodicy-in-islamic-thought]
-tartisma_sorulari:
-  - Ahlaki kötülük ile doğal kötülük arasındaki ayrım, özgür irade savunmasının kapsamını hangi bakımdan sınırlamaktadır?
-  - Bir savunmanın başarılı sayılması için neyi göstermesi yeterlidir? Bir teodiseden bunun ötesinde ne beklenmektedir?
-  - Rowe'un argümanındaki anlamsız kötülük öncülüne şüpheci teizmin yönelttiği itiraz ne ölçüde ikna edicidir?
-  - Klasik kelâmdaki aslah tartışması çağdaş kötülük problemine hangi bakımdan katkı sağlayabilir, hangi bakımdan bu problemin dışında kalmaktadır?
 alt_basliklar: []
 ilgili_basliklar: [teizme-yonelik-itirazlar, tanrinin-sifatlari, ozgurluk]
 imza: dinfelsefesi.com.tr
