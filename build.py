@@ -343,7 +343,7 @@ CSS = """
   --accent:#23446e;--accent-ink:#1d3a5f;--accent-soft:#e6ebf2;--gold:#76581a;--gold-logo:#c9a14a;--gold-soft:#e3e7ed;
   --durum:#9a4a1c;
   --display:"EB Garamond","Garamond","Georgia",serif;
-  --serif:"Literata",Georgia,"Times New Roman",serif;
+  --serif:"Source Serif 4",Georgia,"Times New Roman",serif;
   --sans:"Source Sans 3","Segoe UI",system-ui,sans-serif;
   --measure:66ch;
   color-scheme:light;
@@ -386,7 +386,8 @@ nav.ana a{color:var(--ink-soft);text-decoration:none;padding-block:.2rem;border-
 nav.ana a:hover{color:var(--ink)}
 nav.ana a[aria-current="page"]{color:var(--accent);border-bottom-color:var(--gold-logo)}
 /* telefonda menü tek satır: "Ana sayfa" gizlenir (logo ve site adı zaten ana sayfaya götürür) */
-@media (max-width:760px){nav.ana{flex-wrap:nowrap;gap:.3rem min(1.05rem,2.2vw);font-size:min(1.04rem,4vw);overflow-x:auto;scrollbar-width:none;width:100%;justify-content:safe center}nav.ana::-webkit-scrollbar{display:none}
+@media (max-width:760px){nav.ana{flex-wrap:nowrap;gap:.3rem min(.9rem,1.6vw);font-size:min(1.04rem,3.75vw);overflow-x:auto;scrollbar-width:none;width:100%;justify-content:space-between}
+  nav.ana a{padding-block:.45rem}aside.yan a{display:inline-block;padding-block:.2rem}nav.ana::-webkit-scrollbar{display:none}
   nav.ana a.m-ana{display:none}nav.ana a{white-space:nowrap}}
 nav.ana a:hover{border-bottom-color:color-mix(in srgb,var(--gold-logo) 45%,transparent)}
 .deneme{background:var(--gold-soft);font-style:italic;font-size:.88rem;color:var(--ink-soft)}
@@ -1246,7 +1247,7 @@ h2.kume-ad:first-of-type{margin-top:1.2rem}
 }
 /* Başlık sayfası (31 Aralık 2026): ansiklopedi düzeni. Metin ve İçindekiler tek beyaz kâğıtta, yan bilgiler yanında ince kutuda.
    Yazı boyu bilgisayarda ve telefonda ayrı belirlenir: --by-punto (bilgisayar 15px, telefon 16px). */
-.by{--serif:"Source Serif 4",Georgia,"Times New Roman",serif;--by-punto:.9375rem;font-family:var(--serif);font-size:var(--by-punto);line-height:1.55;
+.by{--by-punto:.9375rem;font-family:var(--serif);font-size:var(--by-punto);line-height:1.55;
   display:grid;grid-template-columns:minmax(0,1fr) 16rem;gap:1.2rem;align-items:start}
 main:has(.by){padding-block:1.6rem 3rem}
 .by-kagit{background:var(--card);border:1px solid var(--rule);padding:2rem clamp(1.4rem,calc(12vw - 5.2rem),4rem) 2.4rem;min-width:0}
@@ -1498,7 +1499,7 @@ def page(title: str, body: str, aktif: str = "", desc: str = SITE_TAGLINE, canon
 <link rel="alternate" type="application/rss+xml" title="{e(SITE_NAME)}" href="{SITE_URL}/rss.xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,500;0,7..72,600;1,7..72,400&family=Source+Sans+3:wght@400;600&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=Source+Sans+3:wght@400;600&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
 <style>{CSS}</style>
 <script src="{SITE_URL}/static/js/kaydir.js?v={surum('static/js/kaydir.js')}" defer></script>{SAYAC}
 </head>
@@ -4862,7 +4863,8 @@ def kv_ikon2(tur: str, url: str, etiket: str = "") -> str:
     tur = tur if tur in KV_IKONLAR else "web"
     ad_, simge = KV_IKONLAR[tur]
     ipucu = etiket or ad_
-    return (f'<a class="kv2-ik" href="{e(url)}" rel="noopener" target="_blank" title="{e(ipucu)}" aria-label="{e(ipucu)}">'
+    # title yok: bağlantıların üzerine gelince açıklama kutusu çıkmaz (31 Aralık 2026 kuralı); ad ekran okuyucuya aria-label ile söylenir
+    return (f'<a class="kv2-ik" href="{e(url)}" rel="noopener" target="_blank" aria-label="{e(ipucu)}">'
             f'<b class="kv-i-{tur}">{kv_logo_img(tur) or simge}</b></a>')
 
 
