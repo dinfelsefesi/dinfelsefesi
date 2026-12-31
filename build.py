@@ -1032,13 +1032,6 @@ table.kisiler tbody tr:hover td:last-child{border-radius:0 8px 8px 0}
 .hk-izgara p{margin:0;font-size:.88rem;line-height:1.45;color:var(--ink-soft)}
 @media (max-width:980px){.hk-izgara{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (max-width:560px){.hk-izgara{grid-template-columns:1fr}}
-/* Önizleme kartı */
-.onizleme{position:absolute;z-index:50;width:min(22rem,calc(100vw - 16px));background:var(--card);border:1px solid var(--rule);border-radius:12px;padding:.8rem 1rem .85rem;box-shadow:0 18px 40px -24px rgba(20,30,50,.5);pointer-events:none;font-size:.92rem;line-height:1.45}
-.onizleme p{margin:0}
-.onizleme-tur{font-style:italic;color:var(--gold);font-size:.85rem}
-.onizleme-ad{font-family:var(--display);font-size:1.25rem;color:var(--ink);line-height:1.2;margin-top:.1rem!important}
-.onizleme-alt{font-style:italic;color:var(--ink-soft);font-size:.86rem;margin-top:.1rem!important}
-.onizleme-metin{color:var(--ink);margin-top:.45rem!important}
 a.ic-bag{text-decoration-style:dotted}
 /* İlişki ağı */
 .ag-arac{display:flex;flex-wrap:wrap;align-items:center;gap:.6rem 1.4rem;margin:0 0 .8rem}
@@ -1365,6 +1358,11 @@ ul.ds-dizin span{flex:none;font-size:.9em;font-style:italic;color:var(--ink-soft
 .by .harita-alt{margin-bottom:.8rem}.by .ust-etiket{margin-top:0}
 .by .kt-cizim-kap,.by .kb-kap,.by .ag-kap,.by .sy-ozet div{border-radius:2px}
 .by-genis h2{font-size:1.35rem}
+/* akademisyen tablosu: ad öne çıkar, öteki sütunlar küçük ve tek satır */
+@media (min-width:761px){.by table.kisiler td:not(.k-ad){font-size:.8125rem;color:var(--ink-soft);padding-top:.52rem;padding-right:.8rem}.by table.kisiler th{font-size:.84375rem;padding-right:.8rem}
+  table.kisiler th:nth-child(1){width:26%}table.kisiler th:nth-child(2){width:14%}table.kisiler th:nth-child(3){width:31%}table.kisiler th:nth-child(4){width:29%}
+  .by table.kisiler a{text-decoration-color:transparent}.by table.kisiler a:hover{text-decoration-color:currentColor}}
+@media (min-width:1000px){.by table.kisiler td{white-space:nowrap}}
 .by-ak{grid-template-columns:minmax(0,1fr) 18rem}
 .by-ak .ak-alt{align-items:center;font-size:.9375rem}.ak-bag{display:inline-flex;align-items:center;gap:.35rem;font-style:normal}
 .ak-bag .kv2-ik b{height:1.5rem}.ak-bag .kv2-ik b img{height:1.15rem}.ak-bag .kv2-ik b.kv-i-yok img{height:.85rem}.ak-bag .kv2-ik b.kv-i-dergipark{font-size:1rem}.ak-bag .kv2-ik b.kv-i-web svg{width:1.1rem;height:1.1rem;margin:0}
@@ -1478,7 +1476,7 @@ def page(title: str, body: str, aktif: str = "", desc: str = SITE_TAGLINE, canon
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,500;0,7..72,600;1,7..72,400&family=Source+Sans+3:wght@400;600&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
 <style>{CSS}</style>
-<script src="{SITE_URL}/static/js/onizleme.js?v={surum('static/js/onizleme.js')}" data-veri="{SITE_URL}/api/onizleme.json" defer></script>{SAYAC}
+{SAYAC}
 </head>
 <body>
 <header class="site"><div class="wrap">
@@ -2308,7 +2306,7 @@ def render_dizin(tur) -> str:
                 f'<summary>Açıklamayı oku</summary><p class="aciklama-kisa">{basliklar[1]}</p></details>'
                 f'<span>{len(kimlikler)} kavram</span></div>{icerik}</article></div>')
     if tur == "kisi":
-        return page("Türkiye'de Din Felsefesi Akademisyenleri", kagit(body),KLASOR[tur], canonical=f"{SITE_URL}/{KLASOR[tur]}/",
+        return page("Türkiye'de Din Felsefesi Akademisyenleri", kagit(body, "by-genis"), KLASOR[tur], canonical=f"{SITE_URL}/{KLASOR[tur]}/",
                     desc=f"Türkiye'deki üniversitelerde din felsefesi alanında çalışan {KISI_SAYI} akademisyenin listesi. Unvan, üniversite, fakülte, yayınlar ve çalışma konuları.")
     return page(f"{basliklar[0]} · {SITE_NAME}", body, KLASOR[tur], canonical=f"{SITE_URL}/{KLASOR[tur]}/")
 
@@ -3192,7 +3190,7 @@ def render_harita() -> str:
             '<details class="acik-not"><summary>Açıklamayı oku</summary><p class="aciklama-kisa">Türkiye\'deki din felsefesi literatürüne dört açıdan bakış: ilişkiler, zaman içindeki seyir, sık kullanılan kelimeler ve sayılar. '
             'Hepsi sitede listelenen eserlere ve tezlere dayanır.</p></details>'
             '<div class="harita-kartlar">'
-            + "".join(f'<a class="harita-kart harita-gorsel" href="{SITE_URL}{url[k]}" title="{e(t)}"><span class="hk-resim">{HARITA_RESIM[k]}</span><span class="hk-ad">{e(a)}</span></a>'
+            + "".join(f'<a class="harita-kart harita-gorsel" href="{SITE_URL}{url[k]}"><span class="hk-resim">{HARITA_RESIM[k]}</span><span class="hk-ad">{e(a)}</span></a>'
                       for k, a, t in kartlar) + '</div>')
     return page("Din Felsefesi Alan Haritası", kagit(body, "by-genis"), "harita", canonical=f"{SITE_URL}/harita/",
                 desc="Türkiye'deki din felsefesi literatürünün haritası: ilişki ağı, kavram tarihi, kelime bulutu ve sayılar.")
@@ -5961,7 +5959,7 @@ ANA_KAPILAR = [("basliklar", "Başlıklar", "/basliklar/", "Din felsefesinin tem
 
 def ana_kapilar_html() -> str:
     return ('<div class="harita-kartlar pano-kapilar">' + "".join(
-        f'<a class="harita-kart harita-gorsel" href="{SITE_URL}{u}" title="{e(t)}"><span class="hk-resim">{ANA_KAPI_RESIM[k]}</span>'
+        f'<a class="harita-kart harita-gorsel" href="{SITE_URL}{u}"><span class="hk-resim">{ANA_KAPI_RESIM[k]}</span>'
         f'<span class="hk-ad">{a}</span></a>' for k, a, u, t in ANA_KAPILAR) + '</div>')
 
 
