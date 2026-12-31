@@ -1386,6 +1386,7 @@ ul.ds-dizin span{flex:none;font-size:.9em;font-style:italic;color:var(--ink-soft
 .by ul.eser-numarali .yt,.by ul.tez-liste .tz-r{font-size:.6875rem}
 .by ul.eser-numarali .m-kaynak,.by ul.tez-liste .tez-rozetler{margin:0 .35rem 0 0}.by ul.tez-liste .tez-rozetler{padding-top:0;vertical-align:.1em}
 .by-ak aside.yan .kb-kap,.by-ak aside.yan .kt-cizim-kap,.by-ak aside.yan .ag-kap{border:0;background:none;padding:0;margin:.2rem 0 1rem}
+.by-ak aside.yan .ag-kap,.by-ak aside.yan .ag-tuval,.by-ak aside.yan .ag-tuval svg{overflow:visible}
 @media (max-width:760px){.by-ak{grid-template-columns:minmax(0,1fr)}.by ul.d-liste>li{grid-template-columns:minmax(0,1fr)}.by-genis .by-kagit{padding-inline:1rem}
   .by .d-sahip,.by .d-bilgi,.by details.d-makaleler,.by-ak .yayin-liste .eser-bilgi{font-size:.875rem}.by .d-bilgi{grid-template-columns:minmax(0,1fr)}
   /* telefonda sıra sayısı Kişiler listesindeki gibi adın hemen önündedir, satırlar soldan başlar */
@@ -4941,9 +4942,12 @@ def render_akademisyen(s: str, items=None) -> str:
         hedef = eser_baglantisi(h)
         ad_html = (f'<a class="eser-ad dis" href="{e(hedef)}" rel="noopener" target="_blank">{e(h["baslik"])}</a>' if hedef
                    else f'<span class="eser-ad">{e(h["baslik"])}</span>')
+        yazar = ", ".join(akademisyen_bag(str(y)) if slugify(str(y)) != s else e(y) for y in liste(h.get("yazar")))
+        konu = ", ".join(bag("baslik", b) for b in liste(h.get("basliklar")) if ("baslik", b) in FIS and not FIS[("baslik", b)].get("ust_baslik"))
         ogeler.append({"grup": "df", "tur": h.get("eser_turu", "kitap"), "yil": str(h.get("yil") or ""), "ad": h["baslik"],
                        "kaynak": "fis", "kunye": str(h.get("yayin") or ""),
-                       "html": ad_html + f'<span class="eser-bilgi">{e(h.get("yayin") or h.get("yil") or "")}</span>'})
+                       "html": ad_html + f'<span class="eser-bilgi">{yazar + " · " if yazar else ""}{e(h.get("yayin") or h.get("yil") or "")}'
+                               + (f'<span class="eser-konu"> · {konu}</span>' if konu else "") + '</span>'})
     for m in v["makaleler"]:
         yazar = ", ".join(akademisyen_bag(y) if slugify(y) != s else e(y) for y in m["yazarlar"])
         dergi = f'<i class="dergi-ad">{e(m["dergi"])}</i>' + (f", {e(m['cilt_sayi'])}" if m["cilt_sayi"] else "")
@@ -4967,12 +4971,7 @@ def render_akademisyen(s: str, items=None) -> str:
         yan.append(f'<h2>Çalıştığı başlıklar</h2><ul class="calisan-liste">{konular}</ul>')
     tarih = dp_tarama_tarihi()
     metin = yayin_paneli(ogeler, s, kisi_tezleri(s), p.get("ad") or v.get("ad") or "") or '<p class="giris">DergiPark taramasında, ORCID kaydında, AVESİS\'te ve YÖK Akademik\'te bu kişiye bağlanabilen bir yayın bulunamadı.</p>'
-    # Listeye elle eklenen kişilerde kısa tanıtım ve hakkında yazılanlar listeden gelir (yalnızca kamuya açık bilgiler)
-    tanitim = "".join(f"<p>{satir_ici(x.strip())}</p>" for x in (p.get("tanitim") or "").split("\n\n") if x.strip())
-    tanitim = f'<div class="akademi-tanitim">{tanitim}</div>' if tanitim else ""
-    hakkinda = "".join(f'<li>{satir_ici(x["kunye"])}' + (f' <a class="dis" href="{e(x["baglanti"])}" rel="noopener" target="_blank">↗</a>'
-                                                           if x.get("baglanti") else "") + "</li>" for x in p.get("hakkinda") or [])
-    hakkinda = f'<section class="akademi-hakkinda"><h2>Hakkında yazılanlar</h2><ul>{hakkinda}</ul></section>' if hakkinda else ""
+    # Bütün akademisyen sayfaları aynı düzendedir: listedeki tanitim ve hakkinda alanları gösterilmez (31 Aralık 2026)
     if items is not None and f"kisi-tr/{s}" in {d["id"] for d in ag_tam(items)["dugumler"]}:
         # yan sütunda en sade haliyle: süzgeç, arama ve açıklama yok; adlar üzerine gelince görünür, düğüme basınca sayfası açılır
         veri_ = json.dumps(ag_alt_veri(ag_tam(items), s, "kisi-tr"), ensure_ascii=False).replace("</", "<\\/")
@@ -4992,11 +4991,11 @@ def render_akademisyen(s: str, items=None) -> str:
     <p class="yol"><a href="{SITE_URL}/kisiler/">Akademisyenler</a></p>
     <h1>{e(p["ad"])}</h1>
     <div class="by-alt ak-alt"><span>{kurum}{emekli}</span>{f'<span class="ak-bag">{"".join(baglar)}</span>' if baglar else ''}</div>
-{tanitim}{metin}{hakkinda}
+{metin}
   </article>
   <aside class="yan">{"".join(yan)}</aside>
 </div>
-<p class="aciklama-kisa akademi-not">{"Listeye elle eklenmiştir. " + ("Tanıtım, unvan" if p.get("tanitim") else "Unvan") + " ve kurum bilgisi " + e(p.get("kurum_kaynagi") or "kamuya açık kaynaklara") + " göre, makaleler ve başlıklar" if p.get("elle") else "Unvan ve kurum bilgisi YÖK Akademik kaydına, makaleler ve başlıklar"} DergiPark taramasına{" (" + tr_date(tarih) + ")" if tarih else ""}, ORCID kaydındaki DOI'li yayınlara ve AVESİS ya da YÖK Akademik sayfasına göredir. Çalışmaların konuları anahtar kelimelerine göre atanmıştır; AVESİS ve YÖK'ten gelen yayınlardan anahtar kelimesine ulaşılamayanlarınki adlarına bakılarak elle verilmiştir.{" ORCID numarası " + v["orcid_kaynak"] + " alınmıştır." if v["orcid"] and not p.get("elle") else ""} {DUZELTME_NOTU}</p>"""
+<p class="aciklama-kisa akademi-not">{"Listeye elle eklenmiştir. Unvan ve kurum bilgisi " + e(p.get("kurum_kaynagi") or "kamuya açık kaynaklara") + " göre, makaleler ve başlıklar" if p.get("elle") else "Unvan ve kurum bilgisi YÖK Akademik kaydına, makaleler ve başlıklar"} DergiPark taramasına{" (" + tr_date(tarih) + ")" if tarih else ""}, ORCID kaydındaki DOI'li yayınlara ve AVESİS ya da YÖK Akademik sayfasına göredir. Çalışmaların konuları anahtar kelimelerine göre atanmıştır; AVESİS ve YÖK'ten gelen yayınlardan anahtar kelimesine ulaşılamayanlarınki adlarına bakılarak elle verilmiştir.{" ORCID numarası " + v["orcid_kaynak"] + " alınmıştır." if v["orcid"] and not p.get("elle") else ""} {DUZELTME_NOTU}</p>"""
     desc = f'{p["ad"]}, {p.get("unvan", "")}, {p.get("universite", "")}. Din felsefesi alanındaki makaleleri ve çalıştığı konular.'
     kisi = {"@type": "Person", "name": p["ad"], "url": akademi_url(s)}
     if p.get("unvan"):
