@@ -95,6 +95,21 @@
   },
   "tur": ""
  },
+ "100902": {
+  "akademisyenler": [
+   "Ferit Uslu"
+  ],
+  "baslik": "Hegel’in Mantık Öğretisi - Hegel Mantığının Metafiziksel Temelleri Üzerine Bir İnceleme",
+  "basliklar": [],
+  "durum": "konusuz",
+  "elle": false,
+  "eslesen": [],
+  "ilgili": [],
+  "kanit": {
+   "Ferit Uslu": "kurum"
+  },
+  "tur": ""
+ },
  "1011590": {
   "akademisyenler": [
    "Enis Doko"
@@ -215,7 +230,7 @@
   "eslesen": [],
   "ilgili": [],
   "kanit": {
-   "Rıfat Atay": "profil-listesi"
+   "Rıfat Atay": "orcid"
   },
   "tur": ""
  },
@@ -282,7 +297,7 @@
   ],
   "ilgili": [],
   "kanit": {
-   "Mehmet Ata Az": "profil-listesi"
+   "Mehmet Ata Az": "orcid"
   },
   "tur": ""
  },
@@ -892,7 +907,7 @@
   ],
   "ilgili": [],
   "kanit": {
-   "Mehmet Ata Az": "profil-listesi"
+   "Mehmet Ata Az": "orcid-kaydi"
   },
   "tur": ""
  },
@@ -1819,7 +1834,7 @@
   ],
   "ilgili": [],
   "kanit": {
-   "Kasım Müminoğlu": "profil-listesi"
+   "Kasım Müminoğlu": "orcid-kaydi"
   },
   "tur": ""
  },
@@ -2014,7 +2029,7 @@
   ],
   "ilgili": [],
   "kanit": {
-   "Kasım Müminoğlu": "profil-listesi"
+   "Kasım Müminoğlu": "orcid-kaydi"
   },
   "tur": ""
  },
@@ -2626,7 +2641,7 @@
   "eslesen": [],
   "ilgili": [],
   "kanit": {
-   "Mehmet Ulukütük": "profil-listesi"
+   "Mehmet Ulukütük": "kurum"
   },
   "tur": ""
  },
@@ -2764,7 +2779,7 @@
   "eslesen": [],
   "ilgili": [],
   "kanit": {
-   "Hande Nur Bozbuğa": "profil-listesi"
+   "Hande Nur Bozbuğa": "orcid-kaydi"
   },
   "tur": ""
  },
@@ -3060,6 +3075,29 @@
   },
   "tur": "kitap-tanitimi"
  },
+ "1623962": {
+  "akademisyenler": [
+   "Ramazan Ertürk"
+  ],
+  "baslik": "Var olan bilgi ile bilimdeki değişimin hemşireliğe yansıması",
+  "basliklar": [
+   "din-epistemolojisi",
+   "din-ve-bilim"
+  ],
+  "durum": "konulu",
+  "elle": false,
+  "eslesen": [
+   "bilgi → din-epistemolojisi",
+   "bilim → din-ve-bilim",
+   "knowledge → din-epistemolojisi",
+   "science → din-ve-bilim"
+  ],
+  "ilgili": [],
+  "kanit": {
+   "Ramazan Ertürk": "orcid"
+  },
+  "tur": ""
+ },
  "1628970": {
   "akademisyenler": [
    "Muammer İskenderoğlu"
@@ -3176,6 +3214,21 @@
   "ilgili": [],
   "kanit": {
    "Afra Konyalı": "profil-listesi"
+  },
+  "tur": ""
+ },
+ "1646831": {
+  "akademisyenler": [
+   "Recep Kılıç"
+  ],
+  "baslik": "Zemin Bileşimi ile Kayma Dayanımı Arasındaki İlişki; Üst Pliyosen Çökelleri (Ankara)",
+  "basliklar": [],
+  "durum": "konusuz",
+  "elle": false,
+  "eslesen": [],
+  "ilgili": [],
+  "kanit": {
+   "Recep Kılıç": "kurum"
   },
   "tur": ""
  },
@@ -4271,6 +4324,21 @@
   },
   "tur": ""
  },
+ "1923159": {
+  "akademisyenler": [
+   "Muammer İskenderoğlu"
+  ],
+  "baslik": "The First Islamic Classic in Chinese Wang Daiyu’s Real Commentary on the True Teaching",
+  "basliklar": [],
+  "durum": "konusuz",
+  "elle": false,
+  "eslesen": [],
+  "ilgili": [],
+  "kanit": {
+   "Muammer İskenderoğlu": "profil-listesi"
+  },
+  "tur": ""
+ },
  "1935386": {
   "akademisyenler": [
    "Bilal Bekalp"
@@ -4431,6 +4499,103 @@
   },
   "tur": ""
  },
+ "1983863": {
+  "akademisyenler": [
+   "Kevser Çelik",
+   "Mevlüt Albayrak"
+  ],
+  "baslik": "Ölümü Tanrı’nın Zihninde Yaşatmaya Devam Etmek “Objektif Ölümsüzlük”",
+  "basliklar": [
+   "din-ve-ahlak",
+   "olum-ve-otesi"
+  ],
+  "durum": "konulu",
+  "elle": false,
+  "eslesen": [
+   "death → olum-ve-otesi",
+   "objective immortality → olum-ve-otesi",
+   "subjective immortality → olum-ve-otesi",
+   "justice → din-ve-ahlak",
+   "olum → olum-ve-otesi",
+   "objektif olumsuzluk → olum-ve-otesi",
+   "subjektif olumsuzluk → olum-ve-otesi",
+   "adalet beklentisi → din-ve-ahlak"
+  ],
+  "ilgili": [],
+  "kanit": {
+   "Kevser Çelik": "profil-listesi",
+   "Mevlüt Albayrak": "profil-listesi"
+  },
+  "tur": ""
+ },
+ "2008340": {
+  "akademisyenler": [
+   "Mustafa Ateş"
+  ],
+  "baslik": "TEİZMİ ANTROPOMORFİZM OLARAK NİTELEMEK ZORUNLU MUDUR?",
+  "basliklar": [
+   "din-dili",
+   "tanri-tasavvurlari",
+   "tanrinin-sifatlari"
+  ],
+  "durum": "konulu",
+  "elle": false,
+  "eslesen": [
+   "teizm → tanri-tasavvurlari",
+   "antropomorfizm → tanri-tasavvurlari",
+   "analojik dil → din-dili",
+   "ilahi sifatlar → tanrinin-sifatlari"
+  ],
+  "ilgili": [],
+  "kanit": {
+   "Mustafa Ateş": "profil-listesi"
+  },
+  "tur": ""
+ },
+ "2021474": {
+  "akademisyenler": [
+   "Semra Tüfenkci"
+  ],
+  "baslik": "Gregory A. Boyd’un (Kozmik) Savaş Teodisesi: Doğal Kötülük Problemine Alternatif Bir Açıklama",
+  "basliklar": [
+   "kotuluk-problemi",
+   "tanri-tasavvurlari"
+  ],
+  "durum": "konulu",
+  "elle": false,
+  "eslesen": [
+   "kotuluk problemi → kotuluk-problemi",
+   "dogal kotuluk → kotuluk-problemi",
+   "acik teizm → tanri-tasavvurlari",
+   "kozmik savas teodisesi → kotuluk-problemi"
+  ],
+  "ilgili": [],
+  "kanit": {
+   "Semra Tüfenkci": "profil-listesi"
+  },
+  "tur": ""
+ },
+ "2029953": {
+  "akademisyenler": [
+   "Sait Kar"
+  ],
+  "baslik": "Kutsalın Bedende Yeniden Üretimi: Felsefi, Psikolojik ve Sosyolojik Bir Analiz",
+  "basliklar": [
+   "dini-pratik",
+   "olum-ve-otesi"
+  ],
+  "durum": "konulu",
+  "elle": false,
+  "eslesen": [
+   "beden sosyolojisi → olum-ve-otesi",
+   "rituel → dini-pratik"
+  ],
+  "ilgili": [],
+  "kanit": {
+   "Sait Kar": "profil-listesi"
+  },
+  "tur": ""
+ },
  "203952": {
   "akademisyenler": [
    "Mustafa Eren"
@@ -4461,6 +4626,36 @@
   },
   "tur": ""
  },
+ "2046538": {
+  "akademisyenler": [
+   "Beyza Nur Çavuş"
+  ],
+  "baslik": "Sühreverdî Fenomenolojik Bir Bakış Açısıyla Okunabilir mi? -Husserl ile Bir Karşılaştırma-",
+  "basliklar": [],
+  "durum": "konusuz",
+  "elle": false,
+  "eslesen": [],
+  "ilgili": [],
+  "kanit": {
+   "Beyza Nur Çavuş": "profil-listesi"
+  },
+  "tur": ""
+ },
+ "2056983": {
+  "akademisyenler": [
+   "Rahim Acar"
+  ],
+  "baslik": "Luis Xavier López-Farjeat, Classıcal Islamic Philosophy: A Thematic Introduction",
+  "basliklar": [],
+  "durum": "konusuz",
+  "elle": false,
+  "eslesen": [],
+  "ilgili": [],
+  "kanit": {
+   "Rahim Acar": "profil-listesi"
+  },
+  "tur": ""
+ },
  "2066859": {
   "akademisyenler": [
    "Hanifi Laçin"
@@ -4479,6 +4674,21 @@
   "ilgili": [],
   "kanit": {
    "Hanifi Laçin": "profil-listesi"
+  },
+  "tur": ""
+ },
+ "2069087": {
+  "akademisyenler": [
+   "Osman Murat Deniz"
+  ],
+  "baslik": "Antik Yunan’da Felsefe ve Şehir İlişkisi",
+  "basliklar": [],
+  "durum": "konusuz",
+  "elle": false,
+  "eslesen": [],
+  "ilgili": [],
+  "kanit": {
+   "Osman Murat Deniz": "profil-listesi"
   },
   "tur": ""
  },
@@ -5430,7 +5640,7 @@
   "eslesen": [],
   "ilgili": [],
   "kanit": {
-   "Mehmet Ulukütük": "profil-listesi"
+   "Mehmet Ulukütük": "profil"
   },
   "tur": ""
  },
@@ -5599,7 +5809,7 @@
   ],
   "ilgili": [],
   "kanit": {
-   "Kasım Müminoğlu": "profil-listesi"
+   "Kasım Müminoğlu": "orcid-kaydi"
   },
   "tur": ""
  },
@@ -6505,7 +6715,7 @@
   "eslesen": [],
   "ilgili": [],
   "kanit": {
-   "Mehmet Ata Az": "profil-listesi"
+   "Mehmet Ata Az": "profil"
   },
   "tur": ""
  },
@@ -6749,6 +6959,21 @@
   },
   "tur": ""
  },
+ "436632": {
+  "akademisyenler": [
+   "Ruhattin Yazoğlu"
+  ],
+  "baslik": "ÖLÜMSÜZLÜK İNANCININDAYANDIĞI TEMELLER",
+  "basliklar": [],
+  "durum": "kelime-yok",
+  "elle": false,
+  "eslesen": [],
+  "ilgili": [],
+  "kanit": {
+   "Ruhattin Yazoğlu": "kurum"
+  },
+  "tur": ""
+ },
  "443907": {
   "akademisyenler": [
    "Tuncay İmamoğlu"
@@ -6883,7 +7108,7 @@
   "eslesen": [],
   "ilgili": [],
   "kanit": {
-   "Mehmet Ulukütük": "profil-listesi"
+   "Mehmet Ulukütük": "profil"
   },
   "tur": ""
  },
@@ -7178,7 +7403,7 @@
   "eslesen": [],
   "ilgili": [],
   "kanit": {
-   "Mehmet Ulukütük": "profil-listesi"
+   "Mehmet Ulukütük": "profil"
   },
   "tur": ""
  },
@@ -7361,7 +7586,7 @@
   ],
   "ilgili": [],
   "kanit": {
-   "Mehmet Ulukütük": "profil-listesi"
+   "Mehmet Ulukütük": "profil"
   },
   "tur": ""
  },
@@ -7652,7 +7877,7 @@
   ],
   "ilgili": [],
   "kanit": {
-   "Mehmet Ulukütük": "profil-listesi"
+   "Mehmet Ulukütük": "profil"
   },
   "tur": ""
  },
@@ -7883,7 +8108,7 @@
   "eslesen": [],
   "ilgili": [],
   "kanit": {
-   "Mehmet Ulukütük": "profil-listesi"
+   "Mehmet Ulukütük": "orcid-kaydi"
   },
   "tur": ""
  },
@@ -8087,7 +8312,7 @@
   ],
   "ilgili": [],
   "kanit": {
-   "Mehmet Ata Az": "profil-listesi"
+   "Mehmet Ata Az": "orcid-kaydi"
   },
   "tur": ""
  },
@@ -8161,7 +8386,7 @@
   ],
   "ilgili": [],
   "kanit": {
-   "Rahim Acar": "profil-listesi"
+   "Rahim Acar": "orcid"
   },
   "tur": ""
  },
@@ -8500,7 +8725,7 @@
   ],
   "ilgili": [],
   "kanit": {
-   "Rahim Acar": "profil-listesi"
+   "Rahim Acar": "orcid"
   },
   "tur": ""
  },
@@ -8583,7 +8808,7 @@
   "eslesen": [],
   "ilgili": [],
   "kanit": {
-   "Hande Nur Bozbuğa": "profil-listesi"
+   "Hande Nur Bozbuğa": "orcid-kaydi"
   },
   "tur": ""
  },
@@ -8603,7 +8828,7 @@
   ],
   "ilgili": [],
   "kanit": {
-   "Mehmet Ata Az": "profil-listesi"
+   "Mehmet Ata Az": "orcid"
   },
   "tur": ""
  },
@@ -8743,7 +8968,7 @@
   ],
   "ilgili": [],
   "kanit": {
-   "Mehmet Ata Az": "profil-listesi"
+   "Mehmet Ata Az": "orcid-kaydi"
   },
   "tur": ""
  },
@@ -8765,7 +8990,7 @@
   ],
   "ilgili": [],
   "kanit": {
-   "Kasım Müminoğlu": "profil-listesi"
+   "Kasım Müminoğlu": "orcid-kaydi"
   },
   "tur": ""
  },
@@ -8996,7 +9221,7 @@
   "eslesen": [],
   "ilgili": [],
   "kanit": {
-   "Kasım Müminoğlu": "profil-listesi"
+   "Kasım Müminoğlu": "orcid-kaydi"
   },
   "tur": ""
  },
@@ -9394,7 +9619,7 @@
   ],
   "ilgili": [],
   "kanit": {
-   "Hande Nur Bozbuğa": "profil-listesi"
+   "Hande Nur Bozbuğa": "orcid-kaydi"
   },
   "tur": ""
  },
@@ -10077,6 +10302,96 @@
   },
   "tur": ""
  },
+ "967511": {
+  "akademisyenler": [
+   "Cafer Sadık Yaran"
+  ],
+  "baslik": "LEIBNIZ'DE TEODİSE VE \"SAVUNMA\"",
+  "basliklar": [],
+  "durum": "kelime-yok",
+  "elle": false,
+  "eslesen": [],
+  "ilgili": [],
+  "kanit": {
+   "Cafer Sadık Yaran": "kurum"
+  },
+  "tur": ""
+ },
+ "967540": {
+  "akademisyenler": [
+   "Mehmet Sait Reçber"
+  ],
+  "baslik": "'TANRI' TERİMİNİN ANLAM VE REFERANSI",
+  "basliklar": [],
+  "durum": "kelime-yok",
+  "elle": false,
+  "eslesen": [],
+  "ilgili": [],
+  "kanit": {
+   "Mehmet Sait Reçber": "kurum"
+  },
+  "tur": ""
+ },
+ "967595": {
+  "akademisyenler": [
+   "Ramazan Ertürk"
+  ],
+  "baslik": "GADAMER'İN FELSEFİ HERMENEUTİĞİNDE 'ÖNYARGI KAVRAMI ve DÜŞÜNDÜRDÜKLERİ",
+  "basliklar": [],
+  "durum": "kelime-yok",
+  "elle": false,
+  "eslesen": [],
+  "ilgili": [],
+  "kanit": {
+   "Ramazan Ertürk": "kurum"
+  },
+  "tur": ""
+ },
+ "967599": {
+  "akademisyenler": [
+   "Mehmet Sait Reçber"
+  ],
+  "baslik": "BEN'LİĞİN VARLIĞI VE BİLGİSİ",
+  "basliklar": [],
+  "durum": "kelime-yok",
+  "elle": false,
+  "eslesen": [],
+  "ilgili": [],
+  "kanit": {
+   "Mehmet Sait Reçber": "kurum"
+  },
+  "tur": ""
+ },
+ "967672": {
+  "akademisyenler": [
+   "Ramazan Ertürk"
+  ],
+  "baslik": "AQUİNOS'LU THOMAS'IN DİN FELSEFESİNDE 'ZAMANIN BAŞLANGICI ve YARATMA' SORUNU",
+  "basliklar": [],
+  "durum": "kelime-yok",
+  "elle": false,
+  "eslesen": [],
+  "ilgili": [],
+  "kanit": {
+   "Ramazan Ertürk": "kurum"
+  },
+  "tur": ""
+ },
+ "967689": {
+  "akademisyenler": [
+   "Mehmet Sait Reçber"
+  ],
+  "baslik": "PLANTİNGA, BİLGİ VE DOĞRU İŞLEVSELCİLİK",
+  "basliklar": [],
+  "durum": "kelime-yok",
+  "elle": false,
+  "eslesen": [],
+  "ilgili": [],
+  "kanit": {
+   "Mehmet Sait Reçber": "kurum"
+  },
+  "tur": ""
+ },
  "971756": {
   "akademisyenler": [
    "Hande Nur Bozbuğa"
@@ -10091,7 +10406,7 @@
   ],
   "ilgili": [],
   "kanit": {
-   "Hande Nur Bozbuğa": "profil-listesi"
+   "Hande Nur Bozbuğa": "orcid"
   },
   "tur": ""
  },

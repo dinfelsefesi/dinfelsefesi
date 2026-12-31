@@ -825,6 +825,36 @@
   ],
   "yil": "2026"
  },
+ "10.1108/ijlls-09-2025-0234": {
+  "baslik": "A new approach to the professional development of RCMK teacher candidates: a lesson study model",
+  "basliklar": [],
+  "dergi": "International Journal for Lesson and Learning Studies",
+  "durum": "konusuz",
+  "elle": false,
+  "eslesen": [],
+  "ilgili": [],
+  "kaynak": "openalex",
+  "kelimeler": [
+   "lesson study",
+   "teacher professional development",
+   "pre-service teachers",
+   "religious education",
+   "academic performance",
+   "instructional skills",
+   "collaborative teaching",
+   "junior high school students"
+  ],
+  "sahipler": [
+   "İbrahim Yıldız"
+  ],
+  "tur": "",
+  "yazarlar": [
+   "T. Byram Karasu",
+   "İbrahim YILDIZ",
+   "Ahmet Aykan"
+  ],
+  "yil": "2026"
+ },
  "10.1111/bioe.70025": {
   "baslik": "Islamic Bioethical Reflections on Organ Bioprinting: Promises and Challenges",
   "basliklar": [],
@@ -1023,6 +1053,38 @@
    "Muammer İskenderoğlu"
   ],
   "yil": "2015"
+ },
+ "10.12730/is.1892343": {
+  "baslik": "Digitizing the Latin Reception of Farabi: Scope, Methods, and Challenges of the Farabi Latinus Project",
+  "basliklar": [
+   "din-ve-bilim",
+   "yapay-zeka-ve-teknoloji"
+  ],
+  "dergi": "Ilahiyat Studies",
+  "durum": "konulu",
+  "elle": false,
+  "eslesen": [
+   "dijital beseri bilimler → yapay-zeka-ve-teknoloji",
+   "dijital bilimsel edisyonlar → yapay-zeka-ve-teknoloji"
+  ],
+  "ilgili": [],
+  "kaynak": "dergipark",
+  "kelimeler": [
+   "Farabî",
+   "dijital beşerî bilimler",
+   "dijital bilimsel edisyonlar",
+   "Arapça-Latince çeviriler",
+   "Orta çağ felsefesi"
+  ],
+  "sahipler": [
+   "Mehmet Ata Az"
+  ],
+  "tur": "",
+  "yazarlar": [
+   "Fırat Çelebi",
+   "Mehmet Ata Az"
+  ],
+  "yil": "2026"
  },
  "10.12987/9780300183337-002": {
   "baslik": "1. Kelly James Clark, “Calling Abraham’s Children”",
@@ -1301,6 +1363,39 @@
   "tur": "",
   "yazarlar": [
    "Sevcan Öztürk"
+  ],
+  "yil": "2026"
+ },
+ "10.17121/ress.v13.i6.1": {
+  "baslik": "Teistik Argümanların Epistemik Değeri",
+  "basliklar": [
+   "din-epistemolojisi"
+  ],
+  "dergi": "Route Educational and Social Science Journal",
+  "durum": "konulu",
+  "elle": false,
+  "eslesen": [
+   "evidentialism → din-epistemolojisi",
+   "religious beliefs → din-epistemolojisi",
+   "epistemology of religion → din-epistemolojisi"
+  ],
+  "ilgili": [],
+  "kaynak": "openalex",
+  "kelimeler": [
+   "theistic arguments",
+   "evidentialism",
+   "John Bishop",
+   "William James",
+   "epistemic attitudes",
+   "religious beliefs",
+   "epistemology of religion"
+  ],
+  "sahipler": [
+   "Osman Murat Deniz"
+  ],
+  "tur": "",
+  "yazarlar": [
+   "Osman Murat Deniz"
   ],
   "yil": "2026"
  },
@@ -2105,6 +2200,35 @@
   ],
   "yil": "2026"
  },
+ "10.29228/beytulhikme.94131": {
+  "baslik": "Argüman, Rasyonellik ve İkna Gücü Üzerine Bir İnceleme",
+  "basliklar": [
+   "din-epistemolojisi"
+  ],
+  "dergi": "Beytulhikme An International Journal of Philosophy",
+  "durum": "konulu",
+  "elle": false,
+  "eslesen": [
+   "rationality → din-epistemolojisi"
+  ],
+  "ilgili": [],
+  "kaynak": "openalex",
+  "kelimeler": [
+   "argumentation",
+   "rationality",
+   "persuasion",
+   "argumentation theory",
+   "rhetoric"
+  ],
+  "sahipler": [
+   "Süleyman Altın"
+  ],
+  "tur": "",
+  "yazarlar": [
+   "Süleyman Altın"
+  ],
+  "yil": "2026"
+ },
  "10.29228/sbe.46208": {
   "baslik": "JOHN HICK’E GÖRE İNANÇ VE BİLGİNİN EPİSTEMİK STATÜSÜ",
   "basliklar": [
@@ -2537,6 +2661,32 @@
    "Enis Doko"
   ],
   "yil": "2026"
+ },
+ "10.35415/sirnakifd.1324239": {
+  "baslik": "Religious Education for Students with Autism According to Their Families and DKAB Teachers",
+  "basliklar": [],
+  "dergi": "Şırnak Üniversitesi İlahiyat Fakültesi Dergisi",
+  "durum": "konusuz",
+  "elle": false,
+  "eslesen": [],
+  "ilgili": [],
+  "kaynak": "dergipark",
+  "kelimeler": [
+   "Din Eğitimi",
+   "Otizm",
+   "DKAB Öğretmenleri",
+   "Aileler",
+   "DKAB programı."
+  ],
+  "sahipler": [
+   "İbrahim Yıldız"
+  ],
+  "tur": "",
+  "yazarlar": [
+   "Teceli Karasu",
+   "İbrahim Yıldız"
+  ],
+  "yil": "2023"
  },
  "10.37609/akya.3945": {
   "baslik": "Biyoetik Açıdan İnsan Doğası",
@@ -3666,6 +3816,43 @@
    "Abdulhan Ünlüsoy"
   ],
   "yil": "2021"
+ },
+ "10.7827/turkishstudies.73516": {
+  "baslik": "Critisism of the Article Titled “The Possibility of Making a Muslim Philosophy of Religion with the Concepts of the West”",
+  "basliklar": [
+   "tanri-alem-iliskisi",
+   "tanri-tasavvurlari",
+   "teizme-yonelik-itirazlar"
+  ],
+  "dergi": "Turkish Studies - Comparative Religious Studies",
+  "durum": "konulu",
+  "elle": false,
+  "eslesen": [
+   "theism → tanri-tasavvurlari",
+   "deism → tanri-alem-iliskisi",
+   "atheism → teizme-yonelik-itirazlar",
+   "concept of god → tanri-tasavvurlari"
+  ],
+  "ilgili": [],
+  "kaynak": "openalex",
+  "kelimeler": [
+   "philosophy of religion",
+   "Islamic philosophy of religion",
+   "Western concepts",
+   "theism",
+   "deism",
+   "atheism",
+   "Christian Middle Ages",
+   "concept of God"
+  ],
+  "sahipler": [
+   "İbrahim Yıldız"
+  ],
+  "tur": "",
+  "yazarlar": [
+   "İbrahim YILDIZ"
+  ],
+  "yil": "2024"
  },
  "10.7827/turkishstudies.87252": {
   "baslik": "Practical Theology: Is Theology as a Praxis Possible in a Multicultural World?",

@@ -1288,6 +1288,47 @@
    ],
    "yil": "2017"
   },
+  "10.1108/ijlls-09-2025-0234": {
+   "baslik": "A new approach to the professional development of RCMK teacher candidates: a lesson study model",
+   "dergi": "International Journal for Lesson and Learning Studies",
+   "dil": "en",
+   "kaynak": "openalex",
+   "kelimeler": [
+    "lesson study",
+    "teacher professional development",
+    "pre-service teachers",
+    "religious education",
+    "academic performance",
+    "instructional skills",
+    "collaborative teaching",
+    "junior high school students"
+   ],
+   "konu_adlari": [
+    "Teacher Education and Leadership Studies",
+    "Mathematics Education and Teaching Techniques",
+    "Reflective Practices in Education",
+    "Lesson study",
+    "Psychology",
+    "Professional development",
+    "Data collection",
+    "Mathematics education",
+    "Criticism",
+    "Professional ethics",
+    "Pedagogy",
+    "Qualitative research",
+    "Control (management)"
+   ],
+   "oa_tur": "article",
+   "ozet": "Purpose This study aims to examine the effects of the lesson study model on the professional development of religious culture and moral knowledge (RCMK) teacher candidates and the learning outcomes of their students. Design/methodology/approach Before starting the study, ethics review board clearance (numbered 06.03.2025–186257) was obtained from Mus Alparslan University’s ethics review board. Adopting a mixed-method, quasi-experimental design, the study was conducted with 5th-grade students assigned to experiment and control groups, with pre- and post-tests administered to measure learning gains. Additionally, qualitative data were collected from participating teacher candidates through semi-structured interviews during the LS cycle. Findings Findings indicate that lesson study significantly enhanced student achievement while also contributing to teacher candidates’ instructional skills, understanding of student needs, and development of effective teaching strategies. Research limitations/implications This study is limited to information obtained from 20 students in 5th-grade, middle school and RCMK teacher candidates. Therefore, further studies could be conducted on what kind of outcomes would emerge among students in other grades or teacher candidates in different fields. The information is limited to the data provided by the data collection tools (structured interview form and achievement tests) prepared by the researchers. New information may be presented by other researchers using different data collection tools on the subject. Practical implications To achieve the desired success in lesson study, teachers who apply this model must possess the ability to work together, have acquired a culture of criticism and tolerance and be sensitive to student uniqueness. Originality/value The study highlights the potential of LS as a powerful model for improving both RCMK teacher candidates and student outcomes in religious education.",
+   "sayfa": "https://doi.org/10.1108/ijlls-09-2025-0234",
+   "tur_ipucu": [],
+   "yazarlar": [
+    "T. Byram Karasu",
+    "İbrahim YILDIZ",
+    "Ahmet Aykan"
+   ],
+   "yil": "2026"
+  },
   "10.1111/bioe.70025": {
    "baslik": "Islamic Bioethical Reflections on Organ Bioprinting: Promises and Challenges",
    "dergi": "Bioethics",
@@ -1876,6 +1917,32 @@
     "Bilal Bekalp"
    ],
    "yil": "2024"
+  },
+  "10.12730/is.1892343": {
+   "baslik": "Digitizing the Latin Reception of Farabi: Scope, Methods, and Challenges of the Farabi Latinus Project",
+   "dergi": "Ilahiyat Studies",
+   "dil": "",
+   "kaynak": "dergipark",
+   "kelimeler": [
+    "Farabî",
+    "dijital beşerî bilimler",
+    "dijital bilimsel edisyonlar",
+    "Arapça-Latince çeviriler",
+    "Orta çağ felsefesi"
+   ],
+   "konu_adlari": [],
+   "oa_tur": "",
+   "ozet": "The advent of contemporary information technologies has been instrumental in enhancing research efficiency in the humanities. These technologies have facilitated the automated analysis of texts, the establishment of connections between distinct ideas, and the development of new perspectives on historical understanding. In the contemporary era, digitalization and the utilization of digital data have had a profound impact on scientific methodology, compelling researchers to increasingly rely on digital data sources rather than conventional methods of information acquisition. In this context, the present article examines the medieval Latin transmission of the works of the Islamic thinker al-Fārābī through the digital framework of the Farabi Latinus Project and explores their impact on Scholastic thought using digital methods. The Arabic-to-Latin translations of the medieval period were pivotal in transmitting Islamic philosophical thought to Western thought. Al-Fārābī’s philosophical contributions, evident in his extant works, have exerted a profound influence on Latin thinkers. Several works attributed to al-Fārābī, together with texts transmitted under his name or associated with his Latin reception, circulated in Latin during the medieval period. The thinker’s at-Tanbīh ʿalá sabīl al-saʿādah was transmitted as Liber exercitationis ad viam felicitatis and Iḥṣāʾ al-ʿulūm as De scientiis. His treatise Risālah fī l-ʿaql wa-l-maʿqūl circulated under the title De intellectu, while the introduction to Kitāb fī mabādiʾ ārāʾ ahl al-madīnah al-fāḍilah circulated as De perfectione naturali intellectus. It has been documented that certain sections of ʿUyūn al-masāʾil were incorporated into the Latin corpus under the titles Flos Alpharabii secundum sententiam Aristotelis and Fontes quaestionum. Al-Fārābī’s Sharḥ Kitāb al-khiṭābah li-Arisṭūṭālīs, the Arabic original of which has not survived, was translated into Latin as Didascalia in Rhetoricam Aristotelis ex glosa Alpharabii and his Ṣadr Kitāb al-khiṭābah as Declaratio compendiosa per viam divisionis Alpharabii super libris rhetoricorum Aristotelis. The corpus also includes texts transmitted under al-Fārābī’s name or associated with his Latin reception, including doubtful or pseudo-Fārābīan works such as De ortu scientiarum. The Farabi Latinus Project was developed as a digital research platform to address this extensive corpus through a digital framework. The project’s overarching objective is to make these texts accessible and analyzable for modern scholarship. The present article describes the project’s development process, technical architecture, and the methodological challenges encountered in the digital organization, documentation, and Text Encoding Initiative (TEI)-based encoding of the Latin al-Fārābī corpus. The text examines the standards employed for text encoding and the design of the interface while also engaging with the broader implications of applying digital humanities tools to the history of philosophy. The present study offers a structural model for future digital research on the transmission of Islamic thought by documenting the transition of al-Fārābī’s works from static manuscripts to machine-readable data.",
+   "sayfa": "https://dergipark.org.tr/tr/pub/is/article/1892343",
+   "tur_ipucu": [
+    "Araştırma Makalesi",
+    "Translation"
+   ],
+   "yazarlar": [
+    "Fırat Çelebi",
+    "Mehmet Ata Az"
+   ],
+   "yil": "2026"
   },
   "10.12987/9780300183337-002": {
    "baslik": "1. Kelly James Clark, “Calling Abraham’s Children”",
@@ -3761,6 +3828,36 @@
     "Fatma Yüce"
    ],
    "yil": "2020"
+  },
+  "10.17121/ress.v13.i6.1": {
+   "baslik": "Teistik Argümanların Epistemik Değeri",
+   "dergi": "Route Educational and Social Science Journal",
+   "dil": "tr",
+   "kaynak": "openalex",
+   "kelimeler": [
+    "theistic arguments",
+    "evidentialism",
+    "John Bishop",
+    "William James",
+    "epistemic attitudes",
+    "religious beliefs",
+    "epistemology of religion"
+   ],
+   "konu_adlari": [
+    "Epistemology, Ethics, and Metaphysics",
+    "Study and Philosophy of Religion",
+    "Theology and Philosophy of Evil",
+    "Philosophy",
+    "Humanities"
+   ],
+   "oa_tur": "article",
+   "ozet": "Teistik argümanlar karşısında rasyonel özneler her zaman ortak bir epistemik sonuca ulaşmamaktadır. Bu durum anlaşılabilir olsa da delilcilik açısından bakıldığında, teistik argümanların yeterli kanıt sunmadığı düşünülen durumlarda dinî inancın epistemik gerekçelendirilmesi ve değeri tartışmaya açılmakta ve sadece hükmü askıya almanın rasyonel tutum olduğu ileri sürülmektedir. Makale, teistik argümanlar karşısındaki anlaşmazlıkların epistemolojik nedenlerini ve bu anlaşmazlıkların söz konusu argümanların epistemik değeri bakımından ne anlama geldiğini incelemektedir. İlk olarak delilcilik, teklik tezi ve epistemik izin verilebilirlik tezi çerçevesinde kanıt ile epistemik tutumların rasyonelliği arasındaki ilişki ele alınmaktadır. Ardından John Bishop’un kanıtsal belirsizlik yaklaşımı ve William James’in hakiki seçenek anlayışı değerlendirilmektedir. Teistik argümanlara ilişkin anlaşmazlıkların açıklanmasında kritik öncüllerin kabul edilebilirliği, kanıtların epistemik ağırlığı, öznelerin epistemik ve metafizik kabulleri ile dünya görüşlerinin rolü incelenmektedir. Graham Oppy’nin argümanların başarı koşullarına ilişkin görüşleri ve George Mavrodes’in kişiye göreli ispat anlayışı üzerinden epistemik değer, belirli bir özne için ispat oluşturma ve epistemik tutumları değiştirme etkisi arasındaki ayrımlar açıklığa kavuşturulmaktadır. Savunulan temel tez, teistik argümanların rasyonel özneleri ortak bir epistemik sonuca götürmemesinin, tek başına bu argümanların epistemik değerden yoksun olduğu sonucunu haklı çıkarmadığıdır. Bir argümanın epistemik değerinin, epistemik tutumları fiilen değiştirme etkisine indirgenemeyeceği sonucuna varılmaktadır.",
+   "sayfa": "https://doi.org/10.17121/ress.v13.i6.1",
+   "tur_ipucu": [],
+   "yazarlar": [
+    "Osman Murat Deniz"
+   ],
+   "yil": "2026"
   },
   "10.17121/ressjournal.1228": {
    "baslik": "ANALİTİK FELSEFÎ TEOLOJİ'NİN İMKÂNI",
@@ -7253,6 +7350,36 @@
    ],
    "yil": "2024"
   },
+  "10.20981/kaygi.1815729": {
+   "baslik": "George I. Mavrodes’te Mantık ve Bilgi Kuramı Açısından İnanç",
+   "dergi": "Kaygı. Bursa Uludağ Üniversitesi Fen-Edebiyat Fakültesi Felsefe Dergisi",
+   "dil": "tr",
+   "kaynak": "dergipark",
+   "kelimeler": [
+    "Din Felsefesi",
+    "Dinî Epistemoloji",
+    "Reformcu Epistemoloji",
+    "İnanç ve Akıl",
+    "Rasyonellik",
+    "George I. Mavrodes"
+   ],
+   "konu_adlari": [
+    "Epistemology, Ethics, and Metaphysics",
+    "Study and Philosophy of Religion",
+    "Philosophy and Theoretical Science",
+    "Philosophy"
+   ],
+   "oa_tur": "article",
+   "ozet": "George I. Mavrodes’in bilgi, inanç, mantık ve rasyonellik ilişkisine dair görüşleri, çağdaş dinî epistemoloji tartışmaları açısından önemli bir konuma sahiptir. Bu bağlamda çalışmanın temel amacı, Mavrodes’in felsefesinde bilgi ile inancın nasıl konumlandırıldığını, önermesel bilgi anlayışının hangi epistemolojik koşullara dayandığını ve teistik inancın rasyonelliği meselesinin nasıl değerlendirildiğini ortaya koymaktır. Bu doğrultuda öncelikle Mavrodes’in bilgi anlayışı, inanç, doğruluk ve iyi bir gerekçeye sahip olma unsurları üzerinden incelenmektedir. Ardından klasik mantığın önermelere ilişkin biçimsel yaklaşımı ile Mavrodes’in epistemolojik değerlendirmeleri karşılaştırılmaktadır. Çalışmada ayrıca “gerekçeye sahip olma” ile “gerekçe verebilme” arasındaki ayrımın dinî inançların gerekçelendirilmesi bakımından taşıdığı önem üzerinde durulmaktadır. Son olarak Kudüs ve Atina metaforu ile lagün, göl ve dere benzetmeleri çerçevesinde Mavrodes’in inanç akıl ilişkisine ve teistik inancın rasyonelliğine dair yaklaşımı analiz edilmektedir. Çalışmanın sonucunda Mavrodes’in dinî inancı aklî değerlendirmeye kapalı görmediği, ancak onu herkes için zorunlu ve bağlayıcı kanıtlarla temellendirilmesi gereken bir yapı olarak da ele almadığı tespit edilmektedir.",
+   "sayfa": "https://dergipark.org.tr/tr/pub/kaygi/article/1815729",
+   "tur_ipucu": [
+    "Araştırma Makalesi"
+   ],
+   "yazarlar": [
+    "Fırat Karadağ"
+   ],
+   "yil": "2026"
+  },
   "10.20981/kaygi.411088": {
    "baslik": "Çağdaş Ahlaki Doğaüstücülük ve Russ Shafer-Landau",
    "dergi": "Kaygı. Bursa Uludağ Üniversitesi Fen-Edebiyat Fakültesi Felsefe Dergisi",
@@ -9294,6 +9421,32 @@
    ],
    "yil": "2026"
   },
+  "10.29228/beytulhikme.94131": {
+   "baslik": "Argüman, Rasyonellik ve İkna Gücü Üzerine Bir İnceleme",
+   "dergi": "Beytulhikme An International Journal of Philosophy",
+   "dil": "tr",
+   "kaynak": "openalex",
+   "kelimeler": [
+    "argumentation",
+    "rationality",
+    "persuasion",
+    "argumentation theory",
+    "rhetoric"
+   ],
+   "konu_adlari": [
+    "Linguistics and Discourse Analysis",
+    "Epistemology, Ethics, and Metaphysics",
+    "Philosophical Ethics and Theory"
+   ],
+   "oa_tur": "article",
+   "ozet": "",
+   "sayfa": "https://doi.org/10.29228/beytulhikme.94131",
+   "tur_ipucu": [],
+   "yazarlar": [
+    "Süleyman Altın"
+   ],
+   "yil": "2026"
+  },
   "10.29228/felsefix.90191": {
    "baslik": "Wittgenstein'da Etik, Dinsel ve Mistik Ufuk Üzerine Bir Değerlendirme",
    "dergi": "Felsefix Uluslararası Felsefi Danışmanlık ve Etik Dergisi",
@@ -9710,6 +9863,43 @@
    ],
    "yazarlar": [
     "Mustafa Eren"
+   ],
+   "yil": "2026"
+  },
+  "10.29288/ilted.1914404": {
+   "baslik": "Assessment and Evaluation Practices in Turkish Higher Religious Education",
+   "dergi": "İlahiyat Tetkikleri Dergisi",
+   "dil": "tr",
+   "kaynak": "dergipark",
+   "kelimeler": [
+    "Din Eğitimi",
+    "Ölçme ve Değerlendirme",
+    "Din Öğretiminde Ölçme",
+    "Yüksek Din Öğretimi."
+   ],
+   "konu_adlari": [
+    "Student Assessment and Feedback",
+    "Educational Assessment and Pedagogy",
+    "Education and Islamic Studies",
+    "Objectivity (philosophy)",
+    "Turkish",
+    "Psychology",
+    "Higher education",
+    "Islam",
+    "Pedagogy",
+    "Religious education",
+    "Educational assessment"
+   ],
+   "oa_tur": "article",
+   "ozet": "The quality of teaching is closely linked to the assessment and evaluation methods used to accurately measure both the learning process and its outcomes. Higher religious education is a critical stage for developing and testing contemporary assessment tools. In Türkiye, this role is fulfilled primarily by faculties of divinity and Islamic sciences. Graduates of these programs form the main pool of experts employed in both formal and non-formal religious education. Despite this importance, assessment and evaluation in higher religious education have not been sufficiently examined in the literature. Therefore, it is essential to investigate these practices scientifically. This study aims to explore the perspectives and practices of academics in higher religious education regarding assessment and evaluation. The participant group consisted of 16 academics from the Faculty of Divinity at Muş Alparslan University. The study adopted a phenomenological design within the qualitative research tradition. Data were collected through a semi-structured interview form and analyzed using descriptive methods. The findings indicate that academics employ a range of assessment and evaluation activities but tend to rely predominantly on traditional methods due to concerns about objectivity and practicality. Assessment and evaluation were viewed as important at every stage of the educational process-beginning, middle, and end-yet there was a notable emphasis on cognitive outcomes, with affective dimensions largely neglected. Participants also highlighted the context-dependent advantages and disadvantages of absolute versus relative assessment, as well as process- and product-centered approaches. Furthermore, they emphasized that neglecting validity and reliability can adversely affect individual wellbeing and ultimately lead to social decline and resource waste.",
+   "sayfa": "https://dergipark.org.tr/tr/pub/ilted/article/1914404",
+   "tur_ipucu": [
+    "Araştırma Makalesi"
+   ],
+   "yazarlar": [
+    "Teceli Karasu",
+    "İbrahim Yıldız",
+    "Rabia Sümeyye Aykan"
    ],
    "yil": "2026"
   },
@@ -11390,6 +11580,33 @@
    ],
    "yil": "2025"
   },
+  "10.32955/neu.ilaf.2026.12.2.08": {
+   "baslik": "Richard Kearney’de Eleştiri-Sonrası İman: Anateizm, Ayırt Etme ve Yabancının Hermenötiği",
+   "dergi": "Yakın Doğu Üniversitesi İlahiyat Fakültesi Dergisi",
+   "dil": "",
+   "kaynak": "dergipark",
+   "kelimeler": [
+    "Din Felsefesi",
+    "Richard Kearney",
+    "Anateizm",
+    "Ayırt Etme Hermenötiği",
+    "Misafirperverlik",
+    "Armağan",
+    "Yabancı"
+   ],
+   "konu_adlari": [],
+   "oa_tur": "",
+   "ozet": "Bu çalışma, Richard Kearney’nin anateizm düşüncesini, teizm ile ateizm arasında uzlaştırıcı bir “üçüncü konum” ya da Tanrı’nın imkânına ilişkin yalnızca poetik bir öneri olarak değil, eleştiri-sonrası imanın hangi koşullarda yeniden mümkün olabileceğini araştıran bir ayırt etme hermenötiği olarak incelemektedir. Çalışmanın çıkış noktası, Kearney’nin çoğunlukla The God Who May Be’de geliştirdiği posse ve onto-eskatoloji kavramları üzerinden okunmasının, onun sonraki düşüncesinde belirginleşen yabancı, bahis, misafirperverlik ve armağan eksenini geri planda bırakmasıdır. Bununla birlikte makale, Anatheism’i erken dönem projeden mutlak bir kopuş olarak yorumlamaz; The God Who May Be’deki olabilirlik düşüncesi ile Strangers, Gods and Monsters’ta geliştirilen diakritik hermenötiğin Anatheism’de eleştiri, risk ve sorumluluk çerçevesinde yeniden düzenlendiğini savunur. Çalışma, Kearney’nin farklı dönemlerdeki metinlerini kavramsal-hermenötik bir yöntemle karşılaştırmakta ve ortaya çıkan yapıyı kendi ayırt etme ve misafirperverlik ölçütleri üzerinden içkin bir eleştiriye tâbi tutmaktadır. İlk olarak, Kearney’nin dogmatik teizm ile militan ateizm arasında kurduğu benzerliğin içeriksel değil, hermenötik olduğu gösterilmektedir. Biri Tanrı’yı güvence altına alınmış egemen mevcudiyet olarak olumlar, diğeri onu kesin biçimde hükümsüzleştirir; fakat her ikisi de Tanrı sorusunu yorum, belirsizlik ve karşılaşma alanından çıkararak kapatıcı bir kesinlik rejimine irca eder. Bu aşamada onto-teoloji eleştirisinin klasik metafizik dilin tamamına değil, söz konusu dilin Tanrı’yı açıklanmış, denetlenmiş ve temellük edilmiş bir ilkeye dönüştüren kullanımına yöneltilmesi gerektiği ileri sürülür. Ardından “Tanrı’dan sonra Tanrı” formülünün Hegelci bir sentez, teleolojik bir uzlaşma veya eleştiri öncesi imanın restorasyonu olmadığı; anateizmin “çifte a” yapısının, Ricoeur’ün ikinci safiyet kavramıyla akrabalık içinde, başarısızlığa açık bir yeniden-açılmayı ifade ettiği savunulur. Bu bağlamda posse, kesin bilgiye dönüşmeyen bir olabilirlik olduğu için bahsi; bahis, her gelenin ilahî sayılamayacağı gerçeği nedeniyle ayırt etmeyi; ayırt etme ise yabancının kabulü veya reddi sırasında misafirperverliği gerekli kılar. Armağan, bu dizinin sonuna eklenen tali bir motif değil, misafirperverliğin karşılık, mülkiyet ve temellük düzenine dönüşmesini engelleyen iç mantıktır. Derrida’nın koşulsuz misafirperverlik aporiası ile Kearney’nin Ricoeurcü yorum ve hüküm vurgusu arasındaki gerilim bu çerçevede çözümlenmekte; İbrahim–İshak anlatısı sahiplikten vaade geçiş kadar, şiddet talep eden ses ile şiddeti kesintiye uğratan çağrının nasıl ayırt edileceği problemi üzerinden değerlendirilmektedir. Çalışma, anateizmin temel gücünün eleştirinin açtığı kaybı ciddiye alırken nihilistik kapanışa razı olmamasında bulunduğu sonucuna ulaşır. Bununla birlikte yaklaşımın başlıca sınırı, ilahî çağrının insan cevabından önce gelen bağımsızlığı ile ancak insanın etik ve hermenötik cevabında görünür hâle gelmesi arasındaki asimetriyi her zaman yeterince açıklayamamasıdır. Bu belirsizlik, hayat, sevgi, adalet ve misafirperverlik gibi ölçütlerin ilahî çağrıyı tanıyan normlar mı, yoksa ahlaken tasvip edilen olaylara sonradan yüklenen nitelikler mi olduğu sorusunu açık bırakır. Makalenin özgün katkısı, posse, bahis, ayırt etme, yabancı, misafirperverlik ve armağan kavramlarını birbirinden bağımsız temalar olarak değil, anateizmin felsefi tutarlılığını oluşturan tek bir argümantatif zincir içinde yeniden kurmasıdır.",
+   "sayfa": "https://dergipark.org.tr/tr/pub/ydoguilaf/article/1993537",
+   "tur_ipucu": [
+    "Araştırma Makalesi",
+    "Söyleşi"
+   ],
+   "yazarlar": [
+    "Bilal Bekalp"
+   ],
+   "yil": "2026"
+  },
   "10.32955/neu.istem.2024.10.1.01": {
    "baslik": "David Hume’da Kendilik İnşasında Öteki’nin Yeri",
    "dergi": "Yakın Doğu Üniversitesi İslam Tetkikleri Merkezi Dergisi",
@@ -11485,6 +11702,29 @@
     "Muammer İskenderoğlu"
    ],
    "yil": "2025"
+  },
+  "10.33201/iranian.1923159": {
+   "baslik": "The First Islamic Classic in Chinese Wang Daiyu’s Real Commentary on the True Teaching",
+   "dergi": "İran Çalışmaları Dergisi",
+   "dil": "",
+   "kaynak": "dergipark",
+   "kelimeler": [
+    "İslam",
+    "Çin",
+    "Klasikler",
+    "Wang Daiyu"
+   ],
+   "konu_adlari": [],
+   "oa_tur": "",
+   "ozet": "Çin’in İslam ile tanışması, İslam’ın ortaya çıkışından kısa bir süre sonra gerçekleşmiştir. Zamanla ticaret ve benzeri nedenlerle Çin topraklarına yerleşen Müslümanlara ilaveten yerli Müslüman topluluklar da oluşmuştur. Bu topluluklar süreç içinde kendi İslam anlayışını geliştirmiş ve Çince İslam literatürü de oluşturmuşlardır. Ülkemizde Çin Müslümanları ve ürettikleri bu literatür son yıllarda akademik ilgi konusu olmaya başlamıştır. Batı’da ise uzun zamandır bu literatüre artan ilgi dikkat çekmektedir. Sachiko Murata’nın bu çalışması Çin’de İslam üzerine Çince yazılan eserler içerisinde önemli bir yeri olan Wang Daiyu’nun eserinin çevirisini sunmaktadır.",
+   "sayfa": "https://dergipark.org.tr/tr/pub/iranian/article/1923159",
+   "tur_ipucu": [
+    "Kitap İncelemesi"
+   ],
+   "yazarlar": [
+    "Muammer İskenderoğlu"
+   ],
+   "yil": "2026"
   },
   "10.33201/iranian.867711": {
    "baslik": "İslam Cumhuriyeti’nde 40 Yıl: İran’da Toplum, Siyaset ve Değişim",
@@ -12396,6 +12636,37 @@
    ],
    "yil": "2022"
   },
+  "10.33718/tid.1886013": {
+   "baslik": "Paul Tillich Felsefesinde Din-Sanat İlişkisi",
+   "dergi": "Trabzon İlahiyat Dergisi",
+   "dil": "tr",
+   "kaynak": "dergipark",
+   "kelimeler": [
+    "Din Felsefesi",
+    "Din-Sanat İlişkisi",
+    "Nihai İlgi",
+    "Dinî Sembol",
+    "Paul Tillich"
+   ],
+   "konu_adlari": [
+    "Study and Philosophy of Religion",
+    "Karl Barth and Christian Theology",
+    "Ethics, Aesthetics, and Art",
+    "Humanities",
+    "Art",
+    "Philosophy"
+   ],
+   "oa_tur": "article",
+   "ozet": "Bu çalışmada Paul Tillich’in din-sanat ilişkisine dair düşüncesi, Mutlak, nihai ilgi ve sembol kuramı ekseninde dinî, felsefi ve kavramsal bağlam içinde ele alınmıştır. Araştırmanın temel meselesi, din ile sanat arasındaki ilişkinin yüzeydeki konu ortaklığından öte bir derinliğe dayanıp dayanmadığıdır. Ayrıca sanatın dinsellik taşıma biçimlerinin üslup, içerik ve sembolik işlev bağlamında nasıl değerlendirileceğidir. Bu sorun, yalnızca estetik teorisi ya da teoloji sınırlarına hapsedilemeyecek şekilde varoluşsal kaygı, anlam üretimi ve kültürel biçimlenme gibi çok farklı alanlara dokunan disiplinler arası bir yaklaşımla irdelenmiştir. Yöntem olarak karşılaştırmalı kavram analizi, metinler arası okuma ve nitel kuramsal çözümleme kullanılmıştır. Çalışma, Tillich düşüncesinde dinin özünün nihai ilgi olarak tanımlandığını, Mutlak’ın koşulluluğu aşan zemini nedeniyle dinî ve estetik ifadelerin zorunlu olarak sembolik bir karakter taşıdığını göstermektedir. Tillich’in sanat anlayışı, sanatın yalnızca güzelleştirme olmadığını, üslup ve biçim aracılığıyla varlığın derinliğini görünür kılma işlevi taşıdığını öne çıkarmaktadır. Tillich düşüncesinde sanatın dolaylı dinselliği, natüralist ve dışavurumcu üslup ayrımı, üslup-içerik uygunsuzluğu sorunu, dinsel üslup ile dinsel içeriğin birlikteliği şeklinde dört düzeyli değerlendirme ölçütü oldukça önemlidir. Çünkü bu ölçütler sanat eserlerinin dinselliğini konu temelli indirgemelerden kurtararak üslup ve derinlik-içerik açısından analiz etmeyi mümkün kılmaktadır. Sembol kuramı açısından ise sembolün katılım niteliği, kendini aşma gücü, doğuş-olgunlaşma-ölüm döngüsü ile kutsal boşluk kavramı öne çıkmaktadır. Bu yaklaşım doğrultusunda çağdaş dinsel sanatın görevinin ölmüş sembolleri tekrar etmek değil, yerinde ve içsel zorunlulukla yeni sembolik şeffaflıklar üretmek olduğu vurgulanmaktadır. Sonuç olarak Tillich düşüncesi, din ile sanatı birbirinin yerine koymayan, ancak aynı varoluşsal kaynaktan beslenen ve koşulluluk içinde farklı işlevler üstlenen iki kesişen alan olarak sunmaktadır. Dinselliğin ölçütü ise ikonografik içerik değil sembolik otantiklik ve üslup-içerik uyumuna dayanır. Bu doğrultuda çağdaş dinsel sanatın etik-estetik sorumluluğu, sembollerin canlılığını koruyacak içsel zorunluluğu ve Mutlak’a işaret etme kapasitesini yeniden üretmektir.",
+   "sayfa": "https://dergipark.org.tr/tr/pub/tid/article/1886013",
+   "tur_ipucu": [
+    "Araştırma Makalesi"
+   ],
+   "yazarlar": [
+    "Fırat Karadağ"
+   ],
+   "yil": "2026"
+  },
   "10.33722/afes.1092799": {
    "baslik": "Divine Omnipresence and Incorporeality of God",
    "dergi": "Afro Eurasian Studies",
@@ -13058,6 +13329,36 @@
    ],
    "yil": "2025"
   },
+  "10.33931/dergiabant.1841162": {
+   "baslik": "Akıl ve Vahiy Arasında Alternatif Yollar: George I. Mavrodes Düşüncesinde Vahiy Modelleri",
+   "dergi": "Dergiabant",
+   "dil": "tr",
+   "kaynak": "dergipark",
+   "kelimeler": [
+    "Din Felsefesi",
+    "Doğal Teoloji",
+    "Vahyedilmiş Teoloji",
+    "Akıl-Vahiy İlişkisi",
+    "Vahiy Modelleri"
+   ],
+   "konu_adlari": [
+    "Study and Philosophy of Religion",
+    "Epistemology, Ethics, and Metaphysics",
+    "Karl Barth and Christian Theology",
+    "Philosophy",
+    "Humanities"
+   ],
+   "oa_tur": "article",
+   "ozet": "Bu çalışma, dinî bilginin kaynağı ve doğrulanması meselesinde doğal teoloji-vahyedilmiş teoloji ayrımının açıklama gücünü ve yetersiz kaldığı noktaları, Mavrodes’in eleştirel yaklaşımı çerçevesinde incelemektedir. Yöntem olarak karşılaştırmalı kavram analizi, metinlerarası okuma ve nitel içerik analizi birlikte yürütülmüş; Thomas Aquinas ve John Locke’un akıl-vahiy tasnifleri, bu tasniflerin pratikteki geçirgenliği ve dinî inancın oluşumunda ortaya çıkan ara durumlar üzerinden değerlendirilmiştir. Çalışmanın bulguları, dinî inancın çoğu kez salt aklî delillendirmeye veya salt vahiy iddiasına indirgenemediğini; doğru bir inancın kusurlu temellendirmelerle bile benimsenebileceğini (yanılgılı teoloji) ve kimi gerekçelendirmelerin klasik ölçütlerle tam örtüşmeyen “gri alanlar” ürettiğini (meşru olmayan inanç) göstermektedir. Bu bağlamda Mavrodes’in nedensellik, tezahür ve iletişim modelleri, vahyi sırasıyla Tanrısal nedensellik yoluyla inanç üretimi, doğrudan ifşa/karşılaşma tecrübesi ve kişiye-bağlama özgü dilsel hitap ile aracılık ağları temelinde açıklayarak, çağdaş din felsefesinde daha çoğulcu ve geçişken bir epistemolojik çerçeve önerir.",
+   "sayfa": "https://dergipark.org.tr/tr/pub/dergiabant/article/1841162",
+   "tur_ipucu": [
+    "Araştırma Makalesi"
+   ],
+   "yazarlar": [
+    "Fırat Karadağ"
+   ],
+   "yil": "2026"
+  },
   "10.34082/islamiilimler.1617010": {
    "baslik": "Pragmatik Gerçekçi Bir Din Felsefesi",
    "dergi": "İslami İlimler Dergisi",
@@ -13476,6 +13777,36 @@
     "Hande Nur Bozbuğa"
    ],
    "yil": "2025"
+  },
+  "10.35209/ksuifd.1983422": {
+   "baslik": "Ölümsüzlük İnancının Temellendirilmesi: George Galloway’de Ahlâk Argümanı",
+   "dergi": "Kahramanmaraş Sütçü İmam Üniversitesi İlahiyat Fakültesi Dergisi",
+   "dil": "tr",
+   "kaynak": "dergipark",
+   "kelimeler": [
+    "Din Felsefesi",
+    "Ölümsüzlük Problemi",
+    "Ruhun Ölümsüzlüğü",
+    "Ahlâk Argümanı",
+    "George Galloway"
+   ],
+   "konu_adlari": [
+    "Study and Philosophy of Religion",
+    "Death, Funerary Practices, and Mourning",
+    "Philosophical Ethics and Theory",
+    "Philosophy",
+    "Humanities"
+   ],
+   "oa_tur": "article",
+   "ozet": "Ölüm ve ölüm sonrası hayat meselesi, insanın kendisini, değerlerini ve nihaî kaderini anlamlandırma çabasının merkezinde yer alan temel problemlerden biridir. Batı felsefesinde çoğunlukla ölümsüzlük ve ruhun ölümsüzlüğü kavramları etrafında tartışılan bu mesele, sadece ölümden sonra bir hayatın bulunup bulunmadığına ilişkin teorik bir soru olarak değerlendirilmemelidir. Bu mesele, kişisel kimliğin, ahlâkî sorumluluğun ve manevî değerlerin ölüm karşısındaki durumu bakımından felsefî ve dinî bir önem taşımaktadır. Bu çalışma, George Galloway’in ölümsüzlük anlayışını bilimsel, metafizik ve ahlâkî gerekçeler bağlamında incelemektedir. Çalışmanın temel amacı, Galloway’in modern eleştirileri dikkate alarak ölümsüzlük inancını hangi zeminde savunduğunu ve ahlâk argümanına neden merkezî bir konum verdiğini açıklamaktır. Bu doğrultuda Galloway’in bilimsel ve metafizik kanıtların sınırlarına ilişkin değerlendirmeleri ile ahlâkî gerekçelendirme anlayışı birlikte ele alınmıştır. İnceleme, Galloway’in ölümsüzlüğü mevcut bedenin aynen sürmesi veya soyut bir ruh-tözünün devamı şeklinde anlamadığını göstermektedir. Onun için asıl mesele, benliğin ve öz-bilincin devamı ile kişisel sürekliliği sağlayacak ölçüde hafızanın korunmasını içeren kişisel ölümsüzlüktür. Bu nedenle ölüm sonrası varoluş, kişinin geçmiş hayatıyla bilinçli bağlantısını ve ahlâkî sorumluluğunu ilgilendiren bir problem olarak ortaya çıkmaktadır. Galloway düşüncesinde biyoloji, evrim düşüncesi ve psişik araştırmalar, ölümden sonra kişisel hayatın sürdüğünü kesin biçimde kanıtlayamamaktadır. Bununla birlikte materyalist yorumlar da ölüm sonrası hayatın imkânsızlığını kesin biçimde gösteremez. Dolayısıyla ölümsüzlük, doğa bilimlerinin nihaî olarak karara bağlayabileceği bir mesele değildir. Platon, Aristoteles, Descartes, Spinoza ve Leibniz’in yaklaşımlarına ilişkin değerlendirmeler ise metafiziğin kesin ispat sunmaktan çok kavramları açıklığa kavuşturma, yanlış temellendirmeleri ayıklama ve kişisel devamlılığın imkânını gösterme işlevini belirginleştirmektedir. Galloway, ölümsüzlük inancını temellendirmede asıl ağırlığı ahlâk argümanına vermektedir. Ancak bu argüman, ölümsüzlüğü ahlâkî tecrübeden kesin bir mantıksal çıkarımla kanıtlamamaktadır. Ölümden sonra hayata inanmayan kişinin de görev duygusunu koruyabileceğini kabul eden düşünür, ölümsüzlük inancını ahlâkın varlığı için mutlak bir şart saymaz. Onun yaklaşımında ölümsüzlük, ahlâkî tecrübenin olgularını ahlâkî bilincin talepleriyle uyumlu ve tutarlı bir bütün olarak açıklamak üzere ileri sürülen bir postulattır. Bu gerekçelendirme, adaletin talepleri ile ahlâkî ve kişisel hayatın tamamlanmamışlığı üzerinde yoğunlaşmaktadır. Galloway için erdem ile mutluluğun her zaman örtüşmemesi ve masum insanların çektiği acılar, adaletin mevcut dünyada tam olarak gerçekleşmediğini göstermektedir. Galloway, adaletin evrensel geçerliliği kabul edildiğinde, onun gerçekleşmesini mümkün kılacak ölüm sonrası kişisel hayatın postüle edilmesi gerektiğini savunmaktadır. İnsanın iyiliğe yönelen çabasının dünyevî hayat içinde tamamlanmaması da aynı postulatı desteklemektedir. Ayrıca kişilikte gerçekleşen değerlerin korunması, bu değerleri taşıyan kişinin devamlılığını gerektirmektedir. Böylece ölümsüzlük inancı, ahlâkî çabanın tamamlanması, adaletin gerçekleşmesi ve kazanılmış değerlerin korunması bakımından gerekçelendirilmektedir. Bununla birlikte bu postulat, ölüm sonrası hayatın nasıl gerçekleşeceği konusunda kesin bilgi sağlamamaktadır. Sonuç olarak çalışma, Galloway’in ölümsüzlüğü kesin bir metafizik kanıtın sonucu olarak sunmadan, kişisel hayatın ve ahlâkî tecrübenin bütünlüğü üzerinden temellendirmeye çalıştığını ortaya koymaktadır.",
+   "sayfa": "https://dergipark.org.tr/tr/pub/ksuifd/article/1983422",
+   "tur_ipucu": [
+    "Araştırma Makalesi"
+   ],
+   "yazarlar": [
+    "Fırat Karadağ"
+   ],
+   "yil": "2026"
   },
   "10.35209/ksuifd.553908": {
    "baslik": "Gadamer’in Felsefî Hermenötiğinde Öne Çıkan Hususlar",
@@ -15233,6 +15564,37 @@
    ],
    "yil": "2025"
   },
+  "10.48070/erciyesakademi.2034737": {
+   "baslik": "Özü ve tezahürleriyle ibadet: Teistik çerçevede bir kavram analizi",
+   "dergi": "Erciyes Akademi",
+   "dil": "tr",
+   "kaynak": "dergipark",
+   "kelimeler": [
+    "Din Felsefesi",
+    "İbadet Felsefesi",
+    "Kutsal",
+    "İtaat",
+    "Tabiî İbadet"
+   ],
+   "konu_adlari": [
+    "Study and Philosophy of Religion",
+    "Islamic Thought and Society Studies",
+    "Karl Barth and Christian Theology",
+    "Philosophy",
+    "Humanities"
+   ],
+   "oa_tur": "article",
+   "ozet": "Çağdaş din felsefesi tartışmaları büyük ölçüde dinî inançların epistemik statüsüne odaklanırken, dinin pratik yönünün temel unsurlarından biri olan ibadet, felsefi gündemde sınırlı bir yer tutmuştur. Bu tespitten yola çıkan çalışma, ibadeti “kutsala verilen uygun yanıt” olarak tanımlar ve teistik bir perspektiften kavram analizi yöntemiyle ele alır. Araştırmada önce bir yanıtın ibadet niteliği kazanmasını sağlayan temel unsurlar, ardından ibadetin farklı varlık alanlarındaki gerçekleşme biçimleri incelenir. Özsel açıdan ibadetin üç kurucu koşula dayandığı ileri sürülür. Bu koşullar, yanıt veren özne ile yönelinen odak arasında ontolojik bir ayrılığın bulunması, odağın ibadete lâyık nitelikler taşıması ve öznenin yaratılmış bir varlık olarak yaratıcısına bağımlı olmasıdır. Teistik yaratma anlayışı çerçevesinde bu yapı, yaratılmış olan her şeyi kapsar. Tezahür bakımından ise ibadetin, irade sahibi olmayan varlıklarda tabiî, insanda iradî biçimde gerçekleştiği tespit edilir. Tabiî ibadetin temelinde tekvînî emre itaat bulunur ve evrendeki düzen bu ibadetin görünür ifadesidir. İradî ibadette ise itaatin yanı sıra mâbuda yaraşır bir tazim de gereklidir. İnsanın fıtratındaki ibadet yatkınlığı iman, niyet ve ihlas aracılığıyla derunî ve zahirî amellere dönüşür. İradî ibadetin bireysel ve toplumsal hayatta, ayrıca öteki yaratılmışlarla ilişkide doğurduğu sonuçlar, ibadetin hikmetinin insan hayatındaki tezahürleri olarak değerlendirilir. Sonuç olarak çalışma, ibadetin yaratılmışın mâbuduna verdiği varoluşsal bir yanıt olduğunu, bu yanıtın tabiî ibadette itaatle, iradî ibadette ise tazim ile itaatin birlikteliğiyle gerçekleştiğini ortaya koymaktadır.",
+   "sayfa": "https://dergipark.org.tr/tr/pub/erciyesakademi/article/2034737",
+   "tur_ipucu": [
+    "Araştırma Makalesi"
+   ],
+   "yazarlar": [
+    "Abdullah Akgül",
+    "Ramazan Ertürk"
+   ],
+   "yil": "2026"
+  },
   "10.48120/oad.1064379": {
    "baslik": "Nedensellik Bağlamında Gazâli ve Hume'da Mucize",
    "dergi": "Ortaçağ Araştırmaları Dergisi",
@@ -16768,6 +17130,38 @@
    ],
    "yil": "2023"
   },
+  "10.52835/19maysbd.2069087": {
+   "baslik": "Antik Yunan’da Felsefe ve Şehir İlişkisi",
+   "dergi": "19 Mayıs Sosyal Bilimler Dergisi",
+   "dil": "tr",
+   "kaynak": "dergipark",
+   "kelimeler": [
+    "Felsefe",
+    "Şehir",
+    "Antik Yunan",
+    "Sokrates",
+    "Platon",
+    "Aristoteles"
+   ],
+   "konu_adlari": [
+    "Classical Philosophy and Thought",
+    "Classical Antiquity Studies",
+    "Medieval and Classical Philosophy",
+    "Humanities",
+    "Political science",
+    "Philosophy"
+   ],
+   "oa_tur": "article",
+   "ozet": "“Felsefe nedir?” sorusu kadar önemli görünen “felsefe nerededir?” sorusu, felsefe ile şehir arasındaki karşılıklı ilişkinin mahiyeti üzerine düşünmeyi gerektirmektedir. Felsefe, yöntemleriyle, temel problemleriyle, tarihiyle, kaynaklarıyla ve etkileşim içinde bulunduğu çevresiyle felsefe olabilmektedir. Şehrin coğrafi konumu, iklim şartları ve sahip olduğu tüm imkânlar, şehir ile felsefe arasındaki ilişkinin temelini oluşturan kültür ve medeniyetin oluşmasına zemin hazırlar. Bu açıdan kültür ve medeniyet bir şehrin varlığını sürdürebilmesi için esastır ve gelişmesinde belirleyici bir rol oynar. Böylece felsefe ve şehir ilişkisinde, siyaset, din ve sanatla bir zenginleşme meydana gelirken, felsefe tüm bu alanlar üzerine bir düşünme ve hayatı anlamlandırma etkinliği olarak kendisini şehirde gerçekleştirir. Bu makale, Sokrates, Platon ve Aristoteles’ten hareketle Antik Yunan’da felsefe ve şehir arasındaki karşılıklı ilişkiyi kısaca irdelemeye çalışmaktadır. İncelemenin ilk boyutu, şehir yaşamının ekonomik, toplumsal ve siyasal koşullarının felsefi faaliyete sağladığı imkânlardır. İkinci boyutu ise filozofların adalet, erdem ve iyi yaşam hakkındaki sorgulamalarının şehrin amacı ve düzeni üzerine düşünmeye nasıl dönüştüğüdür. Antik Yunan filozoflarının eserleri incelendiğinde cevabını aradıkları sorularla, şehri açık bir biçimde felsefenin mekânı ve konusu hâline getirdikleri görülür. Bizlere örnek teşkil edecek Antik Yunan’da şehir ve filozof/felsefe birbirlerini karşılıklı olarak etkilemiş ve inşa etmiştir. Şehir felsefeyi ayakta tutarken, felsefe de şehri ayakta tutmuştur. İyi şehirler kurabilmek için felsefi düşüncenin şehir yaşamında daha belirgin ve etkin kılınması gerekmektedir.",
+   "sayfa": "https://dergipark.org.tr/tr/pub/19maysbd/article/2069087",
+   "tur_ipucu": [
+    "Araştırma Makalesi"
+   ],
+   "yazarlar": [
+    "Osman Murat Deniz"
+   ],
+   "yil": "2026"
+  },
   "10.52886/ilak.1203280": {
    "baslik": "Ben Bilinci, Deney ve Bilgi",
    "dergi": "İlahiyat Akademi",
@@ -17064,6 +17458,36 @@
    ],
    "yazarlar": [
     "Rafız Manafov"
+   ],
+   "yil": "2026"
+  },
+  "10.53844/flsf.1826273": {
+   "baslik": "GEORGE I. MAVRODES’İN FELSEFESİNDE EPİSTEMİK İKİLEM BAĞLAMINDA KÖTÜLÜK PROBLEMİ",
+   "dergi": "FLSF Felsefe ve Sosyal Bilimler Dergisi",
+   "dil": "tr",
+   "kaynak": "dergipark",
+   "kelimeler": [
+    "Din Felsefesi",
+    "Kötülük Problemi",
+    "Teodise",
+    "Epistemik İkilem",
+    "İnanç Çatışması"
+   ],
+   "konu_adlari": [
+    "Theology and Philosophy of Evil",
+    "Epistemology, Ethics, and Metaphysics",
+    "Philosophical Ethics and Theory",
+    "George (robot)",
+    "Humanities"
+   ],
+   "oa_tur": "article",
+   "ozet": "Kötülük problemi, Tanrı’nın varlığı, kudreti ve iyiliği ile dünyada tecrübe edilen kötülükler arasındaki ilişkinin nasıl anlaşılması gerektiğine dair temel felsefi sorunlardan biridir. Bu problem, klasik tartışmalarda çoğunlukla mantıksal tutarsızlık, teodise ve Tanrı’nın kötülüğe izin verme gerekçeleri üzerinden ele alınmıştır. George I. Mavrodes, meseleyi yalnızca önermeler arasındaki formel ilişkiye indirgemek yerine inanan öznenin kendi inançlarını nasıl değerlendirdiğini merkeze alan farklı bir yaklaşım geliştirir. Mavrodes’in yaklaşımında kötülük problemi, Tanrı’ya ve kötülüğe ilişkin önermelerin birlikte benimsenmesinden değil, kişinin bu önermeleri birbiriyle bağdaşmaz görmesinden doğar. Bu nedenle problem, epistemik ikilem kavramı çerçevesinde kişisel, inançsal ve gerekçelendirmeye dayalı bir yapı kazanır. Bu çalışmada Mavrodes’in Hume ve Mackie’ye yönelik değerlendirmeleri, A ve B argümanları, inanç problemi vurgusu, epistemik ikilem anlayışı ve bu ikilemin çözümüne ilişkin sert-yumuşak ikilem ayrımı incelenmektedir. Böylece kötülük probleminin Mavrodes’te klasik teodise tartışmalarından farklı olarak nasıl epistemik bir zeminde yeniden yorumlandığı ortaya konulmaktadır.",
+   "sayfa": "https://dergipark.org.tr/tr/pub/flsf/article/1826273",
+   "tur_ipucu": [
+    "Araştırma Makalesi"
+   ],
+   "yazarlar": [
+    "Fırat Karadağ"
    ],
    "yil": "2026"
   },
@@ -17749,6 +18173,37 @@
    ],
    "yil": "2022"
   },
+  "10.56108/ujte.1423003": {
+   "baslik": "Roger Garaudy Düşüncesinde İslâm İktisadının Kapitalizm ve Sosyalizm Sistemleriyle Mukayesesi",
+   "dergi": "Universal Journal of Theology",
+   "dil": "tr",
+   "kaynak": "dergipark",
+   "kelimeler": [
+    "Din",
+    "İktisat",
+    "İslâm",
+    "Kapitalizm",
+    "Sosyalizm",
+    "Garaudy."
+   ],
+   "konu_adlari": [
+    "Islamic Finance and Banking Studies",
+    "Historical Economic and Legal Thought",
+    "Islamic Thought and Society Studies",
+    "Physics"
+   ],
+   "oa_tur": "article",
+   "ozet": "Din ve iktisat hayatımızı en çok etkileyen ve insan davranışlarına yön veren en önemli kurumlardır. Sosyal hayatla sıkça etkileşim halinde olan din ve iktisat birbirini de sürekli etkilemektedir. Bu çalışmamızda İslâm dininin dünyevî hayatımızı etkileyen iktisadî yönü ve iktisatla ilişkisi mantıksal bir açıdan ele alınıp İslâm’ın iktisadî yapısının alt unsurlarına yer verilecek, sosyalizm ve kapitalizimle mukayesesi yapılacaktır. Çalışmamızda ilk önce iktisat kavramını inceledik. Daha sonra Roger Garaudy düşüncesinde mülk, servet ve zekat, riba (faiz), piyasa ve pazar konularını İslâm iktisadı açısından değerlendirdik. Bu konular incelenirken özellikle Batı ürünü olarak ortaya çıkıp Batı tarafından tüm dünyaya dayatılan kapitalist ekonomi anlayışının İslâm ekonomi anlayışıyla zıt taraflarını ortaya koymaya çalıştık. Genel bir çerçevede İslâm’ın ekonomiye bakışını incelediğimizde: İslâm’ın, iktisadî hayata ilişkin belirli ilkeler ortaya koymakla birlikte sabit, belirli bir ekonomik model önermediğini, hayatın her alanında olduğu gibi iktisadî davranışlarda da ahlakîliği ve toplumsal yararı hedeflediğini, iktisadî sistemde birey yerine toplumun ön planda tutulduğunu, servet biriktirmek yerine servetin topluma dağıtılmasının esas olarak kabül edildiğini gördük. Son olarak ekonomik sistemlerden liberalizme tepki olarak ortaya çıkan dünya iktisat hayatına en çok yön veren kapitalizm ve sosyalizm gibi ekonomik sistemleri inceleyip bir tarafta Batı ve Amerika’nın benimsediği kapitalizm, diğer tarafta Sovyet Rusya ve Doğu bloğunun benimsediği sosyalizmin karşısında İslâm’ın konumlandırılması sorununa yönelik olarak İslâm’ın bu iki sisteme bakışını Roger Garaudy’nin düşünceleri etrafında mukayeseli bir şekilde metin analizi yöntemini kullanarak ele aldık.",
+   "sayfa": "https://dergipark.org.tr/tr/pub/ujte/article/1423003",
+   "tur_ipucu": [
+    "Araştırma Makalesi"
+   ],
+   "yazarlar": [
+    "Fırat Karadağ",
+    "Ruhattin Yazoğlu"
+   ],
+   "yil": "2024"
+  },
   "10.56597/kausbed.1298804": {
    "baslik": "SON DÖNEM İNGİLİZ FİLOZOFLARINDAN HYWEL D. LEWIS’E GÖRE FELSEFE, DİN VE BİLİM",
    "dergi": "Kafkas Üniversitesi Sosyal Bilimler Enstitüsü Dergisi",
@@ -17779,6 +18234,36 @@
     "Mehmet Fatih Kalın"
    ],
    "yil": "2023"
+  },
+  "10.56597/kausbed.1715983": {
+   "baslik": "SEKÜLERLEŞME KAVRAMININ FELSEFÎ TEMELLERİ VE AİLE KURUMUNA YANSIMALARI",
+   "dergi": "Kafkas Üniversitesi Sosyal Bilimler Enstitüsü Dergisi",
+   "dil": "tr",
+   "kaynak": "dergipark",
+   "kelimeler": [
+    "Din felsefesi",
+    "sekülerleşme",
+    "geleneksel aile",
+    "seküler etik",
+    "seküler aile"
+   ],
+   "konu_adlari": [
+    "Religion and Society Interactions",
+    "Philosophy, Sociology, Political Theory",
+    "Family Dynamics and Relationships",
+    "Humanities",
+    "Political science"
+   ],
+   "oa_tur": "article",
+   "ozet": "Bu çalışmada sekülerleşmenin aile kurumu üzerindeki etkileri felsefî ve sosyolojik bir bakış açısıyla ele alınmaktadır. Temel problem, modern toplumda sekülerleşmenin etkisiyle ailenin geleneksel ve din temelli işlevlerinin dönüşmesidir. Çalışmanın amacı, toplumsal düzenin temel referansları olarak dinin zayıflamasının aile dinamiklerini, değer aktarımını ve toplumsal bütünleşmeyi nasıl yeniden biçimlendirdiğini incelemektir. Araştırmanın önemi, aile kurumunun yalnızca sosyolojik bir mesele olmanın ötesinde, sekülerleşme ile felsefî açıdan nasıl yeniden tanımlandığına dair literatürdeki boşluğa özgün bir katkı sunmasında yatmaktadır. Çalışmada Spinoza, Kant, Comte ve Feuerbach gibi temel filozofların düşünceleri merkeze alınarak, sekülerleşmenin tarihî ve felsefî arka planı ile aile kurumunun dinî temelleri bütüncül bir yaklaşımla analiz edilmiştir. Ayrıca, bu çalışmada sekülerleşmenin yalnızca aile içi işleyişi değil, toplumsal değerlerin nesilden nesile aktarımı üzerindeki etkisini de derinlemesine tartışılmaktadır. Ailenin manevî ve kültürel işlevlerinde ortaya çıkan değişimler, bireysel özerkliğin yükselmesiyle birlikte yeni sorumluluk alanları ve iletişim biçimleri doğurmuştur. Değişen dünyada, ailenin esnek ve kapsayıcı bir anlayışla sekülerleşmeye karşı direnç gösterebilmesi ya da bu dönüşümü sağlıklı biçimde içselleştirebilmesi, toplumsal bütünlük ve devamlılık açısından yaşamsal bir rol üstlenmektedir. Çalışmada yöntem olarak ise metin analizi, tarihsel analiz, felsefî çözümleme, karşılaştırmalı yaklaşım ve sosyolojik yorum bir arada kullanılmıştır. Bulgular, bireysel özerklik yükselirken kolektif manevî referansın zayıfladığını, ancak ailenin toplumsal süreklilikte aktif bir rol üstlendiğini göstermektedir. Dolayısıyla aile kurumu değişen toplumlarda bireysellik ve kolektif değerler arasında denge kuran bir özne olarak işlevini sürdürmektedir.",
+   "sayfa": "https://dergipark.org.tr/tr/pub/kausbed/article/1715983",
+   "tur_ipucu": [
+    "Araştırma Makalesi"
+   ],
+   "yazarlar": [
+    "Fırat Karadağ"
+   ],
+   "yil": "2025"
   },
   "10.56720/mevzu.1750364": {
    "baslik": "“Kant’ın Kadın Algısı” ile “Kant Düşüncesinde Kadın” Ayrımının Gerekliliği Üzerine Metodik Bir Değerlendirme",
@@ -19696,5 +20181,5 @@
    "yil": "2017"
   }
  },
- "tarih": "2026-12-16"
+ "tarih": "2026-12-31"
 }
