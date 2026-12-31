@@ -82,7 +82,7 @@ def slugify(text: str) -> str:
     return re.sub(r"[^a-zA-Z0-9]+", "-", text).strip("-").lower()[:80]
 
 
-TR_SIRA = {c: i for i, c in enumerate("aâbcçdefgğhıiîjklmnoöprsştuüûvyz")}
+TR_SIRA = {c: i for i, c in enumerate("aâbcçdefgğhıiîjklmnoöpqrsştuüûvwxyz")}
 
 
 def tr_anahtar(s: str):
@@ -4642,12 +4642,23 @@ def basim_birlestir(ogeler: list) -> list:
         o = ogeler[asil]
         cikan |= set(ii) - {asil}
         yillar = sorted({str(ogeler[i]["yil"]) for i in ii if ogeler[i]["yil"]} - set(re.findall(r"\b(?:19|20)\d\d\b", re.sub(r"<[^>]+>", " ", o["html"]))))
-        if yillar and '<span class="eser-bilgi">' in o["html"]:
+        if o.get("kaynak") == "fis":  # elle hazırlanmış fişin künyesi esastır, taramadan gelen yıl eklenmez
+            continue
+        m = re.search(r"diğer basımlar: ((?:(?:19|20)\d\d)(?:, (?:19|20)\d\d)*)", o["html"])
+        if yillar and m:
+            o["html"] = o["html"].replace(m.group(0), "diğer basımlar: " + ", ".join(sorted(set(m.group(1).split(", ")) | set(yillar))), 1)
+        elif yillar and '<span class="eser-bilgi">' in o["html"]:
             on, _, son = o["html"].partition('<span class="eser-bilgi">')
             metin_, ayrac, kuyruk = son.partition('<span class="eser-konu">')
             if not ayrac:
                 metin_, ayrac, kuyruk = son.rpartition("</span>")
             o["html"] = f'{on}<span class="eser-bilgi">{metin_}, diğer basımlar: {", ".join(yillar)}{ayrac}{kuyruk}'
+    # Aynı kitap bölümü iki kaynakta bir yıl farkla kayıtlıysa (ör. AVESİS 2007, YÖK 2006) YÖK kopyası çıkar
+    bolum = [(i, baslik_anahtari(o["ad"]), str(o["yil"])) for i, o in enumerate(ogeler) if o["tur"] == "kitap-bolumu"]
+    for i, k, y in bolum:
+        if ogeler[i].get("kaynak") == "yok" and y.isdigit() and any(
+                k == k2 and y2.isdigit() and abs(int(y) - int(y2)) <= 1 and ogeler[j].get("kaynak") != "yok" for j, k2, y2 in bolum):
+            cikan.add(i)
     return [o for i, o in enumerate(ogeler) if i not in cikan]
 
 
