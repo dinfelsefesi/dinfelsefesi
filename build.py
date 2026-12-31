@@ -2917,6 +2917,8 @@ def kisi_haritalari(v, s: str, ogeler) -> str:
         n = y1 - y0 + 1
         gw = (W - 8) / n
         mx = max(len(x) for x in yil_i.values())
+        adim = 1 if n <= 7 else max(2, math.ceil(29 / gw))  # yıl yazıları üst üste binmesin
+        sayi_boy = 10.5 if gw >= (12.5 if mx > 9 else 6.5) else 8
         p = [f'<line x1="4" x2="{W - 4}" y1="{H - B}" y2="{H - B}" stroke="#c9ced6"/>']
         for j in range(n):
             y = y0 + j
@@ -2926,9 +2928,9 @@ def kisi_haritalari(v, s: str, ogeler) -> str:
                 p.append(f'<g data-i="{",".join(map(str, yil_i[y]))}" data-e="{y} yılı yayınları" tabindex="0" role="button" aria-label="{y}: {len(yil_i[y])} yayın">'
                          f'<rect x="{x:.1f}" y="{T}" width="{gw:.1f}" height="{H - B - T}" fill="transparent"/>'
                          f'<rect x="{x + gw * 0.12:.1f}" y="{H - B - h:.1f}" width="{gw * 0.76:.1f}" height="{h:.1f}" fill="#23446e"><title>{y}: {len(yil_i[y])} yayın</title></rect>'
-                         f'<text x="{x + gw / 2:.1f}" y="{H - B - h - 3:.1f}" text-anchor="middle" font-size="10.5" fill="#1d2330">{len(yil_i[y])}</text></g>')
-            if n <= 7 or (y - y0) % 2 == 0 or y == y1:
-                p.append(f'<text x="{x + gw / 2:.1f}" y="{H - 6}" text-anchor="middle" font-size="10.5" fill="#5c6370">{y}</text>')
+                         f'<text x="{x + gw / 2:.1f}" y="{H - B - h - 3:.1f}" text-anchor="middle" font-size="{sayi_boy}" fill="#1d2330">{len(yil_i[y])}</text></g>')
+            if (y1 - y) % adim == 0:
+                p.append(f'<text x="{min(max(x + gw / 2, 13), W - 13):.1f}" y="{H - 6}" text-anchor="middle" font-size="10.5" fill="#5c6370">{y}</text>')
         ciktilar.append(kutu % ("Yıllara göre yayın", "", W, H, "Yıllara göre yayın sayısı", "".join(p), "Bir yıla basınca o yılın yayınları listelenir."))
     # --- kavram tarihi
     ana = [(b, c) for b, c in v["baslik"].items() if ("baslik", b) in FIS and not FIS[("baslik", b)].get("ust_baslik")]
@@ -2961,9 +2963,13 @@ def kisi_haritalari(v, s: str, ogeler) -> str:
                 ii = nokta.get((b, y))
                 if ii:
                     p.append(f'<circle data-i="{",".join(map(str, ii))}" data-e="{e(ad_)}, {y}" tabindex="0" role="button" cx="{L + (y - a0) * gw:.1f}" cy="{cy}" '
-                             f'r="{4.2 + 2.2 * (len(ii) - 1):.1f}" fill="{renk[r % 6]}"><title>{e(ad_)}, {y}: {len(ii)} yayın</title></circle>')
+                             f'r="{min(4.2 + 2.6 * math.sqrt(len(ii) - 1), 11):.1f}" fill="{renk[r % 6]}"><title>{e(ad_)}, {y}: {len(ii)} yayın</title></circle>')
+        yazili = [a1]  # son yıl hep yazılır; ötekiler yazılmış olanlara yer bırakıyorsa
+        for y in [a0] + yl[-2:0:-1]:
+            if all(abs(y - z) * gw >= 26 for z in yazili):
+                yazili.append(y)
         for y in yl:
-            if len(yl) <= 5 or y in (a0, a1) or (y - a0) % 2 == 0:
+            if y in yazili:
                 p.append(f'<text x="{L + (y - a0) * gw:.1f}" y="{H - 6}" text-anchor="middle" font-size="10.5" fill="#5c6370">{y}</text>')
         ciktilar.append(kutu % ("Kavram tarihi", "", W, H, "Başlıkların yıllara göre dağılımı", "".join(p),
                                 "Bir başlığa ya da noktaya basınca ilgili yayınlar listelenir."))
@@ -4083,7 +4089,11 @@ def avesis_veri() -> dict:
                 bul, _ = kelime_basliklari(kelimeler, kurallar, genel)
                 if bul:
                     konular = sorted(bul)
-            baslik = e_.get("baslik") or baslik_standart(baslik_temizle(html.unescape(y["baslik"]), ad_))
+            ham = html.unescape(y["baslik"])
+            if kaynak == "yok":  # YÖK'te adın başına yazılmış sıra numarası ("1 Din Dili") ve bitişik yazılmış "...İçin"
+                ham = re.sub(r"^[1-9]\s+(?!(?:Ocak|Şubat|Mart|Nisan|Mayıs|Haziran|Temmuz|Ağustos|Eylül|Ekim|Kasım|Aralık|Yıl\w*|Asır\w*|Yüzyıl\w*)\b)(?=[A-ZÇĞİÖŞÜ])", "", ham)
+                ham = re.sub(r"(?<=[a-zçğıöşü])(?=İ[a-zçğıöşü])", " ", ham)
+            baslik = e_.get("baslik") or baslik_standart(baslik_temizle(ham, ad_))
             ogeler.append({"kimlik": kimlik, "sahip": ad_, "baslik": baslik, "yazarlar": yazarlar, "yil": y["yil"],
                            "tur": e_.get("tur") or avesis_tur(y["bolum"], y["baslik"], y["kaynak"]), "kunye": avesis_kunye(y["kaynak"], y["yil"]) if kaynak == "avesis" else
                            yok_kunye_ek(y, yok_kunye(y["kaynak"], y["yil"], y["bolum"])) if kaynak == "yok" else kisisel_kunye(y["kaynak"], y["yil"]),
@@ -4610,6 +4620,9 @@ def baglanti_esle(ogeler: list) -> list:
     return sonuc
 
 
+YINELENEN = []
+
+
 def yayin_paneli(ogeler, slug: str = "", tezler=None, kisi_ad: str = "") -> str:
     """Kişi sayfasındaki yayın listesi: sekmeler (din felsefesi / diğer / tümü), sıralama, numara ve tür etiketi.
     Liste kişinin YÖK Akademik kaydına dayanır: YÖK'tekiler önce gelir, YÖK'te olmayanlar geldikleri kaynakla işaretlenir."""
@@ -4626,6 +4639,13 @@ def yayin_paneli(ogeler, slug: str = "", tezler=None, kisi_ad: str = "") -> str:
         if k in KAYNAK_AD and yok_var:
             isaret = f' <span class="m-kaynak" title="YÖK Akademik kaydında yok; kaynak: {KAYNAK_AD[k]}">{KAYNAK_AD[k]}</span>'
             o["html"] = o["html"].replace('<span class="eser-bilgi">', isaret + '<span class="eser-bilgi">', 1)
+    # Denetim: aynı eserin iki kez listelendiğini düşündüren adlar derleme sonunda uyarı olarak yazılır
+    for i, a in enumerate(ogeler):
+        for b in ogeler[i + 1:]:
+            ka, kb = (re.sub(r"^\d+", "", baslik_anahtari(o["ad"])) for o in (a, b))
+            kisa, uzun = sorted((ka, kb), key=len)
+            if kisa and (ka == kb or len(kisa) >= 14 and kisa in uzun and a["yil"] == b["yil"]) and not cilt_farkli(baslik_anahtari(a["ad"]), baslik_anahtari(b["ad"])):
+                YINELENEN.append(f'{slug} | {a["tur"]} {a["yil"]} {a.get("kaynak", "")} {a["ad"][:80]} | {b["tur"]} {b["yil"]} {b.get("kaynak", "")} {b["ad"][:80]}')
     say = {"df": sum(1 for o in ogeler if o["grup"] == "df"), "diger": sum(1 for o in ogeler if o["grup"] == "diger")}
     ilk = "df" if say["df"] else ("tumu" if ogeler else "tez")
     sekmeler = "".join(f'<button type="button" data-grup="{k}" aria-pressed="{"true" if k == ilk else "false"}">{a} <span class="say">{n}</span></button>'
@@ -6196,6 +6216,8 @@ AddDefaultCharset utf-8
     if cname.exists():
         shutil.copy(cname, OUT / "CNAME")
     print(f"{len(items)} makale, {len(FIS)} fiş, çıktı: {OUT}")
+    if YINELENEN:  # GitHub'da derleme uyarısı olarak görünür
+        print(f"::warning title=Yinelenen yayın adayları ({len(YINELENEN)})::" + "%0A".join(x.replace("%", "%25") for x in YINELENEN)[:60000])
 
 
 if __name__ == "__main__":
