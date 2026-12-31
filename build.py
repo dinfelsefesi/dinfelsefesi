@@ -4,7 +4,7 @@
 Kaynaklar:
   content/makaleler.json      makale tanıtımları
   content/basliklar/*.md      ana ve alt başlıklar
-  content/terimler/*.md       terim fişleri
+  content/kavramlar/*.md      kavram fişleri
   content/kisiler/*.md        kişi fişleri
   content/eserler/*.md        eser fişleri
 
@@ -63,7 +63,8 @@ X_SIMGE_HTML = (f'<a class="ilt-simge" href="https://x.com/{X_HESABI}" rel="noop
 AYLAR = ["Ocak", "Şubat", "Mart", "Nisan", "Mayıs", "Haziran",
          "Temmuz", "Ağustos", "Eylül", "Ekim", "Kasım", "Aralık"]
 
-KLASOR = {"baslik": "basliklar", "terim": "terimler", "kisi": "kisiler", "eser": "eserler"}
+# Kavram sayfalarının adresi 31 Aralık 2026'da /terimler/'den /kavramlar/'a taşındı; eski adresler yönlendirilir.
+KLASOR = {"baslik": "basliklar", "terim": "kavramlar", "kisi": "kisiler", "eser": "eserler"}
 TUR_AD = {"baslik": "Başlık", "terim": "Kavram","kisi": "Kişi", "eser": "Eser"}
 ALAN_TUR = {
     "basliklar": "baslik", "ust_baslik": "baslik", "alt_basliklar": "baslik", "ilgili_basliklar": "baslik",
@@ -1380,7 +1381,7 @@ ul.ds-dizin span{flex:none;font-size:.9em;font-style:italic;color:var(--ink-soft
 @media print{.by{display:block;font-size:11pt}.by-kagit{border:0;padding:0}}
 """
 
-# Terimler menüden çıkarıldı (14 Kasım 2026): terim fişleri ve /terimler/ dizini duruyor, Başlıklar sayfasından bağlanıyor.
+# Kavramlar menüden çıkarıldı (14 Kasım 2026): kavram fişleri ve /kavramlar/ dizini duruyor, Başlıklar sayfasından bağlanıyor.
 MENU = [("basliklar", "Başlıklar"), ("kisiler", "Kişiler"),
         ("eserler", "Eserler"), ("dergiler", "Dergiler"), ("harita", "Harita"), ("hakkinda", "Hakkında")]
 TEZ_DOSYA = ROOT / "data" / "tez" / "tezler.json"
@@ -1432,7 +1433,7 @@ def doi_baglanti_duzelt(h: str) -> str:
 
 def page(title: str, body: str, aktif: str = "", desc: str = SITE_TAGLINE, canonical: str = "",
          gorsel: str = "", og_tur: str = "website", jsonld: dict | None = None, dizinleme: bool = True) -> str:
-    aktif = {"terimler": "basliklar", "ag": "harita", "kavram-tarihi": "harita", "kelime-bulutu": "harita",
+    aktif = {"kavramlar": "basliklar", "ag": "harita", "kavram-tarihi": "harita", "kelime-bulutu": "harita",
              "sayilar": "harita"}.get(aktif, aktif)  # terim sayfaları menüde Başlıklar altında
     body = doi_baglanti_duzelt(body)
     canon = f'<link rel="canonical" href="{e(canonical)}">' if canonical else ""
@@ -1987,7 +1988,7 @@ def render_basliklar() -> str:
     body = ('<h1>Din Felsefesinin Temel Problemleri</h1>'
             '<details class="acik-not"><summary>Açıklamayı oku</summary><p class="aciklama-kisa">Ana başlıklar din felsefesi literatürünün problem alanlarını gösterir. '
             'Bir başlığa tıklandığında o konunun kişileri, eserleri ve makaleleri açılır. '
-            f'Başlıklarda geçen kavramların tanımları <a href="{SITE_URL}/terimler/">kavramlar</a> dizinindedir.</p></details>'
+            f'Başlıklarda geçen kavramların tanımları <a href="{SITE_URL}/kavramlar/">kavramlar</a> dizinindedir.</p></details>'
             + arama_kutusu() + baslik_halkasi())
     return page("Din Felsefesinin Temel Problemleri ve Konuları", body, "basliklar", canonical=f"{SITE_URL}/basliklar/",
                 desc="Din felsefesinin temel problemleri: Tanrı'nın varlığının delilleri, kötülük problemi, dinî tecrübe, özgürlük, ibadet ve diğer konular. Her başlıkta kişiler, eserler ve makaleler.")
@@ -2037,7 +2038,7 @@ def fis_ld(tur, k, h, desc) -> dict:
     if tur == "terim":
         jl = {"@type": "DefinedTerm", "name": h["terim"], "description": h.get("kisa_tanim") or desc, "url": url,
               "inLanguage": "tr", "inDefinedTermSet": {"@type": "DefinedTermSet", "name": "Din felsefesi kavramları",
-                                                        "url": f"{SITE_URL}/terimler/"}}
+                                                        "url": f"{SITE_URL}/kavramlar/"}}
         if h.get("ingilizce"):
             jl["alternateName"] = h["ingilizce"]
         return jl
@@ -2108,7 +2109,7 @@ def render_terim(k) -> str:
     body = f"""
 <div class="by">
   <article class="by-kagit">
-    <p class="yol"><a href="{SITE_URL}/terimler/">Kavramlar</a></p>
+    <p class="yol"><a href="{SITE_URL}/kavramlar/">Kavramlar</a></p>
     <h1>{e(h['terim'])}{taslak_etiketi(h)}</h1>
     <p class="by-alt">{alt}</p>
     <p class="by-tanim">{satir_ici(h['kisa_tanim'])}</p>
@@ -2117,7 +2118,7 @@ def render_terim(k) -> str:
   <aside class="yan">{yan}</aside>
 </div>"""
     gorsel = paylasim_gorseli(f"terim-{k}", TUR_AD["terim"], ad("terim", h), str(h.get("ingilizce") or ""))
-    return page(f"{ad('terim', h)} · {SITE_NAME}", body, "terimler", desc=h["kisa_tanim"], canonical=fis_url("terim", k),
+    return page(f"{ad('terim', h)} · {SITE_NAME}", body, "kavramlar", desc=h["kisa_tanim"], canonical=fis_url("terim", k),
                 gorsel=gorsel, og_tur="article", jsonld=fis_ld("terim", k, h, h["kisa_tanim"]))
 
 
@@ -6158,6 +6159,11 @@ def main() -> None:
                        "tanrinin-varligi-problemi": "basliklar/tanrinin-varliginin-delilleri",
                        "category/din-felsefe-iliskisi": "basliklar"}.items():
         yaz(eski, yonlendirme(f"{SITE_URL}/{yeni}/"))
+    yaz("terimler", yonlendirme(f"{SITE_URL}/kavramlar/"))
+    for t, k in FIS:
+        if t == "terim":
+            yaz(f"terimler/{k}", yonlendirme(fis_url("terim", k)))
+            yaz(f"ag/terimler/{k}", yonlendirme(ag_adresi("terim", k)))
     for m in items:
         yaz(f"makale/{m['slug']}", render_makale(m))
     # Yarının makale sayfası ve paylaşım görseli bir gün önceden yayımlanır (bağlantı verilmez, arama motorlarına kapalı).
@@ -6266,6 +6272,10 @@ RewriteCond %{HTTP_HOST} ^www\\. [NC]
 RewriteRule ^ https://dinfelsefesi.com.tr%{REQUEST_URI} [L,R=301]
 # Eski deneme adresi /yeni/... yeni yerine yönlendirilir
 RewriteRule ^yeni/?(.*)$ /$1 [L,R=301]
+# Kavram sayfaları /terimler/ adresinden /kavramlar/ adresine taşındı
+RewriteRule ^terimler/kotuluk-problemi/?$ /basliklar/kotuluk-problemi/ [L,R=301]
+RewriteRule ^ag/terimler/kotuluk-problemi/?$ /ag/kotuluk-problemi/ [L,R=301]
+RewriteRule ^(ag/)?terimler/?(.*)$ /$1kavramlar/$2 [L,R=301]
 ErrorDocument 404 /404.html
 <Files ".yayin-ozeti">
   Require all denied

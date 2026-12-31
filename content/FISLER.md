@@ -6,7 +6,7 @@ Metin içi bağlantılar kendiliğinden kurulur (adı genel bir kelime olan fiş
 
 Ortak alanlar: `tur`, `kimlik` (dosya adıyla aynı), `imza`, `durum` (`taslak` | `yayinda`), `guncelleme` (YYYY-AA-GG). Taslak fişler yayımlanmaz.
 
-## Terim (`content/terimler/`)
+## Kavram (`content/kavramlar/`)
 
 Zorunlu: `terim`, `ingilizce`, `kisa_tanim`, metin (1-3 paragraf açıklama).
 
