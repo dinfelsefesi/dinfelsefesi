@@ -78,7 +78,8 @@ def yazar_adi(s: str) -> str:
 
 
 def cumleler(metin: str) -> list:
-    return re.split(r"(?<=[.!?])\s+(?=[A-ZÇĞİÖŞÜÂÎÛ0-9\"“(])", metin.strip())
+    # Ad kısaltmasındaki nokta ("Paul K. Moser", "J. L. Mackie") cümle sonu sayılmaz
+    return re.split(r"(?<=[.!?])(?<!\s[A-ZÇĞİÖŞÜ]\.)(?<!^[A-ZÇĞİÖŞÜ]\.)\s+(?=[A-ZÇĞİÖŞÜÂÎÛ0-9\"“(])", metin.strip())
 
 
 def paragraflar(metin: str, sinir: int = 750) -> str:
