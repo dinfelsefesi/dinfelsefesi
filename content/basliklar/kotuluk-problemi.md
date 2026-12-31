@@ -12,6 +12,44 @@ ozet: >-
   dünyadaki kötülük arasındaki ilişkiye dair tartışma. Başlık, problemin mantıksal
   ve delilci versiyonlarını, bunlara verilen başlıca cevapları ve klasik İslam
   düşüncesindeki şer tartışmalarıyla ilişkisini ele almaktadır.
+icindekiler:
+- Problemin konusu:
+  - Kötülük kavramı
+  - Ahlaki ve doğal kötülük
+  - Problemin dayandığı Tanrı tasavvuru
+  - Problemin tarihî arka planı
+- Mantıksal versiyon ve özgür irade savunması:
+  - Tutarsızlık iddiası
+  - Özgür irade savunması
+  - Savunmaya yöneltilen itirazlar
+- Delilci versiyon ve şüpheci teizm:
+  - Anlamsız kötülük
+  - Olasılık temelli deliller
+  - Şüpheci teizmin cevabı
+  - Şüpheci teizme yöneltilen itirazlar
+- Savunma ve teodise:
+  - Savunma ile teodise ayrımı
+  - Augustinusçu teodise
+  - Özgür irade teodisesi
+  - Ruh yapma teodisesi
+  - Mümkün âlemlerin en iyisi
+- Doğal kötülük ve hayvan acıları:
+  - Tabiat düzeni ve doğal afetler
+  - Hayvanların acısı
+- Klasik İslam düşüncesinde şer:
+  - Adl, aslah ve ivaz
+  - İlahî irade ve hikmet
+  - Yokluk olarak şer ve inayet
+  - En mükemmel âlem tartışması
+  - Tasavvufta hayır ve şer
+- Teodisenin sınırları ve yeni arayışlar:
+  - Teodiseye yöneltilen ahlaki itirazlar
+  - Korkunç kötülükler
+  - Süreç teodisesi
+  - Aşk teodisesi
+- Kötülüğün varoluşsal boyutu:
+  - Acı, anlam ve iman
+  - Ahiret ve telafi düşüncesi
 temel_terimler: [mantiksal-kotuluk-problemi, delilci-kotuluk-problemi, teodise, ozgur-irade-savunmasi]
 temel_kisiler: [john-l-mackie, alvin-plantinga, william-l-rowe, john-hick]
 okuma_listesi:
@@ -26,16 +64,16 @@ alt_basliklar: []
 ilgili_basliklar: [teizme-yonelik-itirazlar, tanrinin-sifatlari, ozgurluk]
 imza: dinfelsefesi.com.tr
 durum: taslak
-guncelleme: 2026-10-20
+guncelleme: '2026-12-31'
 ---
 
-## Problemin Konusu
+## Problemin konusu
 
 Kötülük problemi, Tanrı'nın her şeye gücü yeten, her şeyi bilen ve tamamen iyi bir varlık olarak tasavvur edilmesi ile dünyada kötülüğün bulunması arasındaki ilişkiye dair felsefi tartışmayı ifade etmektedir. Problemin bilinen en eski formülasyonu Epikuros'a nispet edilmektedir. Hume'un *Doğal Din Üzerine Diyaloglar* eserinde aynı sorular yeniden gündeme getirilir. Çağdaş analitik din felsefesinde ise kötülük problemi, teizmin rasyonelliğine yöneltilen en güçlü itirazlardan biri olarak değerlendirilmektedir.
 
 Literatürde kötülük genellikle iki türe ayrılır. Ahlaki kötülük, zulüm ve haksızlık gibi insanların özgür eylemlerinden kaynaklanan kötülükleri kapsar. Doğal kötülük ise deprem ve salgın hastalık gibi insan iradesinden bağımsız olaylardan doğan acıları ifade eder. Ayrımın önemi, kötülük problemine verilen cevapların bir kısmının yalnızca birinci türü açıklayabilmesinden kaynaklanmaktadır.
 
-## Mantıksal Versiyon ve Özgür İrade Savunması
+## Mantıksal versiyon ve özgür irade savunması
 
 Mantıksal kötülük probleminin çağdaş formülasyonu J. L. Mackie'nin 1955 tarihli "Evil and Omnipotence" makalesine dayanmaktadır. Mackie'ye göre "Tanrı her şeye gücü yetendir", "Tanrı tamamen iyidir" ve "kötülük vardır" önermeleri birlikte doğru olamaz. Tutarsızlığı açık hâle getirmek için iki ek öncül kullanır. İyi bir varlık, gücü yettiği ölçüde kötülüğü ortadan kaldırır ve her şeye gücü yeten bir varlığın gücünün sınırı yoktur. Mackie aynı makalede özgür irade cevabını da önceden tartışmakta ve Tanrı'nın neden özgürce daima iyiyi seçen varlıklar yaratmadığını sormaktadır.
 
@@ -62,7 +100,7 @@ not: Savunma, 3 numaralı öncülün doğru olduğunu değil yalnızca mümkün 
 kaynak: Alvin Plantinga, *God, Freedom, and Evil* (1974).
 :::
 
-## Delilci Versiyon ve Şüpheci Teizm
+## Delilci versiyon ve şüpheci teizm
 
 William L. Rowe'un 1979 tarihli makalesi, kötülüğün Tanrı'nın varlığıyla mantıksal olarak çelişmediğini kabul eden ama onu Tanrı'nın yokluğu lehine bir delil olarak değerlendiren yaklaşımın temel metni hâline gelmiştir. Rowe'un argümanına göre dünyada, her şeye gücü yeten ve her şeyi bilen bir varlığın daha büyük bir iyiliği kaybetmeden önleyebileceği yoğun acı örnekleri bulunmaktadır. Tamamen iyi bir varlık böyle acıları önlerdi. Bu nedenle, Rowe'a göre, böyle bir varlığın var olmadığına inanmak için makul bir gerekçemiz vardır. Rowe'un orman yangınında yanarak günlerce acı çeken bir geyik yavrusu örneği, hiçbir insanın tanık olmadığı ve hiçbir ahlaki gelişmeye vesile olmayan bir acının anlamsız görünebileceğini göstermek için kullanılmıştır.
 
@@ -76,13 +114,13 @@ kaynak: William L. Rowe, "The Problem of Evil and Some Varieties of Atheism", *A
 
 Stephen Wykstra'nın 1984 tarihli cevabı, bu argümanın kilit adımına yönelmektedir. Bir acının hiçbir amaca hizmet etmediğini görmüyor olmamız, ancak böyle bir amaç bulunsaydı onu görebilecek durumda olmamız hâlinde amacın yokluğuna delil sayılabilir. Wykstra'ya göre sonlu insan bilgisi ile ilahî bilgi arasındaki fark düşünüldüğünde bu şart sağlanmamaktadır. Bu itiraz daha sonra şüpheci teizm adıyla anılan geniş bir tartışmanın başlangıcı olmuştur.
 
-## Savunma ve Teodise
+## Savunma ve teodise
 
 Kötülük problemine verilen cevaplar arasında savunma ile teodise ayrımı yapılmaktadır. Savunma, Tanrı'nın kötülüğe izin vermesinin mümkün bir gerekçesi olabileceğini göstermekle yetinir. Teodise ise Tanrı'nın kötülüğe izin vermesinin gerçek gerekçelerini açıklama iddiasını taşır. "Teodise" terimi Leibniz'in 1710 tarihli eserinden gelmektedir.
 
 Hristiyan düşüncesindeki teodiseler John Hick tarafından iki gelenek altında sınıflandırılmıştır. Augustinus'a dayanan gelenek, kötülüğü iyiliğin yokluğu olarak tanımlar ve onu kusursuz yaratılmış özgür varlıkların düşüşüne bağlar. Irenaeus'a dayanan gelenek ise insanı henüz olgunlaşmamış bir varlık olarak görür. Hick'in ruh yapma (soul-making) teodisesi bu ikinci geleneği geliştirmektedir. Hick'e göre dünya, insanın acı ve güçlükler içinde ahlaki ve manevi olgunluğa ulaşabileceği bir ortam olarak yaratılmıştır.
 
-## Klasik İslam Düşüncesinde Şer
+## Klasik İslam düşüncesinde şer
 
 Klasik İslam düşüncesinde şer meselesi geniş bir literatüre sahiptir, ancak bu tartışmaların çağdaş kötülük problemiyle ilişkisi dikkatle kurulmalıdır. Klasik tartışmalar Allah'ın varlığını öncül olarak kabul etmekte ve şerrin ilahî hikmet ve adaletle nasıl bağdaştığını sormaktadır. Mu'tezile'de mesele adl ve aslah başlıkları altında, Allah'ın kulları için en iyisini yapmasının gerekip gerekmediği sorusu etrafında tartışılmıştır. Eş'arîler Allah için böyle bir gerekliliği kabul etmez. İbn Sînâ'da şer büyük ölçüde ademî, yani bir varlığın değil bir yokluğun sonucu olarak açıklanır. İbn Sînâ ayrıca bizzat ve bilaraz şer ayrımını yapar ve az şerrin çok hayır için kaçınılmaz olduğunu savunur. Gazâlî'nin mevcut âlemden daha mükemmelinin mümkün olmadığı yönündeki sözü sonraki yüzyıllarda uzun bir tartışma doğurmuştur. Eric Ormsby bu tartışmayı ayrıntılı biçimde incelemiştir.
 
