@@ -1390,7 +1390,8 @@ ul.ds-dizin span{flex:none;font-size:.9em;font-style:italic;color:var(--ink-soft
 .by ul.eser-numarali .m-kaynak{margin:0 .35rem 0 0}
 .by-ak aside.yan .kb-kap,.by-ak aside.yan .kt-cizim-kap,.by-ak aside.yan .ag-kap{border:0;background:none;padding:0;margin:.2rem 0 1rem}
 /* ilişki ağı sürüklenince kutusundan taşıp sayfaya yayılır; main sınırında kesilir ki yatay kaydırma çubuğu çıkmasın */
-.by .ag-kap,.by .ag-tuval,.by .ag-tuval svg{overflow:visible}main:has(.ag-kap){overflow:clip}
+/* yalnız fareli geniş ekranda; telefonda ve dokunmatik ekranda ağ kutusunun içinde kalır */
+@media (min-width:761px) and (pointer:fine){.by .ag-kap,.by .ag-tuval,.by .ag-tuval svg{overflow:visible}main:has(.ag-kap){overflow:clip}}
 @media (max-width:760px){.by-ak{grid-template-columns:minmax(0,1fr)}.by ul.d-liste>li{grid-template-columns:minmax(0,1fr)}.by-genis .by-kagit{padding-inline:1rem}
   .by .d-sahip,.by .d-bilgi,.by details.d-makaleler,.by-ak .yayin-liste .eser-bilgi{font-size:.875rem}.by .d-bilgi{grid-template-columns:minmax(0,1fr)}
   /* telefonda sıra sayısı Kişiler listesindeki gibi adın hemen önündedir, satırlar soldan başlar */
