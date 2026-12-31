@@ -1,9 +1,9 @@
 {
- "makale": 410,
+ "makale": 426,
  "siniflandirilamayan": 2,
  "durumlar": {
   "kapsam-disi": 22,
-  "anahtar-kelime-yok": 72,
+  "anahtar-kelime-yok": 76,
   "tanitim-ceviri": 23
  },
  "yayin_turleri": {
@@ -12,28 +12,36 @@
  },
  "baslik_sayilari": {
   "din-epistemolojisi": 46,
-  "din-ve-ahlak": 39,
-  "din-ve-bilim": 38,
-  "tanri-alem-iliskisi": 34,
-  "tanri-tasavvurlari": 31,
-  "din-dili": 30,
-  "kotuluk-problemi": 28,
-  "tanrinin-varliginin-delilleri": 27,
-  "olum-ve-otesi": 23,
-  "insan-tasavvurlari": 22,
+  "din-ve-ahlak": 42,
+  "din-ve-bilim": 40,
+  "tanri-alem-iliskisi": 36,
+  "tanri-tasavvurlari": 33,
+  "din-dili": 31,
+  "kotuluk-problemi": 30,
+  "tanrinin-varliginin-delilleri": 28,
+  "olum-ve-otesi": 24,
+  "insan-tasavvurlari": 23,
   "tanrinin-sifatlari": 22,
   "teizme-yonelik-itirazlar": 21,
-  "din-felsefesi-tanim-yontem-tarih": 17,
-  "ozgurluk": 16,
+  "din-felsefesi-tanim-yontem-tarih": 18,
+  "ozgurluk": 17,
   "dini-tecrube": 15,
   "dini-cesitlilik": 14,
-  "dini-pratik": 8,
-  "vahiy-ve-nubuvvet": 8,
-  "yapay-zeka-ve-teknoloji": 5,
-  "ibadet": 4,
+  "dini-pratik": 9,
+  "vahiy-ve-nubuvvet": 9,
+  "yapay-zeka-ve-teknoloji": 6,
+  "ibadet": 5,
   "din-ve-sanat": 3
  },
  "makaleler": [
+  {
+   "id": "976696",
+   "yil": "1955",
+   "basliklar": [
+    "din-felsefesi-tanim-yontem-tarih"
+   ],
+   "kaynak": "elle"
+  },
   {
    "id": "2000425",
    "yil": "2026",
@@ -3428,6 +3436,131 @@
    "yil": "2026",
    "basliklar": [],
    "kaynak": ""
+  },
+  {
+   "id": "2009787",
+   "yil": "2026",
+   "basliklar": [
+    "din-ve-bilim",
+    "yapay-zeka-ve-teknoloji"
+   ],
+   "kaynak": "anahtar"
+  },
+  {
+   "id": "1983422",
+   "yil": "2026",
+   "basliklar": [
+    "din-ve-ahlak",
+    "olum-ve-otesi",
+    "tanrinin-varliginin-delilleri"
+   ],
+   "kaynak": "anahtar"
+  },
+  {
+   "id": "1993537",
+   "yil": "2026",
+   "basliklar": [
+    "din-dili"
+   ],
+   "kaynak": "anahtar"
+  },
+  {
+   "id": "1998908",
+   "yil": "2026",
+   "basliklar": [
+    "din-ve-ahlak",
+    "kotuluk-problemi",
+    "tanri-alem-iliskisi"
+   ],
+   "kaynak": "anahtar"
+  },
+  {
+   "id": "1999143",
+   "yil": "2026",
+   "basliklar": [
+    "tanri-tasavvurlari",
+    "vahiy-ve-nubuvvet"
+   ],
+   "kaynak": "anahtar"
+  },
+  {
+   "id": "1920784",
+   "yil": "2026",
+   "basliklar": [
+    "insan-tasavvurlari",
+    "ozgurluk",
+    "tanri-alem-iliskisi"
+   ],
+   "kaynak": "anahtar"
+  },
+  {
+   "id": "2008607",
+   "yil": "2026",
+   "basliklar": [],
+   "durum": "anahtar-kelime-yok",
+   "kaynak": "tarama"
+  },
+  {
+   "id": "1988017",
+   "yil": "2026",
+   "basliklar": [
+    "tanri-tasavvurlari"
+   ],
+   "kaynak": "anahtar"
+  },
+  {
+   "id": "2034737",
+   "yil": "2026",
+   "basliklar": [
+    "dini-pratik",
+    "ibadet"
+   ],
+   "kaynak": "anahtar"
+  },
+  {
+   "id": "2075247",
+   "yil": "2026",
+   "basliklar": [
+    "din-ve-ahlak"
+   ],
+   "kaynak": "anahtar"
+  },
+  {
+   "id": "2050584",
+   "yil": "2026",
+   "basliklar": [],
+   "durum": "anahtar-kelime-yok",
+   "kaynak": "tarama"
+  },
+  {
+   "id": "1987005",
+   "yil": "2026",
+   "basliklar": [],
+   "durum": "anahtar-kelime-yok",
+   "kaynak": "tarama"
+  },
+  {
+   "id": "2014391",
+   "yil": "2026",
+   "basliklar": [
+    "kotuluk-problemi"
+   ],
+   "kaynak": "anahtar"
+  },
+  {
+   "id": "1998937",
+   "yil": "2026",
+   "basliklar": [
+    "din-ve-bilim"
+   ],
+   "kaynak": "anahtar"
+  },
+  {
+   "id": "1841239",
+   "yil": "2025",
+   "basliklar": [],
+   "durum": "anahtar-kelime-yok",
+   "kaynak": "tarama"
   }
  ]
 }
