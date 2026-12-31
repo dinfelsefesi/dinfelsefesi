@@ -1319,7 +1319,10 @@ ul.ds-dizin span{flex:none;font-size:.9em;font-style:italic;color:var(--ink-soft
 .by .hk-izgara p{font-size:.90625rem;line-height:1.5}
 @media (min-width:761px){.by table.kisiler td{padding-block:.42rem}.by table.kisiler td.k-ad::before{top:.6rem}}
 .by aside.suzgec .yz-kutu summary{max-width:none}
-@media (min-width:761px){.by-suz{display:block;position:relative;padding-right:17.2rem;min-height:28rem}.by.by-suz aside.suzgec{position:absolute;right:0;top:0;width:16rem}
+@media (min-width:761px){.by-suz{display:block;position:relative;padding-right:17.2rem;min-height:28rem}
+  /* süzgeç kutusu sayfa inerken ince üst şeridin altında durmayı sürdürür; ray bütün liste boyunca uzanır */
+  .suz-ray{position:absolute;right:0;top:0;bottom:0;width:16rem}.by.by-suz aside.suzgec{max-height:calc(100vh - 5.6rem);overflow-y:auto}
+  .by aside.yan{top:4.6rem}
   .by.by-suz .tez-sec button{padding-block:.12rem}}
 @media (max-width:760px){.by.by-suz aside.suzgec{background:none;border:0;border-bottom:1px solid var(--rule);padding:0 0 1rem;margin-bottom:.6rem}
   .by .hk-izgara{grid-template-columns:1fr}
@@ -2278,7 +2281,7 @@ def kagit(body: str, sinif: str = "") -> str:
     kalan, yan = body[m.end():], ""
     i = kalan.find('<div class="eser-ust">')
     if i > 0:
-        yan, kalan = f'<aside class="yan suzgec">{kalan[:i]}</aside>', kalan[i:]
+        yan, kalan = f'<div class="suz-ray"><aside class="yan suzgec">{kalan[:i]}</aside></div>', kalan[i:]
     # Süzgeç kutusu kâğıdın içinde, başlığın ardındadır: telefonda orada görünür, geniş ekranda sağdaki yerine oturtulur (.by-suz)
     return (f'<div class="by {"by-suz" if yan else "by-tek"}{" " + sinif if sinif else ""}"><article class="by-kagit">{m.group(1)}<div class="by-alt">{m.group(2)}</div>'
             f'{yan}{kalan}</article></div>')
