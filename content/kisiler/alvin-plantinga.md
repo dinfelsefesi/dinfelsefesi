@@ -2,13 +2,13 @@
 tur: kisi
 kimlik: alvin-plantinga
 ad: Alvin Plantinga
-donem: 1932-
+donem: 1932-2026
 kapsam: uluslararasi
 kisa_tanitim: >-
   Amerikalı analitik filozof. Özgür irade savunması, ontolojik delilin modal
   formülasyonu ve reformcu epistemoloji ile çağdaş din felsefesinin en etkili
   isimlerinden biri olarak değerlendirilmektedir.
-kurum: University of Notre Dame (emeritus)
+kurum: University of Notre Dame
 alanlar: [Din felsefesi, Epistemoloji, Metafizik]
 basliklar: [kotuluk-problemi]
 temel_gorusleri: [ozgur-irade-savunmasi]
@@ -20,7 +20,7 @@ hakkinda_turkce: []
 baglantilar: []
 imza: dinfelsefesi.com.tr
 durum: taslak
-guncelleme: 2026-10-20
+guncelleme: 2026-12-31
 ---
 
 Plantinga akademik hayatının büyük kısmını Calvin College ve University of Notre Dame'de geçirmiştir. Kötülük problemi tartışmasına katkısı, Tanrı'nın kötülüğe izin vermesinin gerçek gerekçesini açıklama iddiasında bulunmayan, yalnızca mümkün bir gerekçenin varlığını gösteren özgür irade savunmasıdır. Savunmanın en ayrıntılı biçimi *The Nature of Necessity* eserinde, okura yönelik sade biçimi ise *God, Freedom, and Evil* kitabında yer almaktadır. Plantinga 2017 yılında Templeton Ödülü'nü almıştır.
