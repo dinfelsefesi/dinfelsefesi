@@ -862,7 +862,7 @@ input.eser-konu-sec{appearance:none;-webkit-appearance:none;width:100%;font:inhe
 .tz-dr{color:#fff;border-color:var(--accent);background:var(--accent)}
 .tz-tamam{color:var(--ink-soft);border-color:var(--rule);background:var(--card)}
 .tz-devam{color:var(--durum);border-color:var(--durum);background:var(--card)}
-.yayin-liste .tez-rozetler{margin-left:.5rem;padding-top:0;vertical-align:.1em}
+.yayin-liste .tez-rozetler{margin:0 .3rem 0 0;padding-top:0;vertical-align:.1em}.yayin-liste .m-kaynak{margin:0 .35rem 0 0}
 .tez-durum-etiket{margin-top:.7rem}
 select.eser-konu-sec:focus,input.eser-konu-sec:focus{outline:none;border-color:var(--accent);box-shadow:0 0 0 3px var(--accent-soft)}
 .kt-cizim-kap{border:1px solid var(--rule);background:var(--card);border-radius:8px;padding:.8rem .9rem .6rem;margin:1.2rem 0 1.4rem}
@@ -1361,7 +1361,7 @@ ul.ds-dizin span{flex:none;font-size:.9em;font-style:italic;color:var(--ink-soft
   table.kisiler th:nth-child(1){width:26%}table.kisiler th:nth-child(2){width:14%}table.kisiler th:nth-child(3){width:31%}table.kisiler th:nth-child(4){width:29%}
   .by table.kisiler a{text-decoration-color:transparent}.by table.kisiler a:hover{text-decoration-color:currentColor}}
 @media (min-width:1000px){.by table.kisiler td{white-space:nowrap}}
-.by-ak{grid-template-columns:minmax(0,1fr) 18rem}
+.by-ak{grid-template-columns:minmax(0,1fr) 16rem}
 .by-ak .ak-alt{align-items:center;font-size:.9375rem}.ak-bag{display:inline-flex;align-items:center;gap:.35rem;font-style:normal}
 .ak-bag .kv2-ik b{height:1.5rem}.ak-bag .kv2-ik b img{height:1.15rem}.ak-bag .kv2-ik b.kv-i-yok img{height:.85rem}.ak-bag .kv2-ik b.kv-i-dergipark{font-size:1rem}.ak-bag .kv2-ik b.kv-i-web svg{width:1.1rem;height:1.1rem;margin:0}
 .by-ak .yayin-panel{border:0;border-radius:0;box-shadow:none;background:none;padding:0;margin:0}
@@ -4615,8 +4615,8 @@ def tez_satiri(t: dict, gizli: bool = True) -> str:
     parcalar = t["yer"].split(" / ")
     yer = tez_tr_baslik(parcalar[0]) + (", " + tez_tr_baslik(parcalar[2]) if len(parcalar) > 2 else "")
     return (f'<li data-grup="tez" data-yil="{e(t["yil"])}" data-ad="{e(tr_kucuk(t["ad"]))}" data-tur="98" data-kaynak="9"{" hidden" if gizli else ""}>'
-            f'<span class="yt yt-tez">Tez</span><span class="eser-ad">{e(t["ad"])}</span>{tez_rozetleri(t)}'
-            f'<span class="eser-bilgi">{e(tez_yil_etiketi(t))} · {e(yer)}</span></li>')
+            f'<span class="eser-ad">{e(t["ad"])}</span>'
+            f'<span class="eser-bilgi"><span class="yt yt-tez">Tez</span>{tez_rozetleri(t)} {e(tez_yil_etiketi(t))} · {e(yer)}</span></li>')
 
 
 def baglanti_anahtari(h: str) -> str:
@@ -4711,7 +4711,7 @@ def yayin_paneli(ogeler, slug: str = "", tezler=None, kisi_ad: str = "") -> str:
         o["sira"] = KAYNAK_SIRA.get(k, 5)
         if k in KAYNAK_AD and yok_var:
             isaret = f' <span class="m-kaynak" title="YÖK Akademik kaydında yok; kaynak: {KAYNAK_AD[k]}">{KAYNAK_AD[k]}</span>'
-            o["html"] = o["html"].replace('<span class="eser-bilgi">', isaret + '<span class="eser-bilgi">', 1)
+            o["html"] = o["html"].replace('<span class="eser-bilgi">', '<span class="eser-bilgi">' + isaret.strip() + " ", 1)
     # Denetim: aynı eserin iki kez listelendiğini düşündüren adlar derleme sonunda uyarı olarak yazılır
     for i, a in enumerate(ogeler):
         for b in ogeler[i + 1:]:
@@ -4732,10 +4732,15 @@ def yayin_paneli(ogeler, slug: str = "", tezler=None, kisi_ad: str = "") -> str:
     ogeler = sorted(ogeler, key=lambda o: (o["yil"] or "0"), reverse=True)
     if yok_var:
         ogeler = sorted(ogeler, key=lambda o: o["sira"])
+    def etiketli(o):
+        """Tür etiketi künye satırının başında durur; eser adı satırın başından başlar ve daha çok yer bulur."""
+        et = f'<span class="yt yt-{o["tur"]}">{YAYIN_TUR_AD.get(o["tur"], "Diğer")}</span>'
+        kap = '<span class="eser-bilgi">'
+        return o["html"].replace(kap, kap + et, 1) if kap in o["html"] else f'{o["html"]}{kap}{et}</span>'
     satirlar = "".join(
         f'<li data-grup="{o["grup"]}" data-yil="{e(o["yil"])}" data-ad="{e(tr_kucuk(o["ad"]))}" data-tur="{YAYIN_TUR_SIRA.get(o["tur"], 99)}" data-kaynak="{o["sira"]}"'
         f'{" hidden" if o["grup"] != ilk and not (ilk == "tumu") else ""}>'
-        f'<span class="yt yt-{o["tur"]}">{YAYIN_TUR_AD.get(o["tur"], "Diğer")}</span>{o["html"]}</li>'
+        f'{etiketli(o)}</li>'
         for o in ogeler)
     satirlar += "".join(tez_satiri(t, ilk != "tez") for t in sorted(tezler, key=lambda t: (t["yil"], t["ad"]), reverse=True))
     parcalar = []
