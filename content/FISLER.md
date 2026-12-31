@@ -18,7 +18,7 @@ Zorunlu: `terim`, `ingilizce`, `kisa_tanim`, metin (1-3 paragraf açıklama).
 
 Zorunlu: `ad`, `donem`, `kapsam` (`turkiye` | `uluslararasi`), `kisa_tanitim`.
 
-İsteğe bağlı: `kurum`, `alanlar`, `basliklar`, `temel_gorusleri`, `eserleri`, `turkce_cevirileri`, `hakkinda_turkce`, `baglantilar`, metin.
+İsteğe bağlı: `kurum`, `alanlar`, `basliklar`, `temel_gorusleri`, `eserleri`, `turkce_cevirileri`, `kaynaklar` (`"[künye](adres)"` biçiminde), `hakkinda_turkce`, `baglantilar`, metin.
 
 Yaşayan Türk akademisyenler için yalnızca kamuya açık bilgiler kullanılır, fotoğraf konmaz.
 

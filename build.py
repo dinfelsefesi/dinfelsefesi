@@ -2175,6 +2175,8 @@ def render_dusunur(k) -> str:
     hakkinda = f'<p class="ds-eserler"><a href="{SITE_URL}/eserler/?dusunur={k}">Hakkındaki eserler</a> <span class="say">{n}</span></p>' if n else ""
     eserleri = "".join(f'<li>{eser_satiri(x) if ("eser", x) in FIS else satir_ici(x)}</li>' for x in liste(h.get("eserleri")))
     ceviri = "".join(f"<li>{satir_ici(x)}</li>" for x in liste(h.get("turkce_cevirileri")))
+    # Kaynaklar "[künye](adres)" biçiminde yazılır
+    kaynak = "".join("<li>" + re.sub(r"\[(.+?)\]\((https?://[^)\s]+)\)", r'<a href="\2">\1</a>', satir_ici(x)) + "</li>" for x in liste(h.get("kaynaklar")))
     # Yan kutu: kavramları ve aynı başlıklarda geçen düşünürler (en çok ortak başlığı olan önce)
     kavram = list(dict.fromkeys([*liste(h.get("temel_gorusleri")), *(y for t, y in GERI.get(("kisi", k), set()) if t == "terim")]))
     ortak = {x: len(set(w["basliklar"]) & set(v["basliklar"])) for x, w in dusunurler().items() if x != k}
@@ -2193,7 +2195,7 @@ def render_dusunur(k) -> str:
     <h1>{e(v['ad'])}{taslak_etiketi(h) if h else ''}</h1>
     <p class="by-alt">{alt}</p>
     {f'<p class="by-tanim">{satir_ici(h["kisa_tanitim"])}</p>' if h.get('kisa_tanitim') else ''}
-    <div class="metin">{govde(h['_govde'], ("kisi", k)) if h.get('_govde') else '<p class="ds-bekle">Hayatı ve düşüncesi üzerine metin hazırlanmaktadır.</p>'}{f'<h2>Eserleri</h2><ul class="bk-oku">{eserleri}</ul>' if eserleri else ''}{f'<h2>Türkçe çevirileri</h2><ul class="bk-oku">{ceviri}</ul>' if ceviri else ''}</div>
+    <div class="metin">{govde(h['_govde'], ("kisi", k)) if h.get('_govde') else '<p class="ds-bekle">Hayatı ve düşüncesi üzerine metin hazırlanmaktadır.</p>'}{f'<h2>Eserleri</h2><ul class="bk-oku">{eserleri}</ul>' if eserleri else ''}{f'<h2>Türkçe çevirileri</h2><ul class="bk-oku">{ceviri}</ul>' if ceviri else ''}{f'<h2>Kaynaklar</h2><ul class="bk-oku">{kaynak}</ul>' if kaynak else ''}</div>
   </article>
   <aside class="yan">{yan}</aside>
 </div>"""
