@@ -1521,75 +1521,75 @@
   },
   "2026-01": {
    "eslesen": 0,
-   "kayit": 3777,
-   "sure_sn": 231,
-   "tarandi": "2026-11-02"
+   "kayit": 3760,
+   "sure_sn": 227,
+   "tarandi": "2026-12-31"
   },
   "2026-02": {
    "eslesen": 0,
    "kayit": 1939,
-   "sure_sn": 113,
-   "tarandi": "2026-11-02"
+   "sure_sn": 121,
+   "tarandi": "2026-12-31"
   },
   "2026-03": {
    "eslesen": 0,
-   "kayit": 5621,
-   "sure_sn": 345,
-   "tarandi": "2026-11-02"
+   "kayit": 5640,
+   "sure_sn": 337,
+   "tarandi": "2026-12-31"
   },
   "2026-04": {
    "eslesen": 0,
-   "kayit": 3092,
-   "sure_sn": 186,
-   "tarandi": "2026-11-02"
+   "kayit": 3110,
+   "sure_sn": 194,
+   "tarandi": "2026-12-31"
   },
   "2026-05": {
    "eslesen": 0,
-   "kayit": 2328,
-   "sure_sn": 148,
-   "tarandi": "2026-11-02"
+   "kayit": 2338,
+   "sure_sn": 145,
+   "tarandi": "2026-12-31"
   },
   "2026-06": {
    "eslesen": 0,
-   "kayit": 6720,
-   "sure_sn": 415,
-   "tarandi": "2026-11-02"
+   "kayit": 6754,
+   "sure_sn": 414,
+   "tarandi": "2026-12-31"
   },
   "2026-07": {
    "eslesen": 0,
-   "kayit": 3700,
-   "sure_sn": 220,
-   "tarandi": "2026-11-02"
+   "kayit": 3735,
+   "sure_sn": 226,
+   "tarandi": "2026-12-31"
   },
   "2026-08": {
    "eslesen": 0,
-   "kayit": 2941,
-   "sure_sn": 180,
-   "tarandi": "2026-11-02"
+   "kayit": 2992,
+   "sure_sn": 177,
+   "tarandi": "2026-12-31"
   },
   "2026-09": {
    "eslesen": 0,
-   "kayit": 3996,
-   "sure_sn": 251,
-   "tarandi": "2026-11-02"
+   "kayit": 4075,
+   "sure_sn": 248,
+   "tarandi": "2026-12-31"
   },
   "2026-10": {
    "eslesen": 0,
-   "kayit": 4536,
-   "sure_sn": 248,
-   "tarandi": "2026-11-02"
+   "kayit": 4679,
+   "sure_sn": 290,
+   "tarandi": "2026-12-31"
   },
   "2026-11": {
-   "eslesen": 0,
-   "kayit": 63,
-   "sure_sn": 2,
-   "tarandi": "2026-11-02"
+   "eslesen": 1,
+   "kayit": 1993,
+   "sure_sn": 112,
+   "tarandi": "2026-12-31"
   },
   "2026-12": {
-   "eslesen": 0,
-   "kayit": 2298,
-   "sure_sn": 114,
-   "tarandi": "2026-12-16"
+   "eslesen": 14,
+   "kayit": 11979,
+   "sure_sn": 698,
+   "tarandi": "2026-12-31"
   }
  },
  "yazar_adlari": [
@@ -1768,6 +1768,54 @@
  "yazar_pencereler": {
   "1955-01": {
    "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "2026-01": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "2026-02": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "2026-03": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "2026-04": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "2026-05": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "2026-06": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "2026-07": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "2026-08": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "2026-09": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "2026-10": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "2026-11": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "2026-12": {
+   "eslesen": 12,
    "tarandi": "2026-12-31"
   }
  }
