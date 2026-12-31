@@ -1342,6 +1342,32 @@ main:has(.by){padding-block:1.6rem 3rem}
   .by-kagit h1{font-size:1.65rem}
   .by aside.yan{padding:1rem;font-size:.9375rem}
 }
+/* Dergiler, Harita ve akademisyen sayfaları (31 Aralık 2026) */
+.by aside.suzgec .d-arac{display:block;margin:0 0 .9rem}.by aside.suzgec .d-arac:last-child{margin-bottom:0}
+.by aside.suzgec .k-ara{display:block;margin:0 0 .8rem}.by aside.suzgec .k-ara span{display:none}.by aside.suzgec .k-ara input{width:100%}
+.by aside.suzgec .d-dizin-sec{display:grid;grid-template-columns:1fr 1fr}.by aside.suzgec .d-gonderim-sec{display:grid}
+.by aside.suzgec label.d-sec{display:block;margin-top:.7rem;font-size:.84375rem}.by aside.suzgec label.d-sec select{display:block;width:100%;margin-top:.25rem;border-radius:4px;background:#fff}
+.by ul.d-liste>li{padding:.8rem 0;grid-template-columns:minmax(0,1fr) 5.4rem;gap:.3rem 1rem}
+.by .d-ad{font-family:inherit;font-size:1.0625rem;font-weight:400;color:var(--accent-ink)}
+.by .d-sahip,.by .d-bilgi,.by details.d-makaleler{font-size:.8125rem}.by .d-bilgi{gap:.2rem .8rem;margin-top:.4rem;grid-template-columns:5.2rem minmax(0,1fr)}
+.by .d-bilgi dt{font-size:.6875rem}.by .d-sayi b{font-size:1.5rem}
+.by .d-sirala{font-size:.84375rem}
+.by-genis .by-kagit{padding-inline:clamp(1rem,3vw,2.4rem)}
+.by-genis .harita-kartlar{margin:.4rem 0 0}
+.by .harita-alt{margin-bottom:.8rem}.by .ust-etiket{margin-top:0}
+.by .kt-cizim-kap,.by .kb-kap,.by .ag-kap,.by .sy-ozet div{border-radius:2px}
+.by-genis h2{font-size:1.35rem}
+.by-ak{grid-template-columns:minmax(0,1fr) 18rem}
+.by-ak .ak-alt{align-items:center;font-size:.9375rem}.ak-bag{display:inline-flex;align-items:center;gap:.35rem;font-style:normal}
+.ak-bag .kv2-ik b{height:1.5rem}.ak-bag .kv2-ik b img{height:1.15rem}.ak-bag .kv2-ik b.kv-i-yok img{height:.85rem}.ak-bag .kv2-ik b.kv-i-dergipark{font-size:1rem}.ak-bag .kv2-ik b.kv-i-web svg{width:1.1rem;height:1.1rem;margin:0}
+.by-ak .yayin-panel{border:0;border-radius:0;box-shadow:none;background:none;padding:0;margin:0}
+.by-ak .yp-bas h2{font-size:1.25rem}
+.by-ak .yayin-liste li{padding-block:.45rem}.by-ak .yayin-liste li::before{top:.52rem;font-size:.78rem}
+.by-ak .yt,.by-ak .tz-r{font-size:.6875rem}
+.by-ak .yayin-liste .eser-bilgi{font-size:.84375rem;line-height:1.45}
+.by-ak aside.yan .kb-kap,.by-ak aside.yan .kt-cizim-kap,.by-ak aside.yan .ag-kap{border:0;background:none;padding:0;margin:.2rem 0 1rem}
+@media (max-width:760px){.by-ak{grid-template-columns:minmax(0,1fr)}.by ul.d-liste>li{grid-template-columns:minmax(0,1fr)}.by-genis .by-kagit{padding-inline:1rem}
+  .by .d-sahip,.by .d-bilgi,.by details.d-makaleler,.by-ak .yayin-liste .eser-bilgi{font-size:.875rem}.by .d-bilgi{grid-template-columns:minmax(0,1fr)}}
 @media print{.by{display:block;font-size:11pt}.by-kagit{border:0;padding:0}}
 """
 
@@ -2226,16 +2252,17 @@ def render_fis(tur, k) -> str:
                 og_tur="article", jsonld=fis_ld(tur, k, h, desc))
 
 
-def kagit(body: str) -> str:
+def kagit(body: str, sinif: str = "") -> str:
     """Liste sayfasını başlık sayfalarının düzenine geçirir: başlık ve açıklama kâğıdın üstünde; açıklama ile liste arasındaki
     süzgeçler (varsa, yani sayfada .eser-ust satırı bulunuyorsa) yan kutuya alınır."""
-    m = re.match(r'\s*(<h1>.*?</h1>)\s*(<details class="acik-not">.*?</details>)', body, re.S)
+    m = re.match(r'\s*((?:<p class="(?:ust-etiket|yol)">.*?</p>)?\s*(?:<nav class="harita-alt".*?</nav>)?\s*<h1>.*?</h1>)\s*'
+                 r'(<details class="acik-not">.*?</details>|<p class="aciklama-kisa">.*?</p>)', body, re.S)
     kalan, yan = body[m.end():], ""
     i = kalan.find('<div class="eser-ust">')
     if i > 0:
         yan, kalan = f'<aside class="yan suzgec">{kalan[:i]}</aside>', kalan[i:]
     # Süzgeç kutusu kâğıdın içinde, başlığın ardındadır: telefonda orada görünür, geniş ekranda sağdaki yerine oturtulur (.by-suz)
-    return (f'<div class="by {"by-suz" if yan else "by-tek"}"><article class="by-kagit">{m.group(1)}<div class="by-alt">{m.group(2)}</div>'
+    return (f'<div class="by {"by-suz" if yan else "by-tek"}{" " + sinif if sinif else ""}"><article class="by-kagit">{m.group(1)}<div class="by-alt">{m.group(2)}</div>'
             f'{yan}{kalan}</article></div>')
 
 
@@ -2690,7 +2717,7 @@ def render_kavram_tarihi() -> str:
         'yönettiği tezlerle sınırlıdır. İçinde bulunulan yılın verisi eksiktir.</p>'
         '</div>'
         f'<script>var KT={veri};</script>' + KAVRAM_JS)
-    return page(f"Kavram tarihi · {SITE_NAME}", body, "kavram-tarihi", canonical=f"{SITE_URL}/kavram-tarihi/",
+    return page(f"Kavram tarihi · {SITE_NAME}", kagit(body, "by-genis"), "kavram-tarihi", canonical=f"{SITE_URL}/kavram-tarihi/",
                 desc="Türkiye'deki din felsefesi çalışmalarında kavramların ve düşünürlerin yıllar içindeki yeri.")
 
 
@@ -3155,7 +3182,7 @@ def render_harita() -> str:
             '<div class="harita-kartlar">'
             + "".join(f'<a class="harita-kart harita-gorsel" href="{SITE_URL}{url[k]}" title="{e(t)}"><span class="hk-resim">{HARITA_RESIM[k]}</span><span class="hk-ad">{e(a)}</span></a>'
                       for k, a, t in kartlar) + '</div>')
-    return page("Din Felsefesi Alan Haritası", body, "harita", canonical=f"{SITE_URL}/harita/",
+    return page("Din Felsefesi Alan Haritası", kagit(body, "by-genis"), "harita", canonical=f"{SITE_URL}/harita/",
                 desc="Türkiye'deki din felsefesi literatürünün haritası: ilişki ağı, kavram tarihi, kelime bulutu ve sayılar.")
 
 
@@ -3174,7 +3201,7 @@ def render_kelime_bulutu() -> str:
             '<div class="kb-kap"><svg class="kb-bulut" viewBox="0 0 960 540" role="img" aria-label="Kelime bulutu"></svg>'
             '<p class="kb-alt"></p></div>'
             f'<script>var KB={veri};</script>' + KB_JS)
-    return page(f"Kelime bulutu · Harita · {SITE_NAME}", body, "kelime-bulutu", canonical=f"{SITE_URL}/harita/kelime-bulutu/",
+    return page(f"Kelime bulutu · Harita · {SITE_NAME}", kagit(body, "by-genis"), "kelime-bulutu", canonical=f"{SITE_URL}/harita/kelime-bulutu/",
                 desc="Türkiye'deki din felsefesi çalışmalarında yıllara göre en sık geçen kelimeler.")
 
 
@@ -3274,7 +3301,7 @@ def render_sayilar() -> str:
             + cubuklar(univ.most_common(12))
             + '</div></div><h2>Eser türleri</h2>'
             + cubuklar([(tur_ad.get(k, k), n) for k, n in tur_say.most_common() if k]))
-    return page(f"Sayılarla alan · Harita · {SITE_NAME}", body, "sayilar", canonical=f"{SITE_URL}/harita/sayilar/",
+    return page(f"Sayılarla alan · Harita · {SITE_NAME}", kagit(body, "by-genis"), "sayilar", canonical=f"{SITE_URL}/harita/sayilar/",
                 desc="Türkiye'deki din felsefesi yayınlarının ve tezlerinin sayısal görünümü.")
 
 
@@ -4669,8 +4696,8 @@ window.kisiFiltre=function(et,basliklar){suz={};basliklar.forEach(function(t){su
   grup('tumu');ol.scrollTop=0;if(window.innerWidth<=760)p.scrollIntoView({behavior:'smooth',block:'start'})};
 if(suzBar)suzBar.querySelector('button').addEventListener('click',function(){suz=null;suzBar.hidden=true;grup(suzG)});
 function boy(){if(window.innerWidth<=760){p.classList.remove('boylu');p.style.height='';return}
-  p.classList.add('boylu');var r=p.getBoundingClientRect(),ust=r.top+window.scrollY,yan=document.querySelector('.fis-duzen .yan'),
-  yanH=yan?yan.getBoundingClientRect().bottom-r.top:0;
+  p.classList.add('boylu');var r=p.getBoundingClientRect(),ust=r.top+window.scrollY,yan=document.querySelector('.by-ak .yan'),
+  yanH=yan?yan.getBoundingClientRect().bottom-r.top-parseFloat(getComputedStyle(p.parentNode).paddingBottom)-1:0;
   p.style.height=Math.max(320,window.innerHeight-ust-16,yanH)+'px'}
 boy();window.addEventListener('resize',boy);window.addEventListener('load',boy);
 if(document.fonts&&document.fonts.ready)document.fonts.ready.then(function(){setTimeout(boy,60)});
@@ -4848,20 +4875,13 @@ def render_akademisyen(s: str, items=None) -> str:
         yan.insert(0, '<script>var KISI_T=' + json.dumps([tr_kucuk(o["ad"]) for o in ogeler], ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/") + ';</script>')
         yan.insert(len(yan) - (1 if konular else 0), '<script>' + KISI_ETKI_JS + '</script>')
     body = f"""
-<div class="fis-duzen">
-  <div class="metin akademi-metin">
-<section class="kv2" aria-label="Künye">
-  <div class="kv2-metin">
-    <p class="kv2-etiket"><span class="kv2-ay" role="img" aria-label="Türkiye">{KV_BAYRAK}</span>AKADEMİSYEN</p>
+<div class="by by-ak">
+  <article class="by-kagit akademi-metin">
+    <p class="yol"><a href="{SITE_URL}/kisiler/">Akademisyenler</a></p>
     <h1>{e(p["ad"])}</h1>
-    <p class="kv2-unvan">{e(p.get("unvan") or "")}{emekli}</p>
-    <p class="kv2-kurum">{"".join(f"<span>{e(x)}</span>" for x in [p.get("universite"), p.get("fakulte")] if x)}</p>
-    {f'<p class="kv2-bag">{"".join(baglar)}</p>' if baglar else ''}
-  </div>
-  <div class="kv2-madalya"><img src="{SITE_URL}/static/img/logo.svg" alt="Din Felsefesi" width="108" height="108"></div>
-</section>
+    <div class="by-alt ak-alt"><span>{kurum}{emekli}</span>{f'<span class="ak-bag">{"".join(baglar)}</span>' if baglar else ''}</div>
 {tanitim}{metin}{hakkinda}
-  </div>
+  </article>
   <aside class="yan">{"".join(yan)}</aside>
 </div>
 <p class="aciklama-kisa akademi-not">{"Listeye elle eklenmiştir. " + ("Tanıtım, unvan" if p.get("tanitim") else "Unvan") + " ve kurum bilgisi " + e(p.get("kurum_kaynagi") or "kamuya açık kaynaklara") + " göre, makaleler ve başlıklar" if p.get("elle") else "Unvan ve kurum bilgisi YÖK Akademik kaydına, makaleler ve başlıklar"} DergiPark taramasına{" (" + tr_date(tarih) + ")" if tarih else ""}, ORCID kaydındaki DOI'li yayınlara ve AVESİS ya da YÖK Akademik sayfasına göredir. Çalışmaların konuları anahtar kelimelerine göre atanmıştır; AVESİS ve YÖK'ten gelen yayınlardan anahtar kelimesine ulaşılamayanlarınki adlarına bakılarak elle verilmiştir.{" ORCID numarası " + v["orcid_kaynak"] + " alınmıştır." if v["orcid"] and not p.get("elle") else ""} {DUZELTME_NOTU}</p>"""
@@ -5206,7 +5226,7 @@ def render_ag(items) -> str:
 {ag_araci(hafif, {"eser": len(agir)})}
 {baslik_ag_listesi()}
 {terim_ag_listesi()}"""
-    return page(f"İlişki ağı · {SITE_NAME}", body, "ag", canonical=f"{SITE_URL}/ag/")
+    return page(f"İlişki ağı · {SITE_NAME}", kagit(body, "by-genis"), "ag", canonical=f"{SITE_URL}/ag/")
 
 
 def terim_ag_listesi(haric: str = "") -> str:
@@ -5249,7 +5269,7 @@ def render_alt_ag(items, tur_, k) -> str:
 <p class="aciklama-kisa">{aciklama} Bütün alanın ağı için <a href="{SITE_URL}/ag/?odak={odak}">genel ağa</a> bakılabilir.</p>
 {ag_araci(v)}
 {liste_}"""
-    return page(f"{ad_} · İlişki ağı · {SITE_NAME}", body, "ag", desc=f"{ad_} {tanim} bağlı kavram, kişi ve eserlerin ağı.",
+    return page(f"{ad_} · İlişki ağı · {SITE_NAME}", kagit(body, "by-genis"), "ag", desc=f"{ad_} {tanim} bağlı kavram, kişi ve eserlerin ağı.",
                 canonical=ag_adresi(tur_, k), dizinleme=False)  # 30.11.2026: ağ alt sayfaları zayıf içerikli, asıl fiş sayfalarıyla yarışmasın
 
 
@@ -5517,7 +5537,7 @@ def render_dergiler() -> str:
             f'<ul class="d-liste">{satirlar}</ul><p class="giris d-bos" hidden>Seçime uyan dergi bulunamadı. Bir süzgeci kaldırmayı deneyin.</p>')
     gorsel = paylasim_gorseli("dergiler", "dinfelsefesi.com.tr", "Türkiye'de din felsefesi makalesi yayımlayan dergiler",
                               "Dizinler, yayın ayları, gönderim durumu ve makaleler")
-    return page("Din Felsefesi Makalesi Yayımlayan Dergiler", body + DERGI_JS, "dergiler", canonical=f"{SITE_URL}/dergiler/",
+    return page("Din Felsefesi Makalesi Yayımlayan Dergiler", kagit(body) + DERGI_JS, "dergiler", canonical=f"{SITE_URL}/dergiler/",
                 desc="Türkiye'de din felsefesi makalesi yayımlayan dergiler: dizinler, yayın ayları, gönderim durumu ve yayımlanan makaleler.",
                 gorsel=gorsel)
 
