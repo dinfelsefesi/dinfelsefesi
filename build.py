@@ -1321,7 +1321,7 @@ ul.ds-dizin span{flex:none;font-size:.9em;font-style:italic;color:var(--ink-soft
 .by aside.suzgec .yz-kutu summary{max-width:none}
 @media (min-width:761px){.by-suz{display:block;position:relative;padding-right:17.2rem;min-height:28rem}
   /* süzgeç kutusu sayfa inerken ince üst şeridin altında durmayı sürdürür; ray bütün liste boyunca uzanır */
-  .suz-ray{position:absolute;right:0;top:0;bottom:0;width:16rem}.by.by-suz aside.suzgec{max-height:calc(100vh - 5.6rem);overflow-y:auto}
+  .suz-ray{position:absolute;right:0;top:0;bottom:0;width:16rem}.by.by-suz aside.suzgec{position:sticky;max-height:calc(100vh - 5.6rem);overflow-y:auto}
   .by aside.yan{top:4.6rem}
   .by.by-suz .tez-sec button{padding-block:.12rem}}
 @media (max-width:760px){.by.by-suz aside.suzgec{background:none;border:0;border-bottom:1px solid var(--rule);padding:0 0 1rem;margin-bottom:.6rem}
@@ -1389,7 +1389,8 @@ ul.ds-dizin span{flex:none;font-size:.9em;font-style:italic;color:var(--ink-soft
 .by ul.eser-numarali .yt,.by ul.tez-liste .tz-r{font-size:.6875rem}
 .by ul.eser-numarali .m-kaynak{margin:0 .35rem 0 0}
 .by-ak aside.yan .kb-kap,.by-ak aside.yan .kt-cizim-kap,.by-ak aside.yan .ag-kap{border:0;background:none;padding:0;margin:.2rem 0 1rem}
-.by-ak aside.yan .ag-kap,.by-ak aside.yan .ag-tuval,.by-ak aside.yan .ag-tuval svg{overflow:visible}
+/* ilişki ağı sürüklenince kutusundan taşıp sayfaya yayılır; main sınırında kesilir ki yatay kaydırma çubuğu çıkmasın */
+.by .ag-kap,.by .ag-tuval,.by .ag-tuval svg{overflow:visible}main:has(.ag-kap){overflow:clip}
 @media (max-width:760px){.by-ak{grid-template-columns:minmax(0,1fr)}.by ul.d-liste>li{grid-template-columns:minmax(0,1fr)}.by-genis .by-kagit{padding-inline:1rem}
   .by .d-sahip,.by .d-bilgi,.by details.d-makaleler,.by-ak .yayin-liste .eser-bilgi{font-size:.875rem}.by .d-bilgi{grid-template-columns:minmax(0,1fr)}
   /* telefonda sıra sayısı Kişiler listesindeki gibi adın hemen önündedir, satırlar soldan başlar */
@@ -2499,15 +2500,12 @@ def eser_ogeleri() -> list:
         yazar_ad = [ad("kisi", FIS[("kisi", y)]) if ("kisi", y) in FIS else str(y) for y in liste(h.get("yazar"))]
         yazar_html = ", ".join(bag("kisi", y) for y in liste(h.get("yazar")))
         tur_ad_ = {"kitap": "Kitap", "kitap-bolumu": "Kitap bölümü", "makale": "Makale", "bildiri": "Bildiri", "tez": "Tez"}.get(h.get("eser_turu"), "")
-        konu_bag_ = ", ".join(f'<a class="konu-bag" href="{SITE_URL}/eserler/?konu={b_}" data-konu="{b_}">{e(FIS[("baslik", b_)]["ad"])}</a>'
-                              for b_ in sorted(konu, key=lambda x: FIS[("baslik", x)].get("sira", 99))
-                              if ("baslik", b_) in FIS and not FIS[("baslik", b_)].get("ust_baslik"))
+        # Eserin başlıkları satırda yazılmaz (31 Aralık 2026); konu süzgeci satırın data-konu alanından çalışır
         yayin_, yil_ = str(h.get("yayin") or ""), str(h.get("yil") or "")
         kunye_f = ", ".join(e(x) for x in (yayin_, "" if yil_ in yayin_ else yil_) if x)  # yıl yayın bilgisinde geçiyorsa yinelenmez
         html_f = (eser_adi(eser_baglantisi(h), h["baslik"])
                   + '<span class="eser-bilgi">' + (f'<span class="yt yt-{h.get("eser_turu")}">{tur_ad_}</span>' if tur_ad_ else "")
-                  + f'{yazar_html + " · " if yazar_html else ""}{kunye_f}'
-                  + (f'<span class="eser-konu"> · {konu_bag_}</span>' if konu_bag_ else "") + '</span>')
+                  + f'{yazar_html + " · " if yazar_html else ""}{kunye_f}</span>')
         ogeler.append({"html": html_f, "tur": h.get("eser_turu", ""), "konu": konu, "grup": "temel", "uye": liste_uyeleri(yazar_ad),
                        "yil": str(h.get("yil") or ""), "yazar": yazar_ad[0] if yazar_ad else "", "ad": h["baslik"],
                        "ara": ara_norm(h["baslik"])})
@@ -2522,13 +2520,9 @@ def eser_ogeleri() -> list:
         konu = set(m["konular"] or m["ilgili"])
         etiket = f'<span class="yt yt-{tur or "makale"}">{e(DP_TUR_AD[m["tur"]] if m["tur"] else "Makale")}</span>'
         etiket += kaynak_isareti(m).strip()
-        konu_bag = ", ".join(f'<a class="konu-bag" href="{SITE_URL}/eserler/?konu={b}" data-konu="{b}">{e(FIS[("baslik", b)]["ad"])}</a>'
-                             for b in sorted(konu, key=lambda x: FIS[("baslik", x)].get("sira", 99))
-                             if ("baslik", b) in FIS and not FIS[("baslik", b)].get("ust_baslik"))
         kunye_ = ", ".join(x for x in (dergi, e(m["yil"])) if x)
         html_ = (eser_adi(m["baglanti"], m["baslik"])
-                 + f'<span class="eser-bilgi">{etiket}{yazar + " · " if yazar else ""}{kunye_}'
-                 + (f'<span class="eser-konu"> · {konu_bag}</span>' if konu_bag else "") + '</span>')
+                 + f'<span class="eser-bilgi">{etiket}{yazar + " · " if yazar else ""}{kunye_}</span>')
         ogeler.append({"html": html_, "tur": tur, "konu": konu, "grup": "tr", "uye": liste_uyeleri(m["yazarlar"]),
                        "yil": m["yil"], "yazar": m["yazarlar"][0] if m["yazarlar"] else "", "ad": m["baslik"],
                        "ara": ara_norm(m["baslik"])})
@@ -3615,11 +3609,6 @@ ESER_JS = """<script>
   alan=p.get('sirala')||''; yon = p.get('yon')==='azalan' ? -1 : 1;
   if(alan) sirala();
   uygula(false);
-  document.querySelector('ul.eser-numarali').addEventListener('click',function(ev){
-    var a=ev.target.closest&&ev.target.closest('a.konu-bag'); if(!a) return;
-    ev.preventDefault(); konu=a.dataset.konu; yazar=''; tur=''; uygula(true);
-    var u=document.querySelector('.eser-ust'); if(u) u.scrollIntoView({behavior:'smooth',block:'start'});
-  });
   var yk=document.querySelector('button.yukari-cik');
   window.addEventListener('scroll',function(){yk.hidden=window.scrollY<900;},{passive:true});
   yk.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
@@ -4755,7 +4744,8 @@ def yayin_paneli(ogeler, slug: str = "", tezler=None, kisi_ad: str = "") -> str:
         """Tür etiketi künye satırının başında durur; eser adı satırın başından başlar ve daha çok yer bulur."""
         et = f'<span class="yt yt-{o["tur"]}">{YAYIN_TUR_AD.get(o["tur"], "Diğer")}</span>'
         kap = '<span class="eser-bilgi">'
-        return o["html"].replace(kap, kap + et, 1) if kap in o["html"] else f'{o["html"]}{kap}{et}</span>'
+        h_ = re.sub(r'<span class="eser-konu">.*?</span>', "", o["html"])  # eserin başlıkları satırda gösterilmez
+        return h_.replace(kap, kap + et, 1) if kap in h_ else f'{h_}{kap}{et}</span>'
     satirlar = "".join(
         f'<li data-grup="{o["grup"]}" data-yil="{e(o["yil"])}" data-ad="{e(tr_kucuk(o["ad"]))}" data-tur="{YAYIN_TUR_SIRA.get(o["tur"], 99)}" data-kaynak="{o["sira"]}"'
         f'{" hidden" if o["grup"] != ilk and not (ilk == "tumu") else ""}>'
