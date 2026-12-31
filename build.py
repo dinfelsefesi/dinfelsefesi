@@ -64,7 +64,7 @@ AYLAR = ["Ocak", "Şubat", "Mart", "Nisan", "Mayıs", "Haziran",
          "Temmuz", "Ağustos", "Eylül", "Ekim", "Kasım", "Aralık"]
 
 KLASOR = {"baslik": "basliklar", "terim": "terimler", "kisi": "kisiler", "eser": "eserler"}
-TUR_AD = {"baslik": "Başlık", "terim": "Terim", "kisi": "Kişi", "eser": "Eser"}
+TUR_AD = {"baslik": "Başlık", "terim": "Kavram","kisi": "Kişi", "eser": "Eser"}
 ALAN_TUR = {
     "basliklar": "baslik", "ust_baslik": "baslik", "alt_basliklar": "baslik", "ilgili_basliklar": "baslik",
     "ilgili_terimler": "terim", "temel_terimler": "terim", "temel_gorusleri": "terim",
@@ -304,7 +304,7 @@ def bagli_fisler(k) -> set:
 
 def sayim_metni(fisler) -> str:
     parca = []
-    for t, a in [("terim", "terim"), ("kisi", "kişi"), ("eser", "eser")]:
+    for t, a in [("terim", "kavram"),("kisi", "kişi"), ("eser", "eser")]:
         n = sum(1 for x, _ in fisler if x == t)
         if n:
             parca.append(f"{n} {a}")
@@ -1269,7 +1269,19 @@ main:has(.by){padding-block:1.6rem 3rem}
 .by ul.bk-oku{font-size:inherit}.by .bk-oku li{padding:.3rem 0}
 .by .yol{font-size:.875rem;margin:0 0 .35rem}
 .by-tanim{margin:0 0 .75rem;font-weight:600}
-/* terimler dizini: tek sütunlu kâğıt */
+/* site içi arama: Başlıklar sayfasında hilalin üstünde */
+#site-ara{position:relative;z-index:20;width:min(100%,29rem);margin:1.1rem auto .6rem}
+#site-ara>svg{position:absolute;left:.85rem;top:.72rem;width:1.15rem;height:1.15rem;fill:none;stroke:var(--accent);stroke-width:1.8;stroke-linecap:round;pointer-events:none}
+#site-ara input{width:100%;font:400 1rem/1.4 var(--sans);color:var(--ink);background:#fff;border:1px solid var(--gold-logo);border-radius:4px;padding:.55rem .8rem .55rem 2.6rem}
+#site-ara input:focus{outline:none;border-color:var(--accent);box-shadow:0 0 0 3px var(--accent-soft)}
+#site-ara-sonuc{position:absolute;left:0;right:0;top:calc(100% + 4px);max-height:min(28rem,62vh);overflow-y:auto;background:#fff;border:1px solid var(--rule);border-radius:4px;box-shadow:0 18px 34px -20px rgba(20,30,50,.5);padding:.35rem 0 .5rem}
+#site-ara-sonuc p{margin:.5rem .9rem .15rem;font-family:var(--display);font-style:italic;font-size:1.02rem;color:var(--gold)}
+#site-ara-sonuc p.yok{font-family:var(--sans);font-style:normal;font-size:.95rem;color:var(--ink-soft)}
+#site-ara-sonuc a{display:block;padding:.32rem .9rem;font-family:var(--sans);font-size:.95rem;line-height:1.35;color:var(--ink);text-decoration:none}
+#site-ara-sonuc a:hover,#site-ara-sonuc a:focus{background:var(--accent-soft);color:var(--accent);outline:none}
+#site-ara-sonuc small{display:block;font-size:.82rem;color:var(--ink-soft)}
+#site-ara-sonuc a.hepsi{color:var(--accent);font-size:.88rem}
+/* kavramlar dizini: tek sütunlu kâğıt */
 .by-tek{grid-template-columns:minmax(0,1fr)}
 .by-tek .acik-not{margin:0;font-style:normal}
 .by .liste{border-top:0}
@@ -1892,8 +1904,12 @@ def render_basliklar() -> str:
     body = ('<h1>Din Felsefesinin Temel Problemleri</h1>'
             '<details class="acik-not"><summary>Açıklamayı oku</summary><p class="aciklama-kisa">Ana başlıklar din felsefesi literatürünün problem alanlarını gösterir. '
             'Bir başlığa tıklandığında o konunun kişileri, eserleri ve makaleleri açılır. '
-            f'Başlıklarda geçen kavramların tanımları <a href="{SITE_URL}/terimler/">terimler</a> dizinindedir.</p></details>'
-            + baslik_halkasi())
+            f'Başlıklarda geçen kavramların tanımları <a href="{SITE_URL}/terimler/">kavramlar</a> dizinindedir.</p></details>'
+            f'<form id="site-ara" role="search" action="{SITE_URL}/eserler/" method="get" data-veri="{SITE_URL}/api/arama.json?v={bugun()}">'
+            '<svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="8.5" cy="8.5" r="5.5"/><path d="M12.8 12.8 17.5 17.5"/></svg>'
+            '<input type="search" name="ara" aria-label="Sitede ara" aria-expanded="false" aria-controls="site-ara-sonuc" '
+            'placeholder="Başlık, kavram, kişi ya da eser ara" autocomplete="off"><div id="site-ara-sonuc" hidden></div></form>'
+            + baslik_halkasi() + f'<script src="{SITE_URL}/static/js/arama.js?v={surum("static/js/arama.js")}" defer></script>')
     return page("Din Felsefesinin Temel Problemleri ve Konuları", body, "basliklar", canonical=f"{SITE_URL}/basliklar/",
                 desc="Din felsefesinin temel problemleri: Tanrı'nın varlığının delilleri, kötülük problemi, dinî tecrübe, özgürlük, ibadet ve diğer konular. Her başlıkta kişiler, eserler ve makaleler.")
 
@@ -1922,7 +1938,7 @@ ATIF_JS = """<script>
 
 def ag_baglantisi(tur, k) -> str:
     if tur == "terim":
-        return f'<a class="ag-git" href="{ag_adresi(tur, k)}">Bu terimin ağı →</a>'
+        return f'<a class="ag-git" href="{ag_adresi(tur, k)}">Bu kavramın ağı →</a>'
     if tur == "kisi":
         return f'<a class="ag-git" href="{ag_adresi(tur, k)}">Bu kişinin ağı →</a>'
     return f'<a class="ag-git" href="{SITE_URL}/ag/?odak={tur}/{k}">İlişki ağında göster →</a>'
@@ -1941,7 +1957,7 @@ def fis_ld(tur, k, h, desc) -> dict:
     url = fis_url(tur, k)
     if tur == "terim":
         jl = {"@type": "DefinedTerm", "name": h["terim"], "description": h.get("kisa_tanim") or desc, "url": url,
-              "inLanguage": "tr", "inDefinedTermSet": {"@type": "DefinedTermSet", "name": "Din felsefesi terimleri",
+              "inLanguage": "tr", "inDefinedTermSet": {"@type": "DefinedTermSet", "name": "Din felsefesi kavramları",
                                                         "url": f"{SITE_URL}/terimler/"}}
         if h.get("ingilizce"):
             jl["alternateName"] = h["ingilizce"]
@@ -1999,9 +2015,9 @@ def render_terim(k) -> str:
 
     yan = "".join([
         yan_bolum("İlgili başlıklar", "baslik", "basliklar"),
-        yan_bolum("İlgili terimler", "terim", "ilgili_terimler"),
+        yan_bolum("İlgili kavramlar", "terim", "ilgili_terimler"),
         yan_bolum("İlgili düşünürler", "kisi", "ilgili_kisiler"),
-        f'<h2>Araştırmalar</h2><ul><li><a href="{ag_adresi("terim", k)}">Bu terimin ilişki ağı</a></li></ul>'])
+        f'<h2>Araştırmalar</h2><ul><li><a href="{ag_adresi("terim", k)}">Bu kavramın ilişki ağı</a></li></ul>'])
     kg = h.get("klasik_gelenekte") or {}
     kb = ", ".join(e(x) for x in liste(kg.get("basliklar")))
     klasik = (f"<p><em>{kb}</em></p>" if kb else "") + (f"<p>{satir_ici(kg['not'])}</p>" if kg.get("not") else "")
@@ -2013,7 +2029,7 @@ def render_terim(k) -> str:
     body = f"""
 <div class="by">
   <article class="by-kagit">
-    <p class="yol"><a href="{SITE_URL}/terimler/">Terimler</a></p>
+    <p class="yol"><a href="{SITE_URL}/terimler/">Kavramlar</a></p>
     <h1>{e(h['terim'])}{taslak_etiketi(h)}</h1>
     <p class="by-alt">{alt}</p>
     <p class="by-tanim">{satir_ici(h['kisa_tanim'])}</p>
@@ -2056,12 +2072,12 @@ def render_fis(tur, k) -> str:
                   f'<button type="button" class="atif-kopyala kunye-kopyala">kopyala</button>')
         dl = "".join([satir("Künye", kunye_), satir("Erişim", erisim),
                       satir("Türkçe çevirisi", satir_ici(h.get("turkce_cevirisi"))),
-                      satir("İlgili terimler", bag_listesi("ilgili_terimler", h)), basliklar])
+                      satir("İlgili kavramlar", bag_listesi("ilgili_terimler", h)), basliklar])
         ic = f"<div class='metin'>{govde(h['_govde'], (tur, k))}</div>"
         desc = re.sub(r"\s+", " ", h["_govde"])[:200]
     yan = geri_yan(tur, k) + ag_baglantisi(tur, k)
     body = f"""
-<p class="yol"><a href="{SITE_URL}/{KLASOR[tur]}/">{ {'terim': 'Terimler', 'kisi': 'Kişiler', 'eser': 'Eserler'}[tur] }</a></p>
+<p class="yol"><a href="{SITE_URL}/{KLASOR[tur]}/">{ {'terim': 'Kavramlar','kisi': 'Kişiler', 'eser': 'Eserler'}[tur] }</a></p>
 <div class="fis-duzen">
   <article class="kart"><p class="ust-etiket">{TUR_AD[tur]}</p>{bas}{ic}<dl class="kunye">{dl}</dl>
     <p class="imza">{e(h.get('imza'))} · son güncelleme {tr_date(str(h['guncelleme']))}</p></article>
@@ -2074,7 +2090,7 @@ def render_fis(tur, k) -> str:
 
 def render_dizin(tur) -> str:
     kimlikler = sorted([k for (t, k) in FIS if t == tur], key=lambda k: tr_anahtar(ad(tur, FIS[(tur, k)])))
-    basliklar = {"terim": ("Terimler", "Din felsefesi terimlerinin Türkçe ve İngilizce karşılıkları, kısa tanımları ve bağlantıları."),
+    basliklar = {"terim": ("Kavramlar", "Din felsefesi kavramlarınınTürkçe ve İngilizce karşılıkları, kısa tanımları ve bağlantıları."),
                  "kisi": ("Din Felsefesi Akademisyenleri", "Türkiye akademisinde ve uluslararası literatürde din felsefesi alanında çalışan düşünürler ve araştırmacılar."),
                  "eser": ("Eserler", "Din felsefesinin temel kitap ve makaleleri, Türkçe çevirileri ve düzeyleriyle.")}[tur]
     satirlar, son_harf = [], ""
@@ -2104,7 +2120,7 @@ def render_dizin(tur) -> str:
     if tur == "terim":
         body = (f'<div class="by by-tek"><article class="by-kagit"><h1>{basliklar[0]}</h1><div class="by-alt"><details class="acik-not">'
                 f'<summary>Açıklamayı oku</summary><p class="aciklama-kisa">{basliklar[1]}</p></details>'
-                f'<span>{len(kimlikler)} terim</span></div>{icerik}</article></div>')
+                f'<span>{len(kimlikler)} kavram</span></div>{icerik}</article></div>')
     if tur == "kisi":
         return page("Türkiye'de Din Felsefesi Akademisyenleri", body, KLASOR[tur], canonical=f"{SITE_URL}/{KLASOR[tur]}/",
                     desc=f"Türkiye'deki üniversitelerde din felsefesi alanında çalışan {KISI_SAYI} akademisyenin listesi. Unvan, üniversite, fakülte, yayınlar ve çalışma konuları.")
@@ -2976,7 +2992,7 @@ HARITA_RESIM = {
 
 def render_harita() -> str:
     kartlar = [
-        ("ag", "İlişki ağı", "Başlıklar, kişiler, eserler ve terimler arasındaki bağlantılar. Bir düğüme basıldığında komşuları ve ayrıntıları açılır."),
+        ("ag", "İlişki ağı", "Başlıklar, kişiler, eserler ve kavramlar arasındaki bağlantılar. Bir düğüme basıldığında komşuları ve ayrıntıları açılır."),
         ("kavram-tarihi", "Kavram tarihi", "Kavramların ve düşünürlerin yıllar içinde çalışmalarda ne kadar yer aldığı; son beş yılda en çok çalışılan, yükselen ve gerileyen konular."),
         ("kelime-bulutu", "Kelime bulutu", "Her yıl yayımlanan çalışmaların başlıklarında ve anahtar kelimelerinde en sık geçen kelimeler."),
         ("sayilar", "Sayılarla alan", "Yıllara göre yayın ve tez sayıları, en çok yayın yapılan dergiler ve en çok tez verilen üniversiteler."),
@@ -4723,7 +4739,7 @@ def render_akademisyen(s: str, items=None) -> str:
 
 # ---------------------------------------------------------------- ilişki ağı
 
-AG_TURLER = [("baslik", "Başlık", "#23446e"), ("terim", "Terim", "#c9a14a"), ("kisi", "Kişi", "#3f6b4f"),
+AG_TURLER = [("baslik", "Başlık", "#23446e"), ("terim", "Kavram", "#c9a14a"), ("kisi", "Kişi", "#3f6b4f"),
              ("eser", "Eser", "#7a4a6b"), ("makale", "Makale tanıtımı", "#7b8794")]
 
 
@@ -4889,6 +4905,51 @@ def onizleme_verisi(items) -> dict:
     return v
 
 
+def arama_verisi() -> list:
+    """Site içi aramanın satırları: [tür, ad, alt yazı, adres, ek arama sözü]. Kendi sayfası olmayan kavram ve düşünür,
+    geçtiği başlığa bağlanır; aynı ad bir kez yazılır. Eser satırı Eserler sayfasında açıldığı için adres taşımaz."""
+    satirlar, gorulen = [], set()
+
+    def ekle(tur, ad_, alt="", adres="", ek="") -> None:
+        ad_ = re.sub(r"[*_]", "", str(ad_)).strip()
+        if tur != "e":
+            anahtar = (tur, ara_norm(ad_), adres if tur == "i" else "")
+            if anahtar in gorulen:
+                return
+            gorulen.add(anahtar)
+        satirlar.append([tur, dizgi_tirnaklari(ad_), dizgi_tirnaklari(str(alt)), adres, ek])
+
+    basliklar = sorted((k for t, k in FIS if t == "baslik"), key=lambda k: tr_anahtar(FIS[("baslik", k)]["ad"]))
+    for k in basliklar:
+        h = FIS[("baslik", k)]
+        ekle("b", h["ad"], "", fis_url("baslik", k), h.get("ingilizce") or "")
+    for (t, k), h in FIS.items():
+        if t == "terim":
+            ekle("k", h["terim"], h.get("ingilizce") or "", fis_url(t, k), " ".join(str(x) for x in liste(h.get("diger_karsiliklar"))))
+        elif t == "kisi":
+            ekle("p", h["ad"], h.get("donem") or "", fis_url(t, k))
+    for s_, d in akademi_verisi().items():
+        p = d["p"]
+        ekle("p", p["ad"], " · ".join(x for x in [p.get("unvan", ""), p.get("universite", "")] if x), akademi_url(s_))
+    for k in basliklar:
+        h, url = FIS[("baslik", k)], fis_url("baslik", k)
+        bolumler = {b.strip() for b in re.findall(r"^## (.+)$", h["_govde"], re.M)}
+        for x in liste(h.get("icindekiler")):
+            ust, altlar = next(iter(x.items())) if isinstance(x, dict) else (x, [])
+            for m in [ust, *liste(altlar)]:
+                if ("baslik", m) not in FIS:
+                    ekle("i", m, h["ad"], url + "#" + (slugify(m.replace("*", "")) if m in bolumler else "icindekiler"))
+        for x in liste(h.get("temel_terimler")):
+            if ("terim", x) not in FIS:
+                ekle("k", x, h["ad"], url)
+        for x in liste(h.get("temel_kisiler")):
+            if ("kisi", x) not in FIS:
+                ekle("p", x, h["ad"], url)
+    for o in eser_ogeleri_():
+        ekle("e", o["ad"], " · ".join(x for x in [o["yazar"], o["yil"]] if x))
+    return satirlar
+
+
 _AG = None
 
 
@@ -4932,7 +4993,7 @@ def ag_alt_veri(v: dict, k: str, tur_: str = "baslik") -> dict:
 
 
 def ag_araci(v: dict, ek_say: dict | None = None) -> str:
-    cogul = {"baslik": "Başlıklar", "terim": "Terimler", "kisi": "Kişiler", "eser": "Eserler", "makale": "Makale tanıtımları"}
+    cogul = {"baslik": "Başlıklar", "terim": "Kavramlar", "kisi": "Kişiler", "eser": "Eserler", "makale": "Makale tanıtımları"}
     say = {k: sum(1 for d in v["dugumler"] if d["tur"] == k) + (ek_say or {}).get(k, 0) for k, _, _ in AG_TURLER}
     dugmeler = "".join(f'<button type="button" data-tur="{k}" aria-pressed="true"><span class="nokta" style="--renk:{r}"></span>{e(cogul.get(k, a))} <span class="say">{say[k]}</span></button>'
                        for k, a, r in AG_TURLER if say[k])
@@ -4973,7 +5034,7 @@ def render_ag(items) -> str:
     (OUT / "ag").mkdir(parents=True, exist_ok=True)
     (OUT / "ag" / "eserler.json").write_text(json.dumps(ek, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     body = f"""{harita_ust("ag", "İlişki ağı")}
-<details class="acik-not"><summary>Açıklamayı oku</summary><p class="aciklama-kisa">Başlıklar, terimler, kişiler ve eserler arasındaki bağlantılar. Noktanın büyüklüğü bağlantı sayısını gösterir; üzerine gelindiğinde komşuları belirginleşir, tıklandığında ayrıntıları açılır. Eserler (küçük noktalar) konu başlıklarına, terimlere, yazarlarına ve başlığında adı geçen düşünürlere bağlanır. Sayfa hızlı açılsın diye eserler ve terimler kapalı gelir; düğmelerine basılarak açılırlar.</p></details>
+<details class="acik-not"><summary>Açıklamayı oku</summary><p class="aciklama-kisa">Başlıklar, kavramlar, kişiler ve eserler arasındaki bağlantılar. Noktanın büyüklüğü bağlantı sayısını gösterir; üzerine gelindiğinde komşuları belirginleşir, tıklandığında ayrıntıları açılır. Eserler (küçük noktalar) konu başlıklarına, kavramlara, yazarlarına ve başlığında adı geçen düşünürlere bağlanır. Sayfa hızlı açılsın diye eserler ve kavramlar kapalı gelir; düğmelerine basılarak açılırlar.</p></details>
 {ag_araci(hafif, {"eser": len(agir)})}
 {baslik_ag_listesi()}
 {terim_ag_listesi()}"""
@@ -4983,7 +5044,7 @@ def render_ag(items) -> str:
 def terim_ag_listesi(haric: str = "") -> str:
     ogeler = [f'<a href="{SITE_URL}/ag/{KLASOR["terim"]}/{k}/">{e(ad("terim", h))}</a>'
               for (t, k), h in sorted(FIS.items(), key=lambda x: tr_anahtar(ad(x[0][0], x[1]))) if t == "terim" and k != haric]
-    return '<p class="ag-basliklar"><span>Terimlerin ağları:</span> ' + " · ".join(ogeler) + "</p>" if ogeler else ""
+    return '<p class="ag-basliklar"><span>Kavramların ağları:</span> ' + " · ".join(ogeler) + "</p>" if ogeler else ""
 
 
 def ag_adresi(tur_, k) -> str:
@@ -5003,15 +5064,15 @@ def render_alt_ag(items, tur_, k) -> str:
     v = ag_alt_veri(ag_tam(items), k, tur_)
     liste_ = ""
     if tur_ == "baslik":
-        aciklama = (f'Bu başlığa{" ve alt başlıklarına" if liste(h.get("alt_basliklar")) else ""} bağlı terimler, kişiler, eserler ve makaleler '
+        aciklama = (f'Bu başlığa{" ve alt başlıklarına" if liste(h.get("alt_basliklar")) else ""} bağlı kavramlar, kişiler, eserler ve makaleler '
                     'ile bu çalışmaları yazan Türkiye akademisyenleri. Komşu başlıklar kenarda görünür.')
         liste_, tanim = baslik_ag_listesi(k), "başlığına"
     elif tur_ == "terim":
-        aciklama = ('Bu terimin geçtiği başlıklar, ilgili terimler, kişiler ve eserler ile adında ya da anahtar kelimelerinde '
-                    'terim geçen makaleler ve bunları yazan Türkiye akademisyenleri.')
-        liste_, tanim = terim_ag_listesi(k), "terimine"
+        aciklama = ('Bu kavramın geçtiği başlıklar, ilgili kavramlar, kişiler ve eserler ile adında ya da anahtar kelimelerinde '
+                    'kavram geçen makaleler ve bunları yazan Türkiye akademisyenleri.')
+        liste_, tanim = terim_ag_listesi(k), "kavramına"
     else:
-        aciklama = ('Kişinin sitedeki eserleri ve makaleleri, bunların bağlı olduğu başlık ve terimler, başlıklarında adı geçen düşünürler '
+        aciklama = ('Kişinin sitedeki eserleri ve makaleleri, bunların bağlı olduğu başlık ve kavramlar, başlıklarında adı geçen düşünürler '
                     've ortak yazarlar.')
         tanim = "kişisine"
     odak = f"kisi-tr/{k}" if tur_ == "kisi-tr" else f"{tur_}/{k}"
@@ -5727,14 +5788,14 @@ def render_ana(items) -> str:
     say = {t: sum(1 for (x, _) in FIS if x == t) for t in KLASOR}
     tr_dosya = CONTENT / "turkiye_akademisi.yaml"
     tr_say = len((yaml.safe_load(tr_dosya.read_text(encoding="utf-8")) or {}).get("kisiler") or []) if tr_dosya.exists() else 0
-    durum = (f'Şimdilik {len(ana_basliklar())} ana başlık, {say["terim"]} terim, {say["kisi"]} düşünür ve {say["eser"]} eser fişi yer almaktadır'
+    durum = (f'Şimdilik {len(ana_basliklar())} ana başlık, {say["terim"]} kavram,{say["kisi"]} düşünür ve {say["eser"]} eser fişi yer almaktadır'
              + (f'. Türkiye akademisi listesinde {tr_say} akademisyen bulunmaktadır.' if tr_say else '.'))
     body = f"""
 <section class="pano-ust">
   <h1>Din felsefesi için Türkçe başvuru kaynağı</h1>
-  <p class="durum-satiri">{len(ana_basliklar())} başlık · {say["terim"]} terim · {say["kisi"]} düşünür · {say["eser"]} eser · {tr_say} akademisyen</p>
+  <p class="durum-satiri">{len(ana_basliklar())} başlık · {say["terim"]} kavram ·{say["kisi"]} düşünür · {say["eser"]} eser · {tr_say} akademisyen</p>
   <details class="acik-not"><summary>Açıklamayı oku</summary>
-  <p class="aciklama-kisa">Din felsefesinin temel problemleri birer okuma metniyle ele alınır, terimler, düşünürler ve eserler de bu metinlere bağlı fişlerle sunulur. Sitede ayrıca Türkiye'deki <a href="{SITE_URL}/kisiler/">din felsefesi akademisyenlerinin</a> listesi, din felsefesi makalesi yayımlayan <a href="{SITE_URL}/dergiler/">dergiler</a> ve DergiPark'ta yayımlanmış <a href="{SITE_URL}/eserler/">çalışmalar</a> yer alır. <a href="{SITE_URL}/gunun-makalesi/">Günün makalesi</a> bölümünde her gün bir makale, kendi özetine dayanan kısa bir tanıtımla öne çıkarılır. {durum}</p></details>
+  <p class="aciklama-kisa">Din felsefesinin temel problemleri birer okuma metniyle ele alınır, kavramlar, düşünürler ve eserler de bu metinlere bağlı fişlerle sunulur. Sitede ayrıca Türkiye'deki <a href="{SITE_URL}/kisiler/">din felsefesi akademisyenlerinin</a> listesi, din felsefesi makalesi yayımlayan <a href="{SITE_URL}/dergiler/">dergiler</a> ve DergiPark'ta yayımlanmış <a href="{SITE_URL}/eserler/">çalışmalar</a> yer alır. <a href="{SITE_URL}/gunun-makalesi/">Günün makalesi</a> bölümünde her gün bir makale, kendi özetine dayanan kısa bir tanıtımla öne çıkarılır. {durum}</p></details>
 </section>
 <div class="ana-akis">
 {ana_kapilar_html()}
@@ -5755,7 +5816,7 @@ def render_ana(items) -> str:
 ABOUT = f"""
 <article class="hakkinda">
   <h1>Hakkında</h1>
-  <p class="hk-giris">{SITE_NAME}, Türkiye'de din felsefesi alanında çalışanlar için hazırlanmış bir başvuru kaynağıdır. Sitede alanın ana başlıkları, bu başlıklara bağlı terimler, düşünürler ve eserler birbirine bağlantılı fişler hâlinde sunulmaktadır. Türkiye akademisindeki din felsefecileri ve eserleri, danışmanlığını yaptıkları tezler ve din felsefesi makalesi yayımlayan dergiler ayrı sayfalarda listelenmekte, Harita sayfasında ise alan, ilişki ağı, kavram tarihi, kelime bulutu ve sayılarla bir bütün olarak gösterilmektedir. Ayrıca her gün din felsefesi dergilerinde yayımlanmış bir makalenin Türkçe özeti Günün makalesi olarak öne çıkarılır. Özetler makalenin yerine geçmez, her kayıtta özgün metne bağlantı bulunur.</p>
+  <p class="hk-giris">{SITE_NAME}, Türkiye'de din felsefesi alanında çalışanlar için hazırlanmış bir başvuru kaynağıdır. Sitede alanın ana başlıkları, bu başlıklara bağlı kavramlar, düşünürler ve eserler birbirine bağlantılı fişler hâlinde sunulmaktadır. Türkiye akademisindeki din felsefecileri ve eserleri, danışmanlığını yaptıkları tezler ve din felsefesi makalesi yayımlayan dergiler ayrı sayfalarda listelenmekte, Harita sayfasında ise alan, ilişki ağı, kavram tarihi, kelime bulutu ve sayılarla bir bütün olarak gösterilmektedir. Ayrıca her gün din felsefesi dergilerinde yayımlanmış bir makalenin Türkçe özeti Günün makalesi olarak öne çıkarılır. Özetler makalenin yerine geçmez, her kayıtta özgün metne bağlantı bulunur.</p>
   <div class="hk-izgara">
     <section><h2>Editör</h2><p><a href="https://abdullahakgul.com" rel="noopener">{EDITOR}</a>, Erciyes Üniversitesi İlahiyat Fakültesi, Din Felsefesi Anabilim Dalı.</p></section>
     <section><h2>Kaynaklar</h2><p>Kişi, unvan ve kurum bilgileri YÖK Akademik ve AVESİS kayıtlarından, makale bilgileri DergiPark ve ORCID'den, tez bilgileri Ulusal Tez Merkezi'nden alınmaktadır. Dergi bilgileri DergiPark sayfalarından her gün yenilenir.</p></section>
@@ -5856,6 +5917,7 @@ def main() -> None:
     (OUT / "api" / "makaleler.json").write_text(
         json.dumps([{**m, "url": entry_url(m)} for m in items], ensure_ascii=False, indent=1), encoding="utf-8")
     (OUT / "api" / "onizleme.json").write_text(json.dumps(onizleme_verisi(items), ensure_ascii=False), encoding="utf-8")
+    (OUT / "api" / "arama.json").write_text(json.dumps(arama_verisi(), ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     (OUT / "api" / "fisler.json").write_text(json.dumps(
         [{k: v for k, v in h.items() if not k.startswith("_")} | {"tur": t, "url": "" if t == "eser" else fis_url(t, kk), "metin": h["_govde"]}
          for (t, kk), h in FIS.items()], ensure_ascii=False, indent=1, default=str), encoding="utf-8")
@@ -5889,7 +5951,7 @@ def main() -> None:
     try:
         from paylasim_gorseli import kart
         kart(OUT / "paylas" / "site.png", "dinfelsefesi.com.tr", "Din felsefesi için Türkçe başvuru kaynağı",
-             "Başlıklar, terimler, düşünürler, eserler ve günün makalesi")
+             "Başlıklar, kavramlar, düşünürler, eserler ve günün makalesi")
         for yol_, ust, bas, alt in dict.fromkeys(GORSELLER):
             if not (OUT / yol_).exists():
                 kart(OUT / yol_, ust, bas, alt)
