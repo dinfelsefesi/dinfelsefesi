@@ -268,6 +268,8 @@ def main() -> None:
                 if ay not in ilerleme["pencereler"] or ay not in yazar_p or ay in (bu_ay, onceki_ay(bu_ay)):
                     sirada.append(ay)
                 ay = onceki_ay(ay)
+            # Hiç taranmamış aylar öne alınır; akademisyen adına göre yeniden tarama uzun sürer, onu beklemesinler
+            sirada.sort(key=lambda a: a in ilerleme["pencereler"])
         for ay in sirada:
             if time.time() > bitis:
                 print("süre doldu, sonraki çalışmada devam edilecek")
