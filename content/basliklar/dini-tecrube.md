@@ -33,6 +33,10 @@ icindekiler:
   - Hâl ve makam
   - Fenâ ve bekâ
   - Keşfin bilgi değeri ve bağlayıcılığı
+- Mistisizm ve felsefe:
+  - Mistik sezgi ve akıl
+  - Mistik tecrübe ve metafizik iddialar
+  - İşrâkîlik ve felsefi tasavvuf
 - Dinî tecrübenin bilgi değeri:
   - Duyu algısıyla karşılaştırma
   - Safdillik ilkesi
