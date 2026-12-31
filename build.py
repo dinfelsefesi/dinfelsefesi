@@ -1280,7 +1280,6 @@ main:has(.by){padding-block:1.6rem 3rem}
 #site-ara-sonuc a{display:block;padding:.32rem .9rem;font-family:var(--sans);font-size:.95rem;line-height:1.35;color:var(--ink);text-decoration:none}
 #site-ara-sonuc a:hover,#site-ara-sonuc a:focus{background:var(--accent-soft);color:var(--accent);outline:none}
 #site-ara-sonuc small{display:block;font-size:.82rem;color:var(--ink-soft)}
-#site-ara-sonuc a.hepsi{color:var(--accent);font-size:.88rem}
 /* kavramlar dizini: tek sütunlu kâğıt */
 .by-tek{grid-template-columns:minmax(0,1fr)}
 .by-tek .acik-not{margin:0;font-style:normal}
@@ -1905,10 +1904,10 @@ def render_basliklar() -> str:
             '<details class="acik-not"><summary>Açıklamayı oku</summary><p class="aciklama-kisa">Ana başlıklar din felsefesi literatürünün problem alanlarını gösterir. '
             'Bir başlığa tıklandığında o konunun kişileri, eserleri ve makaleleri açılır. '
             f'Başlıklarda geçen kavramların tanımları <a href="{SITE_URL}/terimler/">kavramlar</a> dizinindedir.</p></details>'
-            f'<form id="site-ara" role="search" action="{SITE_URL}/eserler/" method="get" data-veri="{SITE_URL}/api/arama.json?v={bugun()}">'
+            f'<form id="site-ara" role="search" action="{SITE_URL}/basliklar/" method="get" data-veri="{SITE_URL}/api/arama.json?v={bugun()}">'
             '<svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="8.5" cy="8.5" r="5.5"/><path d="M12.8 12.8 17.5 17.5"/></svg>'
-            '<input type="search" name="ara" aria-label="Sitede ara" aria-expanded="false" aria-controls="site-ara-sonuc" '
-            'placeholder="Başlık, kavram, kişi ya da eser ara" autocomplete="off"><div id="site-ara-sonuc" hidden></div></form>'
+            '<input type="search" name="ara" aria-label="Başlıklarda ara"aria-expanded="false" aria-controls="site-ara-sonuc" '
+            'placeholder="Başlık, konu ya da kavram ara" autocomplete="off"><div id="site-ara-sonuc" hidden></div></form>'
             + baslik_halkasi() + f'<script src="{SITE_URL}/static/js/arama.js?v={surum("static/js/arama.js")}" defer></script>')
     return page("Din Felsefesinin Temel Problemleri ve Konuları", body, "basliklar", canonical=f"{SITE_URL}/basliklar/",
                 desc="Din felsefesinin temel problemleri: Tanrı'nın varlığının delilleri, kötülük problemi, dinî tecrübe, özgürlük, ibadet ve diğer konular. Her başlıkta kişiler, eserler ve makaleler.")
@@ -4906,18 +4905,17 @@ def onizleme_verisi(items) -> dict:
 
 
 def arama_verisi() -> list:
-    """Site içi aramanın satırları: [tür, ad, alt yazı, adres, ek arama sözü]. Kendi sayfası olmayan kavram ve düşünür,
-    geçtiği başlığa bağlanır; aynı ad bir kez yazılır. Eser satırı Eserler sayfasında açıldığı için adres taşımaz."""
+    """Başlıklar sayfasındaki aramanın satırları: [tür, ad, alt yazı, adres, ek arama sözü]. Yalnız başlıklar, İçindekiler
+    maddeleri ve kavramlar aranır (31 Aralık 2026); kişi, eser ve tez araması kendi sayfalarındadır.
+    Kendi sayfası olmayan kavram, geçtiği başlığa bağlanır; aynı ad bir kez yazılır."""
     satirlar, gorulen = [], set()
 
     def ekle(tur, ad_, alt="", adres="", ek="") -> None:
         ad_ = re.sub(r"[*_]", "", str(ad_)).strip()
-        if tur != "e":
-            anahtar = (tur, ara_norm(ad_), adres if tur == "i" else "")
-            if anahtar in gorulen:
-                return
+        anahtar = (tur, ara_norm(ad_), adres if tur == "i" else "")
+        if anahtar not in gorulen:
             gorulen.add(anahtar)
-        satirlar.append([tur, dizgi_tirnaklari(ad_), dizgi_tirnaklari(str(alt)), adres, ek])
+            satirlar.append([tur, dizgi_tirnaklari(ad_), dizgi_tirnaklari(str(alt)), adres, ek])
 
     basliklar = sorted((k for t, k in FIS if t == "baslik"), key=lambda k: tr_anahtar(FIS[("baslik", k)]["ad"]))
     for k in basliklar:
@@ -4925,12 +4923,8 @@ def arama_verisi() -> list:
         ekle("b", h["ad"], "", fis_url("baslik", k), h.get("ingilizce") or "")
     for (t, k), h in FIS.items():
         if t == "terim":
-            ekle("k", h["terim"], h.get("ingilizce") or "", fis_url(t, k), " ".join(str(x) for x in liste(h.get("diger_karsiliklar"))))
-        elif t == "kisi":
-            ekle("p", h["ad"], h.get("donem") or "", fis_url(t, k))
-    for s_, d in akademi_verisi().items():
-        p = d["p"]
-        ekle("p", p["ad"], " · ".join(x for x in [p.get("unvan", ""), p.get("universite", "")] if x), akademi_url(s_))
+            ing = h.get("ingilizce") or ""
+            ekle("k", h["terim"], ing, fis_url(t, k), " ".join([ing, *(str(x) for x in liste(h.get("diger_karsiliklar")))]))
     for k in basliklar:
         h, url = FIS[("baslik", k)], fis_url("baslik", k)
         bolumler = {b.strip() for b in re.findall(r"^## (.+)$", h["_govde"], re.M)}
@@ -4942,11 +4936,6 @@ def arama_verisi() -> list:
         for x in liste(h.get("temel_terimler")):
             if ("terim", x) not in FIS:
                 ekle("k", x, h["ad"], url)
-        for x in liste(h.get("temel_kisiler")):
-            if ("kisi", x) not in FIS:
-                ekle("p", x, h["ad"], url)
-    for o in eser_ogeleri_():
-        ekle("e", o["ad"], " · ".join(x for x in [o["yazar"], o["yil"]] if x))
     return satirlar
 
 
