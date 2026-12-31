@@ -1276,8 +1276,8 @@ main:has(.by){padding-block:1.6rem 3rem}
 #site-ara-sonuc a:hover,#site-ara-sonuc a:focus{background:var(--accent-soft);color:var(--accent);outline:none}
 #site-ara-sonuc small{display:block;font-size:.82rem;color:var(--ink-soft)}
 /* düşünür sayfası: geçtiği başlıklar ve hakkındaki eserler */
-.by .metin .ds-eserler{margin:1.6rem 0 0;padding-top:.8rem;border-top:1px solid var(--rule);font-family:var(--display);font-size:1.25rem}
-.ds-eserler .say{font-size:.95rem}
+.by .yan .ds-eserler{margin:0 0 1rem;padding-bottom:.7rem;border-bottom:1px solid var(--rule);font-family:var(--display);font-size:1.1rem}
+.by .yan .ds-eserler .say{font-size:.9rem;color:var(--ink-soft);font-style:italic}
 .by .metin .ds-bekle{font-style:italic;color:var(--ink-soft);margin:.4rem 0 0}
 .by .bk-oku .eser-bilgi{display:block;font-size:.92em;color:var(--ink-soft)}
 /* Kişiler sayfasında düşünürler: yalnız ad ve tarih; geniş ekranda iki sütun (yukarıdan aşağıya alfabetik) */
@@ -2172,14 +2172,14 @@ def render_dusunur(k) -> str:
                     gecen.setdefault(b, []).append(m)
     # Hakkındaki eserler: adında düşünürün adı geçenler; liste Eserler sayfasında açılır. Kendi eserleri fişten gelir.
     n = sum(1 for o in eser_ogeleri_() if v["desen"].search(dusunur_kat(o["ad"])))
-    hakkinda = (f'<p class="ds-eserler"><a href="{SITE_URL}/eserler/?dusunur={k}">Hakkındaki eserler</a> <span class="say">{n}</span></p>') if n else ""
+    hakkinda = f'<p class="ds-eserler"><a href="{SITE_URL}/eserler/?dusunur={k}">Hakkındaki eserler</a> <span class="say">{n}</span></p>' if n else ""
     eserleri = "".join(f'<li>{eser_satiri(x) if ("eser", x) in FIS else satir_ici(x)}</li>' for x in liste(h.get("eserleri")))
     ceviri = "".join(f"<li>{satir_ici(x)}</li>" for x in liste(h.get("turkce_cevirileri")))
     # Yan kutu: kavramları ve aynı başlıklarda geçen düşünürler (en çok ortak başlığı olan önce)
     kavram = list(dict.fromkeys([*liste(h.get("temel_gorusleri")), *(y for t, y in GERI.get(("kisi", k), set()) if t == "terim")]))
     ortak = {x: len(set(w["basliklar"]) & set(v["basliklar"])) for x, w in dusunurler().items() if x != k}
     komsu = sorted((x for x in ortak if ortak[x]), key=lambda x: (-ortak[x], tr_anahtar(dusunurler()[x]["ad"])))[:8]
-    yan = "".join(f"<h2>{a}</h2><ul>{ic}</ul>" for a, ic in [
+    yan = hakkinda + "".join(f"<h2>{a}</h2><ul>{ic}</ul>" for a, ic in [
         ("Geçtiği başlıklar", "".join(f'<li>{bag("baslik", b)}</li>' for b in gecen)),
         ("İlgili kavramlar", "".join(f'<li>{bag("terim", x)}</li>' for x in kavram)),
         ("Aynı başlıklarda", "".join(f'<li><a href="{fis_url("kisi", x)}">{e(dusunurler()[x]["ad"])}</a></li>' for x in komsu)),
@@ -2193,7 +2193,7 @@ def render_dusunur(k) -> str:
     <h1>{e(v['ad'])}{taslak_etiketi(h) if h else ''}</h1>
     <p class="by-alt">{alt}</p>
     {f'<p class="by-tanim">{satir_ici(h["kisa_tanitim"])}</p>' if h.get('kisa_tanitim') else ''}
-    <div class="metin">{govde(h['_govde'], ("kisi", k)) if h.get('_govde') else '<p class="ds-bekle">Hayatı ve düşüncesi üzerine metin hazırlanmaktadır.</p>'}{f'<h2>Eserleri</h2><ul class="bk-oku">{eserleri}</ul>' if eserleri else ''}{f'<h2>Türkçe çevirileri</h2><ul class="bk-oku">{ceviri}</ul>' if ceviri else ''}{hakkinda}</div>
+    <div class="metin">{govde(h['_govde'], ("kisi", k)) if h.get('_govde') else '<p class="ds-bekle">Hayatı ve düşüncesi üzerine metin hazırlanmaktadır.</p>'}{f'<h2>Eserleri</h2><ul class="bk-oku">{eserleri}</ul>' if eserleri else ''}{f'<h2>Türkçe çevirileri</h2><ul class="bk-oku">{ceviri}</ul>' if ceviri else ''}</div>
   </article>
   <aside class="yan">{yan}</aside>
 </div>"""
@@ -3755,6 +3755,22 @@ def ad_anahtari(ad_: str) -> str:
     return slugify(tr_kucuk(ad_))
 
 
+def sahip_adi_birlestir(yazarlar: list, ad_: str) -> list:
+    """Sayfa sahibinin adının başka yazılışlarını ("Aygün Yakın, Esma", "Aygün Yakın E.") tek ada indirir. En az iki kelimesi
+    tam yazılmış ve parçaları adın bütün kelimelerini (tam ya da baş harfle) karşılayan yazılışlar aynı kişi sayılır."""
+    tam = ad_anahtari(ad_).split("-")
+    def karsilik(a):
+        ps = ad_anahtari(a).split("-")
+        if all(p in tam or (len(p) == 1 and any(t.startswith(p) for t in tam)) for p in ps):
+            return {t for t in tam if t in ps or t[0] in ps}, sum(p in tam for p in ps)
+        return set(), 0
+    parca = [a for a in yazarlar if a != ad_ and karsilik(a)[0]]
+    if not parca or set().union(*(karsilik(a)[0] for a in parca)) != set(tam) or sum(karsilik(a)[1] for a in parca) < 2:
+        return yazarlar
+    yer = yazarlar.index(parca[0])
+    return [a for a in yazarlar[:yer] if a != ad_] + [ad_] + [a for a in yazarlar[yer:] if a not in parca and a != ad_]
+
+
 def dp_veri() -> list:
     """DergiPark taramasındaki makaleler, sınıflandırmasıyla birlikte. Kapsam dışı makaleler alınmaz."""
     global _DP
@@ -3926,6 +3942,7 @@ def orcid_eserleri() -> list:
             esit = next((s for s in x["sahipler"] if ad_anahtari(s) == ad_anahtari(y)), None)
             yazarlar.append(esit or (harf_duzelt(y, "tr-TR" if re.search(r"[ÇĞİÖŞÜ]", y) else "en-US") if y.isupper() else y))
         for s in x["sahipler"]:
+            yazarlar = sahip_adi_birlestir(yazarlar, s)
             if s in yazarlar:
                 continue
             soy_ = slugify(s.split()[-1])
@@ -4082,11 +4099,7 @@ def avesis_veri() -> dict:
                 yazarlar = [ad_ if ad_anahtari(a).split("-")[:1] == [soyad] else a for a in y["yazarlar"] if "(Editör)" not in a]
             # "Aygün Yakın, Esma" gibi iki soyadlı adlar tanınmayıp parçalar hâlinde kalabiliyor; parçalar sayfa sahibinin adını
             # tam veriyorsa yerlerine tek ad yazılır
-            tam_ = set(ad_anahtari(ad_).split("-"))
-            parca_ = [a for a in yazarlar if a != ad_ and set(ad_anahtari(a).split("-")) <= tam_]
-            if parca_ and set().union(*(ad_anahtari(a).split("-") for a in parca_)) == tam_:
-                yer_ = yazarlar.index(parca_[0])
-                yazarlar = [a for a in yazarlar[:yer_] if a != ad_] + [ad_] + [a for a in yazarlar[yer_:] if a not in parca_ and a != ad_]
+            yazarlar = sahip_adi_birlestir(yazarlar, ad_)
             if ad_ not in yazarlar:
                 yazarlar.append(ad_)
             karar = e_.get("karar")
