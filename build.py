@@ -1367,6 +1367,11 @@ ul.ds-dizin span{flex:none;font-size:.9em;font-style:italic;color:var(--ink-soft
 .by-ak .yayin-panel{border:0;border-radius:0;box-shadow:none;background:none;padding:0;margin:0}
 .by-ak .yp-bas h2{font-size:1.25rem}
 .by-ak .yayin-liste li{padding-block:.45rem}.by-ak .yayin-liste li::before{top:.52rem;font-size:.78rem}
+/* eser adları olabildiğince tek satıra sığsın: çerçevenin iç boşluğu dar, sıra sayısı üstteki yazıyla aynı hizada,
+   kaydırma çubuğu çerçevenin sağ kenarında; liste satırları yine üstteki çizgiyle aynı yerde biter */
+@media (min-width:761px){.by-ak .by-kagit{padding-inline:1.5rem}
+  .by-ak .yayin-panel.boylu .yayin-liste{margin-right:-1.5rem;padding-right:.9rem;scrollbar-gutter:stable}}
+.by-ak .yayin-liste li{padding-left:1.8rem}.by-ak .yayin-liste li::before{text-align:left;width:auto}
 .by-ak .yt,.by-ak .tz-r{font-size:.6875rem}
 .by-ak .yayin-liste .eser-bilgi{font-size:.84375rem;line-height:1.45}
 .by-ak aside.yan .kb-kap,.by-ak aside.yan .kt-cizim-kap,.by-ak aside.yan .ag-kap{border:0;background:none;padding:0;margin:.2rem 0 1rem}
