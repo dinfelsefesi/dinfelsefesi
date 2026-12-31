@@ -67,6 +67,10 @@ durum: taslak
 guncelleme: '2026-12-31'
 ---
 
+Acı ve kayıp her insanın hayatına bir biçimde girer. Kimi bir başkasının zulmünden, kimi bir depremden ya da hastalıktan doğar. Âlemi yaratan ve gözeten bir Tanrı'ya inanıldığında bu tablo ayrıca açıklama bekler. Zira böyle bir Tanrı'nın kötülükten haberdar olması, onu engelleyebilmesi ve engellemek istemesi beklenir. Öyleyse kötülük neden vardır? Sorunun ağırlığı, benimsenen Tanrı tasavvuruna göre değişir. İlahî kudreti sınırlı gören anlayışlarda güçlük hafifler, mutlak sayan anlayışlarda ise bütün keskinliğiyle sürer.
+
+Felsefi tartışma iki düzeyde yürür. İlkinde, Tanrı inancı ile kötülüğün mantıken bağdaşıp bağdaşmadığı araştırılır. İkincisinde bağdaşabilecekleri kabul edilir ve anlamsız görünen acıların bu inancı daha az makul kılıp kılmadığı tartışılır. Teistler özgür iradenin değerine, güçlüklerin insanı olgunlaştırmasına ya da insanın ilahî gerekçeleri kavramaktaki sınırlılığına dayanan cevaplar geliştirir. Karşı çıkanlar, hayvanların ve küçük çocukların çektiği acının bu cevapları aştığını düşünür. Teistlerin bir kısmı da insanın hayatını yıkan kötülüklerde âlemin genel düzenine dayanan açıklamaları yetersiz bulur. Onlara göre asıl gösterilmesi gereken, böyle bir hayatın da sonunda anlamlı ve yaşanmaya değer olabileceğidir. Böylece problem, inancın makul olup olmadığı sorusunun yanında, acı çeken kişinin anlam ve umut arayışını da kapsar.
+
 ## Problemin konusu
 
 Kötülük problemi, Tanrı'nın her şeye gücü yeten, her şeyi bilen ve tamamen iyi bir varlık olarak tasavvur edilmesi ile dünyada kötülüğün bulunması arasındaki ilişkiye dair felsefi tartışmayı ifade etmektedir. Problemin bilinen en eski formülasyonu Epikuros'a nispet edilmektedir. Hume'un *Doğal Din Üzerine Diyaloglar* eserinde aynı sorular yeniden gündeme getirilir. Çağdaş analitik din felsefesinde ise kötülük problemi, teizmin rasyonelliğine yöneltilen en güçlü itirazlardan biri olarak değerlendirilmektedir.

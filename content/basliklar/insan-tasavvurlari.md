@@ -52,3 +52,7 @@ imza: dinfelsefesi.com.tr
 durum: taslak
 guncelleme: '2026-12-31'
 ---
+
+İnsan, ne olduğunu ve ne olmak istediğini kendine sorabilen bir canlıdır. Dinler ve felsefeler bu soruya cevap verirken bir insan tasavvuruna, yani insanın mahiyeti, âlemdeki yeri ve gayesi hakkında bir anlayışa dayanır. İnsanı ayırt eden özellik kimi zaman akılda, kimi zaman ruhta ya da ben bilincinde aranır. Teist gelenekler onu Tanrı'ya bağımlı, iyiliğe de kötülüğe de yönelebilen ve yetkinleşmeye çağrılan bir varlık olarak görür. Natüralist anlayışa göre ise insan bütünüyle tabiatın parçasıdır.
+
+Bütün insanlarda ortak bir tabiatın bulunup bulunmadığı tartışmalıdır. Bunu kabul edenler, insan için neyin iyi olduğunu da çoğu zaman bu tabiattan hareketle belirler. Karşı çıkanların bir kısmı, canlı türlerinin evrim içinde değiştiğini hatırlatır. Varoluşçu yaklaşım ise insanın dünyaya hazır bir özle gelmediğini, fâni olduğunu bilerek kim olacağına kendisinin karar verdiğini savunur. Bu ayrılık, insanın değerine ve hayatın anlamına dair görüşlere de yansır. İnsan onuru Tanrı'nın suretinde yaratılmış olmaktan mı gelir, yoksa akıl ve sorumluluk sahibi olmak onu temellendirmeye yeter mi? Tanrı merkezli anlayışların güçlü biçimleri, ilahî bir gaye olmadan hayatın anlam kazanamayacağını ileri sürer. Natüralistlerin birçoğu sevginin, bilginin ve ahlaki çabanın sonlu bir hayatı da anlamlı kıldığını düşünür. Nihilizm ise her iki beklentiyi de karşılıksız sayar.

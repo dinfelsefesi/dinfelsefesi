@@ -60,3 +60,7 @@ imza: dinfelsefesi.com.tr
 durum: taslak
 guncelleme: '2026-12-31'
 ---
+
+Dua eden kişi, Tanrı'nın kendisini bildiğini, yardım etmeye gücünün yettiğini ve iyiliğini dilediğini kabul eder. İlim, kudret, irade ve iyilik gibi sıfatlar Tanrı'nın nasıl bir varlık olduğunu dile getirir. Birlik, zorunluluk ve ezelîlik ise O'nu bütün öteki varlıklardan ayırır. Teist düşünürlerin birçoğu bu nitelikleri mükemmel varlık fikriyle birbirine bağlar. Sıfatların zâtla, yani Tanrı'nın kendisiyle ilişkisi de başlı başına bir sorundur. Zâttan ayrı gerçeklikler sayıldıklarında Tanrı'nın basitliğini, yani hiçbir bileşenden oluşmadığını savunmak zorlaşır. Zâtla özdeş sayıldıklarında ise ilim ile kudretin farkı belirsizleşir.
+
+Tek tek sıfatların kapsamı da tartışmalıdır. Tanrı kaldıramayacağı bir taş yaratabilir mi? Yaygın bir cevaba göre kudret mantıken mümkün olan her şeyi kapsar, böyle bir taş ise çelişkili bir düşüncedir. Ezelîlik konusunda Tanrı'yı zamanın dışında düşünenler, değişmezliğin ve eksiksiz bilginin ancak böyle korunacağını savunur. Karşı görüş, Tanrı'nın başlangıçsız ve sonsuz olarak zaman içinde var olduğunu söyler, dualara karşılık vermesini de buna bağlar. Sıfatlar birlikte düşünüldüğünde yeni güçlükler ortaya çıkar. Her şeye gücü yeten bir varlık kötülük de yapabilmeliyse, mutlak kudreti ahlaki mükemmellikle bağdaştırmak gerekir. İnsanın yarın ne yapacağını Tanrı ezelden biliyorsa, bu seçimin nasıl özgür kaldığı da açıklanmalıdır. Bu açıklamalar Tanrı'nın varlığı tartışmasını da ilgilendirir, zira çelişkili bir kavramın gerçeklikte karşılığı bulunamaz.

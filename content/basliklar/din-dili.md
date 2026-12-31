@@ -53,3 +53,7 @@ imza: dinfelsefesi.com.tr
 durum: taslak
 guncelleme: '2026-12-31'
 ---
+
+“Tanrı bilir” cümlesindeki bilmek fiili, bir insan için söylendiğinde taşıdığı anlamı mı taşır? Din dili üzerine tartışma bu tür sorulardan doğar. Tanrı'dan söz ederken kullandığımız kelimeler insanların ve eşyanın dünyasına aittir. Anlamları olduğu gibi korunursa Tanrı insana benzetilmiş olur. Bütünüyle değiştikleri kabul edilirse Tanrı hakkında ne söylendiği belirsizleşir. Bu güçlük karşısında kimileri tenzihe, yani Tanrı'yı yaratılmışlara benzemekten uzak tutan bir dile başvurur ve O'nun ancak ne olmadığının söylenebileceğini savunur. Analojiyi benimseyenler, aynı kelimenin Tanrı ve insan için benzer ama özdeş olmayan anlamlarda kullanıldığını düşünür. Dinî ifadeleri, özellikle Tanrı'nın elinden ya da oturmasından söz edenleri, mecaz veya sembol olarak okuyanlar da vardır.
+
+Modern dönemde bu ifadelerin anlamlı olup olmadığı da tartışmaya açılmıştır. Mantıkçı pozitivistlere göre gözlemle doğrulanamayan bir cümle olgusal bir iddia taşımaz. Benzer bir itiraza göre, hiçbir olgunun çürütemeyeceği bir sözün gerçekte ne iddia ettiği belirsizdir. Karşı çıkanlar, doğrulama ilkesinin kendi koyduğu ölçütü karşılayamadığına dikkat çeker. Din dilini işlevi üzerinden yorumlayanlar ise onun anlamını inananların hayatındaki kullanımında arar. Onlara göre dinî sözler ahlaki bir kararlılığı ya da bir hayat biçimini dile getirir. Realistler bu yorumu eksik bulur, çünkü inananlar Tanrı'dan söz ederken kendilerinden bağımsız bir gerçeklik hakkında doğru bir şey söylediklerini düşünür.

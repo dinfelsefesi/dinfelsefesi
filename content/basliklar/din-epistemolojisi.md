@@ -53,3 +53,7 @@ imza: dinfelsefesi.com.tr
 durum: taslak
 guncelleme: '2026-12-31'
 ---
+
+Günlük hayatta inançlarımızın çoğunu, gerekçesini araştırmadan benimseriz. Hafızamıza, duyularımıza ve güvendiğimiz insanların sözüne dayanırız. Din epistemolojisi dinî inançları bu açıdan inceler ve onların hangi şartlarda makul, gerekçeli ya da bilgi sayılabileceğini araştırır. İncelemenin yönünü iman anlayışı da belirler. Zira iman belirli önermeleri doğru kabul etmek olarak anlaşıldığında delil ve doğruluk öne çıkar. Tanrı'ya güvenmek olarak anlaşıldığında ise irade ve bağlılık ağırlık kazanır.
+
+Tartışmanın merkezinde dinî inancın delile ihtiyaç duyup duymadığı yer alır. Delilcilik, bir inancın ancak yeterli delille desteklendiğinde makul olacağını savunur. Fideizm, yani imanı aklî temellendirmeden bağımsız gören yaklaşım, bu şartı reddeder. Bazı savunucularına göre kesin delile bağlanan bir imanda risk ve gönülden bağlanma ortadan kalkar. Delillerin karar vermeye yetmediği hayatî meselelerde inanmayı pratik sebeplerle haklı görenler de vardır. Reformcu epistemoloji ise Tanrı inancının, hafızaya ya da başka insanların zihinlerine dair inançlarımız gibi, başka inançlardan çıkarılmadan da makul olabileceğini ileri sürer. Eleştirenler, bu ölçüyle yanlış ya da keyfî inançların da temel sayılabileceğini belirtir. Bu itirazla birlikte inananın yükümlülüğü de tartışma konusu olur. İnanan kişi inancının dayanağını kendisi mi göstermelidir, yoksa ona yöneltilen itirazları cevaplaması yeterli midir?

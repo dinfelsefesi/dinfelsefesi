@@ -55,3 +55,7 @@ imza: dinfelsefesi.com.tr
 durum: taslak
 guncelleme: '2026-12-31'
 ---
+
+Din ile bilimin ilişkisi çoğu zaman çatışma hikâyesi olarak anlatılır. Güneş merkezli evren modeline ve evrim teorisine gösterilen tepkiler bu anlatıyı besler. Bununla birlikte, âlemi düzenli ve akılla kavranabilir bir yaratılış eseri sayan anlayışın modern bilime zemin hazırladığı da savunulur. Bilim tabiat olaylarının nasıl gerçekleştiğini gözlem ve deneyle araştırır. Din öncelikle hayatın anlamı ve gayesi üzerinde durur, fakat evrenin ve insanın kökeni hakkında da iddialar taşır. Felsefi mesele, bu iddiaların bilimsel bilgiyle birlikte nasıl düşünülebileceğidir.
+
+Kimileri iki alanı aynı sorulara bağdaşmaz cevaplar veren rakipler olarak görür, kimileri ise konularını ve yöntemlerini bütünüyle ayırır. Aralarında bir diyalog kurulabileceğini, hatta ikisinin ortak bir dünya görüşünde birleşebileceğini savunanlar da vardır. Tartışmanın bir başka ekseni natüralizmdir. Bilim, yöntemi gereği tabiat olaylarını tabiî sebeplerle açıklar. Metafizik natüralizm ise yalnızca tabiatın var olduğunu ileri sürer. Eleştirenler bu iddiayı bilimin sınırlarını aşan felsefi bir tercih sayar. Aynı ayrım evrim ve kozmoloji konularında da önemlidir. Evrimdeki tesadüf unsuru, yaratılışta bir gaye bulunduğu inancıyla bağdaşır mı? Kanunlara göre işleyen bir evrende ilahî fiile nasıl yer açılabilir? Verilecek cevap, bilimsel bulgu ile metafizik yorum arasındaki sınırın nereden geçirildiğine göre değişir.
