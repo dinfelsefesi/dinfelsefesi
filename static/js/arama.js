@@ -1,13 +1,17 @@
-/* Başlıklar sayfasında hilalin üstündeki arama: yalnız başlıklar, İçindekiler maddeleri ve kavramlar.
-   Kişi, eser ve tezlerin araması kendi sayfalarındadır.
-   Veri (api/arama.json) kutuya ilk dokunulduğunda yüklenir. Satır: [tür, ad, alt yazı, adres, ek arama sözü].
-   Türler: b başlık, i İçindekiler maddesi, k kavram. Alt yazı yalnız gösterilir, aranmaz. */
+/* Arama kutusu. İki yerde kullanılır:
+   - Başlıklar sayfasında hilalin üstünde (api/arama.json): başlıklar, İçindekiler maddeleri ve kavramlar.
+   - Ana sayfada (api/arama-hepsi.json, data-hepsi="Eserler sayfasının adresi"): bunlara ek olarak kişiler ve eserler.
+   Veri kutuya ilk dokunulduğunda yüklenir. Satır: [tür, ad, alt yazı, adres, ek arama sözü].
+   Türler: b başlık, k kavram, i İçindekiler maddesi, p kişi, e eser. Kişi ve eserde alt yazı (kurum, yazar) da aranır.
+   Eser satırında adres yoktur; Eserler sayfasında açılır. */
 (function () {
   var f = document.getElementById("site-ara");
   if (!f) return;
   var g = f.querySelector("input"), kutu = document.getElementById("site-ara-sonuc");
-  var veri = null, yukleniyor = false;
-  var GRUP = [["b", "Başlıklar", 21], ["k", "Kavramlar", 8], ["i", "Başlıkların içinde", 12]];
+  var eserler = f.dataset.hepsi || "", veri = null, yukleniyor = false;
+  var GRUP = eserler
+    ? [["b", "Başlıklar", 4], ["k", "Kavramlar", 4], ["p", "Kişiler", 5], ["i", "Başlıkların içinde", 4], ["e", "Eserler", 5]]
+    : [["b", "Başlıklar", 21], ["k", "Kavramlar", 8], ["i", "Başlıkların içinde", 12]];
 
   // build.py'deki ara_norm ile aynı dönüşüm; ayrıca noktalama boşluğa çevrilir
   function norm(s) {
@@ -21,7 +25,7 @@
     if (veri || yukleniyor) return;
     yukleniyor = true;
     fetch(f.dataset.veri).then(function (r) { if (!r.ok) throw 0; return r.json(); }).then(function (v) {
-      v.forEach(function (x) { x.a = " " + norm(x[1]); x.t = x.a + " " + norm(x[4] || ""); });
+      v.forEach(function (x) { x.a = " " + norm(x[1]); x.t = x.a + " " + norm((x[4] || "") + " " + (x[0] === "p" || x[0] === "e" ? x[2] : "")); });
       veri = v; goster();
     }).catch(function () { yukleniyor = false; });
   }
@@ -40,10 +44,11 @@
     var ham = g.value.trim(), q = norm(ham), soz = q.split(" ");
     if (q.length < 2) { kapat(); return; }
     if (!veri) { yukle(); return; }
-    var bulunan = {};
+    var bulunan = {}, tamEser = 0;
     veri.forEach(function (x) {
+      if (x[0] === "e" && x.a.indexOf(q) > -1) tamEser++;
       for (var i = 0; i < soz.length; i++) if (x.t.indexOf(" " + soz[i]) < 0) return;
-      // önce adı aranan sözle başlayanlar, sonra adında geçenler, en sonda İngilizcesinde geçenler
+      // önce adı aranan sözle başlayanlar, sonra adında geçenler, en sonda ek sözlerde geçenler
       var p = x.a.indexOf(" " + q) === 0 ? 0 : x.a.indexOf(" " + q) > -1 ? 1 : soz.every(function (s) { return x.a.indexOf(" " + s) > -1; }) ? 2 : 3;
       (bulunan[x[0]] = bulunan[x[0]] || []).push([p, x]);
     });
@@ -54,8 +59,11 @@
       l.sort(function (a, b) { return a[0] - b[0]; });  // sıralama kararlıdır: eşitlikte verideki sıra korunur
       var h = document.createElement("p"); h.textContent = gr[1]; kutu.appendChild(h);
       l.slice(0, gr[2]).forEach(function (y) {
-        kutu.appendChild(oge(y[1][1], y[1][2], y[1][3]));
+        // Eserler sayfası düz tırnakla arar
+        kutu.appendChild(oge(y[1][1], y[1][2], y[1][3] || eserler + "?ara=" + encodeURIComponent(y[1][1].replace(/[“”]/g, '"'))));
       });
+      if (gr[0] === "e" && tamEser > gr[2])
+        kutu.appendChild(oge("Adında “" + ham + "” geçen " + tamEser + " eserin hepsi →", "", eserler + "?ara=" + encodeURIComponent(ham)));
     });
     if (!kutu.firstChild) { var y = document.createElement("p"); y.className = "yok"; y.textContent = "Aramaya uyan kayıt bulunamadı."; kutu.appendChild(y); }
     kutu.hidden = false; g.setAttribute("aria-expanded", "true");
