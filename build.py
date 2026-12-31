@@ -1290,9 +1290,36 @@ main:has(.by){padding-block:1.6rem 3rem}
 .ds-hepsi summary{cursor:pointer;color:var(--accent);font-size:.94em;padding:.3rem 0}
 .by-alt:empty{padding:0}
 /* ana sayfada arama, başlığın sağındaki boşlukta; dar ekranda altında */
-.pano-ust #site-ara{margin:.4rem 0 .8rem;width:100%}
+/* ana sayfanın üstü (31 Aralık 2026): başlık, açıklama ve arama alt alta, sayfaya ortalı */
+.pano-ust{text-align:center;padding:.9rem 0 .5rem}
+.pano-ust .acik-not{max-width:46rem;margin:.2rem auto 0}.pano-ust .aciklama-kisa{text-align:left}
+.pano-ust #site-ara{width:min(100%,36rem);margin:1rem auto 1.4rem;text-align:left}
 #site-ara-sonuc p{line-height:1.3}
-@media(min-width:861px){.pano-ust{display:grid;grid-template-columns:minmax(0,1fr) 25rem;gap:2.5rem;align-items:start}}
+/* Kişiler, Eserler, Tezler ve Hakkında: başlık sayfalarının kâğıt düzeni; süzgeçler yan kutuda */
+.by .by-alt .acik-not{margin:0;font-style:normal}.by .acik-not summary{font-size:.875rem}
+.by-kagit>.tur-secici:first-of-type{margin-top:0}
+.by .eser-bolum{border-top:0;margin-top:.6rem;padding-top:0}.by .sekme-bolum>h2{display:none}
+.by table.kisiler,.by table.kisiler th{font-size:inherit}
+.by .eser-ad,.by .eser-bilgi a.dis,.by table.kisiler td.k-ad{font-weight:400}
+.by .eser-ad{font-size:inherit}.by a.eser-ad{color:var(--accent-ink)}
+.by .tez-ad{font-family:inherit;font-size:inherit;font-weight:400;line-height:1.45}
+.by .tez-kunye,.by .tez-yer,.by ul.eser-numarali .eser-bilgi{font-size:.84375rem;line-height:1.45}
+.by .eser-ust{margin-top:0}
+.by ul.eser-liste li{padding-block:.45rem}.by ul.eser-numarali li::before{top:.55rem}
+.by aside.suzgec .secim-etiket{margin:.85rem 0 .3rem}.by aside.suzgec .secim-etiket:first-child{margin-top:0}
+.by aside.suzgec .secim-ayrac{border-top:0;padding-top:0}
+.by aside.suzgec .eser-konu-kap{max-width:none;margin:0}.by aside.suzgec .yz-kutu{margin:0}
+.by aside.suzgec select,.by aside.suzgec input,.by aside.suzgec .yz-kutu summary{font-size:.875rem;padding-block:.42rem}
+.by aside.suzgec .yz-liste{display:block;max-height:20rem;overflow-y:auto;margin:.4rem 0 0}
+.by aside.suzgec .yz-liste button:not([hidden]){display:flex;width:100%;text-align:left}
+.by-tek:has(.hakkinda){max-width:52rem;margin-inline:auto}
+.by .hakkinda h1{padding-bottom:.7rem;margin-bottom:1rem;border-bottom:1px solid var(--gold-logo)}
+.by .hk-giris{font-size:inherit;line-height:inherit}
+.by .hk-izgara{grid-template-columns:repeat(2,minmax(0,1fr));gap:1.1rem 2rem}
+.by .hk-izgara p{font-size:.90625rem;line-height:1.5}
+@media (min-width:761px){.by table.kisiler td{padding-block:.42rem}.by table.kisiler td.k-ad::before{top:.6rem}}
+@media (max-width:760px){.by aside.suzgec{order:-1}.by .hk-izgara{grid-template-columns:1fr}
+  .by aside.suzgec select,.by aside.suzgec input{font-size:1rem}}
 /* kavramlar dizini: tek sütunlu kâğıt */
 .by-tek{grid-template-columns:minmax(0,1fr)}
 .by-tek .acik-not{margin:0;font-style:normal}
@@ -2195,6 +2222,18 @@ def render_fis(tur, k) -> str:
                 og_tur="article", jsonld=fis_ld(tur, k, h, desc))
 
 
+def kagit(body: str) -> str:
+    """Liste sayfasını başlık sayfalarının düzenine geçirir: başlık ve açıklama kâğıdın üstünde; açıklama ile liste arasındaki
+    süzgeçler (varsa, yani sayfada .eser-ust satırı bulunuyorsa) yan kutuya alınır."""
+    m = re.match(r'\s*(<h1>.*?</h1>)\s*(<details class="acik-not">.*?</details>)', body, re.S)
+    kalan, yan = body[m.end():], ""
+    i = kalan.find('<div class="eser-ust">')
+    if i > 0:
+        yan, kalan = f'<aside class="yan suzgec">{kalan[:i]}</aside>', kalan[i:]
+    return (f'<div class="by{"" if yan else " by-tek"}"><article class="by-kagit">{m.group(1)}<div class="by-alt">{m.group(2)}</div>'
+            f'{kalan}</article>{yan}</div>')
+
+
 def render_dizin(tur) -> str:
     kimlikler = sorted([k for (t, k) in FIS if t == tur], key=lambda k: tr_anahtar(ad(tur, FIS[(tur, k)])))
     basliklar = {"terim": ("Kavramlar", "Din felsefesi kavramlarının Türkçe ve İngilizce karşılıkları, kısa tanımları ve bağlantıları."),
@@ -2229,7 +2268,7 @@ def render_dizin(tur) -> str:
                 f'<summary>Açıklamayı oku</summary><p class="aciklama-kisa">{basliklar[1]}</p></details>'
                 f'<span>{len(kimlikler)} kavram</span></div>{icerik}</article></div>')
     if tur == "kisi":
-        return page("Türkiye'de Din Felsefesi Akademisyenleri", body, KLASOR[tur], canonical=f"{SITE_URL}/{KLASOR[tur]}/",
+        return page("Türkiye'de Din Felsefesi Akademisyenleri", kagit(body),KLASOR[tur], canonical=f"{SITE_URL}/{KLASOR[tur]}/",
                     desc=f"Türkiye'deki üniversitelerde din felsefesi alanında çalışan {KISI_SAYI} akademisyenin listesi. Unvan, üniversite, fakülte, yayınlar ve çalışma konuları.")
     return page(f"{basliklar[0]} · {SITE_NAME}", body, KLASOR[tur], canonical=f"{SITE_URL}/{KLASOR[tur]}/")
 
@@ -3269,7 +3308,7 @@ def render_tezler() -> str:
             f'<div class="eser-ust"><p class="eser-sayi"><span id="tez-say"></span></p>{siralama}</div>'
             f'<ul class="eser-liste tez-liste eser-numarali">{"".join(satirlar)}</ul>'
             f'<p class="giris eser-bos" hidden>Seçime uyan tez bulunamadı.</p>')
-    return page("Din Felsefesi Tezleri", body + TEZ_JS, "tezler", canonical=f"{SITE_URL}/tezler/",
+    return page("Din Felsefesi Tezleri", kagit(body) + TEZ_JS, "tezler", canonical=f"{SITE_URL}/tezler/",
                 desc="Din felsefesi akademisyenlerinin danışmanlığını yaptığı yüksek lisans ve doktora tezleri. Tamamlanan ve devam eden tezler, danışman ve yıl bilgisiyle.")
 
 
@@ -3389,7 +3428,7 @@ def render_eserler() -> str:
             f'<ul class="eser-liste eser-numarali">{temel}{turkce}</ul>'
             f'<p class="giris eser-bos" hidden>Seçime uyan eser bulunamadı.</p>'
             '<button type="button" class="yukari-cik" hidden aria-label="Başa dön">\u2191</button>')
-    return page("Din Felsefesi Eserleri ve Makaleleri", body + ESER_JS, "eserler", canonical=f"{SITE_URL}/eserler/",
+    return page("Din Felsefesi Eserleri ve Makaleleri", kagit(body) + ESER_JS, "eserler", canonical=f"{SITE_URL}/eserler/",
                 desc="Türkiye akademisindeki din felsefecilerinin eserleri ve Türkiye'de yayımlanan din felsefesi makaleleri. Konu başlıklarına ve eser türlerine göre listelenir.")
 
 
@@ -5069,7 +5108,7 @@ def arama_verisi(hepsi: bool = False) -> list:
             ekle("p", p["ad"], " · ".join(x for x in [p.get("unvan", ""), p.get("universite", "")] if x), akademi_url(s_))
         satirlar += [["e", dizgi_tirnaklari(o["ad"]), " · ".join(x for x in [o["yazar"], o["yil"]] if x), "", ""] for o in eser_ogeleri_()]
         if TEZ_DOSYA.exists():
-            satirlar += [["t", dizgi_tirnaklari(t["ad"]), " · ".join(x for x in [t.get("tur") or "", str(t.get("yil") or "")] if x), "", ""]
+            satirlar += [["t", dizgi_tirnaklari(baslik_standart(t["ad"]))," · ".join(x for x in [t.get("tur") or "", str(t.get("yil") or "")] if x), "", ""]
                          for t in json.loads(TEZ_DOSYA.read_text(encoding="utf-8"))]
     return satirlar
 
@@ -5937,7 +5976,7 @@ def render_ana(items) -> str:
 
 
 ABOUT = f"""
-<article class="hakkinda">
+<div class="by by-tek"><article class="by-kagit hakkinda">
   <h1>Hakkında</h1>
   <p class="hk-giris">{SITE_NAME}, Türkiye'de din felsefesi alanında çalışanlar için hazırlanmış bir başvuru kaynağıdır. Sitede alanın ana başlıkları, bu başlıklara bağlı kavramlar, düşünürler ve eserler birbirine bağlantılı fişler hâlinde sunulmaktadır. Türkiye akademisindeki din felsefecileri ve eserleri, danışmanlığını yaptıkları tezler ve din felsefesi makalesi yayımlayan dergiler ayrı sayfalarda listelenmekte, Harita sayfasında ise alan, ilişki ağı, kavram tarihi, kelime bulutu ve sayılarla bir bütün olarak gösterilmektedir. Ayrıca her gün din felsefesi dergilerinde yayımlanmış bir makalenin Türkçe özeti Günün makalesi olarak öne çıkarılır. Özetler makalenin yerine geçmez, her kayıtta özgün metne bağlantı bulunur.</p>
   <div class="hk-izgara">
@@ -5947,7 +5986,7 @@ ABOUT = f"""
     <section><h2>Düzeltme ve öneriler</h2><p>Fişlerdeki bir yanlış ya da eksik, Türkiye akademisi listesine dair bir düzeltme veya yeni bir öneri için: <a href="mailto:{ILETISIM}">{ILETISIM}</a></p></section>
     <section><h2>Veriler</h2><p>Kayıtlar yazılımların okuyabileceği biçimde de sunulmaktadır: <a href="{SITE_URL}/api/fisler.json">fişler</a>, <a href="{SITE_URL}/api/makaleler.json">günün makaleleri</a>.</p></section>
   </div>
-</article>"""
+</article></div>"""
 
 
 # ---------------------------------------------------------------- derleme
