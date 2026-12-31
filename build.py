@@ -1377,14 +1377,21 @@ ul.ds-dizin span{flex:none;font-size:.9em;font-style:italic;color:var(--ink-soft
 .by-ak .yayin-liste li{padding-left:1.8rem}.by-ak .yayin-liste li::before{text-align:left;width:auto}
 .by-ak .yt,.by-ak .tz-r{font-size:.6875rem}
 .by-ak .yayin-liste .eser-bilgi{font-size:.84375rem;line-height:1.45}
+/* Eserler ve Tezler listeleri akademisyen sayfasındaki yayın listesiyle aynı düzendedir: iç boşluk dar, etiketler künye
+   satırında. Üç dört basamaklı sıra sayısı yalnızca kendi satırındaki adı biraz sağa iter. */
+@media (min-width:761px){.by-suz .by-kagit{padding-inline:1.5rem}}
+.by ul.eser-numarali li{padding-left:1.8rem}
+.by ul.eser-numarali li::before,.by ul.tez-liste .tez-ad::before{position:static;display:inline-block;box-sizing:border-box;min-width:1.8rem;margin-left:-1.8rem;padding-right:.4rem;font-family:var(--sans);font-size:.78rem;color:var(--gold)}
+.by ul.tez-liste li::before{content:none}.by ul.tez-liste .tez-ad::before{content:counter(es) "."}
+.by ul.eser-numarali .yt,.by ul.tez-liste .tz-r{font-size:.6875rem}
+.by ul.eser-numarali .m-kaynak,.by ul.tez-liste .tez-rozetler{margin:0 .35rem 0 0}.by ul.tez-liste .tez-rozetler{padding-top:0;vertical-align:.1em}
 .by-ak aside.yan .kb-kap,.by-ak aside.yan .kt-cizim-kap,.by-ak aside.yan .ag-kap{border:0;background:none;padding:0;margin:.2rem 0 1rem}
 @media (max-width:760px){.by-ak{grid-template-columns:minmax(0,1fr)}.by ul.d-liste>li{grid-template-columns:minmax(0,1fr)}.by-genis .by-kagit{padding-inline:1rem}
   .by .d-sahip,.by .d-bilgi,.by details.d-makaleler,.by-ak .yayin-liste .eser-bilgi{font-size:.875rem}.by .d-bilgi{grid-template-columns:minmax(0,1fr)}
   /* telefonda sıra sayısı Kişiler listesindeki gibi adın hemen önündedir, satırlar soldan başlar */
   .by ul.eser-numarali li,.by-ak .yayin-liste li{padding-left:0}
-  .by ul.eser-numarali li::before,.by-ak .yayin-liste li::before{position:static;margin-right:.45rem}
-  .by ul.tez-liste li::before{content:none}
-  .by ul.tez-liste .tez-ad::before{content:counter(es) ".";font-family:var(--sans);font-size:.75rem;color:var(--gold);margin-right:.45rem}}
+  .by-ak .yayin-liste li::before{position:static;margin-right:.45rem}
+  .by ul.eser-numarali li::before,.by ul.tez-liste .tez-ad::before{min-width:0;margin-left:0;padding-right:.45rem}}
 @media print{.by{display:block;font-size:11pt}.by-kagit{border:0;padding:0}}
 """
 
@@ -2494,8 +2501,8 @@ def eser_ogeleri() -> list:
         yayin_, yil_ = str(h.get("yayin") or ""), str(h.get("yil") or "")
         kunye_f = ", ".join(e(x) for x in (yayin_, "" if yil_ in yayin_ else yil_) if x)  # yıl yayın bilgisinde geçiyorsa yinelenmez
         html_f = (eser_adi(eser_baglantisi(h), h["baslik"])
-                  + (f' <span class="m-tur">{tur_ad_}</span>' if tur_ad_ else "")
-                  + f'<span class="eser-bilgi">{yazar_html + " · " if yazar_html else ""}{kunye_f}'
+                  + '<span class="eser-bilgi">' + (f'<span class="yt yt-{h.get("eser_turu")}">{tur_ad_}</span>' if tur_ad_ else "")
+                  + f'{yazar_html + " · " if yazar_html else ""}{kunye_f}'
                   + (f'<span class="eser-konu"> · {konu_bag_}</span>' if konu_bag_ else "") + '</span>')
         ogeler.append({"html": html_f, "tur": h.get("eser_turu", ""), "konu": konu, "grup": "temel", "uye": liste_uyeleri(yazar_ad),
                        "yil": str(h.get("yil") or ""), "yazar": yazar_ad[0] if yazar_ad else "", "ad": h["baslik"],
@@ -2509,14 +2516,14 @@ def eser_ogeleri() -> list:
             yazar = ", ".join(gorunen) + (" ve diğerleri" if len(gorunen) < len(parcalar) else "")
         tur = DP_TUR_ESER[m["tur"]]
         konu = set(m["konular"] or m["ilgili"])
-        etiket = f' <span class="m-tur">{e(DP_TUR_AD[m["tur"]] if m["tur"] else "Makale")}</span>'
-        etiket += kaynak_isareti(m)
+        etiket = f'<span class="yt yt-{tur or "makale"}">{e(DP_TUR_AD[m["tur"]] if m["tur"] else "Makale")}</span>'
+        etiket += kaynak_isareti(m).strip()
         konu_bag = ", ".join(f'<a class="konu-bag" href="{SITE_URL}/eserler/?konu={b}" data-konu="{b}">{e(FIS[("baslik", b)]["ad"])}</a>'
                              for b in sorted(konu, key=lambda x: FIS[("baslik", x)].get("sira", 99))
                              if ("baslik", b) in FIS and not FIS[("baslik", b)].get("ust_baslik"))
         kunye_ = ", ".join(x for x in (dergi, e(m["yil"])) if x)
-        html_ = (eser_adi(m["baglanti"], m["baslik"]) + f'{etiket}'
-                 f'<span class="eser-bilgi">{yazar + " · " if yazar else ""}{kunye_}'
+        html_ = (eser_adi(m["baglanti"], m["baslik"])
+                 + f'<span class="eser-bilgi">{etiket}{yazar + " · " if yazar else ""}{kunye_}'
                  + (f'<span class="eser-konu"> · {konu_bag}</span>' if konu_bag else "") + '</span>')
         ogeler.append({"html": html_, "tur": tur, "konu": konu, "grup": "tr", "uye": liste_uyeleri(m["yazarlar"]),
                        "yil": m["yil"], "yazar": m["yazarlar"][0] if m["yazarlar"] else "", "ad": m["baslik"],
@@ -3331,8 +3338,8 @@ def render_tezler() -> str:
         satirlar.append(
             f'<li data-tur="{e(t["tur"])}" data-durum="{durum}" data-yil="{e(t["yil"])}" data-ad="{e(t["ad"])}" '
             f'data-danisman="{e(t["danisman"][0])}" data-ara="{e(ara)}">'
-            f'<div class="tez-ust"><p class="tez-ad">{e(t["ad"])}</p>{tez_rozetleri(t)}</div>'
-            f'<p class="tez-kunye">{e(tez_yil_etiketi(t))} · Danışman: {hocalar}</p><p class="tez-yer">{e(yer)}</p></li>')
+            f'<p class="tez-ad">{e(t["ad"])}</p>'
+            f'<p class="tez-kunye">{tez_rozetleri(t)} {e(tez_yil_etiketi(t))} · Danışman: {hocalar}</p><p class="tez-yer">{e(yer)}</p></li>')
     def dugme(alan, deger, ad):
         return f'<button type="button" data-{alan}="{deger}" aria-pressed="{"true" if not deger else "false"}">{ad} <span class="say"></span></button>'
     turler = "".join([dugme("tur", "", "Tümü"), dugme("tur", "Yüksek Lisans", "Yüksek lisans"), dugme("tur", "Doktora", "Doktora")])
