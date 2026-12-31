@@ -48,7 +48,7 @@ icindekiler:
 - Dinî ahlak ve çağdaş meseleler:
   - Kamusal tartışmada dinî gerekçeler
   - Çevreye ve hayvanlara karşı sorumluluk
-temel_terimler: [Euthyphron ikilemi, İlahi emir teorisi, Hüsün ve kubuh, Ödev, Erdem]
+temel_terimler: [euthyphron-ikilemi, ilahi-emir-teorisi, husun-ve-kubuh, odev, erdem]
 temel_kisiler: [Platon, Kadî Abdülcebbâr, Mâtürîdî, Immanuel Kant, Robert M. Adams]
 ilgili_basliklar: [dini-pratik, tanrinin-varliginin-delilleri, insan-tasavvurlari]
 imza: dinfelsefesi.com.tr

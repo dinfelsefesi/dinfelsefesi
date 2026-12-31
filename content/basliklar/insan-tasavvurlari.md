@@ -45,7 +45,7 @@ icindekiler:
   - Ölümsüzlük ve hayatın anlamı
   - Natüralist anlam anlayışları
   - Nihilizm ve absürt
-temel_terimler: [Fıtrat, Halife, Nefis, İnsan-ı kâmil, Şahsiyet]
+temel_terimler: [fitrat, halife, nefis, insan-i-kamil, sahsiyet]
 temel_kisiler: [İbn Sînâ, İbnü'l-Arabî, Blaise Pascal, Søren Kierkegaard, Muhammed İkbal]
 ilgili_basliklar: [ozgurluk, olum-ve-otesi, din-ve-ahlak]
 imza: dinfelsefesi.com.tr

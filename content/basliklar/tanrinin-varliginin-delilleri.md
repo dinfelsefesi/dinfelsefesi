@@ -46,7 +46,7 @@ icindekiler:
 - Delillerin birlikte değerlendirilmesi:
   - Olasılık temelli yaklaşımlar
   - Birikimsel delil
-temel_terimler: [Zorunlu varlık, İmkân, Hudûs, Gayelilik, Hassas ayar]
+temel_terimler: [zorunlu-varlik, imkan, hudus, gayelilik, hassas-ayar]
 temel_kisiler: [İbn Sînâ, Anselmus, Immanuel Kant, alvin-plantinga, Richard Swinburne]
 ilgili_basliklar: [teizme-yonelik-itirazlar, din-epistemolojisi, din-ve-ahlak]
 imza: dinfelsefesi.com.tr

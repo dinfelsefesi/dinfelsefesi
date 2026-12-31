@@ -145,7 +145,7 @@ def bag_dizini_kur():
             soyadlar.setdefault(ad(t, h).split()[-1], []).append(k)
     for (t, k), h in FIS.items():
         adi = ad(t, h)
-        if h.get("otomatik_bag") is False:  # genel bir kelime olan adlar (ör. Özgürlük) metinde kendiliğinden bağlanmaz
+        if h.get("otomatik_bag") is False or h.get("kisa"):  # genel bir kelime olan adlar (ör. Özgürlük) metinde kendiliğinden bağlanmaz
             continue
         if t in ("terim", "baslik"):
             adaylar.append((adi, t, k, True))
@@ -272,6 +272,8 @@ def bag(tur, d) -> str:
         return eser_adi(eser_baglantisi(FIS[(tur, d)]), FIS[(tur, d)]["baslik"])
     if (tur, d) in FIS:
         return f'<a href="{fis_url(tur, d)}">{e(ad(tur, FIS[(tur, d)]))}</a>'
+    if tur == "terim" and ("baslik", slugify(str(d))) in FIS:  # kendi başlık sayfası olan kavram (ör. İbadet) oraya bağlanır
+        return f'<a href="{fis_url("baslik", slugify(str(d)))}">{e(d)}</a>'
     if tur == "kisi" and slugify(str(d)) in akademi_verisi():  # fişi olmayan Türkiye akademisi üyesi: akademisyen sayfası
         return f'<a href="{akademi_url(slugify(str(d)))}">{e(d)}</a>'
     if tur == "kisi" and dusunur_kimligi(d) in dusunurler():
@@ -2097,7 +2099,7 @@ def render_terim(k) -> str:
         yan_bolum("İlgili başlıklar", "baslik", "basliklar"),
         yan_bolum("İlgili kavramlar", "terim", "ilgili_terimler"),
         yan_bolum("İlgili düşünürler", "kisi", "ilgili_kisiler"),
-        f'<h2>Araştırmalar</h2><ul><li><a href="{ag_adresi("terim", k)}">Bu kavramın ilişki ağı</a></li></ul>'])
+        "" if h.get("kisa") else f'<h2>Araştırmalar</h2><ul><li><a href="{ag_adresi("terim", k)}">Bu kavramın ilişki ağı</a></li></ul>'])
     kg = h.get("klasik_gelenekte") or {}
     kb = ", ".join(e(x) for x in liste(kg.get("basliklar")))
     klasik = (f"<p><em>{kb}</em></p>" if kb else "") + (f"<p>{satir_ici(kg['not'])}</p>" if kg.get("not") else "")
@@ -2181,14 +2183,10 @@ def render_dusunur(k) -> str:
     ceviri = "".join(f"<li>{satir_ici(x)}</li>" for x in liste(h.get("turkce_cevirileri")))
     # Kaynaklar "[künye](adres)" biçiminde yazılır
     kaynak = "".join("<li>" + re.sub(r"\[(.+?)\]\((https?://[^)\s]+)\)", r'<a href="\2">\1</a>', satir_ici(x)) + "</li>" for x in liste(h.get("kaynaklar")))
-    # Yan kutu: kavramları ve aynı başlıklarda geçen düşünürler (en çok ortak başlığı olan önce)
     kavram = list(dict.fromkeys([*liste(h.get("temel_gorusleri")), *(y for t, y in GERI.get(("kisi", k), set()) if t == "terim")]))
-    ortak = {x: len(set(w["basliklar"]) & set(v["basliklar"])) for x, w in dusunurler().items() if x != k}
-    komsu = sorted((x for x in ortak if ortak[x]), key=lambda x: (-ortak[x], tr_anahtar(dusunurler()[x]["ad"])))[:8]
     yan = hakkinda + "".join(f"<h2>{a}</h2><ul>{ic}</ul>" for a, ic in [
         ("Geçtiği başlıklar", "".join(f'<li>{bag("baslik", b)}</li>' for b in gecen)),
         ("İlgili kavramlar", "".join(f'<li>{bag("terim", x)}</li>' for x in kavram)),
-        ("Aynı başlıklarda", "".join(f'<li><a href="{fis_url("kisi", x)}">{e(dusunurler()[x]["ad"])}</a></li>' for x in komsu)),
         ("Araştırmalar", f'<li><a href="{ag_adresi("kisi", k)}">Bu düşünürün ilişki ağı</a></li>' if h else "")] if ic)
     alt = ((f'<span>{e(v["donem"])}</span>' if v["donem"] else "")
            + (f'<span>Güncelleme: {tr_date(str(h["guncelleme"]))}</span>' if h.get("guncelleme") else ""))
@@ -5027,6 +5025,8 @@ def ag_verisi(items) -> dict:
     dugumler, baglar = [], set()
     tur_ad = {k: a for k, a, _ in AG_TURLER}
     for (t, k), h in FIS.items():
+        if h.get("kisa"):  # yalnızca kısa tanımı olan kavramlar ağa girmez (çoğu genel bir kelimedir, ağı kalabalıklaştırır)
+            continue
         dugum_ = {"id": f"{t}/{k}", "ad": ad(t, h), "tur": t, "turAd": tur_ad[t],
                   "url": fis_url(t, k), "aciklama": kisa_aciklama(t, h)}
         if t == "eser":  # eserin ayrı sayfası yok: düğüm eserin kendi adresine gider, adresi yoksa bağlantısız kalır
@@ -5035,11 +5035,13 @@ def ag_verisi(items) -> dict:
         dugumler.append(dugum_)
         for alan, hedef in ALAN_TUR.items():
             for d in liste(h.get(alan)):
-                if (hedef, d) in FIS and (hedef, d) != (t, k):
+                if (hedef, d) in FIS and (hedef, d) != (t, k) and not FIS[(hedef, d)].get("kisa"):
                     baglar.add(tuple(sorted([f"{t}/{k}", f"{hedef}/{d}"])))
     # Makale tanıtımları: etiketi bir fişin adıyla (kişilerde soyadıyla) aynı olanlara bağlanır
     adlar = {}
     for (t, k), h in FIS.items():
+        if h.get("kisa"):
+            continue
         adlar.setdefault(tr_kucuk(ad(t, h)), set()).add(f"{t}/{k}")
         if t == "kisi":
             adlar.setdefault(tr_kucuk(ad(t, h).split()[-1]), set()).add(f"{t}/{k}")
@@ -5095,7 +5097,7 @@ def ag_turkiye_akademisi() -> tuple[list, list]:
             dusunur.append((f"kisi/{k}", desen))
     # terim fişleri: adı makalenin anahtar kelimelerinde ya da başlığında (ekleriyle) geçerse bağlanır
     terimler = [(f"terim/{k}", re.compile(f"(?<![{HARF}]){re.escape(tr_kucuk(ad(t, h)))}[{HARF}]*(?![{HARF}])"))
-                for (t, k), h in FIS.items() if t == "terim"]
+                for (t, k), h in FIS.items() if t == "terim" and not h.get("kisa")]
     makaleler, dp_dugum, baglar, dolayli = {}, [], [], {}
     for m in dp_veri():
         mid = f"dp/{m['id']}"
@@ -5224,7 +5226,7 @@ def arama_verisi(hepsi: bool = False) -> list:
                 if ("baslik", m) not in FIS:
                     ekle("i", m, h["ad"], url + "#" + (slugify(m.replace("*", "")) if m in bolumler else "icindekiler"))
         for x in liste(h.get("temel_terimler")):
-            if ("terim", x) not in FIS:
+            if ("terim", x) not in FIS and ("baslik", slugify(str(x))) not in FIS:
                 ekle("k", x, h["ad"], url)
     if hepsi:
         for k, v in dusunurler().items():
@@ -5332,7 +5334,7 @@ def render_ag(items) -> str:
 
 def terim_ag_listesi(haric: str = "") -> str:
     ogeler = [f'<a href="{SITE_URL}/ag/{KLASOR["terim"]}/{k}/">{e(ad("terim", h))}</a>'
-              for (t, k), h in sorted(FIS.items(), key=lambda x: tr_anahtar(ad(x[0][0], x[1]))) if t == "terim" and k != haric]
+              for (t, k), h in sorted(FIS.items(), key=lambda x: tr_anahtar(ad(x[0][0], x[1]))) if t == "terim" and k != haric and not h.get("kisa")]
     return '<p class="ag-basliklar"><span>Kavramların ağları:</span> ' + " · ".join(ogeler) + "</p>" if ogeler else ""
 
 
@@ -6160,8 +6162,8 @@ def main() -> None:
                        "category/din-felsefe-iliskisi": "basliklar"}.items():
         yaz(eski, yonlendirme(f"{SITE_URL}/{yeni}/"))
     yaz("terimler", yonlendirme(f"{SITE_URL}/kavramlar/"))
-    for t, k in FIS:
-        if t == "terim":
+    for (t, k), h in FIS.items():
+        if t == "terim" and not h.get("kisa"):  # kısa tanımlı kavramlar yeni adresle doğdu, eski adresleri yok
             yaz(f"terimler/{k}", yonlendirme(fis_url("terim", k)))
             yaz(f"ag/terimler/{k}", yonlendirme(ag_adresi("terim", k)))
     for m in items:

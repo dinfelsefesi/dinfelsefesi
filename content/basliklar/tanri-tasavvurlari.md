@@ -46,7 +46,7 @@ icindekiler:
 - Tanrı tasavvurlarının ölçütleri:
   - Kavramsal tutarlılık
   - Mâbud oluş ve dinî hayat
-temel_terimler: [teizm, deizm, panteizm, panenteizm, Süreç teizmi]
+temel_terimler: [teizm, deizm, panteizm, panenteizm, surec-teizmi]
 temel_kisiler: [İbn Sînâ, Thomas Aquinas, Baruch Spinoza, Alfred North Whitehead, Charles Hartshorne]
 ilgili_basliklar: [tanrinin-sifatlari, tanri-alem-iliskisi, teizme-yonelik-itirazlar]
 imza: dinfelsefesi.com.tr

@@ -53,7 +53,7 @@ icindekiler:
 - Sıfatlar arasında tutarlılık:
   - Mutlak kudret ve ahlaki mükemmellik
   - Zamansızlık ve kişisel nitelikler
-temel_terimler: [Zât ve sıfat, Basitlik, İlim, Kudret, Ezelîlik]
+temel_terimler: [zat-ve-sifat, basitlik, ilim, kudret, ezelilik]
 temel_kisiler: [Eş'arî, Mâtürîdî, Boethius, Anselmus, Thomas Aquinas]
 ilgili_basliklar: [tanri-tasavvurlari, tanri-alem-iliskisi, ozgurluk]
 imza: dinfelsefesi.com.tr

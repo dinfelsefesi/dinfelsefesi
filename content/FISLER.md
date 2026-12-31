@@ -12,6 +12,8 @@ Zorunlu: `terim`, `ingilizce`, `kisa_tanim`, metin (1-3 paragraf açıklama).
 
 İsteğe bağlı: `diger_karsiliklar`, `klasik_gelenekte`, `ilgili_terimler`, `ilgili_kisiler`, `ilgili_eserler`, `basliklar`, `kaynaklar`.
 
+`kisa: true` yalnızca kısa tanımı yazılmış kavramları gösterir. Bu kavramların sayfası vardır, ama adları metinlerde kendiliğinden bağlanmaz ve ilişki ağına girmez. Açıklama metni yazılınca satır kaldırılır; adı genel bir kelimeyse (ör. Ruh, İrade) yerine `otomatik_bag: false` yazılır. Başlıkların `temel_terimler` alanında kavramın kimliği (ör. `ilahi-gizlilik`) kullanılır.
+
 `klasik_gelenekte` alanı iki parçadan oluşur: `basliklar` (klasik başlıklar, Latin harfli yazımla) ve `not` (benzerlik ve farkı açıklayan kısa metin). İçeriğinden emin olunmayan durumda alan boş bırakılır, sitede başlık görünür ama kutu boş kalır.
 
 ## Kişi (`content/kisiler/`)

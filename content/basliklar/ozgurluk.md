@@ -46,7 +46,7 @@ icindekiler:
   - Varoluşçu düşüncede özgürlük
   - Tanrı'nın varlığı ve insanın özerkliği
   - Tasavvufta hürriyet
-temel_terimler: [İrade, Kader, Kesb, Determinizm, Orta bilgi]
+temel_terimler: [irade, kader, kesb, determinizm, orta-bilgi]
 temel_kisiler: [Eş'arî, Mâtürîdî, Boethius, Luis de Molina, alvin-plantinga]
 ilgili_basliklar: [insan-tasavvurlari, tanrinin-sifatlari, kotuluk-problemi]
 imza: dinfelsefesi.com.tr

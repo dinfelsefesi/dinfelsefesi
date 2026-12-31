@@ -46,7 +46,7 @@ icindekiler:
   - Hakikat iddiası ve hoşgörü
   - Dinler arası diyalog
   - Ortak ahlak arayışı
-temel_terimler: [Dışlayıcılık, Kapsayıcılık, Çoğulculuk, Kurtuluş, Dinî anlaşmazlık]
+temel_terimler: [dislayicilik, kapsayicilik, cogulculuk, kurtulus, dini-anlasmazlik]
 temel_kisiler: [Karl Rahner, john-hick, alvin-plantinga, William P. Alston]
 ilgili_basliklar: [din-epistemolojisi, vahiy-ve-nubuvvet, dini-tecrube]
 imza: dinfelsefesi.com.tr

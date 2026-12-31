@@ -48,7 +48,7 @@ icindekiler:
   - Cehennemin ebedîliği ve evrensel kurtuluş
   - Cennette özgürlük ve ebedî mutluluk
   - Çocukların ve hayvanların durumu
-temel_terimler: [Ruh, Ölümsüzlük, Haşir, Kişisel kimlik, Düalizm]
+temel_terimler: [ruh, olumsuzluk, hasir, kisisel-kimlik, dualizm]
 temel_kisiler: [Platon, İbn Sînâ, Gazâlî, John Locke, john-hick]
 ilgili_basliklar: [insan-tasavvurlari, din-epistemolojisi, dini-cesitlilik]
 imza: dinfelsefesi.com.tr

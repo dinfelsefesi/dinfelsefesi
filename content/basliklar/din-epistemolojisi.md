@@ -46,7 +46,7 @@ icindekiler:
   - Yakîn ve dereceleri
   - İman ve şüphe
   - Şüphecilik ve dinî inanç
-temel_terimler: [İman, Delilcilik, Fideizm, Temel inanç, Yakîn]
+temel_terimler: [iman, delilcilik, fideizm, temel-inanc, yakin]
 temel_kisiler: [Gazâlî, W. K. Clifford, William James, alvin-plantinga, William P. Alston]
 ilgili_basliklar: [dini-tecrube, vahiy-ve-nubuvvet, tanrinin-varliginin-delilleri]
 imza: dinfelsefesi.com.tr

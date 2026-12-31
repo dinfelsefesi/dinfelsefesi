@@ -48,7 +48,7 @@ icindekiler:
   - Kutsal bilim anlayışı
   - Bilginin İslamîleştirilmesi
 - yapay-zeka-ve-teknoloji
-temel_terimler: [Natüralizm, Evrim, Tabiat kanunu, Hassas ayar, Bilimcilik]
+temel_terimler: [naturalizm, evrim, tabiat-kanunu, hassas-ayar, bilimcilik]
 temel_kisiler: [Galileo Galilei, Charles Darwin, Ian G. Barbour, John Polkinghorne, alvin-plantinga]
 ilgili_basliklar: [tanri-alem-iliskisi, tanrinin-varliginin-delilleri, yapay-zeka-ve-teknoloji]
 imza: dinfelsefesi.com.tr
