@@ -1,6 +1,1422 @@
 {
  "hatalar": {},
  "pencereler": {
+  "1925-01": {
+   "eslesen": 0,
+   "kayit": 0,
+   "sure_sn": 11,
+   "tarandi": "2026-12-31"
+  },
+  "1925-02": {
+   "eslesen": 0,
+   "kayit": 0,
+   "sure_sn": 1,
+   "tarandi": "2026-12-31"
+  },
+  "1925-03": {
+   "eslesen": 0,
+   "kayit": 0,
+   "sure_sn": 11,
+   "tarandi": "2026-12-31"
+  },
+  "1925-04": {
+   "eslesen": 0,
+   "kayit": 0,
+   "sure_sn": 1,
+   "tarandi": "2026-12-31"
+  },
+  "1925-05": {
+   "eslesen": 0,
+   "kayit": 0,
+   "sure_sn": 11,
+   "tarandi": "2026-12-31"
+  },
+  "1925-06": {
+   "eslesen": 0,
+   "kayit": 0,
+   "sure_sn": 1,
+   "tarandi": "2026-12-31"
+  },
+  "1925-07": {
+   "eslesen": 0,
+   "kayit": 0,
+   "sure_sn": 11,
+   "tarandi": "2026-12-31"
+  },
+  "1925-08": {
+   "eslesen": 0,
+   "kayit": 0,
+   "sure_sn": 1,
+   "tarandi": "2026-12-31"
+  },
+  "1925-09": {
+   "eslesen": 0,
+   "kayit": 0,
+   "sure_sn": 11,
+   "tarandi": "2026-12-31"
+  },
+  "1925-10": {
+   "eslesen": 0,
+   "kayit": 0,
+   "sure_sn": 1,
+   "tarandi": "2026-12-31"
+  },
+  "1925-11": {
+   "eslesen": 0,
+   "kayit": 0,
+   "sure_sn": 11,
+   "tarandi": "2026-12-31"
+  },
+  "1925-12": {
+   "eslesen": 0,
+   "kayit": 0,
+   "sure_sn": 1,
+   "tarandi": "2026-12-31"
+  },
+  "1926-01": {
+   "eslesen": 0,
+   "kayit": 0,
+   "sure_sn": 11,
+   "tarandi": "2026-12-31"
+  },
+  "1926-02": {
+   "eslesen": 0,
+   "kayit": 0,
+   "sure_sn": 1,
+   "tarandi": "2026-12-31"
+  },
+  "1926-03": {
+   "eslesen": 0,
+   "kayit": 0,
+   "sure_sn": 11,
+   "tarandi": "2026-12-31"
+  },
+  "1926-04": {
+   "eslesen": 0,
+   "kayit": 0,
+   "sure_sn": 1,
+   "tarandi": "2026-12-31"
+  },
+  "1926-05": {
+   "eslesen": 0,
+   "kayit": 0,
+   "sure_sn": 11,
+   "tarandi": "2026-12-31"
+  },
+  "1926-06": {
+   "eslesen": 0,
+   "kayit": 0,
+   "sure_sn": 1,
+   "tarandi": "2026-12-31"
+  },
+  "1926-07": {
+   "eslesen": 0,
+   "kayit": 0,
+   "sure_sn": 11,
+   "tarandi": "2026-12-31"
+  },
+  "1926-08": {
+   "eslesen": 0,
+   "kayit": 0,
+   "sure_sn": 1,
+   "tarandi": "2026-12-31"
+  },
+  "1926-09": {
+   "eslesen": 0,
+   "kayit": 0,
+   "sure_sn": 11,
+   "tarandi": "2026-12-31"
+  },
+  "1926-10": {
+   "eslesen": 0,
+   "kayit": 0,
+   "sure_sn": 1,
+   "tarandi": "2026-12-31"
+  },
+  "1926-11": {
+   "eslesen": 0,
+   "kayit": 0,
+   "sure_sn": 11,
+   "tarandi": "2026-12-31"
+  },
+  "1926-12": {
+   "eslesen": 0,
+   "kayit": 0,
+   "sure_sn": 1,
+   "tarandi": "2026-12-31"
+  },
+  "1927-01": {
+   "eslesen": 0,
+   "kayit": 0,
+   "sure_sn": 11,
+   "tarandi": "2026-12-31"
+  },
+  "1927-02": {
+   "eslesen": 0,
+   "kayit": 0,
+   "sure_sn": 1,
+   "tarandi": "2026-12-31"
+  },
+  "1927-03": {
+   "eslesen": 0,
+   "kayit": 0,
+   "sure_sn": 11,
+   "tarandi": "2026-12-31"
+  },
+  "1927-04": {
+   "eslesen": 0,
+   "kayit": 0,
+   "sure_sn": 1,
+   "tarandi": "2026-12-31"
+  },
+  "1927-05": {
+   "eslesen": 0,
+   "kayit": 0,
+   "sure_sn": 11,
+   "tarandi": "2026-12-31"
+  },
+  "1927-06": {
+   "eslesen": 0,
+   "kayit": 0,
+   "sure_sn": 1,
+   "tarandi": "2026-12-31"
+  },
+  "1927-07": {
+   "eslesen": 0,
+   "kayit": 0,
+   "sure_sn": 13,
+   "tarandi": "2026-12-31"
+  },
+  "1927-08": {
+   "eslesen": 0,
+   "kayit": 0,
+   "sure_sn": 1,
+   "tarandi": "2026-12-31"
+  },
+  "1927-09": {
+   "eslesen": 0,
+   "kayit": 0,
+   "sure_sn": 11,
+   "tarandi": "2026-12-31"
+  },
+  "1927-10": {
+   "eslesen": 0,
+   "kayit": 0,
+   "sure_sn": 1,
+   "tarandi": "2026-12-31"
+  },
+  "1927-11": {
+   "eslesen": 0,
+   "kayit": 0,
+   "sure_sn": 11,
+   "tarandi": "2026-12-31"
+  },
+  "1927-12": {
+   "eslesen": 0,
+   "kayit": 0,
+   "sure_sn": 1,
+   "tarandi": "2026-12-31"
+  },
+  "1928-01": {
+   "eslesen": 0,
+   "kayit": 0,
+   "sure_sn": 11,
+   "tarandi": "2026-12-31"
+  },
+  "1928-02": {
+   "eslesen": 0,
+   "kayit": 0,
+   "sure_sn": 1,
+   "tarandi": "2026-12-31"
+  },
+  "1928-03": {
+   "eslesen": 0,
+   "kayit": 0,
+   "sure_sn": 11,
+   "tarandi": "2026-12-31"
+  },
+  "1928-04": {
+   "eslesen": 0,
+   "kayit": 0,
+   "sure_sn": 1,
+   "tarandi": "2026-12-31"
+  },
+  "1928-05": {
+   "eslesen": 0,
+   "kayit": 0,
+   "sure_sn": 11,
+   "tarandi": "2026-12-31"
+  },
+  "1928-06": {
+   "eslesen": 0,
+   "kayit": 0,
+   "sure_sn": 1,
+   "tarandi": "2026-12-31"
+  },
+  "1928-07": {
+   "eslesen": 0,
+   "kayit": 0,
+   "sure_sn": 11,
+   "tarandi": "2026-12-31"
+  },
+  "1928-08": {
+   "eslesen": 0,
+   "kayit": 0,
+   "sure_sn": 1,
+   "tarandi": "2026-12-31"
+  },
+  "1928-09": {
+   "eslesen": 0,
+   "kayit": 0,
+   "sure_sn": 11,
+   "tarandi": "2026-12-31"
+  },
+  "1928-10": {
+   "eslesen": 0,
+   "kayit": 0,
+   "sure_sn": 1,
+   "tarandi": "2026-12-31"
+  },
+  "1928-11": {
+   "eslesen": 0,
+   "kayit": 0,
+   "sure_sn": 12,
+   "tarandi": "2026-12-31"
+  },
+  "1928-12": {
+   "eslesen": 0,
+   "kayit": 0,
+   "sure_sn": 1,
+   "tarandi": "2026-12-31"
+  },
+  "1929-01": {
+   "eslesen": 0,
+   "kayit": 0,
+   "sure_sn": 11,
+   "tarandi": "2026-12-31"
+  },
+  "1929-02": {
+   "eslesen": 0,
+   "kayit": 0,
+   "sure_sn": 1,
+   "tarandi": "2026-12-31"
+  },
+  "1929-03": {
+   "eslesen": 0,
+   "kayit": 0,
+   "sure_sn": 11,
+   "tarandi": "2026-12-31"
+  },
+  "1929-04": {
+   "eslesen": 0,
+   "kayit": 0,
+   "sure_sn": 1,
+   "tarandi": "2026-12-31"
+  },
+  "1929-05": {
+   "eslesen": 0,
+   "kayit": 0,
+   "sure_sn": 11,
+   "tarandi": "2026-12-31"
+  },
+  "1929-06": {
+   "eslesen": 0,
+   "kayit": 0,
+   "sure_sn": 1,
+   "tarandi": "2026-12-31"
+  },
+  "1929-07": {
+   "eslesen": 0,
+   "kayit": 0,
+   "sure_sn": 12,
+   "tarandi": "2026-12-31"
+  },
+  "1929-08": {
+   "eslesen": 0,
+   "kayit": 0,
+   "sure_sn": 1,
+   "tarandi": "2026-12-31"
+  },
+  "1929-09": {
+   "eslesen": 0,
+   "kayit": 0,
+   "sure_sn": 11,
+   "tarandi": "2026-12-31"
+  },
+  "1929-10": {
+   "eslesen": 0,
+   "kayit": 0,
+   "sure_sn": 1,
+   "tarandi": "2026-12-31"
+  },
+  "1929-11": {
+   "eslesen": 0,
+   "kayit": 0,
+   "sure_sn": 11,
+   "tarandi": "2026-12-31"
+  },
+  "1929-12": {
+   "eslesen": 0,
+   "kayit": 0,
+   "sure_sn": 1,
+   "tarandi": "2026-12-31"
+  },
+  "1930-01": {
+   "eslesen": 0,
+   "kayit": 0,
+   "sure_sn": 11,
+   "tarandi": "2026-12-31"
+  },
+  "1930-02": {
+   "eslesen": 0,
+   "kayit": 0,
+   "sure_sn": 1,
+   "tarandi": "2026-12-31"
+  },
+  "1930-03": {
+   "eslesen": 0,
+   "kayit": 0,
+   "sure_sn": 11,
+   "tarandi": "2026-12-31"
+  },
+  "1930-04": {
+   "eslesen": 0,
+   "kayit": 0,
+   "sure_sn": 1,
+   "tarandi": "2026-12-31"
+  },
+  "1930-05": {
+   "eslesen": 0,
+   "kayit": 0,
+   "sure_sn": 11,
+   "tarandi": "2026-12-31"
+  },
+  "1930-06": {
+   "eslesen": 0,
+   "kayit": 0,
+   "sure_sn": 1,
+   "tarandi": "2026-12-31"
+  },
+  "1930-07": {
+   "eslesen": 0,
+   "kayit": 0,
+   "sure_sn": 11,
+   "tarandi": "2026-12-31"
+  },
+  "1930-08": {
+   "eslesen": 0,
+   "kayit": 0,
+   "sure_sn": 1,
+   "tarandi": "2026-12-31"
+  },
+  "1930-09": {
+   "eslesen": 0,
+   "kayit": 0,
+   "sure_sn": 11,
+   "tarandi": "2026-12-31"
+  },
+  "1930-10": {
+   "eslesen": 0,
+   "kayit": 0,
+   "sure_sn": 1,
+   "tarandi": "2026-12-31"
+  },
+  "1930-11": {
+   "eslesen": 0,
+   "kayit": 0,
+   "sure_sn": 11,
+   "tarandi": "2026-12-31"
+  },
+  "1930-12": {
+   "eslesen": 0,
+   "kayit": 0,
+   "sure_sn": 1,
+   "tarandi": "2026-12-31"
+  },
+  "1931-01": {
+   "eslesen": 0,
+   "kayit": 0,
+   "sure_sn": 11,
+   "tarandi": "2026-12-31"
+  },
+  "1931-02": {
+   "eslesen": 0,
+   "kayit": 0,
+   "sure_sn": 1,
+   "tarandi": "2026-12-31"
+  },
+  "1931-03": {
+   "eslesen": 0,
+   "kayit": 0,
+   "sure_sn": 11,
+   "tarandi": "2026-12-31"
+  },
+  "1931-04": {
+   "eslesen": 0,
+   "kayit": 0,
+   "sure_sn": 1,
+   "tarandi": "2026-12-31"
+  },
+  "1931-05": {
+   "eslesen": 0,
+   "kayit": 0,
+   "sure_sn": 11,
+   "tarandi": "2026-12-31"
+  },
+  "1931-06": {
+   "eslesen": 0,
+   "kayit": 0,
+   "sure_sn": 1,
+   "tarandi": "2026-12-31"
+  },
+  "1931-07": {
+   "eslesen": 0,
+   "kayit": 0,
+   "sure_sn": 12,
+   "tarandi": "2026-12-31"
+  },
+  "1931-08": {
+   "eslesen": 0,
+   "kayit": 0,
+   "sure_sn": 1,
+   "tarandi": "2026-12-31"
+  },
+  "1931-09": {
+   "eslesen": 0,
+   "kayit": 0,
+   "sure_sn": 11,
+   "tarandi": "2026-12-31"
+  },
+  "1931-10": {
+   "eslesen": 0,
+   "kayit": 0,
+   "sure_sn": 1,
+   "tarandi": "2026-12-31"
+  },
+  "1931-11": {
+   "eslesen": 0,
+   "kayit": 0,
+   "sure_sn": 11,
+   "tarandi": "2026-12-31"
+  },
+  "1931-12": {
+   "eslesen": 0,
+   "kayit": 0,
+   "sure_sn": 1,
+   "tarandi": "2026-12-31"
+  },
+  "1932-01": {
+   "eslesen": 0,
+   "kayit": 0,
+   "sure_sn": 11,
+   "tarandi": "2026-12-31"
+  },
+  "1932-02": {
+   "eslesen": 0,
+   "kayit": 0,
+   "sure_sn": 1,
+   "tarandi": "2026-12-31"
+  },
+  "1932-03": {
+   "eslesen": 0,
+   "kayit": 0,
+   "sure_sn": 11,
+   "tarandi": "2026-12-31"
+  },
+  "1932-04": {
+   "eslesen": 0,
+   "kayit": 0,
+   "sure_sn": 1,
+   "tarandi": "2026-12-31"
+  },
+  "1932-05": {
+   "eslesen": 0,
+   "kayit": 0,
+   "sure_sn": 1,
+   "tarandi": "2026-12-31"
+  },
+  "1932-06": {
+   "eslesen": 0,
+   "kayit": 0,
+   "sure_sn": 11,
+   "tarandi": "2026-12-31"
+  },
+  "1932-07": {
+   "eslesen": 0,
+   "kayit": 0,
+   "sure_sn": 1,
+   "tarandi": "2026-12-31"
+  },
+  "1932-08": {
+   "eslesen": 0,
+   "kayit": 0,
+   "sure_sn": 11,
+   "tarandi": "2026-12-31"
+  },
+  "1932-09": {
+   "eslesen": 0,
+   "kayit": 0,
+   "sure_sn": 1,
+   "tarandi": "2026-12-31"
+  },
+  "1932-10": {
+   "eslesen": 0,
+   "kayit": 0,
+   "sure_sn": 11,
+   "tarandi": "2026-12-31"
+  },
+  "1932-11": {
+   "eslesen": 0,
+   "kayit": 0,
+   "sure_sn": 1,
+   "tarandi": "2026-12-31"
+  },
+  "1932-12": {
+   "eslesen": 0,
+   "kayit": 0,
+   "sure_sn": 12,
+   "tarandi": "2026-12-31"
+  },
+  "1933-01": {
+   "eslesen": 0,
+   "kayit": 0,
+   "sure_sn": 1,
+   "tarandi": "2026-12-31"
+  },
+  "1933-02": {
+   "eslesen": 0,
+   "kayit": 0,
+   "sure_sn": 11,
+   "tarandi": "2026-12-31"
+  },
+  "1933-03": {
+   "eslesen": 0,
+   "kayit": 0,
+   "sure_sn": 1,
+   "tarandi": "2026-12-31"
+  },
+  "1933-04": {
+   "eslesen": 0,
+   "kayit": 0,
+   "sure_sn": 11,
+   "tarandi": "2026-12-31"
+  },
+  "1933-05": {
+   "eslesen": 0,
+   "kayit": 0,
+   "sure_sn": 1,
+   "tarandi": "2026-12-31"
+  },
+  "1933-06": {
+   "eslesen": 0,
+   "kayit": 0,
+   "sure_sn": 12,
+   "tarandi": "2026-12-31"
+  },
+  "1933-07": {
+   "eslesen": 0,
+   "kayit": 0,
+   "sure_sn": 1,
+   "tarandi": "2026-12-31"
+  },
+  "1933-08": {
+   "eslesen": 0,
+   "kayit": 0,
+   "sure_sn": 12,
+   "tarandi": "2026-12-31"
+  },
+  "1933-09": {
+   "eslesen": 0,
+   "kayit": 0,
+   "sure_sn": 1,
+   "tarandi": "2026-12-31"
+  },
+  "1933-10": {
+   "eslesen": 0,
+   "kayit": 0,
+   "sure_sn": 11,
+   "tarandi": "2026-12-31"
+  },
+  "1933-11": {
+   "eslesen": 0,
+   "kayit": 0,
+   "sure_sn": 1,
+   "tarandi": "2026-12-31"
+  },
+  "1933-12": {
+   "eslesen": 0,
+   "kayit": 0,
+   "sure_sn": 11,
+   "tarandi": "2026-12-31"
+  },
+  "1934-01": {
+   "eslesen": 0,
+   "kayit": 0,
+   "sure_sn": 1,
+   "tarandi": "2026-12-31"
+  },
+  "1934-02": {
+   "eslesen": 0,
+   "kayit": 0,
+   "sure_sn": 11,
+   "tarandi": "2026-12-31"
+  },
+  "1934-03": {
+   "eslesen": 0,
+   "kayit": 0,
+   "sure_sn": 1,
+   "tarandi": "2026-12-31"
+  },
+  "1934-04": {
+   "eslesen": 0,
+   "kayit": 0,
+   "sure_sn": 11,
+   "tarandi": "2026-12-31"
+  },
+  "1934-05": {
+   "eslesen": 0,
+   "kayit": 0,
+   "sure_sn": 1,
+   "tarandi": "2026-12-31"
+  },
+  "1934-06": {
+   "eslesen": 0,
+   "kayit": 0,
+   "sure_sn": 11,
+   "tarandi": "2026-12-31"
+  },
+  "1934-07": {
+   "eslesen": 0,
+   "kayit": 0,
+   "sure_sn": 1,
+   "tarandi": "2026-12-31"
+  },
+  "1934-08": {
+   "eslesen": 0,
+   "kayit": 0,
+   "sure_sn": 11,
+   "tarandi": "2026-12-31"
+  },
+  "1934-09": {
+   "eslesen": 0,
+   "kayit": 0,
+   "sure_sn": 1,
+   "tarandi": "2026-12-31"
+  },
+  "1934-10": {
+   "eslesen": 0,
+   "kayit": 0,
+   "sure_sn": 11,
+   "tarandi": "2026-12-31"
+  },
+  "1934-11": {
+   "eslesen": 0,
+   "kayit": 0,
+   "sure_sn": 1,
+   "tarandi": "2026-12-31"
+  },
+  "1934-12": {
+   "eslesen": 0,
+   "kayit": 0,
+   "sure_sn": 11,
+   "tarandi": "2026-12-31"
+  },
+  "1935-01": {
+   "eslesen": 0,
+   "kayit": 0,
+   "sure_sn": 1,
+   "tarandi": "2026-12-31"
+  },
+  "1935-02": {
+   "eslesen": 0,
+   "kayit": 0,
+   "sure_sn": 11,
+   "tarandi": "2026-12-31"
+  },
+  "1935-03": {
+   "eslesen": 0,
+   "kayit": 0,
+   "sure_sn": 1,
+   "tarandi": "2026-12-31"
+  },
+  "1935-04": {
+   "eslesen": 0,
+   "kayit": 0,
+   "sure_sn": 12,
+   "tarandi": "2026-12-31"
+  },
+  "1935-05": {
+   "eslesen": 0,
+   "kayit": 0,
+   "sure_sn": 1,
+   "tarandi": "2026-12-31"
+  },
+  "1935-06": {
+   "eslesen": 0,
+   "kayit": 0,
+   "sure_sn": 11,
+   "tarandi": "2026-12-31"
+  },
+  "1935-07": {
+   "eslesen": 0,
+   "kayit": 0,
+   "sure_sn": 1,
+   "tarandi": "2026-12-31"
+  },
+  "1935-08": {
+   "eslesen": 0,
+   "kayit": 0,
+   "sure_sn": 11,
+   "tarandi": "2026-12-31"
+  },
+  "1935-09": {
+   "eslesen": 0,
+   "kayit": 0,
+   "sure_sn": 1,
+   "tarandi": "2026-12-31"
+  },
+  "1935-10": {
+   "eslesen": 0,
+   "kayit": 0,
+   "sure_sn": 12,
+   "tarandi": "2026-12-31"
+  },
+  "1935-11": {
+   "eslesen": 0,
+   "kayit": 0,
+   "sure_sn": 1,
+   "tarandi": "2026-12-31"
+  },
+  "1935-12": {
+   "eslesen": 0,
+   "kayit": 0,
+   "sure_sn": 12,
+   "tarandi": "2026-12-31"
+  },
+  "1936-01": {
+   "eslesen": 0,
+   "kayit": 0,
+   "sure_sn": 1,
+   "tarandi": "2026-12-31"
+  },
+  "1936-02": {
+   "eslesen": 0,
+   "kayit": 0,
+   "sure_sn": 12,
+   "tarandi": "2026-12-31"
+  },
+  "1936-03": {
+   "eslesen": 0,
+   "kayit": 0,
+   "sure_sn": 1,
+   "tarandi": "2026-12-31"
+  },
+  "1936-04": {
+   "eslesen": 0,
+   "kayit": 0,
+   "sure_sn": 11,
+   "tarandi": "2026-12-31"
+  },
+  "1936-05": {
+   "eslesen": 0,
+   "kayit": 0,
+   "sure_sn": 1,
+   "tarandi": "2026-12-31"
+  },
+  "1936-06": {
+   "eslesen": 0,
+   "kayit": 0,
+   "sure_sn": 12,
+   "tarandi": "2026-12-31"
+  },
+  "1936-07": {
+   "eslesen": 0,
+   "kayit": 0,
+   "sure_sn": 1,
+   "tarandi": "2026-12-31"
+  },
+  "1936-08": {
+   "eslesen": 0,
+   "kayit": 0,
+   "sure_sn": 11,
+   "tarandi": "2026-12-31"
+  },
+  "1936-09": {
+   "eslesen": 0,
+   "kayit": 0,
+   "sure_sn": 1,
+   "tarandi": "2026-12-31"
+  },
+  "1936-10": {
+   "eslesen": 0,
+   "kayit": 0,
+   "sure_sn": 12,
+   "tarandi": "2026-12-31"
+  },
+  "1936-11": {
+   "eslesen": 0,
+   "kayit": 0,
+   "sure_sn": 1,
+   "tarandi": "2026-12-31"
+  },
+  "1936-12": {
+   "eslesen": 0,
+   "kayit": 0,
+   "sure_sn": 11,
+   "tarandi": "2026-12-31"
+  },
+  "1937-01": {
+   "eslesen": 0,
+   "kayit": 17,
+   "sure_sn": 1,
+   "tarandi": "2026-12-31"
+  },
+  "1937-02": {
+   "eslesen": 0,
+   "kayit": 0,
+   "sure_sn": 11,
+   "tarandi": "2026-12-31"
+  },
+  "1937-03": {
+   "eslesen": 0,
+   "kayit": 0,
+   "sure_sn": 1,
+   "tarandi": "2026-12-31"
+  },
+  "1937-04": {
+   "eslesen": 0,
+   "kayit": 17,
+   "sure_sn": 12,
+   "tarandi": "2026-12-31"
+  },
+  "1937-05": {
+   "eslesen": 0,
+   "kayit": 0,
+   "sure_sn": 1,
+   "tarandi": "2026-12-31"
+  },
+  "1937-06": {
+   "eslesen": 0,
+   "kayit": 0,
+   "sure_sn": 11,
+   "tarandi": "2026-12-31"
+  },
+  "1937-07": {
+   "eslesen": 0,
+   "kayit": 10,
+   "sure_sn": 1,
+   "tarandi": "2026-12-31"
+  },
+  "1937-08": {
+   "eslesen": 0,
+   "kayit": 0,
+   "sure_sn": 12,
+   "tarandi": "2026-12-31"
+  },
+  "1937-09": {
+   "eslesen": 0,
+   "kayit": 0,
+   "sure_sn": 1,
+   "tarandi": "2026-12-31"
+  },
+  "1937-10": {
+   "eslesen": 0,
+   "kayit": 0,
+   "sure_sn": 11,
+   "tarandi": "2026-12-31"
+  },
+  "1937-11": {
+   "eslesen": 0,
+   "kayit": 0,
+   "sure_sn": 1,
+   "tarandi": "2026-12-31"
+  },
+  "1937-12": {
+   "eslesen": 0,
+   "kayit": 0,
+   "sure_sn": 11,
+   "tarandi": "2026-12-31"
+  },
+  "1938-01": {
+   "eslesen": 0,
+   "kayit": 16,
+   "sure_sn": 1,
+   "tarandi": "2026-12-31"
+  },
+  "1938-02": {
+   "eslesen": 0,
+   "kayit": 0,
+   "sure_sn": 11,
+   "tarandi": "2026-12-31"
+  },
+  "1938-03": {
+   "eslesen": 0,
+   "kayit": 0,
+   "sure_sn": 1,
+   "tarandi": "2026-12-31"
+  },
+  "1938-04": {
+   "eslesen": 0,
+   "kayit": 0,
+   "sure_sn": 11,
+   "tarandi": "2026-12-31"
+  },
+  "1938-05": {
+   "eslesen": 0,
+   "kayit": 0,
+   "sure_sn": 1,
+   "tarandi": "2026-12-31"
+  },
+  "1938-06": {
+   "eslesen": 0,
+   "kayit": 0,
+   "sure_sn": 11,
+   "tarandi": "2026-12-31"
+  },
+  "1938-07": {
+   "eslesen": 0,
+   "kayit": 12,
+   "sure_sn": 1,
+   "tarandi": "2026-12-31"
+  },
+  "1938-08": {
+   "eslesen": 0,
+   "kayit": 0,
+   "sure_sn": 11,
+   "tarandi": "2026-12-31"
+  },
+  "1938-09": {
+   "eslesen": 0,
+   "kayit": 0,
+   "sure_sn": 1,
+   "tarandi": "2026-12-31"
+  },
+  "1938-10": {
+   "eslesen": 0,
+   "kayit": 0,
+   "sure_sn": 12,
+   "tarandi": "2026-12-31"
+  },
+  "1938-11": {
+   "eslesen": 0,
+   "kayit": 0,
+   "sure_sn": 1,
+   "tarandi": "2026-12-31"
+  },
+  "1938-12": {
+   "eslesen": 0,
+   "kayit": 21,
+   "sure_sn": 12,
+   "tarandi": "2026-12-31"
+  },
+  "1939-01": {
+   "eslesen": 0,
+   "kayit": 15,
+   "sure_sn": 1,
+   "tarandi": "2026-12-31"
+  },
+  "1939-02": {
+   "eslesen": 0,
+   "kayit": 0,
+   "sure_sn": 1,
+   "tarandi": "2026-12-31"
+  },
+  "1939-03": {
+   "eslesen": 0,
+   "kayit": 0,
+   "sure_sn": 11,
+   "tarandi": "2026-12-31"
+  },
+  "1939-04": {
+   "eslesen": 0,
+   "kayit": 28,
+   "sure_sn": 1,
+   "tarandi": "2026-12-31"
+  },
+  "1939-05": {
+   "eslesen": 0,
+   "kayit": 0,
+   "sure_sn": 11,
+   "tarandi": "2026-12-31"
+  },
+  "1939-06": {
+   "eslesen": 0,
+   "kayit": 0,
+   "sure_sn": 1,
+   "tarandi": "2026-12-31"
+  },
+  "1939-07": {
+   "eslesen": 0,
+   "kayit": 0,
+   "sure_sn": 11,
+   "tarandi": "2026-12-31"
+  },
+  "1939-08": {
+   "eslesen": 0,
+   "kayit": 0,
+   "sure_sn": 1,
+   "tarandi": "2026-12-31"
+  },
+  "1939-09": {
+   "eslesen": 0,
+   "kayit": 0,
+   "sure_sn": 11,
+   "tarandi": "2026-12-31"
+  },
+  "1939-10": {
+   "eslesen": 0,
+   "kayit": 6,
+   "sure_sn": 1,
+   "tarandi": "2026-12-31"
+  },
+  "1939-11": {
+   "eslesen": 0,
+   "kayit": 0,
+   "sure_sn": 12,
+   "tarandi": "2026-12-31"
+  },
+  "1939-12": {
+   "eslesen": 0,
+   "kayit": 0,
+   "sure_sn": 1,
+   "tarandi": "2026-12-31"
+  },
+  "1940-01": {
+   "eslesen": 0,
+   "kayit": 7,
+   "sure_sn": 11,
+   "tarandi": "2026-12-31"
+  },
+  "1940-02": {
+   "eslesen": 0,
+   "kayit": 0,
+   "sure_sn": 1,
+   "tarandi": "2026-12-31"
+  },
+  "1940-03": {
+   "eslesen": 0,
+   "kayit": 0,
+   "sure_sn": 11,
+   "tarandi": "2026-12-31"
+  },
+  "1940-04": {
+   "eslesen": 0,
+   "kayit": 0,
+   "sure_sn": 1,
+   "tarandi": "2026-12-31"
+  },
+  "1940-05": {
+   "eslesen": 0,
+   "kayit": 0,
+   "sure_sn": 11,
+   "tarandi": "2026-12-31"
+  },
+  "1940-06": {
+   "eslesen": 0,
+   "kayit": 0,
+   "sure_sn": 1,
+   "tarandi": "2026-12-31"
+  },
+  "1940-07": {
+   "eslesen": 0,
+   "kayit": 11,
+   "sure_sn": 11,
+   "tarandi": "2026-12-31"
+  },
+  "1940-08": {
+   "eslesen": 0,
+   "kayit": 0,
+   "sure_sn": 1,
+   "tarandi": "2026-12-31"
+  },
+  "1940-09": {
+   "eslesen": 0,
+   "kayit": 0,
+   "sure_sn": 11,
+   "tarandi": "2026-12-31"
+  },
+  "1940-10": {
+   "eslesen": 0,
+   "kayit": 7,
+   "sure_sn": 1,
+   "tarandi": "2026-12-31"
+  },
+  "1940-11": {
+   "eslesen": 0,
+   "kayit": 0,
+   "sure_sn": 11,
+   "tarandi": "2026-12-31"
+  },
+  "1940-12": {
+   "eslesen": 0,
+   "kayit": 0,
+   "sure_sn": 1,
+   "tarandi": "2026-12-31"
+  },
+  "1941-01": {
+   "eslesen": 0,
+   "kayit": 11,
+   "sure_sn": 12,
+   "tarandi": "2026-12-31"
+  },
+  "1941-02": {
+   "eslesen": 0,
+   "kayit": 0,
+   "sure_sn": 1,
+   "tarandi": "2026-12-31"
+  },
+  "1941-03": {
+   "eslesen": 0,
+   "kayit": 0,
+   "sure_sn": 11,
+   "tarandi": "2026-12-31"
+  },
+  "1941-04": {
+   "eslesen": 0,
+   "kayit": 0,
+   "sure_sn": 1,
+   "tarandi": "2026-12-31"
+  },
+  "1941-05": {
+   "eslesen": 0,
+   "kayit": 0,
+   "sure_sn": 11,
+   "tarandi": "2026-12-31"
+  },
+  "1941-06": {
+   "eslesen": 0,
+   "kayit": 0,
+   "sure_sn": 1,
+   "tarandi": "2026-12-31"
+  },
+  "1941-07": {
+   "eslesen": 0,
+   "kayit": 11,
+   "sure_sn": 12,
+   "tarandi": "2026-12-31"
+  },
+  "1941-08": {
+   "eslesen": 0,
+   "kayit": 0,
+   "sure_sn": 1,
+   "tarandi": "2026-12-31"
+  },
+  "1941-09": {
+   "eslesen": 0,
+   "kayit": 0,
+   "sure_sn": 11,
+   "tarandi": "2026-12-31"
+  },
+  "1941-10": {
+   "eslesen": 0,
+   "kayit": 12,
+   "sure_sn": 1,
+   "tarandi": "2026-12-31"
+  },
+  "1941-11": {
+   "eslesen": 0,
+   "kayit": 0,
+   "sure_sn": 11,
+   "tarandi": "2026-12-31"
+  },
+  "1941-12": {
+   "eslesen": 0,
+   "kayit": 0,
+   "sure_sn": 1,
+   "tarandi": "2026-12-31"
+  },
+  "1942-01": {
+   "eslesen": 0,
+   "kayit": 7,
+   "sure_sn": 11,
+   "tarandi": "2026-12-31"
+  },
+  "1942-02": {
+   "eslesen": 0,
+   "kayit": 0,
+   "sure_sn": 1,
+   "tarandi": "2026-12-31"
+  },
+  "1942-03": {
+   "eslesen": 0,
+   "kayit": 0,
+   "sure_sn": 11,
+   "tarandi": "2026-12-31"
+  },
+  "1942-04": {
+   "eslesen": 0,
+   "kayit": 0,
+   "sure_sn": 1,
+   "tarandi": "2026-12-31"
+  },
+  "1942-05": {
+   "eslesen": 0,
+   "kayit": 0,
+   "sure_sn": 11,
+   "tarandi": "2026-12-31"
+  },
+  "1942-06": {
+   "eslesen": 0,
+   "kayit": 39,
+   "sure_sn": 1,
+   "tarandi": "2026-12-31"
+  },
+  "1942-07": {
+   "eslesen": 0,
+   "kayit": 0,
+   "sure_sn": 12,
+   "tarandi": "2026-12-31"
+  },
+  "1942-08": {
+   "eslesen": 0,
+   "kayit": 0,
+   "sure_sn": 1,
+   "tarandi": "2026-12-31"
+  },
+  "1942-09": {
+   "eslesen": 0,
+   "kayit": 0,
+   "sure_sn": 11,
+   "tarandi": "2026-12-31"
+  },
+  "1942-10": {
+   "eslesen": 0,
+   "kayit": 8,
+   "sure_sn": 1,
+   "tarandi": "2026-12-31"
+  },
+  "1942-11": {
+   "eslesen": 0,
+   "kayit": 0,
+   "sure_sn": 11,
+   "tarandi": "2026-12-31"
+  },
+  "1942-12": {
+   "eslesen": 0,
+   "kayit": 0,
+   "sure_sn": 1,
+   "tarandi": "2026-12-31"
+  },
+  "1943-01": {
+   "eslesen": 0,
+   "kayit": 11,
+   "sure_sn": 12,
+   "tarandi": "2026-12-31"
+  },
+  "1943-02": {
+   "eslesen": 0,
+   "kayit": 0,
+   "sure_sn": 1,
+   "tarandi": "2026-12-31"
+  },
+  "1943-03": {
+   "eslesen": 0,
+   "kayit": 3,
+   "sure_sn": 11,
+   "tarandi": "2026-12-31"
+  },
+  "1943-04": {
+   "eslesen": 0,
+   "kayit": 7,
+   "sure_sn": 1,
+   "tarandi": "2026-12-31"
+  },
+  "1943-05": {
+   "eslesen": 0,
+   "kayit": 0,
+   "sure_sn": 12,
+   "tarandi": "2026-12-31"
+  },
+  "1943-06": {
+   "eslesen": 0,
+   "kayit": 1,
+   "sure_sn": 1,
+   "tarandi": "2026-12-31"
+  },
+  "1943-07": {
+   "eslesen": 0,
+   "kayit": 9,
+   "sure_sn": 12,
+   "tarandi": "2026-12-31"
+  },
+  "1943-08": {
+   "eslesen": 0,
+   "kayit": 0,
+   "sure_sn": 1,
+   "tarandi": "2026-12-31"
+  },
+  "1943-09": {
+   "eslesen": 0,
+   "kayit": 0,
+   "sure_sn": 1,
+   "tarandi": "2026-12-31"
+  },
+  "1943-10": {
+   "eslesen": 0,
+   "kayit": 6,
+   "sure_sn": 12,
+   "tarandi": "2026-12-31"
+  },
+  "1943-11": {
+   "eslesen": 0,
+   "kayit": 0,
+   "sure_sn": 1,
+   "tarandi": "2026-12-31"
+  },
+  "1943-12": {
+   "eslesen": 0,
+   "kayit": 0,
+   "sure_sn": 11,
+   "tarandi": "2026-12-31"
+  },
+  "1944-01": {
+   "eslesen": 0,
+   "kayit": 16,
+   "sure_sn": 1,
+   "tarandi": "2026-12-31"
+  },
+  "1944-02": {
+   "eslesen": 0,
+   "kayit": 0,
+   "sure_sn": 11,
+   "tarandi": "2026-12-31"
+  },
+  "1944-03": {
+   "eslesen": 0,
+   "kayit": 0,
+   "sure_sn": 1,
+   "tarandi": "2026-12-31"
+  },
+  "1944-04": {
+   "eslesen": 0,
+   "kayit": 7,
+   "sure_sn": 1,
+   "tarandi": "2026-12-31"
+  },
+  "1944-05": {
+   "eslesen": 0,
+   "kayit": 0,
+   "sure_sn": 1,
+   "tarandi": "2026-12-31"
+  },
+  "1944-06": {
+   "eslesen": 0,
+   "kayit": 0,
+   "sure_sn": 1,
+   "tarandi": "2026-12-31"
+  },
+  "1944-07": {
+   "eslesen": 0,
+   "kayit": 9,
+   "sure_sn": 1,
+   "tarandi": "2026-12-31"
+  },
+  "1944-08": {
+   "eslesen": 0,
+   "kayit": 0,
+   "sure_sn": 1,
+   "tarandi": "2026-12-31"
+  },
   "1944-09": {
    "eslesen": 0,
    "kayit": 0,
@@ -5924,9 +7340,9 @@
    "tarandi": "2026-12-31"
   },
   "2026-12": {
-   "eslesen": 14,
-   "kayit": 11979,
-   "sure_sn": 698,
+   "eslesen": 0,
+   "kayit": 11983,
+   "sure_sn": 718,
    "tarandi": "2026-12-31"
   }
  },
@@ -6104,6 +7520,950 @@
   "Şeyma Yazıcı Elsebahy"
  ],
  "yazar_pencereler": {
+  "1925-01": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "1925-02": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "1925-03": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "1925-04": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "1925-05": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "1925-06": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "1925-07": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "1925-08": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "1925-09": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "1925-10": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "1925-11": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "1925-12": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "1926-01": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "1926-02": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "1926-03": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "1926-04": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "1926-05": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "1926-06": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "1926-07": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "1926-08": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "1926-09": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "1926-10": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "1926-11": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "1926-12": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "1927-01": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "1927-02": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "1927-03": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "1927-04": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "1927-05": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "1927-06": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "1927-07": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "1927-08": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "1927-09": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "1927-10": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "1927-11": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "1927-12": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "1928-01": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "1928-02": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "1928-03": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "1928-04": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "1928-05": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "1928-06": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "1928-07": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "1928-08": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "1928-09": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "1928-10": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "1928-11": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "1928-12": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "1929-01": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "1929-02": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "1929-03": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "1929-04": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "1929-05": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "1929-06": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "1929-07": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "1929-08": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "1929-09": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "1929-10": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "1929-11": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "1929-12": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "1930-01": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "1930-02": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "1930-03": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "1930-04": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "1930-05": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "1930-06": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "1930-07": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "1930-08": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "1930-09": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "1930-10": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "1930-11": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "1930-12": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "1931-01": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "1931-02": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "1931-03": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "1931-04": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "1931-05": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "1931-06": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "1931-07": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "1931-08": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "1931-09": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "1931-10": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "1931-11": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "1931-12": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "1932-01": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "1932-02": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "1932-03": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "1932-04": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "1932-05": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "1932-06": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "1932-07": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "1932-08": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "1932-09": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "1932-10": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "1932-11": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "1932-12": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "1933-01": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "1933-02": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "1933-03": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "1933-04": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "1933-05": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "1933-06": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "1933-07": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "1933-08": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "1933-09": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "1933-10": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "1933-11": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "1933-12": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "1934-01": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "1934-02": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "1934-03": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "1934-04": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "1934-05": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "1934-06": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "1934-07": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "1934-08": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "1934-09": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "1934-10": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "1934-11": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "1934-12": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "1935-01": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "1935-02": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "1935-03": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "1935-04": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "1935-05": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "1935-06": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "1935-07": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "1935-08": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "1935-09": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "1935-10": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "1935-11": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "1935-12": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "1936-01": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "1936-02": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "1936-03": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "1936-04": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "1936-05": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "1936-06": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "1936-07": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "1936-08": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "1936-09": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "1936-10": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "1936-11": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "1936-12": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "1937-01": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "1937-02": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "1937-03": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "1937-04": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "1937-05": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "1937-06": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "1937-07": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "1937-08": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "1937-09": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "1937-10": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "1937-11": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "1937-12": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "1938-01": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "1938-02": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "1938-03": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "1938-04": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "1938-05": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "1938-06": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "1938-07": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "1938-08": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "1938-09": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "1938-10": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "1938-11": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "1938-12": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "1939-01": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "1939-02": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "1939-03": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "1939-04": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "1939-05": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "1939-06": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "1939-07": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "1939-08": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "1939-09": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "1939-10": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "1939-11": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "1939-12": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "1940-01": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "1940-02": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "1940-03": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "1940-04": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "1940-05": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "1940-06": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "1940-07": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "1940-08": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "1940-09": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "1940-10": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "1940-11": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "1940-12": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "1941-01": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "1941-02": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "1941-03": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "1941-04": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "1941-05": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "1941-06": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "1941-07": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "1941-08": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "1941-09": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "1941-10": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "1941-11": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "1941-12": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "1942-01": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "1942-02": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "1942-03": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "1942-04": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "1942-05": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "1942-06": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "1942-07": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "1942-08": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "1942-09": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "1942-10": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "1942-11": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "1942-12": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "1943-01": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "1943-02": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "1943-03": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "1943-04": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "1943-05": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "1943-06": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "1943-07": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "1943-08": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "1943-09": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "1943-10": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "1943-11": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "1943-12": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "1944-01": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "1944-02": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "1944-03": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "1944-04": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "1944-05": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "1944-06": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "1944-07": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
+  "1944-08": {
+   "eslesen": 0,
+   "tarandi": "2026-12-31"
+  },
   "1944-09": {
    "eslesen": 0,
    "tarandi": "2026-12-31"
@@ -9045,7 +11405,7 @@
    "tarandi": "2026-12-31"
   },
   "2026-12": {
-   "eslesen": 12,
+   "eslesen": 0,
    "tarandi": "2026-12-31"
   }
  }
