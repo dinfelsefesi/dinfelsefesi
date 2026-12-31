@@ -1379,7 +1379,12 @@ ul.ds-dizin span{flex:none;font-size:.9em;font-style:italic;color:var(--ink-soft
 .by-ak .yayin-liste .eser-bilgi{font-size:.84375rem;line-height:1.45}
 .by-ak aside.yan .kb-kap,.by-ak aside.yan .kt-cizim-kap,.by-ak aside.yan .ag-kap{border:0;background:none;padding:0;margin:.2rem 0 1rem}
 @media (max-width:760px){.by-ak{grid-template-columns:minmax(0,1fr)}.by ul.d-liste>li{grid-template-columns:minmax(0,1fr)}.by-genis .by-kagit{padding-inline:1rem}
-  .by .d-sahip,.by .d-bilgi,.by details.d-makaleler,.by-ak .yayin-liste .eser-bilgi{font-size:.875rem}.by .d-bilgi{grid-template-columns:minmax(0,1fr)}}
+  .by .d-sahip,.by .d-bilgi,.by details.d-makaleler,.by-ak .yayin-liste .eser-bilgi{font-size:.875rem}.by .d-bilgi{grid-template-columns:minmax(0,1fr)}
+  /* telefonda sıra sayısı Kişiler listesindeki gibi adın hemen önündedir, satırlar soldan başlar */
+  .by ul.eser-numarali li,.by-ak .yayin-liste li{padding-left:0}
+  .by ul.eser-numarali li::before,.by-ak .yayin-liste li::before{position:static;margin-right:.45rem}
+  .by ul.tez-liste li::before{content:none}
+  .by ul.tez-liste .tez-ad::before{content:counter(es) ".";font-family:var(--sans);font-size:.75rem;color:var(--gold);margin-right:.45rem}}
 @media print{.by{display:block;font-size:11pt}.by-kagit{border:0;padding:0}}
 """
 
@@ -2486,7 +2491,8 @@ def eser_ogeleri() -> list:
         konu_bag_ = ", ".join(f'<a class="konu-bag" href="{SITE_URL}/eserler/?konu={b_}" data-konu="{b_}">{e(FIS[("baslik", b_)]["ad"])}</a>'
                               for b_ in sorted(konu, key=lambda x: FIS[("baslik", x)].get("sira", 99))
                               if ("baslik", b_) in FIS and not FIS[("baslik", b_)].get("ust_baslik"))
-        kunye_f = ", ".join(x for x in (e(h.get("yayin") or ""), e(h.get("yil"))) if x)
+        yayin_, yil_ = str(h.get("yayin") or ""), str(h.get("yil") or "")
+        kunye_f = ", ".join(e(x) for x in (yayin_, "" if yil_ in yayin_ else yil_) if x)  # yıl yayın bilgisinde geçiyorsa yinelenmez
         html_f = (eser_adi(eser_baglantisi(h), h["baslik"])
                   + (f' <span class="m-tur">{tur_ad_}</span>' if tur_ad_ else "")
                   + f'<span class="eser-bilgi">{yazar_html + " · " if yazar_html else ""}{kunye_f}'
