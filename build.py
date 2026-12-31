@@ -1267,6 +1267,17 @@ main:has(.by){padding-block:1.6rem 3rem}
 .by .bk-ic li{padding:.08rem 0}
 .by .bk-ic ol ol{font-size:.96em;margin-bottom:.2rem}
 .by ul.bk-oku{font-size:inherit}.by .bk-oku li{padding:.3rem 0}
+.by .yol{font-size:.875rem;margin:0 0 .35rem}
+.by-tanim{margin:0 0 .75rem;font-weight:600}
+/* terimler dizini: tek sütunlu kâğıt */
+.by-tek{grid-template-columns:minmax(0,1fr)}
+.by-tek .acik-not{margin:0;font-style:normal}
+.by .liste{border-top:0}
+.by .liste li{padding:.55rem 0}.by .liste li:last-child{border-bottom:0}
+.by .liste .ad a{font-size:1.1rem}
+.by .liste .alt-ad{font-size:.875rem}
+.by .liste .aciklama{font-size:inherit;color:inherit}
+.by .harf{font-size:1.2rem;margin:1rem 0 0}
 .by aside.yan{position:static;background:var(--card);border:1px solid var(--rule);padding:1rem 1.1rem;font-size:.84375rem;line-height:1.4}
 .by aside.yan h2{font-size:1.05rem;margin:0 0 .25rem}
 .by aside.yan ul{gap:.22rem;margin-bottom:.95rem}.by aside.yan ul:last-child{margin-bottom:0}
@@ -1972,25 +1983,55 @@ def kunye_html(h) -> str:
     return f"{yazarlar}, <em>{e(h['baslik'])}</em>. {e(h['yayin'])}.{d}"
 
 
+def render_terim(k) -> str:
+    """Terim sayfası, başlık sayfasıyla aynı düzendedir (31 Aralık 2026): metin beyaz kâğıtta, bağlantılar yan kutuda.
+    Fişin kendi bağlantıları ile ona başka fişlerden gelenler tek listede birleşir, aynı ad iki kez görünmez."""
+    h = FIS[("terim", k)]
+    gelen = sorted(GERI.get(("terim", k), set()), key=lambda x: tr_anahtar(ad(x[0], FIS[x])))
+
+    def birlesik(tur, *alanlar) -> list:
+        kendi = [x for a in alanlar for x in liste(h.get(a))]
+        return [x for x in dict.fromkeys([*kendi, *(y for t, y in gelen if t == tur)]) if (tur, x) != ("terim", k)]
+
+    def yan_bolum(baslik_, tur, *alanlar) -> str:
+        oge = "".join(f"<li>{bag(tur, x)}</li>" for x in birlesik(tur, *alanlar))
+        return f"<h2>{baslik_}</h2><ul>{oge}</ul>" if oge else ""
+
+    yan = "".join([
+        yan_bolum("İlgili başlıklar", "baslik", "basliklar"),
+        yan_bolum("İlgili terimler", "terim", "ilgili_terimler"),
+        yan_bolum("İlgili düşünürler", "kisi", "ilgili_kisiler"),
+        f'<h2>Araştırmalar</h2><ul><li><a href="{ag_adresi("terim", k)}">Bu terimin ilişki ağı</a></li></ul>'])
+    kg = h.get("klasik_gelenekte") or {}
+    kb = ", ".join(e(x) for x in liste(kg.get("basliklar")))
+    klasik = (f"<p><em>{kb}</em></p>" if kb else "") + (f"<p>{satir_ici(kg['not'])}</p>" if kg.get("not") else "")
+    diger = ", ".join(e(x) for x in liste(h.get("diger_karsiliklar")))
+    oku = "".join(f'<li>{eser_satiri(x) if ("eser", x) in FIS else bag("eser", x)}</li>'
+                  for x in birlesik("eser", "kaynaklar", "ilgili_eserler"))
+    alt = (f'<span lang="en">{e(h["ingilizce"])}</span>'
+           + (f'<span>Güncelleme: {tr_date(str(h["guncelleme"]))}</span>' if h.get("guncelleme") else ""))
+    body = f"""
+<div class="by">
+  <article class="by-kagit">
+    <p class="yol"><a href="{SITE_URL}/terimler/">Terimler</a></p>
+    <h1>{e(h['terim'])}{taslak_etiketi(h)}</h1>
+    <p class="by-alt">{alt}</p>
+    <p class="by-tanim">{satir_ici(h['kisa_tanim'])}</p>
+    <div class="metin">{govde(h['_govde'], ("terim", k))}{f'<p>Diğer karşılıkları: {diger}.</p>' if diger else ''}{f'<h2>Klasik gelenekte</h2>{klasik}' if klasik else ''}{f'<h2>Kaynaklar ve okuma önerileri</h2><ul class="bk-oku">{oku}</ul>' if oku else ''}</div>
+  </article>
+  <aside class="yan">{yan}</aside>
+</div>"""
+    gorsel = paylasim_gorseli(f"terim-{k}", TUR_AD["terim"], ad("terim", h), str(h.get("ingilizce") or ""))
+    return page(f"{ad('terim', h)} · {SITE_NAME}", body, "terimler", desc=h["kisa_tanim"], canonical=fis_url("terim", k),
+                gorsel=gorsel, og_tur="article", jsonld=fis_ld("terim", k, h, h["kisa_tanim"]))
+
+
 def render_fis(tur, k) -> str:
+    if tur == "terim":
+        return render_terim(k)
     h = FIS[(tur, k)]
     basliklar = satir("Başlık", bag_listesi("basliklar", h))
-    if tur == "terim":
-        bas = f"<h1>{e(h['terim'])}{taslak_etiketi(h)}</h1><p class='alt-ad'>{e(h['ingilizce'])}</p>"
-        kg = h.get("klasik_gelenekte") or {}
-        kb = ", ".join(e(x) for x in liste(kg.get("basliklar")))
-        notu = kg.get("not") or ""
-        kg_html = (f"<aside class='klasik{'' if (kb or notu) else ' bos'}'><p class='ust-etiket'>Klasik gelenekte</p>"
-                   + (f"<p class='bas'>{kb}</p>" if kb else "") + (f"<p>{satir_ici(notu)}</p>" if notu else "") + "</aside>")
-        dl = "".join([
-            satir("Diğer karşılıklar", ", ".join(e(x) for x in liste(h.get("diger_karsiliklar")))),
-            satir("İlgili terimler", bag_listesi("ilgili_terimler", h)),
-            satir("İlgili kişiler", bag_listesi("ilgili_kisiler", h)),
-            satir("İlgili eserler", bag_listesi("ilgili_eserler", h)),
-            satir("Kaynaklar", bag_listesi("kaynaklar", h)), basliklar])
-        ic = f"<p class='kisa'>{satir_ici(h['kisa_tanim'])}</p><div class='metin'>{govde(h['_govde'], (tur, k))}</div>{kg_html}"
-        desc = h["kisa_tanim"]
-    elif tur == "kisi":
+    if tur == "kisi":
         kurum = f" · {e(h['kurum'])}" if h.get("kurum") else ""
         bas = f"<h1>{e(h['ad'])}{taslak_etiketi(h)}</h1><p class='alt-ad'>{e(h['donem'])}{kurum}</p>"
         dl = "".join([
@@ -2042,7 +2083,7 @@ def render_dizin(tur) -> str:
         adi = ad(tur, h)
         if tur == "terim":
             harf = adi[:1].upper().replace("i", "İ")
-            if harf != son_harf:
+            if len(kimlikler) >= 25 and harf != son_harf:  # kısa dizinde harf başlıkları sayfayı boş yere uzatır
                 satirlar.append(f'</ul><p class="harf">{e(harf)}</p><ul class="liste">')
                 son_harf = harf
             satirlar.append(f'<li><span class="ad">{bag(tur, k)}<span class="alt-ad">{e(h["ingilizce"])}</span></span>'
@@ -2060,6 +2101,10 @@ def render_dizin(tur) -> str:
         icerik = '<p class="giris">Henüz fiş eklenmedi.</p>'
     say = "" if tur == "kisi" else f' <span class="say">{len(kimlikler)} fiş</span>'
     body = f'<h1>{basliklar[0]}</h1><details class="acik-not"><summary>Açıklamayı oku</summary><p class="aciklama-kisa">{basliklar[1]}{say}{" " + KISI_ACIKLAMA if tur == "kisi" else ""}</p></details>{icerik}'
+    if tur == "terim":
+        body = (f'<div class="by by-tek"><article class="by-kagit"><h1>{basliklar[0]}</h1><div class="by-alt"><details class="acik-not">'
+                f'<summary>Açıklamayı oku</summary><p class="aciklama-kisa">{basliklar[1]}</p></details>'
+                f'<span>{len(kimlikler)} terim</span></div>{icerik}</article></div>')
     if tur == "kisi":
         return page("Türkiye'de Din Felsefesi Akademisyenleri", body, KLASOR[tur], canonical=f"{SITE_URL}/{KLASOR[tur]}/",
                     desc=f"Türkiye'deki üniversitelerde din felsefesi alanında çalışan {KISI_SAYI} akademisyenin listesi. Unvan, üniversite, fakülte, yayınlar ve çalışma konuları.")
