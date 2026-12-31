@@ -778,7 +778,7 @@ ul.bk-oku{list-style:none;margin:0 0 1rem;padding:0;font-size:.98rem}
   .yayin-panel.boylu{display:flex;flex-direction:column}
   .yayin-panel.boylu>*:not(.yayin-liste){flex:none}
   .yayin-panel.boylu details.yp-acik[open]{max-height:38vh;overflow-y:auto}
-  .yayin-panel.boylu .yayin-liste{flex:1 1 auto;min-height:0;overflow-y:auto;overscroll-behavior:contain;scrollbar-width:thin;
+  .yayin-panel.boylu .yayin-liste{flex:1 1 auto;min-height:0;overflow-y:auto;scrollbar-width:thin;
     scrollbar-color:color-mix(in srgb,var(--gold-logo) 60%,transparent) transparent;padding-right:.4rem;border-top:1px solid var(--rule)}
 }
 .yayin-liste li{counter-increment:yayin;position:relative;padding:.6rem 0 .6rem 2.1rem;border-top:1px solid var(--rule)}
@@ -1475,7 +1475,7 @@ def page(title: str, body: str, aktif: str = "", desc: str = SITE_TAGLINE, canon
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,500;0,7..72,600;1,7..72,400&family=Source+Sans+3:wght@400;600&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
 <style>{CSS}</style>
-{SAYAC}
+<script src="{SITE_URL}/static/js/kaydir.js?v={surum('static/js/kaydir.js')}" defer></script>{SAYAC}
 </head>
 <body>
 <header class="site"><div class="wrap">
@@ -1576,6 +1576,12 @@ def bugun() -> str:
     from datetime import timedelta
     from zoneinfo import ZoneInfo
     return os.environ.get("BUGUN") or (datetime.now(ZoneInfo("Europe/Istanbul")) + timedelta(hours=6)).date().isoformat()
+
+
+def gercek_gun() -> str:
+    """İstanbul saatiyle takvim günü (bugun() akşam altıda ertesi güne geçer)."""
+    from zoneinfo import ZoneInfo
+    return os.environ.get("BUGUN") or datetime.now(ZoneInfo("Europe/Istanbul")).date().isoformat()
 
 
 def gunleri_ata(items) -> list:
@@ -5826,17 +5832,20 @@ echo json_encode(['sayilar' => $cikti]);
 
 
 def tebrikler() -> list:
-    """Akademide son unvan değişiklikleri. İki kaynaktan gelir: (1) unvan_gecmisi.json'da son 90 günde fark edilen
+    """Akademide son unvan değişiklikleri. İki kaynaktan gelir: (1) unvan_gecmisi.json'da bu yıl fark edilen
     yükselmeler (scripts/unvan_izle.py), (2) AVESİS 'Deneyim' kutusunda güncel unvanının başlangıç yılı bu yıl olanlar."""
-    from datetime import date, timedelta
-    bugun_ = date.fromisoformat(bugun())
+    # Yıl gerçek takvimden alınır (bugun() akşam 18.00'de ertesi güne geçer). Yılın ilk üç ayında geçen yılın tebrikleri de
+    # kalır; kutu yılbaşında boşalmaz.
+    from datetime import date
+    bugun_ = date.fromisoformat(gercek_gun())
+    yillar_ = {bugun_.year, bugun_.year - 1} if bugun_.month <= 3 else {bugun_.year}
     liste_ = {p["ad"]: p for p in (yaml.safe_load((CONTENT / "turkiye_akademisi.yaml").read_text(encoding="utf-8")) or {}).get("kisiler") or []}
     out, gor = [], set()
     gd = ROOT / "data/akademi/unvan_gecmisi.json"
     gecmis = json.loads(gd.read_text(encoding="utf-8")) if gd.exists() else {}
     for ad_, g in gecmis.items():
         for d in g.get("degisiklikler") or []:
-            if ad_ in liste_ and date.fromisoformat(d["tarih"]) >= bugun_ - timedelta(days=90) and d["yeni"] in UNVAN_ADI:
+            if ad_ in liste_ and int(d["tarih"][:4]) in yillar_ and d["yeni"] in UNVAN_ADI:
                 t = date.fromisoformat(d["tarih"])
                 out.append({"ad": ad_, "unvan": d["yeni"], "zaman": f"{AYLAR[t.month - 1]} {t.year}", "sira": d["tarih"],
                             "kaynak": d["kaynak"]})
@@ -5848,19 +5857,19 @@ def tebrikler() -> list:
         if d:  # Deneyim kutusunda unvan uzun da yazılabiliyor
             d = d | {"unvan": {"Araştırma Görevlisi Dr.": "Arş. Gör. Dr.", "Öğretim Görevlisi Dr.": "Öğr. Gör. Dr.",
                                "Doktor Öğretim Üyesi": "Dr. Öğr. Üyesi", "Doçent": "Doç. Dr.", "Profesör": "Prof. Dr."}.get(d["unvan"], d["unvan"])}
-        if (ad_ in liste_ and d and d["baslangic"] == str(bugun_.year) and d["unvan"] in UNVAN_ADI
+        if (ad_ in liste_ and d and d["baslangic"] in {str(y) for y in yillar_} and d["unvan"] in UNVAN_ADI
                 and (ad_, d["unvan"]) not in gor and d["unvan"] == v.get("unvan")):
             out.append({"ad": ad_, "unvan": d["unvan"], "zaman": d["baslangic"], "sira": d["baslangic"] + "-00", "kaynak": "AVESİS"})
     td = CONTENT / "akademi_tebrik.yaml"
     tv = (yaml.safe_load(td.read_text(encoding="utf-8")) or {}) if td.exists() else {}
     for d in tv.get("unvan") or []:  # YÖK Akademik görevlerinden elle doğrulanan yükselmeler
-        if d.get("ad") in liste_ and str(d.get("yil")) == str(bugun_.year) and d.get("unvan") in UNVAN_ADI \
+        if d.get("ad") in liste_ and int(d.get("yil") or 0) in yillar_ and d.get("unvan") in UNVAN_ADI \
                 and (d["ad"], d["unvan"]) not in gor:
             out.append({"ad": d["ad"], "unvan": d["unvan"], "zaman": str(d["yil"]), "sira": str(d["yil"]) + "-00",
                         "kaynak": "YÖK Akademik"})
             gor.add((d["ad"], d["unvan"]))
     for d in tv.get("doktora") or []:
-        if d.get("ad") in liste_ and str(d.get("yil")) == str(bugun_.year):
+        if d.get("ad") in liste_ and int(d.get("yil") or 0) in yillar_:
             out.append({"ad": d["ad"], "unvan": "doktora", "zaman": str(d["yil"]), "sira": str(d["yil"]) + "-00",
                         "kaynak": "YÖK Tez Merkezi", "tez": d.get("tez", ""), "tez_univ": d.get("universite", "")})
     # Önce yıla, sonra unvanın büyüklüğüne göre (profesör, doçent, Dr. Öğretim Üyesi, doktora), aynı düzeyde ada göre
@@ -6017,14 +6026,18 @@ def ana_notlar_html(items) -> str:
     olay = {"Prof. Dr.": "Profesör oldu", "Doç. Dr.": "Doçent oldu", "Dr. Öğr. Üyesi": "Doktor öğretim üyesi oldu",
             "Öğr. Gör.": "Öğretim görevlisi oldu", "doktora": "Doktorasını tamamladı"}
     t_lis = []
+    t_yil = yil_ = tb[0]["sira"][:4] if tb else gercek_gun()[:4]
     for x in tb[:30]:
+        if x["sira"][:4] != yil_:  # yılın ilk aylarında geçen yılın tebrikleri kendi yılının altında sürer
+            yil_ = x["sira"][:4]
+            t_lis.append(f'<li class="gn-ay">{yil_}</li>')
         kurum = x["tez_univ"] if x["unvan"] == "doktora" else x["p"].get("universite")
         alt_ = " · ".join(filter(None, [olay.get(x["unvan"]) or UNVAN_ADI[x["unvan"]], kurum]))
         t_lis.append(f'<li><a href="{akademi_url(slugify(x["ad"]))}">{e(x["ad"])}</a><span class="gn-alt">{e(alt_)}</span></li>')
     satir = acilir_liste(t_lis, ne="tebrik") if t_lis else ""
-    tebrik = (f'<h3>Tebrikler <span class="gn-ay">{bugun_.year}</span></h3>{satir}'
+    tebrik = (f'<h3>Tebrikler <span class="gn-ay">{t_yil}</span></h3>{satir}'
               if satir
-              else f'<h3>Tebrikler <span class="gn-ay">{bugun_.year}</span></h3><p class="gn-bos">Bu dönemde kayıt yok.</p>')
+              else f'<h3>Tebrikler <span class="gn-ay">{t_yil}</span></h3><p class="gn-bos">Bu dönemde kayıt yok.</p>')
     yayim_var = any(m.get("yayim") for m in dp_veri())
     yayin = [m for m in dp_veri() if (m.get("yayim") if yayim_var else len(str(m.get("tarih") or "")) >= 10) and (m["konular"] or m["ilgili"])]
     yayin.sort(key=lambda m: m["tarih"], reverse=True)
