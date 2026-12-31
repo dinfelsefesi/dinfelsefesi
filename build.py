@@ -1384,7 +1384,7 @@ ul.ds-dizin span{flex:none;font-size:.9em;font-style:italic;color:var(--ink-soft
 .by ul.eser-numarali li::before,.by ul.tez-liste .tez-ad::before{position:static;display:inline-block;box-sizing:border-box;min-width:1.8rem;margin-left:-1.8rem;padding-right:.4rem;font-family:var(--sans);font-size:.78rem;color:var(--gold)}
 .by ul.tez-liste li::before{content:none}.by ul.tez-liste .tez-ad::before{content:counter(es) "."}
 .by ul.eser-numarali .yt,.by ul.tez-liste .tz-r{font-size:.6875rem}
-.by ul.eser-numarali .m-kaynak,.by ul.tez-liste .tez-rozetler{margin:0 .35rem 0 0}.by ul.tez-liste .tez-rozetler{padding-top:0;vertical-align:.1em}
+.by ul.eser-numarali .m-kaynak{margin:0 .35rem 0 0}
 .by-ak aside.yan .kb-kap,.by-ak aside.yan .kt-cizim-kap,.by-ak aside.yan .ag-kap{border:0;background:none;padding:0;margin:.2rem 0 1rem}
 .by-ak aside.yan .ag-kap,.by-ak aside.yan .ag-tuval,.by-ak aside.yan .ag-tuval svg{overflow:visible}
 @media (max-width:760px){.by-ak{grid-template-columns:minmax(0,1fr)}.by ul.d-liste>li{grid-template-columns:minmax(0,1fr)}.by-genis .by-kagit{padding-inline:1rem}
@@ -3339,8 +3339,8 @@ def render_tezler() -> str:
         satirlar.append(
             f'<li data-tur="{e(t["tur"])}" data-durum="{durum}" data-yil="{e(t["yil"])}" data-ad="{e(t["ad"])}" '
             f'data-danisman="{e(t["danisman"][0])}" data-ara="{e(ara)}">'
-            f'<p class="tez-ad">{e(t["ad"])}</p>'
-            f'<p class="tez-kunye">{tez_rozetleri(t)} {e(tez_yil_etiketi(t))} · Danışman: {hocalar}</p><p class="tez-yer">{e(yer)}</p></li>')
+            f'<div class="tez-ust"><p class="tez-ad">{e(t["ad"])}</p>{tez_rozetleri(t)}</div>'
+            f'<p class="tez-kunye">{e(tez_yil_etiketi(t))} · Danışman: {hocalar}</p><p class="tez-yer">{e(yer)}</p></li>')
     def dugme(alan, deger, ad):
         return f'<button type="button" data-{alan}="{deger}" aria-pressed="{"true" if not deger else "false"}">{ad} <span class="say"></span></button>'
     turler = "".join([dugme("tur", "", "Tümü"), dugme("tur", "Yüksek Lisans", "Yüksek lisans"), dugme("tur", "Doktora", "Doktora")])
@@ -4076,6 +4076,7 @@ def avesis_veri() -> dict:
     kunye = json.loads(kd.read_text(encoding="utf-8")).get("kunye", {}) if kd.exists() else {}
     kaynaklar = []
     for yol, kaynak in (("data/avesis/yayinlar.json", "avesis"), ("data/kisisel/yayinlar.json", "kisisel"),
+                        ("data/elle/yayinlar.json", "elle"),  # YÖK ve AVESİS kaydı olmayan hocalar: künyeler elle derlenir
                         ("data/yok/yayinlar.json", "yok")):
         if (ROOT / yol).exists():
             kaynaklar += [(ad_, x, kaynak) for ad_, x in json.loads((ROOT / yol).read_text(encoding="utf-8")).items()]
@@ -4106,8 +4107,10 @@ def avesis_veri() -> dict:
             elif kaynak == "yok":
                 kimlik = "yok-" + (re.findall(r"[?&]id=([^&]+)", y["url"]) or [slugify(y["baslik"])[:60]])[0]
             else:  # kişisel sitedeki listeler: kimlik addan ve yıldan türetilir
-                kimlik = "kisisel-" + slugify(y["baslik"])[:60] + "-" + (y["yil"] or "")
+                kimlik = kaynak + "-" + slugify(y["baslik"])[:60] + "-" + (y["yil"] or "")
             e_ = elle.get(kimlik) or {}
+            if kaynak == "elle":  # tür, konu ve ad dosyada yazılı olduğu gibi alınır
+                e_ = {"karar": y["konular"], "tur": y["tur"], "baslik": y["baslik"], "kesin": True}
             if e_.get("karar") == "yanlis-kisi" or haric_mi(ad_, y["baslik"]):
                 continue
             # AVESİS yazarları "Soyad A." biçiminde yazar; sayfa sahibi listedeki tam adıyla yazılır
@@ -4146,7 +4149,7 @@ def avesis_veri() -> dict:
                            "tur": e_.get("tur") or avesis_tur(y["bolum"], y["baslik"], y["kaynak"]), "kunye": avesis_kunye(y["kaynak"], y["yil"]) if kaynak == "avesis" else
                            yok_kunye_ek(y, yok_kunye(y["kaynak"], y["yil"], y["bolum"])) if kaynak == "yok" else kisisel_kunye(y["kaynak"], y["yil"]),
                            "baglanti": f'https://doi.org/{y["doi"]}' if y.get("doi") else
-                           (bulunan or {}).get("sayfa") or (y["url"] if kaynak == "avesis" else ""), "doi": bool(y.get("doi")),
+                           (bulunan or {}).get("sayfa") or (y["url"] if kaynak in ("avesis", "elle") else ""), "doi": bool(y.get("doi")),
                            "konular": konular, "kaynak": kaynak, "kelimeler": kelimeler})
         for o_ in ogeler:  # künyenin sonunda yıl zaten yazılıysa sayfada ikinci kez yazılmasın ("..., 2019, 2019")
             if o_["yil"] and o_["kunye"] and "basımlar" not in o_["kunye"]:
@@ -4592,7 +4595,7 @@ DP_YAYIN_TUR = {"": "makale", "kitap-tanitimi": "kitap-tanitimi", "ceviri": "cev
                 "soylesi": "soylesi", "kitap": "kitap", "kitap-bolumu": "kitap-bolumu", "bildiri": "bildiri", "tez": "tez"}
 
 
-KAYNAK_SIRA = {"yok": 0, "avesis": 1, "kisisel": 2, "orcid": 3, "dergipark": 4, "fis": 5}
+KAYNAK_SIRA = {"yok": 0, "elle": 0, "avesis": 1, "kisisel": 2, "orcid": 3, "dergipark": 4, "fis": 5}
 KAYNAK_AD = {"avesis": "AVESİS", "kisisel": "Kişisel site", "orcid": "ORCID", "dergipark": "DergiPark"}
 
 
@@ -4995,7 +4998,7 @@ def render_akademisyen(s: str, items=None) -> str:
   </article>
   <aside class="yan">{"".join(yan)}</aside>
 </div>
-<p class="aciklama-kisa akademi-not">{"Listeye elle eklenmiştir. Unvan ve kurum bilgisi " + e(p.get("kurum_kaynagi") or "kamuya açık kaynaklara") + " göre, makaleler ve başlıklar" if p.get("elle") else "Unvan ve kurum bilgisi YÖK Akademik kaydına, makaleler ve başlıklar"} DergiPark taramasına{" (" + tr_date(tarih) + ")" if tarih else ""}, ORCID kaydındaki DOI'li yayınlara ve AVESİS ya da YÖK Akademik sayfasına göredir. Çalışmaların konuları anahtar kelimelerine göre atanmıştır; AVESİS ve YÖK'ten gelen yayınlardan anahtar kelimesine ulaşılamayanlarınki adlarına bakılarak elle verilmiştir.{" ORCID numarası " + v["orcid_kaynak"] + " alınmıştır." if v["orcid"] and not p.get("elle") else ""} {DUZELTME_NOTU}</p>"""
+<p class="aciklama-kisa akademi-not">{"Listeye elle eklenmiştir. Unvan ve kurum bilgisi " + e(p.get("kurum_kaynagi") or "kamuya açık kaynaklara") + " göre, makaleler ve başlıklar" if p.get("elle") else "Unvan ve kurum bilgisi YÖK Akademik kaydına, makaleler ve başlıklar"} DergiPark taramasına{" (" + tr_date(tarih) + ")" if tarih else ""}, ORCID kaydındaki DOI'li yayınlara ve AVESİS ya da YÖK Akademik sayfasına göredir. Çalışmaların konuları anahtar kelimelerine göre atanmıştır; AVESİS ve YÖK'ten gelen yayınlardan anahtar kelimesine ulaşılamayanlarınki adlarına bakılarak elle verilmiştir.{" ORCID numarası " + v["orcid_kaynak"] + " alınmıştır." if v["orcid"] and not p.get("elle") else ""}{" " + e(p["yayin_kaynagi"]) if p.get("yayin_kaynagi") else ""} {DUZELTME_NOTU}</p>"""
     desc = f'{p["ad"]}, {p.get("unvan", "")}, {p.get("universite", "")}. Din felsefesi alanındaki makaleleri ve çalıştığı konular.'
     kisi = {"@type": "Person", "name": p["ad"], "url": akademi_url(s)}
     if p.get("unvan"):
