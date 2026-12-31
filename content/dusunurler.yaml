@@ -1,0 +1,56 @@
+# Düşünür sayfaları (31 Aralık 2026). Başlıkların temel_kisiler alanında adı geçen her düşünürün /kisiler/<kimlik>/ sayfası
+# kendiliğinden açılır: geçtiği başlıklar, İçindekiler maddeleri ve hakkındaki eserler siteden toplanır.
+# Burada yalnız yaşadığı dönem (donem) ve gerekiyorsa eser adlarında aranacak söz (ara) durur.
+# ara: aksansız küçük harfli düzenli ifade, çift harfler tek yazılır; verilmezse adın son kelimesi aranır.
+# Tanıtım metni yazılacaksa content/kisiler/<kimlik>.md açılır; sayfa aynı adreste o metinle dolar.
+A. J. Ayer: {donem: 1910-1989}
+Alan Turing: {donem: 1912-1954}
+Alfred North Whitehead: {donem: 1861-1947}
+Anselmus: {donem: 1033-1109, ara: "anselm(us)?"}
+Antony Flew: {donem: 1923-2010}
+Baruch Spinoza: {donem: 1632-1677}
+Bertrand Russell: {donem: 1872-1970}
+Blaise Pascal: {donem: 1623-1662}
+Boethius: {donem: "ö. 524", ara: "boeth?ius"}
+Charles Darwin: {donem: 1809-1882}
+Charles Hartshorne: {donem: 1897-2000}
+David Hume: {donem: 1711-1776}
+Eş'arî: {donem: "ö. 324/935-36", ara: "es ?ari"}
+Friedrich Schleiermacher: {donem: 1768-1834}
+Fârâbî: {donem: "ö. 339/950"}
+Galileo Galilei: {donem: 1564-1642, ara: "galile[oi]"}
+Gazâlî: {donem: "ö. 505/1111", ara: "g?h?azali|gazel"}
+Ian G. Barbour: {donem: 1923-2013}
+Immanuel Kant: {donem: 1724-1804}
+J. L. Schellenberg: {donem: "d. 1959"}
+John Locke: {donem: 1632-1704}
+John Polkinghorne: {donem: 1930-2021}
+John Searle: {donem: 1932-2025}
+Kadî Abdülcebbâr: {donem: "ö. 415/1025", ara: "abdul ?(cebar|jabar)"}
+Karl Rahner: {donem: 1904-1984}
+Ludwig Feuerbach: {donem: 1804-1872}
+Ludwig Wittgenstein: {donem: 1889-1951}
+Luis de Molina: {donem: 1535-1600}
+Martin Heidegger: {donem: 1889-1976}
+Muhammed İkbal: {donem: 1877-1938, ara: "ikbal|iqbal"}
+Mâtürîdî: {donem: "ö. 333/944", ara: "mat[ue]ridi"}
+Nicholas Wolterstorff: {donem: "d. 1932"}
+Nick Bostrom: {donem: "d. 1973"}
+Ninian Smart: {donem: 1927-2001, ara: "(ninian|n) smart"}
+Paul Tillich: {donem: 1886-1965}
+Platon: {donem: "MÖ 427-347", ara: "platon?|eflatun"}
+Plotinos: {donem: "ö. 270", ara: "plotin(os|us)?"}
+Richard Swinburne: {donem: "d. 1934"}
+Robert M. Adams: {donem: 1937-2024, ara: "(robert( m)?|r m|merihew) adams"}
+Rudolf Otto: {donem: 1869-1937, ara: "(rudolf|r) oto"}
+Seyyid Hüseyin Nasr: {donem: "d. 1933", ara: "(huseyin|hosein|h) nasr"}
+Søren Kierkegaard: {donem: 1813-1855}
+Thomas Aquinas: {donem: "ö. 1274", ara: "aquin(as|o|olu)|akinolu|akin(o|as)"}
+W. K. Clifford: {donem: 1845-1879}
+William James: {donem: 1842-1910, ara: "(wil?iam|w) james"}
+William P. Alston: {donem: 1921-2009}
+Yujin Nagasawa: {}
+İbn Rüşd: {donem: "ö. 595/1198", ara: "ibn[iu]? rusd|averoes"}
+İbn Sînâ: {donem: "ö. 428/1037", ara: "ibn[iu]? sina|avicena"}
+İbn Teymiyye: {donem: "ö. 728/1328", ara: "ibn[iu]? teymiye?|ibn[iu]? taymiya"}
+İbnü'l-Arabî: {donem: "ö. 638/1240", ara: "ibn[iu]? ((l|al|el) )?arabi|ibnul arabi"}
