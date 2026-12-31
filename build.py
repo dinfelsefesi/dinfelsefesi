@@ -4104,6 +4104,9 @@ def avesis_veri() -> dict:
                            "baglanti": f'https://doi.org/{y["doi"]}' if y.get("doi") else
                            (bulunan or {}).get("sayfa") or (y["url"] if kaynak == "avesis" else ""), "doi": bool(y.get("doi")),
                            "konular": konular, "kaynak": kaynak, "kelimeler": kelimeler})
+        for o_ in ogeler:  # künyenin sonunda yıl zaten yazılıysa sayfada ikinci kez yazılmasın ("..., 2019, 2019")
+            if o_["yil"] and o_["kunye"] and "basımlar" not in o_["kunye"]:
+                o_["kunye"] = re.sub(r",\s*" + re.escape(str(o_["yil"])) + r"\s*$", "", o_["kunye"])
         v_ = _AVESIS.setdefault(slugify(ad_), {"profil": x["profil"], "yayinlar": [], "yok_var": False})
         v_["yayinlar"] += ogeler
         if kaynak == "yok":
