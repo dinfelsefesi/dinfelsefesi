@@ -1843,7 +1843,8 @@ def render_baslik(k) -> str:
         return f"<h2>{baslik_}</h2><ul>{ic}</ul>" if ic else ""
 
     # Sağ sütun bütün başlıklarda aynı dört bölümden, aynı sırayla oluşur (27 Aralık 2026). Fişi olan kavram ve
-    # düşünür sayfasına bağlanır, ötekiler düz yazıdır.    yan = "".join([
+    # düşünür sayfasına bağlanır, ötekiler düz yazıdır.
+    yan = "".join([
         yan_bolum("Temel kavramlar", "".join(f'<li>{bag("terim", x)}</li>' for x in liste(h.get("temel_terimler")))),
         yan_bolum("Başlıca düşünürler", "".join(f'<li>{bag("kisi", x)}</li>' for x in liste(h.get("temel_kisiler")))),
         yan_bolum("İlgili başlıklar", "".join(f'<li>{bag("baslik", x)}</li>' for x in liste(h.get("ilgili_basliklar")))),
