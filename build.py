@@ -1318,7 +1318,10 @@ main:has(.by){padding-block:1.6rem 3rem}
 .by .hk-izgara{grid-template-columns:repeat(2,minmax(0,1fr));gap:1.1rem 2rem}
 .by .hk-izgara p{font-size:.90625rem;line-height:1.5}
 @media (min-width:761px){.by table.kisiler td{padding-block:.42rem}.by table.kisiler td.k-ad::before{top:.6rem}}
-@media (max-width:760px){.by aside.suzgec{order:-1}.by .hk-izgara{grid-template-columns:1fr}
+.by aside.suzgec .yz-kutu summary{max-width:none}
+@media (min-width:761px){.by-suz{display:block;position:relative;padding-right:17.2rem;min-height:28rem}.by-suz aside.suzgec{position:absolute;right:0;top:0;width:16rem}}
+@media (max-width:760px){.by aside.suzgec{background:none;border:0;border-bottom:1px solid var(--rule);padding:0 0 1rem;margin-bottom:.6rem}
+  .by .hk-izgara{grid-template-columns:1fr}
   .by aside.suzgec select,.by aside.suzgec input{font-size:1rem}}
 /* kavramlar dizini: tek sütunlu kâğıt */
 .by-tek{grid-template-columns:minmax(0,1fr)}
@@ -2230,8 +2233,9 @@ def kagit(body: str) -> str:
     i = kalan.find('<div class="eser-ust">')
     if i > 0:
         yan, kalan = f'<aside class="yan suzgec">{kalan[:i]}</aside>', kalan[i:]
-    return (f'<div class="by{"" if yan else " by-tek"}"><article class="by-kagit">{m.group(1)}<div class="by-alt">{m.group(2)}</div>'
-            f'{kalan}</article>{yan}</div>')
+    # Süzgeç kutusu kâğıdın içinde, başlığın ardındadır: telefonda orada görünür, geniş ekranda sağdaki yerine oturtulur (.by-suz)
+    return (f'<div class="by {"by-suz" if yan else "by-tek"}"><article class="by-kagit">{m.group(1)}<div class="by-alt">{m.group(2)}</div>'
+            f'{yan}{kalan}</article></div>')
 
 
 def render_dizin(tur) -> str:
