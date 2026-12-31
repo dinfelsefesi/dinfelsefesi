@@ -370,13 +370,13 @@ header.site .wrap,.marka-logo,.marka b{transition:padding .2s ease,width .2s eas
 /* telefonda aşağı inerken gizlenir, yukarı kaydırılınca geri gelir */
 @media (max-width:760px){body.ust-gizli header.site{transform:translateY(-110%)}}
 @media (prefers-reduced-motion:reduce){header.site,header.site .wrap,.marka-logo,.marka b{transition:none}}
-header.site .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.6rem 2rem;padding-block:1.3rem 1.1rem}
+header.site .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.6rem 2rem;padding-block:.85rem .75rem}
 .marka{text-decoration:none;color:var(--ink);display:flex;align-items:center;gap:.75rem}
 .marka-yazi{display:flex;flex-direction:column;gap:.1rem}
-.marka-logo{width:44px;height:44px;flex:none}
-.marka b{font-family:var(--display);font-weight:500;font-size:1.75rem;line-height:1.05}
+.marka-logo{width:38px;height:38px;flex:none}
+.marka b{font-family:var(--display);font-weight:500;font-size:1.5rem;line-height:1.05}
 .marka small{order:2;font-style:italic;font-size:.86rem;color:var(--ink-soft)}
-nav.ana{display:flex;flex-wrap:wrap;gap:.3rem 2rem;font-family:var(--display);font-size:1.25rem}
+nav.ana{display:flex;flex-wrap:wrap;gap:.3rem 2rem;font-family:var(--display);font-size:1.125rem}
 nav.ana a{color:var(--ink-soft);text-decoration:none;padding-block:.2rem;border-bottom:2px solid transparent}
 nav.ana a:hover{color:var(--ink)}
 nav.ana a[aria-current="page"]{color:var(--accent);border-bottom-color:var(--gold-logo)}
@@ -1247,6 +1247,36 @@ h2.kume-ad:first-of-type{margin-top:1.2rem}
   table.kisiler thead th{width:auto!important}
   table.kisiler tr[hidden]{display:none}
 }
+/* Başlık sayfası (31 Aralık 2026): ansiklopedi düzeni. Metin ve İçindekiler tek beyaz kâğıtta, yan bilgiler yanında ince kutuda.
+   Yazı boyu bilgisayarda ve telefonda ayrı belirlenir: --by-punto (bilgisayar 15px, telefon 16px). */
+.by{--serif:"Source Serif 4",Georgia,"Times New Roman",serif;--by-punto:.9375rem;font-family:var(--serif);font-size:var(--by-punto);line-height:1.55;
+  display:grid;grid-template-columns:minmax(0,1fr) 16rem;gap:1.2rem;align-items:start}
+main:has(.by){padding-block:1.6rem 3rem}
+.by-kagit{background:var(--card);border:1px solid var(--rule);padding:2rem clamp(1.4rem,calc(12vw - 5.2rem),4rem) 2.4rem;min-width:0}
+.by-kagit h1{font-size:2rem;margin:0 0 .3rem}
+.by-alt{display:flex;flex-wrap:wrap;justify-content:space-between;gap:0 1.2rem;margin:0 0 1.1rem;padding-bottom:.7rem;border-bottom:1px solid var(--gold-logo);font-size:.875rem;font-style:italic;color:var(--ink-soft)}
+.by .metin{max-width:none;font-size:inherit;line-height:inherit}
+.by .metin p{margin:0 0 .75rem}
+.by .metin h2{font-size:1.35rem;margin:1.7rem 0 .4rem}
+.by .metin>p:first-child::first-letter,.by .metin>h2:first-child+p::first-letter{float:none;font-family:inherit;font-size:inherit;line-height:inherit;padding:0;color:inherit}
+.by .giris{max-width:none;font-size:inherit;line-height:inherit;color:inherit}
+.by .bk-giris{margin-bottom:0}
+.by .metin .bk-ic{margin:1.2rem 0 0;padding-top:1rem;border-top:1px solid var(--rule)}
+.by .metin .bk-ic h2{font-size:1.25rem;margin:0 0 .35rem}
+.by .bk-ic ol{padding-left:1.4rem;line-height:1.4}
+.by .bk-ic li{padding:.08rem 0}
+.by .bk-ic ol ol{font-size:.96em;margin-bottom:.2rem}
+.by ul.bk-oku{font-size:inherit}.by .bk-oku li{padding:.3rem 0}
+.by aside.yan{position:static;background:var(--card);border:1px solid var(--rule);padding:1rem 1.1rem;font-size:.84375rem;line-height:1.4}
+.by aside.yan h2{font-size:1.05rem;margin:0 0 .25rem}
+.by aside.yan ul{gap:.22rem;margin-bottom:.95rem}.by aside.yan ul:last-child{margin-bottom:0}
+@media (max-width:760px){
+  .by{--by-punto:1rem;line-height:1.5;grid-template-columns:minmax(0,1fr);gap:.8rem;margin-inline:-8px}
+  .by-kagit{padding:1.1rem 1rem 1.4rem}
+  .by-kagit h1{font-size:1.65rem}
+  .by aside.yan{padding:1rem;font-size:.9375rem}
+}
+@media print{.by{display:block;font-size:11pt}.by-kagit{border:0;padding:0}}
 """
 
 # Terimler menüden çıkarıldı (14 Kasım 2026): terim fişleri ve /terimler/ dizini duruyor, Başlıklar sayfasından bağlanıyor.
@@ -1346,7 +1376,7 @@ def page(title: str, body: str, aktif: str = "", desc: str = SITE_TAGLINE, canon
 <link rel="alternate" type="application/rss+xml" title="{e(SITE_NAME)}" href="{SITE_URL}/rss.xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,500;0,7..72,600;1,7..72,400&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,500;0,7..72,600;1,7..72,400&family=Source+Sans+3:wght@400;600&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
 <style>{CSS}</style>
 <script src="{SITE_URL}/static/js/onizleme.js?v={surum('static/js/onizleme.js')}" data-veri="{SITE_URL}/api/onizleme.json" defer></script>{SAYAC}
 </head>
@@ -1722,24 +1752,17 @@ def render_baslik(k) -> str:
         icindekiler = icindekiler.replace("</ol></nav>", '<li><a href="#okuma-onerileri">Okuma önerileri</a></li></ol></nav>')
     # Okuma metni olmayan başlıkta "henüz yazılmadı" gibi bir not gösterilmez; sayfa tanım ve çalışmalarla açılır.
     ust_k = h.get("ust_baslik")
-    kv_tur = ("Alt başlık · " + e(FIS[("baslik", ust_k)]["ad"])) if ust_k and ("baslik", ust_k) in FIS else "Ana başlık"
-    # Künye bütün başlıklarda aynıdır: tür, Türkçe ad, italik İngilizce karşılık, son güncelleme.
-    kv_kars = f'<em lang="en">{e(h["ingilizce"])}</em>' if h.get("ingilizce") else ""
-    kv_resim = (f'<div class="kv-monogram kv-resim" aria-hidden="true">{BASLIK_RESIM[k]}</div>' if k in BASLIK_RESIM
-                else f'<div class="kv-monogram" aria-hidden="true">{e(bas_harfler(h["ad"]))}</div>')
+    # Künye bütün başlıklarda aynıdır: Türkçe ad, altında italik İngilizce karşılık ve güncelleme tarihi.
+    alt = ((f'<span lang="en">{e(h["ingilizce"])}</span>' if h.get("ingilizce") else "")
+           + (f'<span>Güncelleme: {tr_date(str(h["guncelleme"]))}</span>' if h.get("guncelleme") else ""))
     body = f"""
-{f'<p class="yol">{yol(k)}</p>' if ust_k else ''}
-<section class="kartvizit kv-baslik" aria-label="Künye">
-  {kv_resim}
-  <div class="kv-govde">
-    <p class="kv-unvan">{kv_tur}</p>
+<div class="by">
+  <article class="by-kagit">
+    {f'<p class="yol">{yol(k)}</p>' if ust_k else ''}
     <h1>{e(h['ad'])}</h1>
-    {f'<p class="kv-kurum">{kv_kars}</p>' if kv_kars else ''}
-    {f'<p class="kv-guncel">Son güncelleme: {tr_date(str(h["guncelleme"]))}</p>' if h.get("guncelleme") else ''}
-  </div>
-</section>
-<div class="fis-duzen">
-  <div class="metin">{giris}{icindekiler}{metin}{f'<h2>Tartışma soruları</h2><ol class="sorular">{sorular}</ol>' if sorular else ''}{okuma}</div>
+    <p class="by-alt">{alt}</p>
+    <div class="metin">{giris}{icindekiler}{metin}{f'<h2>Tartışma soruları</h2><ol class="sorular">{sorular}</ol>' if sorular else ''}{okuma}</div>
+  </article>
   <aside class="yan">{yan}</aside>
 </div>"""
     gorsel = paylasim_gorseli(f"baslik-{k}", "Başlık", h["ad"], "")
