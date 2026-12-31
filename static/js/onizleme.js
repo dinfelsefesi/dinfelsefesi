@@ -23,7 +23,12 @@
       return u.pathname.replace(/index\.html$/, "");
     } catch (_) { return null; }
   }
+  // Arama yapılırken kart açılmaz: sonuç listesinin üstüne binip alttaki satırları kapatıyordu
+  function aramaVar() {
+    return [].some.call(document.querySelectorAll('input[type="search"]'), function (g) { return g.value.trim(); });
+  }
   function uygunMu(a) {
+    if (a.closest("#site-ara") || aramaVar()) return false;
     if (a.closest("header.site, footer.site, nav, .ag-panel, .ag-tuval, .tur-secici, .yol, .harita, ul.liste, table.kisiler")) return false;
     var k = anahtar(a);
     return k && k !== location.pathname.replace(/index\.html$/, "") ? k : null;
