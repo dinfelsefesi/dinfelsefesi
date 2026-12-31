@@ -1276,11 +1276,10 @@ main:has(.by){padding-block:1.6rem 3rem}
 #site-ara-sonuc a:hover,#site-ara-sonuc a:focus{background:var(--accent-soft);color:var(--accent);outline:none}
 #site-ara-sonuc small{display:block;font-size:.82rem;color:var(--ink-soft)}
 /* düşünür sayfası: geçtiği başlıklar ve hakkındaki eserler */
-.ds-ozet{display:block;color:var(--ink-soft);font-size:.94em}
-.ds-madde{display:block;padding-left:1rem;font-size:.94em;text-decoration-color:transparent}
-.ds-madde::before{content:"›";margin:0 .4rem 0 -.8rem;color:var(--gold)}
+.by .metin .ds-eserler{margin:1.6rem 0 0;padding-top:.8rem;border-top:1px solid var(--rule);font-family:var(--display);font-size:1.25rem}
+.ds-eserler .say{font-size:.95rem}
+.by .metin .ds-bekle{font-style:italic;color:var(--ink-soft);margin:.4rem 0 0}
 .by .bk-oku .eser-bilgi{display:block;font-size:.92em;color:var(--ink-soft)}
-.ds-hepsi summary{cursor:pointer;color:var(--accent);font-size:.94em;padding:.3rem 0}
 /* Kişiler sayfasında düşünürler: yalnız ad ve tarih; geniş ekranda iki sütun (yukarıdan aşağıya alfabetik) */
 ul.ds-dizin{list-style:none;margin:.3rem 0 0;padding:0;columns:2;column-gap:3rem}
 ul.ds-dizin li{break-inside:avoid;display:flex;align-items:baseline;justify-content:space-between;gap:1rem;padding:.42rem 0;border-bottom:1px solid var(--rule)}
@@ -2165,19 +2164,9 @@ def render_dusunur(k) -> str:
             for m in [ust, *liste(altlar)]:
                 if v["desen"].search(dusunur_kat(str(m))):
                     gecen.setdefault(b, []).append(m)
-    basliklar = "".join(
-        f'<li>{bag("baslik", b)}<span class="ds-ozet">{satir_ici(FIS[("baslik", b)].get("ozet"))}</span>'
-        + "".join(f'<a class="ds-madde" href="{fis_url("baslik", b)}#icindekiler">{satir_ici(m)}</a>' for m in ms) + "</li>"
-        for b, ms in gecen.items())
-    # Hakkındaki eserler: adında düşünürün adı geçenler. Kendi eserleri fişten gelir.
-    eserler = [f'<li>{re.sub(r"<span class=.eser-konu.>.*?</span>", "", o["html"])}</li>' for o in eser_ogeleri_() if v["desen"].search(dusunur_kat(o["ad"]))]
-    n = 8
-    hakkinda = ""
-    if eserler:
-        hakkinda = f'<h2>Hakkındaki eserler</h2><ul class="bk-oku">{"".join(eserler[:n])}</ul>'
-        if len(eserler) > n:
-            hakkinda += (f'<details class="ds-hepsi"><summary>Kalan {len(eserler) - n} eseri göster</summary>'
-                         f'<ul class="bk-oku">{"".join(eserler[n:])}</ul></details>')
+    # Hakkındaki eserler: adında düşünürün adı geçenler; liste Eserler sayfasında açılır. Kendi eserleri fişten gelir.
+    n = sum(1 for o in eser_ogeleri_() if v["desen"].search(dusunur_kat(o["ad"])))
+    hakkinda = (f'<p class="ds-eserler"><a href="{SITE_URL}/eserler/?dusunur={k}">Hakkındaki eserler</a> <span class="say">{n}</span></p>') if n else ""
     eserleri = "".join(f'<li>{eser_satiri(x) if ("eser", x) in FIS else satir_ici(x)}</li>' for x in liste(h.get("eserleri")))
     ceviri = "".join(f"<li>{satir_ici(x)}</li>" for x in liste(h.get("turkce_cevirileri")))
     # Yan kutu: kavramları ve aynı başlıklarda geçen düşünürler (en çok ortak başlığı olan önce)
@@ -2185,6 +2174,7 @@ def render_dusunur(k) -> str:
     ortak = {x: len(set(w["basliklar"]) & set(v["basliklar"])) for x, w in dusunurler().items() if x != k}
     komsu = sorted((x for x in ortak if ortak[x]), key=lambda x: (-ortak[x], tr_anahtar(dusunurler()[x]["ad"])))[:8]
     yan = "".join(f"<h2>{a}</h2><ul>{ic}</ul>" for a, ic in [
+        ("Geçtiği başlıklar", "".join(f'<li>{bag("baslik", b)}</li>' for b in gecen)),
         ("İlgili kavramlar", "".join(f'<li>{bag("terim", x)}</li>' for x in kavram)),
         ("Aynı başlıklarda", "".join(f'<li><a href="{fis_url("kisi", x)}">{e(dusunurler()[x]["ad"])}</a></li>' for x in komsu)),
         ("Araştırmalar", f'<li><a href="{ag_adresi("kisi", k)}">Bu düşünürün ilişki ağı</a></li>' if h else "")] if ic)
@@ -2197,7 +2187,7 @@ def render_dusunur(k) -> str:
     <h1>{e(v['ad'])}{taslak_etiketi(h) if h else ''}</h1>
     <p class="by-alt">{alt}</p>
     {f'<p class="by-tanim">{satir_ici(h["kisa_tanitim"])}</p>' if h.get('kisa_tanitim') else ''}
-    <div class="metin">{govde(h['_govde'], ("kisi", k)) if h.get('_govde') else ''}{f'<h2>Eserleri</h2><ul class="bk-oku">{eserleri}</ul>' if eserleri else ''}{f'<h2>Türkçe çevirileri</h2><ul class="bk-oku">{ceviri}</ul>' if ceviri else ''}<h2>Geçtiği başlıklar</h2><ul class="bk-oku ds-baslik">{basliklar}</ul>{hakkinda}</div>
+    <div class="metin">{govde(h['_govde'], ("kisi", k)) if h.get('_govde') else '<p class="ds-bekle">Hayatı ve düşüncesi üzerine metin hazırlanmaktadır.</p>'}{f'<h2>Eserleri</h2><ul class="bk-oku">{eserleri}</ul>' if eserleri else ''}{f'<h2>Türkçe çevirileri</h2><ul class="bk-oku">{ceviri}</ul>' if ceviri else ''}{hakkinda}</div>
   </article>
   <aside class="yan">{yan}</aside>
 </div>"""
@@ -3429,8 +3419,19 @@ TEZ_JS = """<script>
 
 def render_eserler() -> str:
     ogeler = eser_ogeleri()
+    # Düşünür sayfasındaki "Hakkındaki eserler" bağlantısı (?dusunur=<kimlik>): adında o düşünür geçen eserler; Gazali/Ghazali,
+    # İbn Sina/Avicenna gibi farklı yazılışlar da bulunsun diye eşleşme burada yapılır
+    dus_ = {}
+    def dus_say(o):
+        s = dusunur_kat(o["ad"])
+        ks = []
+        for k, v in dusunurler().items():
+            if v["desen"].search(s):
+                ks.append(k)
+                dus_[k] = v["ad"]
+        return f'data-dus=" {" ".join(ks)} " ' if ks else ""
     def satir_(i, o):
-        return (f'<li data-tur="{e(o["tur"])}" data-konu=" {e(" ".join(sorted(o["konu"])))} " data-uye="{e(" ".join(o["uye"]))}" data-ara="{e(o["ara"])}" '
+        return (f'<li {dus_say(o)}data-tur="{e(o["tur"])}" data-konu=" {e(" ".join(sorted(o["konu"])))} " data-uye="{e(" ".join(o["uye"]))}" data-ara="{e(o["ara"])}" '
                 f'data-sira="{i}" data-yil="{e(o["yil"])}" data-yazar="{e(o["yazar"])}" data-ad="{e(o["ad"])}">{o["html"]}</li>')
     temel = "".join(satir_(i, o) for i, o in enumerate(ogeler) if o.get("grup") == "temel")
     turkce = "".join(satir_(i, o) for i, o in enumerate(ogeler) if o.get("grup") != "temel")
@@ -3470,7 +3471,7 @@ def render_eserler() -> str:
             f'<ul class="eser-liste eser-numarali">{temel}{turkce}</ul>'
             f'<p class="giris eser-bos" hidden>Seçime uyan eser bulunamadı.</p>'
             '<button type="button" class="yukari-cik" hidden aria-label="Başa dön">\u2191</button>')
-    return page("Din Felsefesi Eserleri ve Makaleleri", kagit(body) + ESER_JS, "eserler", canonical=f"{SITE_URL}/eserler/",
+    return page("Din Felsefesi Eserleri ve Makaleleri", kagit(body) + f'<script>var DUS={json.dumps(dus_, ensure_ascii=False, separators=(",", ":"))};</script>' + ESER_JS, "eserler", canonical=f"{SITE_URL}/eserler/",
                 desc="Türkiye akademisindeki din felsefecilerinin eserleri ve Türkiye'de yayımlanan din felsefesi makaleleri. Konu başlıklarına ve eser türlerine göre listelenir.")
 
 
@@ -3484,7 +3485,7 @@ ESER_JS = """<script>
   function sayiYaz(o,c){o.textContent=o._ad+' ('+(c||0)+' eser)';}
   var sb=document.querySelectorAll('.eser-sirala button');
   var g=document.getElementById('eser-ara');
-  var konu='', tur='', alan='', yon=1;
+  var konu='', tur='', alan='', yon=1, dus='';
   var kucuk=function(s){return s.replace(/I/g,'ı').replace(/İ/g,'i').toLowerCase().replace(/[âäāàá]/g,'a').replace(/[êēëè]/g,'e').replace(/[îïīìı]/g,'i').replace(/[ôōòö]/g,'o').replace(/[ûūùü]/g,'u').replace(/ş/g,'s').replace(/ğ/g,'g').replace(/ç/g,'c').replace(/[\'`´‘’ʻʼʽʾʿ]/g,'').replace(/[-‐–]/g,' ').replace(/([a-z])\\1+/g,'$1').replace(/\\bibn[iu]l?\\b/g,'ibn').replace(/\\bibnul/g,'ibn ').replace(/\\bibn [iu]\\b/g,'ibn');};
   var kar=function(a,b){return a.localeCompare(b,'tr',{sensitivity:'base'});};
   var yk_=document.getElementById('eser-yazar'), yo=yk_.querySelector('summary'), yl=yk_.querySelector('.yz-liste');
@@ -3498,9 +3499,9 @@ ESER_JS = """<script>
     yo.textContent=yazar&&sec?sec._ad+' ('+sec._c+')':'Bütün yazarlar ('+kisi+' kişi)';
   }
   function uygula(yaz){
-    var q=kucuk(g.value.trim()), n=0, ts={'':0}, ys={}, top=0, kk={'':0};
+    var q=dus?'':kucuk(g.value.trim()), n=0, ts={'':0}, ys={}, top=0, kk={'':0};
     lis.forEach(function(li){
-      var uy=!q||li.dataset.ara.indexOf(q)>-1;
+      var uy=dus?(li.dataset.dus||'').indexOf(' '+dus+' ')>-1:(!q||li.dataset.ara.indexOf(q)>-1);
       if(uy){ kk['']++; li.dataset.konu.trim().split(' ').forEach(function(k){if(k)kk[k]=(kk[k]||0)+1;}); }
       uy=uy&&(!konu||li.dataset.konu.indexOf(' '+konu+' ')>-1);
       var us=li.dataset.uye?li.dataset.uye.split(' '):[];
@@ -3524,7 +3525,7 @@ ESER_JS = """<script>
     document.querySelector('.eser-bos').hidden=n>0;
     vurgula(q);
     if(yaz){
-      var p=new URLSearchParams(); if(konu)p.set('konu',konu); if(yazar)p.set('yazar',yazar); if(tur)p.set('tur',tur); if(g.value.trim())p.set('ara',g.value.trim());
+      var p=new URLSearchParams(); if(konu)p.set('konu',konu); if(yazar)p.set('yazar',yazar); if(tur)p.set('tur',tur); if(dus)p.set('dusunur',dus); else if(g.value.trim())p.set('ara',g.value.trim());
       if(alan){p.set('sirala',alan); if(yon<0)p.set('yon','azalan');}
       try{history.replaceState(null,'',location.pathname+(p.toString()?'?'+p:''));}catch(_){}
     }
@@ -3580,10 +3581,11 @@ ESER_JS = """<script>
     if(alan===b.dataset.alan){yon=-yon;} else {alan=b.dataset.alan; yon = alan==='yil' ? -1 : 1;}
     sirala(); uygula(true);
   });});
-  g.addEventListener('input',function(){uygula(true);});
+  g.addEventListener('input',function(){dus='';uygula(true);});
   var p=new URLSearchParams(location.search);
   konu=p.get('konu')||''; tur=p.get('tur')||''; g.value=p.get('ara')||'';
   if(!to.some(function(o){return o.value===tur;}))tur='';
+  dus=p.get('dusunur')||''; if(dus&&!DUS[dus])dus=''; if(dus)g.value=DUS[dus];  // düşünür sayfasından gelindi: adı arama kutusunda görünür
   yazar=p.get('yazar')||''; if(!yb.some(function(b){return b.dataset.uye===yazar;}))yazar='';
   if(p.get('gor')==='yazar')yk_.open=true;  // başlık sayfasındaki "bu konuda çalışanlar" bağlantısı yazar listesini açık getirir
   alan=p.get('sirala')||''; yon = p.get('yon')==='azalan' ? -1 : 1;
@@ -4072,6 +4074,13 @@ def avesis_veri() -> dict:
                 yazarlar = [ad_ if ad_anahtari(a).split("-")[-1:] == [soyad] else buyuk_duzelt(a) for a in y["yazarlar"]]
             else:
                 yazarlar = [ad_ if ad_anahtari(a).split("-")[:1] == [soyad] else a for a in y["yazarlar"] if "(Editör)" not in a]
+            # "Aygün Yakın, Esma" gibi iki soyadlı adlar tanınmayıp parçalar hâlinde kalabiliyor; parçalar sayfa sahibinin adını
+            # tam veriyorsa yerlerine tek ad yazılır
+            tam_ = set(ad_anahtari(ad_).split("-"))
+            parca_ = [a for a in yazarlar if a != ad_ and set(ad_anahtari(a).split("-")) <= tam_]
+            if parca_ and set().union(*(ad_anahtari(a).split("-") for a in parca_)) == tam_:
+                yer_ = yazarlar.index(parca_[0])
+                yazarlar = [a for a in yazarlar[:yer_] if a != ad_] + [ad_] + [a for a in yazarlar[yer_:] if a not in parca_ and a != ad_]
             if ad_ not in yazarlar:
                 yazarlar.append(ad_)
             karar = e_.get("karar")
