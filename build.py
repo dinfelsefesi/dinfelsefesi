@@ -1288,6 +1288,12 @@ main:has(.by){padding-block:1.6rem 3rem}
 .ds-madde::before{content:"›";margin:0 .4rem 0 -.8rem;color:var(--gold)}
 .by .bk-oku .eser-bilgi{display:block;font-size:.92em;color:var(--ink-soft)}
 .ds-hepsi summary{cursor:pointer;color:var(--accent);font-size:.94em;padding:.3rem 0}
+/* Kişiler sayfasında düşünürler: yalnız ad ve tarih; geniş ekranda iki sütun (yukarıdan aşağıya alfabetik) */
+ul.ds-dizin{list-style:none;margin:.3rem 0 0;padding:0;columns:2;column-gap:3rem}
+ul.ds-dizin li{break-inside:avoid;display:flex;align-items:baseline;justify-content:space-between;gap:1rem;padding:.42rem 0;border-bottom:1px solid var(--rule)}
+ul.ds-dizin a{color:var(--accent-ink);text-decoration:none}ul.ds-dizin a:hover{text-decoration:underline}
+ul.ds-dizin span{flex:none;font-size:.9em;font-style:italic;color:var(--ink-soft);font-variant-numeric:tabular-nums}
+@media (max-width:760px){ul.ds-dizin{columns:1}}
 .by-alt:empty{padding:0}
 /* ana sayfada arama, başlığın sağındaki boşlukta; dar ekranda altında */
 /* ana sayfanın üstü (31 Aralık 2026): başlık, açıklama ve arama alt alta, sayfaya ortalı */
@@ -2357,10 +2363,8 @@ def turkiye_listesi() -> tuple[str, int]:
 def kisi_bolumleri(kimlikler) -> str:
     tr_html, tr_say = turkiye_listesi()
     uyan = sorted(dusunurler(), key=lambda k: tr_anahtar(dusunurler()[k]["ad"]))
-    satirlar = [f'<li><span class="ad"><a href="{fis_url("kisi", k)}">{e(dusunurler()[k]["ad"])}</a><span class="alt-ad">{e(dusunurler()[k]["donem"])}</span></span>'
-                f'<span class="aciklama">{", ".join(bag("baslik", b) for b in dusunurler()[k]["basliklar"])}</span></li>' for k in uyan]
-    ul_html = ('<p class="aciklama-kisa">Başlıklarda adı geçen düşünürler ve yer aldıkları başlıklar.</p>'
-               + (f'<ul class="liste">{"".join(satirlar)}</ul>' if satirlar else '<p class="giris">Fişler hazırlanıyor.</p>'))
+    satirlar = [f'<li><a href="{fis_url("kisi", k)}">{e(dusunurler()[k]["ad"])}</a> <span>{e(dusunurler()[k]["donem"])}</span></li>' for k in uyan]
+    ul_html = f'<ul class="ds-dizin">{"".join(satirlar)}</ul>' if satirlar else '<p class="giris">Fişler hazırlanıyor.</p>'
     sayilar = {"turkiye": tr_say, "uluslararasi": len(uyan)}
     icerik = {"turkiye": tr_html, "uluslararasi": ul_html}
     dugmeler = "".join(f'<button type="button" data-sekme="{kod}" aria-pressed="{"true" if i == 0 else "false"}">{e(ad_)} '
@@ -4623,6 +4627,30 @@ def baglanti_esle(ogeler: list) -> list:
 YINELENEN = []
 
 
+def basim_birlestir(ogeler: list) -> list:
+    """Kişinin aynı adlı kitapları tek satırda toplanır: başlığa bağlı ve bağlantılı olan kayıt kalır, ötekilerin yılı
+    'diğer basımlar' olarak eklenir. Yalnız kitaplar birleştirilir; aynı adlı bölümler farklı kitaplarda olabilir."""
+    kume = {}
+    for i, o in enumerate(ogeler):
+        if o["tur"] == "kitap":
+            kume.setdefault(baslik_anahtari(o["ad"]), []).append(i)
+    cikan = set()
+    for ii in kume.values():
+        if len(ii) < 2:
+            continue
+        asil = min(ii, key=lambda i: (ogeler[i]["grup"] != "df", "<a " not in ogeler[i]["html"], i))
+        o = ogeler[asil]
+        cikan |= set(ii) - {asil}
+        yillar = sorted({str(ogeler[i]["yil"]) for i in ii if ogeler[i]["yil"]} - set(re.findall(r"\b(?:19|20)\d\d\b", re.sub(r"<[^>]+>", " ", o["html"]))))
+        if yillar and '<span class="eser-bilgi">' in o["html"]:
+            on, _, son = o["html"].partition('<span class="eser-bilgi">')
+            metin_, ayrac, kuyruk = son.partition('<span class="eser-konu">')
+            if not ayrac:
+                metin_, ayrac, kuyruk = son.rpartition("</span>")
+            o["html"] = f'{on}<span class="eser-bilgi">{metin_}, diğer basımlar: {", ".join(yillar)}{ayrac}{kuyruk}'
+    return [o for i, o in enumerate(ogeler) if i not in cikan]
+
+
 def yayin_paneli(ogeler, slug: str = "", tezler=None, kisi_ad: str = "") -> str:
     """Kişi sayfasındaki yayın listesi: sekmeler (din felsefesi / diğer / tümü), sıralama, numara ve tür etiketi.
     Liste kişinin YÖK Akademik kaydına dayanır: YÖK'tekiler önce gelir, YÖK'te olmayanlar geldikleri kaynakla işaretlenir."""
@@ -4864,7 +4892,7 @@ def render_akademisyen(s: str, items=None) -> str:
                        "html": eser_adi(m["baglanti"], m["baslik"]) +
                                f'<span class="eser-bilgi">{yazar} · {dergi}, {e(m["yil"])}'
                                + (f'<span class="eser-konu"> · {konu}</span>' if konu else "") + '</span>'})
-    ogeler += diger_yayin_ogeleri(v)
+    ogeler = basim_birlestir(ogeler + diger_yayin_ogeleri(v))
     yan = []
     bulut = kisi_bulutu(ogeler, v["makaleler"])
     if bulut:
@@ -6217,7 +6245,8 @@ AddDefaultCharset utf-8
         shutil.copy(cname, OUT / "CNAME")
     print(f"{len(items)} makale, {len(FIS)} fiş, çıktı: {OUT}")
     if YINELENEN:  # GitHub'da derleme uyarısı olarak görünür
-        print(f"::warning title=Yinelenen yayın adayları ({len(YINELENEN)})::" + "%0A".join(x.replace("%", "%25") for x in YINELENEN)[:60000])
+        for i in range(0, min(len(YINELENEN), 200), 22):  # GitHub uzun uyarıyı 4 KB'ta keser
+            print(f"::warning title=Yinelenen yayın adayları ({len(YINELENEN)})::" + "%0A".join(x.replace("%", "%25") for x in YINELENEN[i:i + 22]))
 
 
 if __name__ == "__main__":
