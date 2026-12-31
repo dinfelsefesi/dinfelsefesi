@@ -46,7 +46,7 @@ icindekiler:
   - Bilişsel ve bilişsel olmayan yorumlar
   - Dinî ifadelerin doğruluğu
   - Dinî kurguculuk
-temel_terimler: [Teşbih, Tenzih, Analoji, Sembol, Doğrulanabilirlik]
+temel_terimler: [tesbih, tenzih, analoji, sembol, dogrulanabilirlik]
 temel_kisiler: [Thomas Aquinas, Ludwig Wittgenstein, Paul Tillich, A. J. Ayer, Antony Flew]
 ilgili_basliklar: [tanrinin-sifatlari, dini-tecrube, din-epistemolojisi]
 imza: dinfelsefesi.com.tr

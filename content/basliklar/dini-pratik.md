@@ -44,7 +44,7 @@ icindekiler:
   - Pratik bilgi ve Tanrı'yı tanıma
   - İnanç olmadan pratiğe katılım
 - Dinî pratiğin eleştirisi
-temel_terimler: [İbadet, Dua, Ritüel, Litürji, Niyet]
+temel_terimler: [İbadet, dua, rituel, liturji, niyet]
 temel_kisiler: [Gazâlî, Søren Kierkegaard, Ludwig Wittgenstein, Nicholas Wolterstorff]
 ilgili_basliklar: [ibadet, din-ve-ahlak, dini-tecrube]
 imza: dinfelsefesi.com.tr

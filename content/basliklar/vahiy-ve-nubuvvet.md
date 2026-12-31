@@ -54,7 +54,7 @@ icindekiler:
   - İlahî kelâm ve söz edimleri
   - Te'vil ve yorum yetkisi
   - Vahiy ve tarihsellik
-temel_terimler: [Vahiy, Nübüvvet, Mucize, Akıl ve nakil, Faal akıl]
+temel_terimler: [vahiy, nubuvvet, mucize, akil-ve-nakil, faal-akil]
 temel_kisiler: [Fârâbî, İbn Sînâ, Gazâlî, Kadî Abdülcebbâr, John Locke]
 ilgili_basliklar: [tanri-alem-iliskisi, din-epistemolojisi, din-dili]
 imza: dinfelsefesi.com.tr

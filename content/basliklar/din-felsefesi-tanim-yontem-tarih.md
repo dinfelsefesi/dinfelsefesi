@@ -48,7 +48,7 @@ icindekiler:
   - "II. Meşrutiyet ve Dârülfünun dönemi"
   - İlahiyat fakültelerinde yerleşmesi
   - Yöntem ve özgünlük tartışmaları
-temel_terimler: [Akıl ve vahiy, Tabiî teoloji, Kelâm, Analitik felsefe, Fenomenoloji]
+temel_terimler: [akil-ve-vahiy, tabii-teoloji, kelam, analitik-felsefe, fenomenoloji]
 temel_kisiler: [Fârâbî, İbn Rüşd, David Hume, Immanuel Kant, Mehmet S. Aydın]
 ilgili_basliklar: [din-epistemolojisi, din-dili, tanrinin-varliginin-delilleri]
 imza: dinfelsefesi.com.tr

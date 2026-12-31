@@ -45,7 +45,7 @@ icindekiler:
   - Evrim ve ihtimalsizlik argümanı
   - Dinin ahlaki eleştirisi
   - Yeni ateizme yöneltilen eleştiriler
-temel_terimler: [Ateizm, Agnostisizm, Natüralizm, İlahî gizlilik, İspat yükü]
+temel_terimler: [ateizm, agnostisizm, naturalizm, ilahi-gizlilik, ispat-yuku]
 temel_kisiler: [David Hume, Ludwig Feuerbach, Bertrand Russell, Antony Flew, J. L. Schellenberg]
 ilgili_basliklar: [kotuluk-problemi, tanrinin-varliginin-delilleri, din-epistemolojisi]
 imza: dinfelsefesi.com.tr

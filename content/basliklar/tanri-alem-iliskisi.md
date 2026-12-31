@@ -50,7 +50,7 @@ icindekiler:
   - Hume'un eleştirisi
   - Hume'a yöneltilen itirazlar
   - Mucizenin ilahî fiil olarak tanınması
-temel_terimler: [Yaratma, Sudûr, Hudûs, İnayet, Mucize]
+temel_terimler: [yaratma, sudur, hudus, inayet, mucize]
 temel_kisiler: [Fârâbî, İbn Sînâ, Gazâlî, İbn Rüşd, David Hume]
 ilgili_basliklar: [tanri-tasavvurlari, vahiy-ve-nubuvvet, din-ve-bilim]
 imza: dinfelsefesi.com.tr

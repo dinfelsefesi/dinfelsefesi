@@ -38,7 +38,7 @@ icindekiler:
   - Sanal ortamda kutsallık ve ibadet
   - Yapay zekâ ve dinî tecrübe
   - Yapay zekâ ve dinî otorite
-temel_terimler: [Yapay zekâ, Bilinç, Transhümanizm, Dijitalleşme, Sorumluluk]
+temel_terimler: [yapay-zeka, bilinc, transhumanizm, dijitallesme, sorumluluk]
 temel_kisiler: [Alan Turing, John Searle, Martin Heidegger, Nick Bostrom]
 ilgili_basliklar: [din-ve-bilim, insan-tasavvurlari, din-ve-ahlak]
 imza: dinfelsefesi.com.tr

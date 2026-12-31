@@ -50,7 +50,7 @@ icindekiler:
 - Dinî tecrübe ve dinî hayat:
   - Kurumsal din ve gelenek
   - Ahlaki dönüşüm
-temel_terimler: [Mistik tecrübe, Kutsal, Vecd, Keşf, Tecrübe ve yorum]
+temel_terimler: [mistik-tecrube, kutsal, vecd, kesf, tecrube-ve-yorum]
 temel_kisiler: [Gazâlî, Friedrich Schleiermacher, William James, Rudolf Otto, William P. Alston, mark-wynn]
 ilgili_basliklar: [din-epistemolojisi, din-dili, dini-pratik]
 imza: dinfelsefesi.com.tr

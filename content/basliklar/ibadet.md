@@ -45,7 +45,7 @@ icindekiler:
   - İbadette inancın yeri
   - İbadet dili ve söz edimleri
   - Dinî çeşitlilik ve ibadetin yöneldiği varlık
-temel_terimler: [Ubûdiyyet, Niyet, Tazim, İtaat, Lâyık olma]
+temel_terimler: [ubudiyyet, niyet, tazim, itaat, layik-olma]
 temel_kisiler: [Gazâlî, İbn Teymiyye, Ninian Smart, Nicholas Wolterstorff, Yujin Nagasawa]
 ilgili_basliklar: [dini-pratik, tanri-tasavvurlari, din-ve-ahlak]
 imza: dinfelsefesi.com.tr

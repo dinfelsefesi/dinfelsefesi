@@ -46,7 +46,7 @@ icindekiler:
 - Sanatın özerkliği ve din:
   - Sanat ve ahlaki değer
   - Dinin yerini alan sanat
-temel_terimler: [Güzellik, Cemâl, Yüce, Tecelli, Sembol]
+temel_terimler: [guzellik, cemal, yuce, tecelli, sembol]
 temel_kisiler: [Plotinos, Immanuel Kant, Rudolf Otto, Seyyid Hüseyin Nasr, Turan Koç]
 ilgili_basliklar: [dini-tecrube, din-dili, dini-pratik]
 imza: dinfelsefesi.com.tr
