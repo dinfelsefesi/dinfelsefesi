@@ -1,4 +1,15 @@
 {
+ "dergiler": {
+  "baslangic": "2026-01",
+  "eslesen": 33,
+  "kayit": 6257,
+  "okunamayan": [
+   "korkutataturkiyat"
+  ],
+  "sure_sn": 1209,
+  "tarandi": "2027-01-01",
+  "yazar_eslesen": 1
+ },
  "hatalar": {},
  "pencereler": {
   "1925-01": {
