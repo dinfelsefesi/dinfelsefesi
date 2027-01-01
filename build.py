@@ -3486,7 +3486,7 @@ def render_eserler() -> str:
             f'<details class="acik-not"><summary>Açıklamayı oku</summary><p class="aciklama-kisa">Türkiye akademisindeki din felsefecilerinin eserleri ile Türkiye\'de yayımlanan din felsefesi çalışmaları. '
             f'Liste, sitede fişi bulunan eserlerden, DergiPark\'ta anahtar kelimelerinde din felsefesi geçen makalelerden, hocaların ORCID kayıtlarındaki DOI\'li çalışmalardan '
             f've AVESİS ya da YÖK Akademik sayfalarında yer alıp konusu açıkça bir başlığa giren yayınlardan oluşur. '
-            f'Bir konu seçildiğinde o konudaki bütün eserler listelenir. Yazar kısmı, seçilen konuda eseri olan akademisyenleri eser sayılarıyla gösterir; akademisyen listesinde yer almayan yazarlar altta, “Diğer yazarlar” bölümündedir.Sitede fişi bulunan eserler başta yer alır, '
+            f'Bir konu seçildiğinde o konudaki bütün eserler listelenir. Yazar kısmı, seçilen konuda eseri olan akademisyenleri eser sayılarıyla gösterir; akademisyen listesinde yer almayan yazarlar altta, “Diğer yazarlar” bölümündedir. Sitede fişi bulunan eserler başta yer alır, '
             f'makaleler yeniden eskiye sıralanır. Makalelerin konuları anahtar kelimelerine göre atanmıştır'
             f'{" (son tarama " + tr_date(tarih) + ")" if tarih else ""}. '
             f'Kavramların yıllar içindeki seyri <a href="{SITE_URL}/kavram-tarihi/">Kavram tarihi</a> sayfasında izlenebilir. '
@@ -3885,6 +3885,7 @@ _LISTE_ADLARI = None
 def yazar_adi(y: str) -> str:
     """Türkiye akademisi listesindeki kişiler listedeki yazılışıyla; büyük harfle kaydedilmiş adlar başlık düzeninde."""
     global _LISTE_ADLARI
+    y = re.sub(r"^(?:(?:Prof|Doç|Yrd|Dr|Arş|Öğr|Gör)\.\s*(?:Üyesi\s+)?)+(?=\S)", "", y)  # ada yazılmış unvan: "Doç. Dr. Ali Kuşat"
     if _LISTE_ADLARI is None:
         dosya = CONTENT / "turkiye_akademisi.yaml"
         kisiler = (yaml.safe_load(dosya.read_text(encoding="utf-8")) or {}).get("kisiler") or [] if dosya.exists() else []
