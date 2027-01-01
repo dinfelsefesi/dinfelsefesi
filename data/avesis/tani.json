@@ -3,6 +3,9 @@
   "Ali Osman Dilek": [
    "https://avesis.siirt.edu.tr"
   ],
+  "Aydın Topaloğlu": [
+   "https://avesis.istanbul.edu.tr"
+  ],
   "Chrysi Sidiropoulou": [
    "https://avesis.bogazici.edu.tr"
   ],
@@ -20,6 +23,12 @@
   ],
   "Mehmet Sulhan": [
    "https://avesis.siirt.edu.tr"
+  ],
+  "Osman Caner Taslaman": [
+   "https://avesis.yildiz.edu.tr"
+  ],
+  "Recep Alpyağıl": [
+   "https://avesis.istanbul.edu.tr"
   ],
   "Recep Kılıç": [
    "https://avesis.ankara.edu.tr"
@@ -44,8 +53,8 @@
   },
   "Aydın Topaloğlu": {
    "adres": "https://avesis.istanbul.edu.tr/aydin.t",
-   "kabul": true,
-   "sayfa_basligi": "Prof. Dr. AYDIN TOPALOĞLU"
+   "kabul": false,
+   "sayfa_basligi": ""
   },
   "Betül Akdemir Süleyman": {
    "adres": "https://avesis.marmara.edu.tr/15730",
@@ -74,8 +83,8 @@
   },
   "Osman Caner Taslaman": {
    "adres": "https://avesis.yildiz.edu.tr/caner",
-   "kabul": true,
-   "sayfa_basligi": "Prof. Dr. Osman Caner TASLAMAN"
+   "kabul": false,
+   "sayfa_basligi": ""
   },
   "Ramazan Ertürk": {
    "adres": "https://avesis.erciyes.edu.tr/erturkr",
@@ -84,8 +93,8 @@
   },
   "Recep Alpyağıl": {
    "adres": "https://avesis.istanbul.edu.tr/recepalp",
-   "kabul": true,
-   "sayfa_basligi": "Prof. Dr. RECEP ALPYAĞIL"
+   "kabul": false,
+   "sayfa_basligi": ""
   },
   "Zeynep Baktemur Kayaduman": {
    "adres": "https://avesis.marmara.edu.tr/zeynep.baktemur",
@@ -280,7 +289,7 @@
   ],
   "İstanbul Medeniyet Üniversitesi": [
    "avesis.medeniyet.edu.tr/robots.txt: HTTPError: HTTP Error 404: Not Found",
-   "avesis.medeniyet.edu.tr/: AVESİS sayfası değil"
+   "avesis.medeniyet.edu.tr/: URLError: <urlopen error timed out>"
   ],
   "İstanbul Sabahattin Zaim Üniversitesi": [
    "avesis.izu.edu.tr/robots.txt: URLError: <urlopen error [Errno -5] No address associated with hostname>",
@@ -291,7 +300,7 @@
    "avesis.ikcu.edu.tr/: URLError: <urlopen error [Errno -2] Name or service not known>"
   ],
   "Şırnak Üniversitesi": [
-   "avesis.sirnak.edu.tr/robots.txt: URLError: <urlopen error [Errno -3] Temporary failure in name resolution>",
+   "avesis.sirnak.edu.tr/robots.txt: URLError: <urlopen error [Errno -5] No address associated with hostname>",
    "avesis.sirnak.edu.tr/: URLError: <urlopen error [Errno -5] No address associated with hostname>"
   ]
  },
@@ -300,41 +309,37 @@
    "parca": [
     "cvpages.xml"
    ],
-   "profil": 3865
+   "profil": 3898
   },
   "https://avesis.bogazici.edu.tr": {
    "parca": [
     "cvpages.xml"
    ],
-   "profil": 1088
-  },
-  "https://avesis.cumhuriyet.edu.tr": {
-   "parca": [
-    "cvpages.xml"
-   ],
-   "profil": 1950
+   "profil": 1055
   },
   "https://avesis.deu.edu.tr": {
    "parca": [
     "cvpages.xml"
    ],
-   "profil": 3682
+   "profil": 3710
   },
   "https://avesis.erciyes.edu.tr": {
    "parca": [
     "cvpages.xml"
    ],
-   "profil": 2969
+   "profil": 2977
   },
   "https://avesis.ihu.edu.tr": {
    "parca": [],
    "profil": 0
   },
+  "https://avesis.istanbul.edu.tr": {
+   "parca": [],
+   "profil": 0
+  },
   "https://avesis.ogu.edu.tr": {
-   "parca": [
-    "cvpages.xml"
-   ],
-   "profil": 2460
+   "parca": [],
+   "profil": 0
   },
   "https://avesis.siirt.edu.tr": {
    "parca": [],
@@ -344,7 +349,11 @@
    "parca": [
     "cvpages.xml"
    ],
-   "profil": 2938
+   "profil": 2973
+  },
+  "https://avesis.yildiz.edu.tr": {
+   "parca": [],
+   "profil": 0
   }
  }
 }
