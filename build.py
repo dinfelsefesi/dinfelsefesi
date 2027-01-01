@@ -2526,6 +2526,8 @@ def eser_ogeleri() -> list:
         html_ = (eser_adi(m["baglanti"], m["baslik"])
                  + f'<span class="eser-bilgi">{etiket}{yazar + " · " if yazar else ""}{kunye_}</span>')
         ogeler.append({"html": html_, "tur": tur, "konu": konu, "grup": "tr", "uye": liste_uyeleri(m["yazarlar"]),
+                       # anahtar kelimesinde din felsefesi geçen makalelerin, akademisyen listesinde olmayan yazarları
+                       "dis": [] if m.get("kaynak") else [y for y in m["yazarlar"] if y and not liste_uyeleri([y])],
                        "yil": m["yil"], "yazar": m["yazarlar"][0] if m["yazarlar"] else "", "ad": m["baslik"],
                        "ara": ara_norm(m["baslik"])})
     return ogeler
@@ -3451,13 +3453,22 @@ def render_eserler() -> str:
                 dus_[k] = v["ad"]
         return f'data-dus=" {" ".join(ks)} " ' if ks else ""
     def satir_(i, o):
-        return (f'<li {dus_say(o)}data-tur="{e(o["tur"])}" data-konu=" {e(" ".join(sorted(o["konu"])))} " data-uye="{e(" ".join(o["uye"]))}" data-ara="{e(o["ara"])}" '
+        return (f'<li {dus_say(o)}data-tur="{e(o["tur"])}" data-konu=" {e(" ".join(sorted(o["konu"])))} " data-uye="{e(" ".join(o["uye"] + ["x-" + ad_anahtari(y) for y in o.get("dis", [])]))}" data-ara="{e(o["ara"])}" '
                 f'data-sira="{i}" data-yil="{e(o["yil"])}" data-yazar="{e(o["yazar"])}" data-ad="{e(o["ad"])}">{o["html"]}</li>')
     temel = "".join(satir_(i, o) for i, o in enumerate(ogeler) if o.get("grup") == "temel")
     turkce = "".join(satir_(i, o) for i, o in enumerate(ogeler) if o.get("grup") != "temel")
     uyeler = sorted({s for o in ogeler for s in o["uye"]}, key=lambda s: tr_anahtar(akademi_verisi()[s]["p"]["ad"]))
     yazar_dugme = "".join(f'<button type="button" data-uye="{s}" aria-pressed="false">{e(akademi_verisi()[s]["p"]["ad"])} <span class="say"></span></button>'
                           for s in uyeler)
+    # Listede olmayan yazarlar listenin altında ayrı bölümdedir; kişi sayfaları yoktur (1 Ocak 2027, deneme)
+    dis_ = {}
+    for o in ogeler:
+        for y in o.get("dis", []):
+            dis_.setdefault("x-" + ad_anahtari(y), y)
+    if dis_:
+        yazar_dugme += ('<p class="secim-etiket yz-ara" style="grid-column:1/-1;flex-basis:100%;margin:.8rem 0 .2rem">Diğer yazarlar</p>'
+                        + "".join(f'<button type="button" data-uye="{s}" aria-pressed="false">{e(a)} <span class="say"></span></button>'
+                                  for s, a in sorted(dis_.items(), key=lambda x: tr_anahtar(x[1]))))
     konular = ['<option value="">Bütün konular</option>']
     for kad, ks in kumeli_basliklar():
         konular.append(f'<optgroup label="{e(kad)}">')
@@ -3475,7 +3486,7 @@ def render_eserler() -> str:
             f'<details class="acik-not"><summary>Açıklamayı oku</summary><p class="aciklama-kisa">Türkiye akademisindeki din felsefecilerinin eserleri ile Türkiye\'de yayımlanan din felsefesi çalışmaları. '
             f'Liste, sitede fişi bulunan eserlerden, DergiPark\'ta anahtar kelimelerinde din felsefesi geçen makalelerden, hocaların ORCID kayıtlarındaki DOI\'li çalışmalardan '
             f've AVESİS ya da YÖK Akademik sayfalarında yer alıp konusu açıkça bir başlığa giren yayınlardan oluşur. '
-            f'Bir konu seçildiğinde o konudaki bütün eserler listelenir. Yazar kısmı, seçilen konuda eseri olan akademisyenleri eser sayılarıyla gösterir. Sitede fişi bulunan eserler başta yer alır, '
+            f'Bir konu seçildiğinde o konudaki bütün eserler listelenir. Yazar kısmı, seçilen konuda eseri olan akademisyenleri eser sayılarıyla gösterir; akademisyen listesinde yer almayan yazarlar altta, “Diğer yazarlar” bölümündedir.Sitede fişi bulunan eserler başta yer alır, '
             f'makaleler yeniden eskiye sıralanır. Makalelerin konuları anahtar kelimelerine göre atanmıştır'
             f'{" (son tarama " + tr_date(tarih) + ")" if tarih else ""}. '
             f'Kavramların yıllar içindeki seyri <a href="{SITE_URL}/kavram-tarihi/">Kavram tarihi</a> sayfasında izlenebilir. '
@@ -3515,7 +3526,11 @@ ESER_JS = """<script>
     var kisi=0, sec=null;
     yb.forEach(function(b){var u=b.dataset.uye, c=u?(ys[u]||0):top; b._c=c; b.querySelector('.say').textContent=c;
       if(u&&c)kisi++; b.hidden=!!u&&!c&&u!==yazar; b.setAttribute('aria-pressed',u===yazar?'true':'false'); if(u===yazar)sec=b;});
-    yb.slice().sort(function(a,b){return !a.dataset.uye?-1:!b.dataset.uye?1:(b._c-a._c)||kar(a._ad,b._ad);}).forEach(function(b){yl.appendChild(b);});
+    /* önce akademisyenler eser sayısına göre, sonra "Diğer yazarlar" başlığı, altında listede olmayanlar ada göre */
+    var dis=function(b){return b.dataset.uye.indexOf('x-')===0;}, ic=yb.filter(function(b){return !dis(b);}), ds=yb.filter(dis), ya=yl.querySelector('.yz-ara');
+    ic.sort(function(a,b){return !a.dataset.uye?-1:!b.dataset.uye?1:(b._c-a._c)||kar(a._ad,b._ad);}).forEach(function(b){yl.appendChild(b);});
+    if(ya){ya.hidden=!ds.some(function(b){return !b.hidden;}); yl.appendChild(ya);}
+    ds.sort(function(a,b){return kar(a._ad,b._ad);}).forEach(function(b){yl.appendChild(b);});
     yo.textContent=yazar&&sec?sec._ad+' ('+sec._c+')':'Bütün yazarlar ('+kisi+' kişi)';
   }
   function uygula(yaz){
