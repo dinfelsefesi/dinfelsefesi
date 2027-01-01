@@ -4342,6 +4342,8 @@ def baslik_esit(a: str, yil: str, kayitlar: list, yazarlar=None) -> bool:
                 continue
             return True
         kisa, uzun = sorted((k, b), key=len)
+        if len(kisa) < 40 and soy and ek and ek[0] and not soy & ek[0]:
+            continue  # adı benzeyen ama yazarları ayrı eserler (Naim Şahin ile Latif Tokat'ın "Din Felsefesi Yazıları")
         if len(kisa) >= 20 and kisa in uzun:
             return True
         if kelime_ortak(a, b) and not yil_uzak(yil, y) and not cilt_farkli(k, b):
