@@ -3815,6 +3815,20 @@ def sahip_adi_birlestir(yazarlar: list, ad_: str) -> list:
     return [a for a in yazarlar[:yer] if a != ad_] + [ad_] + [a for a in yazarlar[yer:] if a not in parca and a != ad_]
 
 
+def sahip_yazilislari(yazarlar: list, ad_: str, yer: int) -> set:
+    """Yazar listesinde sayfa sahibine ait yazılışlar: soyadı aynı olanlar (yer: soyadın sırası, sonda -1, başta 0). Soyadı
+    aynı birden çok yazar varsa (ör. Ömer Faruk Erdem ile Hüsamettin Erdem) yalnızca adı ya da baş harfleri de uyanlar alınır."""
+    *adlar, soyad = ad_anahtari(ad_).split("-")
+    ayni = [a for a in yazarlar if ad_anahtari(a).split("-")[yer] == soyad]
+    if len(ayni) > 1:
+        def uyar(a):
+            p_ = ad_anahtari(a).split("-")
+            p_.pop(yer)
+            return all(any(t == x or (len(x) == 1 and t.startswith(x)) for t in adlar) for x in p_)
+        ayni = [a for a in ayni if uyar(a)] or ayni
+    return set(ayni)
+
+
 def dp_veri() -> list:
     """DergiPark taramasındaki makaleler, sınıflandırmasıyla birlikte. Kapsam dışı makaleler alınmaz."""
     global _DP
@@ -4151,9 +4165,13 @@ def avesis_veri() -> dict:
                 continue
             # AVESİS yazarları "Soyad A." biçiminde yazar; sayfa sahibi listedeki tam adıyla yazılır
             if kaynak == "yok":  # YÖK yazarları "AD SOYAD" biçiminde büyük harfle yazar
-                yazarlar = [ad_ if ad_anahtari(a).split("-")[-1:] == [soyad] else buyuk_duzelt(a) for a in y["yazarlar"]]
+                sahip_ = sahip_yazilislari(y["yazarlar"], ad_, -1)
+                yazarlar = [ad_ if a in sahip_ else yazar_adi(buyuk_duzelt(a)) if ad_anahtari(a).split("-")[-1:] == [soyad]
+                            else buyuk_duzelt(a) for a in y["yazarlar"]]
             else:
-                yazarlar = [ad_ if ad_anahtari(a).split("-")[:1] == [soyad] else a for a in y["yazarlar"] if "(Editör)" not in a]
+                sahip_ = sahip_yazilislari(y["yazarlar"], ad_, 0)
+                yazarlar = [ad_ if a in sahip_ else a for a in y["yazarlar"] if "(Editör)" not in a]
+            yazarlar = [a for i_, a in enumerate(yazarlar) if a != ad_ or ad_ not in yazarlar[:i_]]  # sahibin adı bir kez yazılır
             # "Aygün Yakın, Esma" gibi iki soyadlı adlar tanınmayıp parçalar hâlinde kalabiliyor; parçalar sayfa sahibinin adını
             # tam veriyorsa yerlerine tek ad yazılır
             yazarlar = sahip_adi_birlestir(yazarlar, ad_)
