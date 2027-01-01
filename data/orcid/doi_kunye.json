@@ -12038,6 +12038,42 @@
    ],
    "yil": "2026"
   },
+  "10.33227/auifd.1978130": {
+   "baslik": "Theological Anteriority: Reassessing the Origins of Cartesian Laws of Nature",
+   "dergi": "Ankara Üniversitesi İlahiyat Fakültesi Dergisi",
+   "dil": "tr",
+   "kaynak": "dergipark",
+   "kelimeler": [
+    "Din Felsefesi",
+    "Descartes",
+    "Doğa Yasaları",
+    "İlahi Basitlik",
+    "İlahi Değişmezlik",
+    "John Henry"
+   ],
+   "konu_adlari": [
+    "Historical Philosophy and Science",
+    "Seventeenth-Century Political and Philosophical Thought",
+    "Medieval Philosophy and Theology",
+    "Philosophy",
+    "Epistemology",
+    "Natural law",
+    "Motion (physics)",
+    "Doctrine",
+    "Natural (archaeology)",
+    "Action (physics)"
+   ],
+   "oa_tur": "article",
+   "ozet": "The concept of \"laws of nature\" (leges naturae) is so central to modern science that its historical origins are easily naturalized — treated as discoveries rather than inventions. Yet the transition from the Aristotelian conception of “nature” as internal to the Cartesian “law” as external represents one of the sharpest conceptual ruptures in the history of Western thought, and the question of what made it possible remains contested. John Henry's influential account holds that Descartes initiated a \"metaphysical turn\" — strategically introducing theological foundations into natural philosophy as a post-hoc legitimation for a mechanical physics already conceived. This paper argues that the sequence assumed by Henry should be reversed. Drawing on a close reading of the Rules for the Direction of the Mind (Regulae ad directionem ingenii), The World (Le Monde) , the Principles of Philosophy (Principia Philosophiae), and the 1630 Mersenne correspondence, I argue that Descartes's three laws of motion are not merely consistent with his theology but are, on Descartes’s own presentation, derived from specific divine attributes: rectilinear inertia is grounded in the doctrine of creatio continua (continuous creation), which renders instantaneous divine action a natural ground for directionality; conservation of motion appears to be grounded in divine immutabilitas (immutability), which precludes any net addition or subtraction of motion from the universe. Furthermore, a philological analysis of the shift from methodological regula (rule) to ontological lex (law) across Descartes’s corpus supports the view that the legislative model of physical law presupposes a Lawgiver and would be conceptually inconsistent without a prior theological framework. Chronologically, the 1630 correspondence with Mersenne indicates that this framework was in place before The World was completed, which calls into question Henry's claim that metaphysics was a late defensive addition. Advancing beyond Osler's structural account of eternal truths, this paper offers a law-by-law account of how specific divine attributes ground and constrain specific physical content. The implication for the historiography of the Scientific Revolution is significant: the Cartesian inauguration of mathematical physics was not a secularization of nature but an explicit theological reconception of it.",
+   "sayfa": "https://dergipark.org.tr/tr/pub/auifd/article/1978130",
+   "tur_ipucu": [
+    "Araştırma Makalesi"
+   ],
+   "yazarlar": [
+    "Yasin R. Başaran"
+   ],
+   "yil": "2026"
+  },
   "10.33227/auifd.851771": {
    "baslik": "Özgür İrade Olmaksızın Kötülükler, Tanrı ve Yaşamın Anlamı: Katı Teolojik Belirlenimcilik",
    "dergi": "Ankara Üniversitesi İlahiyat Fakültesi Dergisi",
@@ -20181,5 +20217,5 @@
    "yil": "2017"
   }
  },
- "tarih": "2026-12-31"
+ "tarih": "2027-01-01"
 }

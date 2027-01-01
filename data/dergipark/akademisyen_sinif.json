@@ -230,7 +230,7 @@
   "eslesen": [],
   "ilgili": [],
   "kanit": {
-   "Rıfat Atay": "orcid"
+   "Rıfat Atay": "profil-listesi"
   },
   "tur": ""
  },
@@ -297,7 +297,7 @@
   ],
   "ilgili": [],
   "kanit": {
-   "Mehmet Ata Az": "orcid"
+   "Mehmet Ata Az": "profil-listesi"
   },
   "tur": ""
  },
@@ -907,7 +907,7 @@
   ],
   "ilgili": [],
   "kanit": {
-   "Mehmet Ata Az": "orcid-kaydi"
+   "Mehmet Ata Az": "profil-listesi"
   },
   "tur": ""
  },
@@ -1834,7 +1834,7 @@
   ],
   "ilgili": [],
   "kanit": {
-   "Kasım Müminoğlu": "orcid-kaydi"
+   "Kasım Müminoğlu": "profil-listesi"
   },
   "tur": ""
  },
@@ -2029,7 +2029,7 @@
   ],
   "ilgili": [],
   "kanit": {
-   "Kasım Müminoğlu": "orcid-kaydi"
+   "Kasım Müminoğlu": "profil-listesi"
   },
   "tur": ""
  },
@@ -2641,7 +2641,7 @@
   "eslesen": [],
   "ilgili": [],
   "kanit": {
-   "Mehmet Ulukütük": "kurum"
+   "Mehmet Ulukütük": "profil-listesi"
   },
   "tur": ""
  },
@@ -2779,7 +2779,7 @@
   "eslesen": [],
   "ilgili": [],
   "kanit": {
-   "Hande Nur Bozbuğa": "orcid-kaydi"
+   "Hande Nur Bozbuğa": "profil-listesi"
   },
   "tur": ""
  },
@@ -3094,7 +3094,7 @@
   ],
   "ilgili": [],
   "kanit": {
-   "Ramazan Ertürk": "orcid"
+   "Ramazan Ertürk": "profil-listesi"
   },
   "tur": ""
  },
@@ -4227,6 +4227,27 @@
   },
   "tur": ""
  },
+ "1892343": {
+  "akademisyenler": [
+   "Mehmet Ata Az"
+  ],
+  "baslik": "Digitizing the Latin Reception of Farabi: Scope, Methods, and Challenges of the Farabi Latinus Project",
+  "basliklar": [
+   "din-ve-bilim",
+   "yapay-zeka-ve-teknoloji"
+  ],
+  "durum": "konulu",
+  "elle": false,
+  "eslesen": [
+   "dijital beseri bilimler → yapay-zeka-ve-teknoloji",
+   "dijital bilimsel edisyonlar → yapay-zeka-ve-teknoloji"
+  ],
+  "ilgili": [],
+  "kanit": {
+   "Mehmet Ata Az": "profil-listesi"
+  },
+  "tur": ""
+ },
  "1894862": {
   "akademisyenler": [
    "Mustafa Dönmez"
@@ -4499,6 +4520,26 @@
   },
   "tur": ""
  },
+ "1978130": {
+  "akademisyenler": [
+   "Yasin Ramazan Başaran"
+  ],
+  "baslik": "Theological Anteriority: Reassessing the Origins of Cartesian Laws of Nature",
+  "basliklar": [
+   "tanrinin-sifatlari"
+  ],
+  "durum": "konulu",
+  "elle": false,
+  "eslesen": [
+   "ilahi basitlik → tanrinin-sifatlari",
+   "ilahi degismezlik → tanrinin-sifatlari"
+  ],
+  "ilgili": [],
+  "kanit": {
+   "Yasin Ramazan Başaran": "profil-listesi"
+  },
+  "tur": ""
+ },
  "1983863": {
   "akademisyenler": [
    "Kevser Çelik",
@@ -4549,6 +4590,21 @@
   "ilgili": [],
   "kanit": {
    "Mustafa Ateş": "profil-listesi"
+  },
+  "tur": ""
+ },
+ "2019052": {
+  "akademisyenler": [
+   "Yasin Gökhan"
+  ],
+  "baslik": "Anadolu İrfânının Varoluşçu Çığlığı: Yozgat Sürmelisi’ndeki Ontolojik Yalnızlığın Heideggerci ‘Atılmışlık’ Kavramı Perspektifinden Okunması",
+  "basliklar": [],
+  "durum": "konusuz",
+  "elle": false,
+  "eslesen": [],
+  "ilgili": [],
+  "kanit": {
+   "Yasin Gökhan": "profil-listesi"
   },
   "tur": ""
  },
@@ -5640,7 +5696,7 @@
   "eslesen": [],
   "ilgili": [],
   "kanit": {
-   "Mehmet Ulukütük": "profil"
+   "Mehmet Ulukütük": "profil-listesi"
   },
   "tur": ""
  },
@@ -5809,7 +5865,7 @@
   ],
   "ilgili": [],
   "kanit": {
-   "Kasım Müminoğlu": "orcid-kaydi"
+   "Kasım Müminoğlu": "profil-listesi"
   },
   "tur": ""
  },
@@ -6715,7 +6771,7 @@
   "eslesen": [],
   "ilgili": [],
   "kanit": {
-   "Mehmet Ata Az": "profil"
+   "Mehmet Ata Az": "profil-listesi"
   },
   "tur": ""
  },
@@ -7108,7 +7164,7 @@
   "eslesen": [],
   "ilgili": [],
   "kanit": {
-   "Mehmet Ulukütük": "profil"
+   "Mehmet Ulukütük": "profil-listesi"
   },
   "tur": ""
  },
@@ -7403,7 +7459,7 @@
   "eslesen": [],
   "ilgili": [],
   "kanit": {
-   "Mehmet Ulukütük": "profil"
+   "Mehmet Ulukütük": "profil-listesi"
   },
   "tur": ""
  },
@@ -7586,7 +7642,7 @@
   ],
   "ilgili": [],
   "kanit": {
-   "Mehmet Ulukütük": "profil"
+   "Mehmet Ulukütük": "profil-listesi"
   },
   "tur": ""
  },
@@ -7877,7 +7933,7 @@
   ],
   "ilgili": [],
   "kanit": {
-   "Mehmet Ulukütük": "profil"
+   "Mehmet Ulukütük": "profil-listesi"
   },
   "tur": ""
  },
@@ -8108,7 +8164,7 @@
   "eslesen": [],
   "ilgili": [],
   "kanit": {
-   "Mehmet Ulukütük": "orcid-kaydi"
+   "Mehmet Ulukütük": "profil-listesi"
   },
   "tur": ""
  },
@@ -8312,7 +8368,7 @@
   ],
   "ilgili": [],
   "kanit": {
-   "Mehmet Ata Az": "orcid-kaydi"
+   "Mehmet Ata Az": "profil-listesi"
   },
   "tur": ""
  },
@@ -8386,7 +8442,7 @@
   ],
   "ilgili": [],
   "kanit": {
-   "Rahim Acar": "orcid"
+   "Rahim Acar": "profil-listesi"
   },
   "tur": ""
  },
@@ -8725,7 +8781,7 @@
   ],
   "ilgili": [],
   "kanit": {
-   "Rahim Acar": "orcid"
+   "Rahim Acar": "profil-listesi"
   },
   "tur": ""
  },
@@ -8808,7 +8864,7 @@
   "eslesen": [],
   "ilgili": [],
   "kanit": {
-   "Hande Nur Bozbuğa": "orcid-kaydi"
+   "Hande Nur Bozbuğa": "profil-listesi"
   },
   "tur": ""
  },
@@ -8828,7 +8884,7 @@
   ],
   "ilgili": [],
   "kanit": {
-   "Mehmet Ata Az": "orcid"
+   "Mehmet Ata Az": "profil-listesi"
   },
   "tur": ""
  },
@@ -8968,7 +9024,7 @@
   ],
   "ilgili": [],
   "kanit": {
-   "Mehmet Ata Az": "orcid-kaydi"
+   "Mehmet Ata Az": "profil-listesi"
   },
   "tur": ""
  },
@@ -8990,7 +9046,7 @@
   ],
   "ilgili": [],
   "kanit": {
-   "Kasım Müminoğlu": "orcid-kaydi"
+   "Kasım Müminoğlu": "profil-listesi"
   },
   "tur": ""
  },
@@ -9221,7 +9277,7 @@
   "eslesen": [],
   "ilgili": [],
   "kanit": {
-   "Kasım Müminoğlu": "orcid-kaydi"
+   "Kasım Müminoğlu": "profil-listesi"
   },
   "tur": ""
  },
@@ -9619,7 +9675,7 @@
   ],
   "ilgili": [],
   "kanit": {
-   "Hande Nur Bozbuğa": "orcid-kaydi"
+   "Hande Nur Bozbuğa": "profil-listesi"
   },
   "tur": ""
  },
@@ -10406,7 +10462,7 @@
   ],
   "ilgili": [],
   "kanit": {
-   "Hande Nur Bozbuğa": "orcid"
+   "Hande Nur Bozbuğa": "profil-listesi"
   },
   "tur": ""
  },
