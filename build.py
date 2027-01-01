@@ -3493,6 +3493,8 @@ def render_eserler() -> str:
             f'{DUZELTME_NOTU}</p></details>'
             f'<label class="secim-etiket" for="eser-konu">Konu</label><div class="eser-konu-kap"><select id="eser-konu" class="eser-konu-sec">{"".join(konular)}</select></div>'
             '<p class="secim-etiket eser-ara-etiket">Yazar</p><details class="yz-kutu" id="eser-yazar"><summary></summary>'
+            '<div class="eser-konu-kap eser-ara-kap" style="margin:.5rem 0 .4rem"><input type="search" id="yz-bul" class="eser-konu-sec" placeholder="Yazar ara" aria-label="Yazar ara" autocomplete="off"></div>'
+            '<p class="aciklama-kisa" id="yz-yok" hidden>Bu adla bir yazar bulunamadı.</p>'
             f'<div class="tur-secici secim-kutu secim-izgara yz-liste" role="group" aria-label="Yazar">'
             f'<button type="button" data-uye="" aria-pressed="true">Bütün yazarlar <span class="say"></span></button>{yazar_dugme}</div></details>'
             f'<label class="secim-etiket eser-ara-etiket" for="eser-tur">Eser türü</label><div class="eser-konu-kap"><select id="eser-tur" class="eser-konu-sec">{"".join(turler)}</select></div>'
@@ -3522,15 +3524,28 @@ ESER_JS = """<script>
   var yk_=document.getElementById('eser-yazar'), yo=yk_.querySelector('summary'), yl=yk_.querySelector('.yz-liste');
   var yb=[].slice.call(yl.querySelectorAll('button')), yazar='';
   yb.forEach(function(b){b._ad=b.firstChild.nodeValue.trim();});
+  /* yazar kutusundaki arama: adın herhangi bir kelimesinin başına göre süzer; harf işaretleri gözetilmez */
+  var yq=document.getElementById('yz-bul');
+  function yazarSuz(){
+    var q=kucuk(yq.value.trim()), n=0, d=0, ya=yl.querySelector('.yz-ara');
+    yb.forEach(function(b){var u=b.dataset.uye, v=!b._yok&&(!q||(!!u&&(' '+kucuk(b._ad)).indexOf(' '+q)>-1)); b.hidden=!v; if(v){n++; if(u.indexOf('x-')===0)d++;}});
+    if(ya)ya.hidden=!d;
+    document.getElementById('yz-yok').hidden=n>0;
+  }
+  yq.addEventListener('input',function(){yazarSuz(); yl.scrollTop=0;});
+  yq.addEventListener('keydown',function(ev){if(ev.key!=='Enter')return; ev.preventDefault();
+    var b=[].filter.call(yl.querySelectorAll('button'),function(x){return !x.hidden;}); if(yq.value.trim()&&b.length===1)b[0].click();});
+  yk_.addEventListener('toggle',function(){if(yk_.open){if(window.innerWidth>760)yq.focus({preventScroll:true});}else if(yq.value){yq.value='';yazarSuz();}});
   function yazarlar(ys,top){
     var kisi=0, sec=null;
     yb.forEach(function(b){var u=b.dataset.uye, c=u?(ys[u]||0):top; b._c=c; b.querySelector('.say').textContent=c;
-      if(u&&c)kisi++; b.hidden=!!u&&!c&&u!==yazar; b.setAttribute('aria-pressed',u===yazar?'true':'false'); if(u===yazar)sec=b;});
+      if(u&&c)kisi++; b._yok=!!u&&!c&&u!==yazar; b.setAttribute('aria-pressed',u===yazar?'true':'false'); if(u===yazar)sec=b;});
     /* önce akademisyenler eser sayısına göre, sonra "Diğer yazarlar" başlığı, altında listede olmayanlar ada göre */
     var dis=function(b){return b.dataset.uye.indexOf('x-')===0;}, ic=yb.filter(function(b){return !dis(b);}), ds=yb.filter(dis), ya=yl.querySelector('.yz-ara');
     ic.sort(function(a,b){return !a.dataset.uye?-1:!b.dataset.uye?1:(b._c-a._c)||kar(a._ad,b._ad);}).forEach(function(b){yl.appendChild(b);});
-    if(ya){ya.hidden=!ds.some(function(b){return !b.hidden;}); yl.appendChild(ya);}
+    if(ya)yl.appendChild(ya);
     ds.sort(function(a,b){return kar(a._ad,b._ad);}).forEach(function(b){yl.appendChild(b);});
+    yazarSuz();
     yo.textContent=yazar&&sec?sec._ad+' ('+sec._c+')':'Bütün yazarlar ('+kisi+' kişi)';
   }
   function uygula(yaz){
@@ -3889,7 +3904,7 @@ def yazar_adi(y: str) -> str:
     if _LISTE_ADLARI is None:
         dosya = CONTENT / "turkiye_akademisi.yaml"
         kisiler = (yaml.safe_load(dosya.read_text(encoding="utf-8")) or {}).get("kisiler") or [] if dosya.exists() else []
-        _LISTE_ADLARI = {ad_anahtari(p["ad"]): p["ad"] for p in kisiler}
+        _LISTE_ADLARI = {ad_anahtari(a): p["ad"] for p in kisiler for a in [*(p.get("diger_adlar") or []), p["ad"]]}
     if ad_anahtari(y) in _LISTE_ADLARI:
         return _LISTE_ADLARI[ad_anahtari(y)]
     return " ".join(harf_duzelt(p, "tr-TR") if len(p) > 1 and p.isupper() else p for p in y.split())

@@ -5,6 +5,7 @@
 #   yok_alan: Felsefe                   -> "Sosyal, Beşeri ve İdari Bilimler Temel Alanı / Felsefe", ilk anahtar kelime Din Felsefesi (21.10.2026)
 # Alanlar: ad, unvan, universite, fakulte, durum (emekli | boş), yok (YÖK authorId), yok_alan,
 # kimlik (isteğe bağlı: kişinin fişi yazıldığında content/kisiler/ içindeki kimliği).
+# diger_adlar (isteğe bağlı): makalelerde geçen öteki yazılışlar; aynı kişi olduğu YÖK/AVESİS yayın listesiyle doğrulanmış olmalı.
 # Yalnızca kamuya açık bilgiler. E-posta ve fotoğraf konmaz.
 kaynak: YÖK Akademik Arama
 tarih: '2026-12-16'
@@ -56,6 +57,8 @@ kisiler:
   baglantilar:
     - {tur: web, url: "https://abdullahakgul.com"}
 - ad: Tuncay Akgün
+  diger_adlar:
+  - Tuncay Akün
   unvan: Prof. Dr.
   universite: Ankara Hacı Bayram Veli Üniversitesi
   fakulte: İlahiyat Fakültesi
@@ -331,6 +334,8 @@ kisiler:
   orcid: '0009-0006-4236-6432'
   yok_alan: Din Felsefesi
 - ad: Mustafa Emre Dorman
+  diger_adlar:
+  - Emre Dorman
   unvan: Prof. Dr.
   universite: Acıbadem Mehmet Ali Aydınlar Üniversitesi
   fakulte: İnsan ve Toplum Bilimleri Fakültesi
@@ -373,6 +378,8 @@ kisiler:
   orcid: '0000-0002-6545-4033'
   yok_alan: Din Felsefesi
 - ad: Ömer Faruk Erdem
+  diger_adlar:
+  - Ö. Faruk Erdem
   unvan: Doç. Dr.
   universite: Necmettin Erbakan Üniversitesi
   fakulte: Ahmet Keleşoğlu İlahiyat Fakültesi
@@ -1005,6 +1012,8 @@ kisiler:
   yok: 96EEF8C2C98EB30A
   yok_alan: Felsefe
 - ad: Osman Caner Taslaman
+  diger_adlar:
+  - Caner Taslaman
   unvan: Prof. Dr.
   universite: Yıldız Teknik Üniversitesi
   fakulte: Fen-Edebiyat Fakültesi
@@ -1051,6 +1060,8 @@ kisiler:
   yok: A5B54A6A3E4A8274
   yok_alan: Felsefe
 - ad: Yasin Ramazan Başaran
+  diger_adlar:
+  - Yasin R. Başaran
   unvan: Dr. Öğr. Üyesi
   universite: Boğaziçi Üniversitesi
   fakulte: İnsan ve Toplum Bilimleri Fakültesi

@@ -153,7 +153,7 @@ def ad_anahtari(ad: str) -> str:
 def akademisyenler() -> dict:
     import yaml
     kisiler = yaml.safe_load((ROOT / "content/turkiye_akademisi.yaml").read_text(encoding="utf-8"))["kisiler"]
-    return {ad_anahtari(p["ad"]): p["ad"] for p in kisiler}
+    return {ad_anahtari(a): p["ad"] for p in kisiler for a in [*(p.get("diger_adlar") or []), p["ad"]]}
 
 
 AKADEMISYEN = {}
