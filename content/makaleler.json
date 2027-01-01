@@ -1872,6 +1872,28 @@
   "gun": "2027-01-11"
  },
  {
+  "date": "2025-09-30",
+  "title_tr": "Var olan bilgi ile bilimdeki değişimin hemşireliğe yansıması",
+  "title_en": "Reflection of existing knowledge and changes in science on nursing",
+  "lang": "tr",
+  "authors": "Hatice Çiftçi, Sevda Korkut, Ramazan Ertürk",
+  "journal": "Sağlık Akademisyenleri Dergisi",
+  "year": "2025",
+  "doi": "",
+  "url": "https://dergipark.org.tr/en/pub/sagakaderg/article/1623962",
+  "open_access": "evet",
+  "lead": "Bilimsel gelişmeler ışığında hayatın her alanında önemli değişimler oluşmaktadır.",
+  "summary_tr": "Bilimsel gelişmeler ışığında hayatın her alanında önemli değişimler oluşmaktadır. Bu gelişimlerin en önemli yansıma alanlarından biri sağlık hizmetleri ve hemşireliktir. Hemşireliğin genel tanımında da vurgulandığı gibi hemşirelik, bilim ve sanattan oluşan profesyonel bir meslektir. Geçmişten günümüze hemşirelik tanımları ve bu tanımlarda bilgi, bilim ve hemşirelik uygulamaları incelendiğinde, hemşire kuramcıların hemşirelik ve onun temel öğesi olan bakımda bilgi ve bilimin üzerinde durdukları görülmüştür. Hemşirelik bilimi, hemşirelik pratiğine rehberliği sayesinde hemşirelik mesleğinin temelini yapılandırmıştır. Bir uğraşın bilimsel nitelik kazanarak meslek olabilmesi kendine özgü bilimsel bilgi içeriğinin varlığı sayesindedir.\n\nGeçmişten günümüze hemşirelik mesleğinin bilgi birikiminin günden güne artması ile bilimin her alanda gelişim göstermesi dikkate alındığında, bu gelişimin ve ilerlemenin, hemşireliğin geleceği üzerinde anlamlı düzeyde etkileri olacağı açıktır. Bu makalede, var olan bilgi ve bilimdeki değişimin hemşirelik disiplinine yansıması ele alınacaktır.",
+  "why_tr": "",
+  "tags": [
+   "Bilgi",
+   "Bilim",
+   "Hemşirelik"
+  ],
+  "otomatik": true,
+  "gun": "2027-01-12"
+ },
+ {
   "date": "2024-06-30",
   "title_tr": "Mâtürîdî'de Ahlaki Mükellefiyet ve Tabiî Hukuk",
   "title_en": "Moral Obligation and Natural Law in al-Māturīdī",
@@ -1890,7 +1912,7 @@
    "tabiî hukuk",
    "vahiy ve akıl"
   ],
-  "gun": "2027-01-12",
+  "gun": "2027-01-13",
   "lang": "tr"
  }
 ]
