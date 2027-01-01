@@ -240,6 +240,10 @@ def main():
         if not profil:
             if any(kurumlar_):
                 TANI["bulunamayan"][ad] = [x for x in kurumlar_ if x]
+            # Sunucu o gün yanıt vermediyse önceki liste korunur; profil elle değiştirilmişse eskisi alınmaz.
+            eski = onceki.get(ad)
+            if eski and elle.get(ad, eski.get("profil")) == eski.get("profil"):
+                sonuc[ad] = eski
             continue
         html = al(profil.rstrip("/") + "/yayinlar", deneme=2)
         time.sleep(1)
