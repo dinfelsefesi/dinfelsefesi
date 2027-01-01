@@ -2,6 +2,15 @@
 # okunup onaylandı (1 Ocak 2027). -nın/-ın ekleri genel kuralla düzeltildiği için burada yazılmaz.
 # ekler: boşluk yerine kesme konur (Anselm de -> Anselm'de). tam: karşısındaki yazılışa çevrilir.
 ekler:
+- "Nursi de"
+- "Pascal dan"
+- "Swinburne de"
+- "Kant da"
+- "Yesevi de"
+- "Muhammed i"
+- "Strauss ta"
+- "Kiekegard dan"
+- "Troeltsch un"
 - "Akif e"
 - "Akif te"
 - "Anselm de"
@@ -196,3 +205,10 @@ tam:
   "Türkçe de": "Türkçede"
   "Sofistler de": "Sofistlerde"
   "Öteki nde": "Öteki'nde"
+  "Kur an": "Kur'an"
+  "Kur an ı": "Kur'an'ı"
+  "Kur an da": "Kur'an'da"
+  "KUR AN": "KUR'AN"
+  "Sabit in Husn": "Sabit'in Husn"
+  "Macquarrie' nin": "Macquarrie'nin"
+  "Felsfesi": "Felsefesi"

@@ -1286,6 +1286,7 @@ main:has(.by){padding-block:1.6rem 3rem}
 /* Kişiler sayfasında düşünürler: yalnız ad ve tarih; geniş ekranda iki sütun (yukarıdan aşağıya alfabetik) */
 ul.ds-dizin{list-style:none;margin:.3rem 0 0;padding:0;columns:2;column-gap:3rem}
 ul.ds-dizin li{break-inside:avoid;display:flex;align-items:baseline;justify-content:space-between;gap:1rem;padding:.42rem 0;border-bottom:1px solid var(--rule)}
+ul.ds-dizin li[hidden]{display:none}
 ul.ds-dizin a{color:var(--accent-ink);text-decoration:none}ul.ds-dizin a:hover{text-decoration:underline}
 ul.ds-dizin span{flex:none;font-size:.9em;font-style:italic;color:var(--ink-soft);font-variant-numeric:tabular-nums}
 @media (max-width:760px){ul.ds-dizin{columns:1}}
@@ -2379,8 +2380,9 @@ def turkiye_listesi() -> tuple[str, int]:
 def kisi_bolumleri(kimlikler) -> str:
     tr_html, tr_say = turkiye_listesi()
     uyan = sorted(dusunurler(), key=lambda k: tr_anahtar(dusunurler()[k]["ad"]))
-    satirlar = [f'<li><a href="{fis_url("kisi", k)}">{e(dusunurler()[k]["ad"])}</a> <span>{e(dusunurler()[k]["donem"])}</span></li>' for k in uyan]
-    ul_html = f'<ul class="ds-dizin">{"".join(satirlar)}</ul>' if satirlar else '<p class="giris">Fişler hazırlanıyor.</p>'
+    satirlar = [f'<li data-ara="{e(ara_norm(dusunurler()[k]["ad"] + " " + dusunurler()[k]["donem"]))}"><a href="{fis_url("kisi", k)}">{e(dusunurler()[k]["ad"])}</a> <span>{e(dusunurler()[k]["donem"])}</span></li>' for k in uyan]
+    ul_html = ('<label class="k-ara"><span>Ara</span><input type="search" id="dusunur-ara" placeholder="Düşünürün adı" autocomplete="off"></label>'
+               f'<ul class="ds-dizin">{"".join(satirlar)}</ul><p class="giris ds-bos" hidden>Aramaya uyan düşünür bulunamadı.</p>') if satirlar else '<p class="giris">Fişler hazırlanıyor.</p>'
     sayilar = {"turkiye": tr_say, "uluslararasi": len(uyan)}
     icerik = {"turkiye": tr_html, "uluslararasi": ul_html}
     dugmeler = "".join(f'<button type="button" data-sekme="{kod}" aria-pressed="{"true" if i == 0 else "false"}">{e(ad_)} '
@@ -2418,15 +2420,15 @@ KISI_JS = """<script>
       });
     });
   }
-  var g=document.getElementById('kisi-ara');
-  if(g){
+  [['kisi-ara','table.kisiler tbody tr','.k-bos'],['dusunur-ara','ul.ds-dizin li','.ds-bos']].forEach(function(a){
+    var g=document.getElementById(a[0]); if(!g)return;
     var kucuk=function(s){return s.replace(/I/g,'ı').replace(/İ/g,'i').toLowerCase().replace(/[âäāàá]/g,'a').replace(/[êēëè]/g,'e').replace(/[îïīìı]/g,'i').replace(/[ôōòö]/g,'o').replace(/[ûūùü]/g,'u').replace(/ş/g,'s').replace(/ğ/g,'g').replace(/ç/g,'c').replace(/[\'`´‘’ʻʼʽʾʿ]/g,'').replace(/[-‐–]/g,' ').replace(/([a-z])\\1+/g,'$1').replace(/\\bibn[iu]l?\\b/g,'ibn').replace(/\\bibnul/g,'ibn ').replace(/\\bibn [iu]\\b/g,'ibn');};
     g.addEventListener('input',function(){
       var q=kucuk(g.value.trim()), n=0;
-      document.querySelectorAll('table.kisiler tbody tr').forEach(function(r){var v=!q||r.dataset.ara.indexOf(q)>-1; r.hidden=!v; if(v)n++;});
-      document.querySelector('.k-bos').hidden = n>0;
+      document.querySelectorAll(a[1]).forEach(function(r){var v=!q||r.dataset.ara.indexOf(q)>-1; r.hidden=!v; if(v)n++;});
+      document.querySelector(a[2]).hidden = n>0;
     });
-  }
+  });
 })();
 </script>"""
 
