@@ -16,6 +16,10 @@ data/dergipark/ilerleme.json dosyasında tutar. Böylece her çalışma bir
 Kullanım:
   python3 scripts/dergipark_hasat.py --dakika 300            # geçmiş tarama
   python3 scripts/dergipark_hasat.py --ay 2026-09             # tek bir ayı tara
+  python3 scripts/dergipark_hasat.py --ay dergiler            # Dergiler sayfasındaki dergilerin son bir yılını tek tek tara
+
+Genel akış bazı kayıtları hiç vermiyor (ör. Tetkik 1934104; derginin kendi akışında var). Bu yüzden Dergiler sayfasındaki
+dergiler (data/dergiler/dergiler.yaml) kendi akışlarından ayrıca taranır: aylık çalışmada son dört ay, "dergiler" ile son bir yıl.
 """
 import argparse
 import html
@@ -27,7 +31,7 @@ import unicodedata
 import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
-from datetime import date
+from datetime import date, timedelta
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -92,8 +96,8 @@ def xml_coz(veri: bytes) -> ET.Element:
         return ET.fromstring(LET.tostring(kok))
 
 
-def istek(params: dict) -> ET.Element:
-    url = OAI + "?" + urllib.parse.urlencode(params)
+def istek(params: dict, dergi: str = "") -> ET.Element:
+    url = OAI + (f"{dergi}/" if dergi else "") + "?" + urllib.parse.urlencode(params)
     son_hata = None
     for deneme in range(5):
         try:
@@ -181,14 +185,15 @@ def eslesir_mi(k: dict) -> list[str]:
     return sorted(nedenler)
 
 
-def pencereyi_tara(ay: str, bilinen: set, cikti, bilinen_y: set, cikti_y) -> dict:
+def pencereyi_tara(ay: str, bilinen: set, cikti, bilinen_y: set, cikti_y, dergi: str = "") -> dict:
+    """ay: 'YYYY-AA'. dergi verilirse yalnızca o derginin akışı, ay'ın ilk gününden bugüne kadar okunur."""
     y, m = map(int, ay.split("-"))
     son = date(y + (m == 12), m % 12 + 1, 1)
     params = {"verb": "ListRecords", "metadataPrefix": "oai_dc",
-              "from": f"{ay}-01", "until": (date.fromordinal(son.toordinal() - 1)).isoformat()}
+              "from": f"{ay}-01", "until": date.today().isoformat() if dergi else (date.fromordinal(son.toordinal() - 1)).isoformat()}
     toplam = eslesen = yazar_eslesen = 0
     while True:
-        kok = istek(params)
+        kok = istek(params, dergi)
         hata = kok.find("oai:error", NS)
         if hata is not None:
             if hata.get("code") == "noRecordsMatch":
@@ -202,7 +207,7 @@ def pencereyi_tara(ay: str, bilinen: set, cikti, bilinen_y: set, cikti_y) -> dic
             neden = eslesir_mi(k)
             if neden and k["id"] not in bilinen:
                 k["eslesme"] = neden
-                k["pencere"] = ay
+                k["pencere"] = k["kayit_tarihi"][:7] if dergi else ay
                 cikti.write(json.dumps(k, ensure_ascii=False) + "\n")
                 bilinen.add(k["id"])
                 eslesen += 1
@@ -210,7 +215,7 @@ def pencereyi_tara(ay: str, bilinen: set, cikti, bilinen_y: set, cikti_y) -> dic
                 kim = yazar_eslesir(k)
                 if kim:
                     k["akademisyen"] = kim
-                    k["pencere"] = ay
+                    k["pencere"] = k["kayit_tarihi"][:7] if dergi else ay
                     cikti_y.write(json.dumps(k, ensure_ascii=False) + "\n")
                     bilinen_y.add(k["id"])
                     yazar_eslesen += 1
@@ -220,6 +225,37 @@ def pencereyi_tara(ay: str, bilinen: set, cikti, bilinen_y: set, cikti_y) -> dic
         params = {"verb": "ListRecords", "resumptionToken": metin(tok)}
         time.sleep(BEKLEME)
     return {"kayit": toplam, "eslesen": eslesen, "yazar_eslesen": yazar_eslesen}
+
+
+def dergileri_tara(gun: int, bitis: float, bilinen: set, cikti, bilinen_y: set, cikti_y) -> dict:
+    """Dergiler sayfasındaki dergileri kendi akışlarından tarar (son 'gun' gün)."""
+    import yaml
+    dergiler = yaml.safe_load((ROOT / "data/dergiler/dergiler.yaml").read_text(encoding="utf-8"))
+    if isinstance(dergiler, dict):
+        dergiler = next(v for v in dergiler.values() if isinstance(v, list))
+    bas = (date.today() - timedelta(days=gun)).strftime("%Y-%m")
+    t0, top, okunamayan = time.time(), {"kayit": 0, "eslesen": 0, "yazar_eslesen": 0}, []
+    for d in dergiler:
+        if "dergipark.org.tr" not in (d.get("link") or ""):
+            continue
+        if time.time() > bitis:
+            okunamayan.append("süre doldu")
+            break
+        try:
+            s = pencereyi_tara(bas, bilinen, cikti, bilinen_y, cikti_y, d["kod"])
+        except Exception as hata:  # noqa: BLE001
+            okunamayan.append(d["kod"])
+            print(f"::warning::{d['kod']}: {type(hata).__name__}: {hata}"[:300])
+            continue
+        if s["eslesen"] or s["yazar_eslesen"]:
+            print(f"  {d['kod']}: {s['eslesen']} yeni eşleşme, {s['yazar_eslesen']} akademisyen makalesi")
+        for k in top:
+            top[k] += s[k]
+        time.sleep(BEKLEME)
+    cikti.flush()
+    cikti_y.flush()
+    print(f"dergi dergi tarama: {top}; okunamayan: {okunamayan}")
+    return top | {"baslangic": bas, "okunamayan": okunamayan, "sure_sn": round(time.time() - t0), "tarandi": date.today().isoformat()}
 
 
 def onceki_ay(ay: str) -> str:
@@ -257,8 +293,11 @@ def main() -> None:
 
     bitis = time.time() + args.dakika * 60
     with ESLESEN.open("a", encoding="utf-8") as cikti, YAZAR.open("a", encoding="utf-8") as cikti_y:
+        if args.ay == "dergiler" or not args.ay:
+            ilerleme["dergiler"] = dergileri_tara(365 if args.ay else 120, bitis, bilinen, cikti, bilinen_y, cikti_y)
+            ILERLEME.write_text(json.dumps(ilerleme, ensure_ascii=False, indent=1, sort_keys=True) + "\n", encoding="utf-8")
         if args.ay:
-            sirada = [args.ay]
+            sirada = [] if args.ay == "dergiler" else [args.ay]
         else:
             bu_ay = date.today().strftime("%Y-%m")
             sirada, ay = [], bu_ay
