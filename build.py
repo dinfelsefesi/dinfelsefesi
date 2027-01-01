@@ -3317,7 +3317,7 @@ def render_sayilar() -> str:
             + ozet
             + '<h2>Yıllara göre çalışma sayısı</h2><p class="sy-lejant"><span class="sy-k sy-yayin"></span>Yayın <span class="sy-k sy-tez"></span>Tamamlanan tez</p>'
             + cizim
-            + '<div class="sy-ikili"><div><h2>En çok yayın yapılan dergiler</h2><p class="kt-not">DergiPark\'taki din felsefesi makaleleri.</p>'
+            + '<div class="sy-ikili"><div><h2>En çok yayın yapılan dergiler</h2><p class="kt-not">Sitede listelenen makaleler.</p>'
             + cubuklar(dergi.most_common(12))
             + '</div><div><h2>En çok tez verilen üniversiteler</h2><p class="kt-not">Listedeki hocaların danışmanlığında tamamlanmış tezler.</p>'
             + cubuklar(univ.most_common(12))
@@ -3707,6 +3707,10 @@ def baslik_standart(t: str) -> str:
     t0 = unicodedata.normalize("NFC", t).strip()
     t0 = re.sub(r"\s+", " ", t0)
     t0 = re.sub(r"(?<=\w)[`´](?=\w)", "'", t0)  # Gazali`de -> Gazali'de
+    if str(ROOT / "scripts") not in sys.path:
+        sys.path.insert(0, str(ROOT / "scripts"))
+    from kesme import kesme_duzelt
+    t0 = kesme_duzelt(t0)  # kaynak kaydında düşmüş kesme işareti: Tanrı nın -> Tanrı'nın
     turkce = bool(re.search(r"[çğıöşüÇĞİÖŞÜâîûÂÎÛ]", t0))
     harfler = [c for c in t0 if c.isalpha()]
     # Eski kayıtlarda "DELiLiN OLUŞUMU" gibi noktalı İ yerine küçük i yazılmış büyük harfli adlar da büyük harfli sayılır
@@ -3726,7 +3730,7 @@ def baslik_standart(t: str) -> str:
             t0 = re.sub(r"\w*[ıI]\w*", _i, t0)
     t0 = re.sub(r"\w*ı\w*", lambda m_: m_.group(0).replace("ı", "i") if re.search(r"[wqx]", m_.group(0).lower()) else m_.group(0), t0)
     buyuk1 = (lambda s: ("İ" if s[0] == "i" else s[0].upper()) + s[1:]) if turkce else (lambda s: s[0].upper() + s[1:])
-    kucuk1 = (lambda s: s.replace("I", "ı").replace("İ", "i").lower()) if turkce else (lambda s: s.lower())
+    kucuk1 =(lambda s: s.replace("I", "ı").replace("İ", "i").lower()) if turkce else (lambda s: s.lower())
     out, ilk = [], True
     for w in t0.split(" "):
         m = re.match(r"^([^\w]*)(.*?)([^\w]*)$", w)
@@ -3747,7 +3751,7 @@ def baslik_standart(t: str) -> str:
                     continue
                 if j and parcalar[j - 1] == "-" and len(p_) == 1:  # izafet: Vahdet-i, İhvân-ı
                     continue
-                if j + 2 < len(parcalar) and parcalar[j + 1] == "-" and kucuk1(p_) in ARAP_TAKI and not (ilk and j == 0):
+                if j + 2 < len(parcalar) and parcalar[j + 1] == "-" and (kucuk1(p_) in ARAP_TAKI or re.fullmatch(r"ve['’]\w", kucuk1(p_))) and not (ilk and j == 0):
                     parcalar[j] = kucuk1(p_)  # el-, er-, es- takıları
                     continue
                 parcalar[j] = buyuk1(p_)
