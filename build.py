@@ -3625,6 +3625,7 @@ DP_TUR_AD = {"kitap-tanitimi": "Kitap tanıtımı", "ceviri": "Çeviri", "ceviri
              "soylesi": "Söyleşi", "kitap": "Kitap", "kitap-bolumu": "Kitap bölümü", "bildiri": "Bildiri", "tez": "Tez"}
 _DP = None
 _DP_LISTE_DIGER = []
+_DP_AKADEMI_DIGER = []
 KUCUK_KELIME = {"ve", "ile", "veya", "ya", "da", "de", "ki", "mi", "mı", "mu", "mü", "a", "an", "the", "of", "and", "or",
                 "in", "on", "at", "to", "for", "from", "by", "with", "as", "der", "die", "das"}
 
@@ -3705,7 +3706,8 @@ def baslik_standart(t: str) -> str:
             ilk = ilk or w.endswith((":", "?", ".", "!", "–", "-"))
             continue
         kok = re.split(r"(['’])", govde, maxsplit=1)[0]
-        if not ilk and kucuk1(kok) in KUCUK_KELIME and govde == kok:
+        bas_harf = len(govde) == 1 and govde.isupper() and son.startswith(".")  # ad kısaltması: Gregory A. Boyd
+        if not ilk and not bas_harf and kucuk1(kok) in KUCUK_KELIME and govde == kok:
             govde = kucuk1(govde)
         else:
             parcalar = re.split(r"([-/])", govde)
@@ -3756,7 +3758,7 @@ def harf_duzelt(t: str, dil: str) -> str:
                 continue
             if j and len(p) == 1 and kokler[j - 1] == "-":  # izafet: İhvân-ı, Vahdet-i
                 continue
-            if ilk and j == 0 or p not in KUCUK_KELIME:
+            if ilk and j == 0 or p not in KUCUK_KELIME or (len(govde) == 1 and son.startswith(".")):
                 kokler[j] = buyuk1(p)
         out.append(on + "".join(kokler) + ek + son)
     return " ".join(out)
@@ -3798,8 +3800,8 @@ def dp_veri() -> list:
     duzeltme = yaml.safe_load((DP_DIZIN / "baslik_duzeltme.yaml").read_text(encoding="utf-8")) or {} \
         if (DP_DIZIN / "baslik_duzeltme.yaml").exists() else {}
     sinif = {x["id"]: x for x in sonuc}
-    global _DP_LISTE_DIGER
-    _DP_LISTE_DIGER = []
+    global _DP_LISTE_DIGER, _DP_AKADEMI_DIGER
+    _DP_LISTE_DIGER, _DP_AKADEMI_DIGER = [], []
     liste_ = akademisyen_dizini()
     elle_d = DP_DIZIN / "akademisyen_elle.yaml"
     elle = {str(k): v for k, v in ((yaml.safe_load(elle_d.read_text(encoding="utf-8")) or {}) if elle_d.exists() else {}).items()}
@@ -3830,9 +3832,13 @@ def dp_veri() -> list:
     # Türkiye akademisi listesindeki kişilerin öteki DergiPark makaleleri: yazarı doğrulanmış ve konusu belli olanlar
     gorulen_ = {m["id"] for m in _DP}  # aynı makale iki DergiPark dosyasında da olabilir; ikinci kez eklenmez
     for r, x in akademisyen_dp():
-        if x["durum"] == "konulu" and r["id"] not in gorulen_:
+        if r["id"] in gorulen_:
+            continue
+        if x["durum"] == "konulu":
             _DP.append(dp_kaydi(r, {"basliklar": x["basliklar"], "ilgili_basliklar": x["ilgili"], "yayin_turu": x["tur"]},
                                 duzeltme, dps) | {"kaynak": "dergipark-akademisyen"})
+        elif x["durum"] in ("konusuz", "kelime-yok"):  # bir başlığa bağlanmayanlar yalnız ana sayfadaki listede kullanılır
+            _DP_AKADEMI_DIGER.append(dp_kaydi(r, {"yayin_turu": x["tur"]}, duzeltme, dps))
     _DP += orcid_eserleri()
     _DP += avesis_eserleri(_DP)
     _DP.sort(key=lambda m: (m["tarih"], m["id"]), reverse=True)
@@ -3874,6 +3880,8 @@ def yazar_adi(y: str) -> str:
 
 
 _YAYIM = None
+# Aralık 2026 sayıları yılbaşı gecesi de yayımlandı; o gece çıkanlar Aralık 2026 sayılır (1 Ocak 2027 kararı)
+YILBASI_GECESI = {"2027-01-01": "2026-12-31"}
 
 
 def yayim_tarihi(kimlik) -> str:
@@ -3882,7 +3890,8 @@ def yayim_tarihi(kimlik) -> str:
     if _YAYIM is None:
         d = ROOT / "data" / "dergipark" / "yayim_tarihi.json"
         _YAYIM = json.loads(d.read_text(encoding="utf-8")) if d.exists() else {}
-    return _YAYIM.get(str(kimlik)) or ""
+    t_ = _YAYIM.get(str(kimlik)) or ""
+    return YILBASI_GECESI.get(t_, t_)
 
 
 def ay_yil(tarih: str) -> str:
@@ -3946,6 +3955,8 @@ def orcid_eserleri() -> list:
     if not dosya.exists():
         return []
     out = []
+    dz_ = DP_DIZIN / "baslik_duzeltme.yaml"  # elle düzeltilen başlıklar: DergiPark kimliğine ya da DOI'ye göre
+    duzeltme = (yaml.safe_load(dz_.read_text(encoding="utf-8")) or {}) if dz_.exists() else {}
     for doi, x in json.loads(dosya.read_text(encoding="utf-8")).items():
         if x["durum"] != "konulu":
             continue
@@ -3963,7 +3974,7 @@ def orcid_eserleri() -> list:
                 yazarlar.append(s)
             else:
                 yazarlar[i] = s
-        baslik = x["baslik"]
+        baslik = duzeltme.get(doi) or x["baslik"]
         if baslik.isupper():
             baslik = harf_duzelt(baslik, "tr-TR" if re.search(r"[ÇĞİÖŞÜÂÎÛ]", baslik) else "en-US")
         tanitim = x["tur"] in ("kitap-tanitimi", "ceviri")
@@ -6076,11 +6087,16 @@ def ana_notlar_html(items) -> str:
               if satir
               else f'<h3>Tebrikler <span class="gn-ay">{t_yil}</span></h3><p class="gn-bos">Bu dönemde kayıt yok.</p>')
     yayim_var = any(m.get("yayim") for m in dp_veri())
-    yayin = [m for m in dp_veri() if (m.get("yayim") if yayim_var else len(str(m.get("tarih") or "")) >= 10) and (m["konular"] or m["ilgili"])]
+    # Anahtar kelimesinde din felsefesi geçen makaleler ile listedeki akademisyenlerin (yazarlığı doğrulanmış) bütün makaleleri
+    yayin = list({m["id"]: m for m in _DP_AKADEMI_DIGER + _DP_LISTE_DIGER + dp_veri()
+                  if (m.get("yayim") if yayim_var else len(str(m.get("tarih") or "")) >= 10)}.values())
     yayin.sort(key=lambda m: m["tarih"], reverse=True)
-    # Yeniden eskiye son 20 çalışma; başlıkta ay yazmaz, yayım ayı künyede sayının yanında durur: Dergi, S. 2 (Ekim 2026).
+    # Bu ay ile geçen ayın bütün makaleleri, sayı sınırı olmadan (1 Ocak 2027 kararı); 20'den azsa liste eskilerle 20'ye
+    # tamamlanır. Başlıkta ay yazmaz, yayım ayı künyede sayının yanında durur: Dergi, S. 2 (Ekim 2026).
+    iki_ay = {f"{y_}-{a_:02d}" for y_, a_ in son_aylar(bugun_, 2)}
+    yayin = yayin[:max(20, sum(1 for m in yayin if m["tarih"][:7] >= min(iki_ay)))]
     y_lis = []
-    for m in yayin[:20]:
+    for m in yayin:
         yazar, dergi = dp_kunye(m)
         t_ = str(m.get("tarih") or "")
         ay_ = (f' <span class="gn-tarih">({AYLAR[int(t_[5:7]) - 1]} {t_[:4]})</span>'
