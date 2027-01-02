@@ -4649,6 +4649,11 @@ def diger_yayin_ogeleri(v) -> list:
                        "kaynak": y["kaynak"], "kunye": y["kunye"],
                        "html": eser_adi(y["baglanti"], y["baslik"]) +
                                f'<span class="eser-bilgi">{bilgi}</span>'})
+    # Aynı eserin ORCID ya da DergiPark kopyası önce gelmişse, konusu AVESİS, YÖK ya da elle kaydında verilmiş olabilir
+    konulu = {baslik_anahtari(y["baslik"]) for y in ays if y["konular"]}
+    for o in ogeler:
+        if baslik_anahtari(o["ad"]) in konulu:
+            o["grup"] = "df"
     # Karar (21 Kasım 2026): kişinin kendi yüksek lisans ve doktora tezleri yayın listesine girmez;
     # yalnız yönettiği tezler "Tezler" sekmesinde gösterilir.
     return [o for o in ogeler if o["tur"] != "tez"]
@@ -4791,6 +4796,8 @@ def yayin_paneli(ogeler, slug: str = "", tezler=None, kisi_ad: str = "") -> str:
     ogeler = baglanti_esle(ogeler)
     yok_var = yok_kumesi(slug) is not None if slug else False
     for o in ogeler:
+        # künyesi bilinmeyen eserde "Yazar · , 2025" yerine "Yazar · 2025" yazılır
+        o["html"] = re.sub(r"\s*·\s*,\s*(?=</)", "", re.sub(r"·\s*,\s*(?=\d)", "· ", o["html"]))
         if yok_var and yokta_mi(slug, o["ad"], o["yil"], o["tur"], o.get("kunye", "")):
             o["kaynak"] = "yok"
         k = o.get("kaynak", "fis")
