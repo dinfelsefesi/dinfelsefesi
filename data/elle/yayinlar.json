@@ -814,5 +814,108 @@
     "konular": []
    }
   ]
+ },
+ "Ramazan Ertürk": {
+  "profil": "",
+  "yayinlar": [
+   {
+    "bolum": "Makaleler",
+    "baslik": "Aristoteles'in Ruh Üstüne Adlı Yapıtında Algı Problemi",
+    "yazarlar": [
+     "Ramazan Ertürk"
+    ],
+    "kaynak": "Felsefe Dünyası, S. 27",
+    "yil": "1998",
+    "url": "",
+    "doi": "",
+    "tur": "makale",
+    "konular": []
+   },
+   {
+    "bolum": "Çeviriler",
+    "baslik": "Tanrı'yı Algılamak",
+    "yazarlar": [
+     "William P. Alston",
+     "Ramazan Ertürk"
+    ],
+    "kaynak": "William P. Alston'dan çeviri, Erciyes Üniversitesi Sosyal Bilimler Enstitüsü Dergisi, S. 8, s. 299-308",
+    "yil": "1999",
+    "url": "",
+    "doi": "",
+    "tur": "ceviri",
+    "konular": []
+   },
+   {
+    "bolum": "Makaleler",
+    "baslik": "What Ghazâli Denies and Does Not Deny About Causality",
+    "yazarlar": [
+     "Ramazan Ertürk"
+    ],
+    "kaynak": "Tasavvuf: İlmî ve Akademik Araştırma Dergisi, C. 3, S. 7, s. 231-241",
+    "yil": "2001",
+    "url": "",
+    "doi": "",
+    "tur": "makale",
+    "konular": [
+     "tanri-alem-iliskisi"
+    ]
+   },
+   {
+    "bolum": "Çeviriler",
+    "baslik": "Gadamer'in Yorum Teorisi",
+    "yazarlar": [
+     "E. D. Hirsch",
+     "Ramazan Ertürk"
+    ],
+    "kaynak": "E. D. Hirsch'ten çeviri, İslâmî Araştırmalar, C. 16, S. 3, s. 405-415",
+    "yil": "2003",
+    "url": "https://www.islamiarastirmalar.com/journal_article/gadamerin-yorum-teorisi-gadamers-theory-of-interpretation/",
+    "doi": "",
+    "tur": "ceviri",
+    "konular": []
+   },
+   {
+    "bolum": "Çeviriler",
+    "baslik": "'Dinî İnanç' ile 'Bilimsel İnanç'ın Bir Karşılaştırması",
+    "yazarlar": [
+     "Raphael Demos",
+     "Ramazan Ertürk"
+    ],
+    "kaynak": "Raphael Demos'tan çeviri, Bilimname, S. 2, s. 145-152",
+    "yil": "2003",
+    "url": "",
+    "doi": "",
+    "tur": "ceviri",
+    "konular": []
+   },
+   {
+    "bolum": "Bildiriler",
+    "baslik": "Kur'an'ın Bireysel Hayatı İnşası",
+    "yazarlar": [
+     "Ramazan Ertürk"
+    ],
+    "kaynak": "VII. Kur'an Sempozyumu: Kur'an ve Müslümanlar, Ankara: Fecr Yayınları, s. 143-149",
+    "yil": "2005",
+    "url": "",
+    "doi": "",
+    "tur": "bildiri",
+    "konular": []
+   },
+   {
+    "bolum": "Kitap Bölümleri",
+    "baslik": "Din Felsefesini Kurtarmak ve Onunla Kurtulmak",
+    "yazarlar": [
+     "Ramazan Ertürk"
+    ],
+    "kaynak": "Türkiye'de Din Felsefesi: Mehmet S. Aydın Onuruna içinde, ed. Rahim Acar, Nesrin Bağcı Erciyas, Ankara: Elis Yayınları, s. 145-156",
+    "yil": "2019",
+    "url": "",
+    "doi": "",
+    "tur": "kitap-bolumu",
+    "konular": [
+     "din-felsefesi-tanim-yontem-tarih"
+    ]
+   }
+  ]
  }
 }

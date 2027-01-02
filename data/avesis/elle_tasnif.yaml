@@ -2,6 +2,7 @@
 # 'yanlis-kisi' (yayın çıkarılır). tur: yayın türünü düzeltir. Kararsız bırakılan yayınlar yalnızca kişinin sayfasında 'Diğer' sekmesinde yer alır.
 # 'not' alanı yalnızca okuyan içindir.
 # baslik: yayının adını düzeltir (AVESİS kaydında ada künye eklenmiş olabiliyor).
+# kunye: yayının künyesini düzeltir (ör. çeviri kitaplarda asıl yazar); yıl ayrıca yazılır.
 # YÖK Akademik kayıtları "yok-<kimlik>" anahtarıyla yazılır.
 003ca8b3-03de-4b34-bbfb-2c699c6ebe18:
   karar:
@@ -2357,6 +2358,9 @@ d9222bab-8bc6-4c81-994a-2384b937783b:
   - din-dili
   not: 'Rahim Acar: Teolojik Dilin Mâhiyeti: Thomas Aquinas’ın Benzer Anlam Teorisi,'
 d92ae4ea-d928-45f2-9c67-864667929b76:
+  baslik: Wittgenstein'ın Din Felsefesi
+  tur: ceviri
+  kunye: Donald Hudson'dan çeviri, A Yayınevi, Ankara
   karar:
   - din-dili
   not: 'Ramazan Ertürk: Wittgenstein’in Din Felsefesi'
@@ -9469,3 +9473,15 @@ fd2e2110-15f2-46e5-ace2-6e5ca3483078:
   - din-epistemolojisi
   - tanri-tasavvurlari
   not: 'Yasin Gökhan: Öğrenilmiş Bilemeyiş'
+f2a15df9-7bba-4c45-a001-889cddc61905:
+  tur: ceviri
+  kunye: Frank R. Palmer'dan çeviri, Kitabiyat Yayınları, Ankara
+  not: 'Ramazan Ertürk: Semantik'
+f4f4f277-d009-44b8-8694-cd2479b94472:
+  tur: ceviri
+  kunye: Toshihiko Izutsu'dan çeviri, Anka Yayınları, İstanbul
+  not: 'Ramazan Ertürk: İslam Mistik Düşüncesi Üzerine Makaleler'
+d10840c3-eec6-400d-a639-aff015664e1f:
+  tur: ceviri
+  kunye: "Alfred North Whitehead'den çeviri (yeni baskısı: Sembolizm: Anlamı ve Etkisi, Ankara: Fol Yayınları, 2019), A Yayınevi, Ankara"
+  not: 'Ramazan Ertürk: Sembolizm'

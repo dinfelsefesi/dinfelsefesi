@@ -3080,12 +3080,9 @@
    "Ramazan Ertürk"
   ],
   "baslik": "Var olan bilgi ile bilimdeki değişimin hemşireliğe yansıması",
-  "basliklar": [
-   "din-epistemolojisi",
-   "din-ve-bilim"
-  ],
-  "durum": "konulu",
-  "elle": false,
+  "basliklar": [],
+  "durum": "kapsam-disi",
+  "elle": true,
   "eslesen": [
    "bilgi → din-epistemolojisi",
    "bilim → din-ve-bilim",
@@ -10423,9 +10420,11 @@
    "Ramazan Ertürk"
   ],
   "baslik": "AQUİNOS'LU THOMAS'IN DİN FELSEFESİNDE 'ZAMANIN BAŞLANGICI ve YARATMA' SORUNU",
-  "basliklar": [],
-  "durum": "kelime-yok",
-  "elle": false,
+  "basliklar": [
+   "tanri-alem-iliskisi"
+  ],
+  "durum": "konulu",
+  "elle": true,
   "eslesen": [],
   "ilgili": [],
   "kanit": {
