@@ -1,5 +1,5 @@
 {
- "tarama": "2027-01-02T00:51+03:00",
+ "tarama": "2027-01-02T23:20+03:00",
  "dergiler": {
   "adid": {
    "baslik": "Adıyaman İlahiyat Dergisi",
@@ -1646,6 +1646,7 @@
    "yayin_modeli": "Süreli Yayın (Ocak - Temmuz)",
    "gonderim": "kapali",
    "gonderim_tarih": "30.07.2026",
+   "acilis": "25.01.2027",
    "sureler": {
     "on_kontrol": 28,
     "degerlendirme": 145,
@@ -3073,8 +3074,9 @@
     "okundu": "2026-12-14"
    },
    "yayin_modeli": "Süreli Yayın (Mart - Haziran - Aralık)",
-   "gonderim": "acik",
+   "gonderim": "kapali",
    "gonderim_tarih": "02.01.2027",
+   "acilis": "01.04.2027",
    "sureler": {
     "on_kontrol": 14,
     "degerlendirme": 122,
