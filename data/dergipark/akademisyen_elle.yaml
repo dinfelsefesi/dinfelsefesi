@@ -97,7 +97,7 @@
 '1113114':  # Kendi Yurdunda Yabancı Olmak! Adası Olmadan Yaşamak
   karar: kapsam-disi
 '573047':  # Kierkegaard'da Ahlakın Öznelliği Problemi
-  karar: kapsam-disi
+  karar: [din-ve-ahlak]
 '1072567':  # Kişisel Kimlik Bağlamında Ölümsüzlük Düşüncesinin Temel Dayanakları
   karar: [olum-ve-otesi]
 '569693':  # MANTIKÇI PARADİGMA VE GÜNDELİK DİL FELSEFESİ
@@ -360,3 +360,19 @@
   karar: kapsam-disi
 '967672':  # Aquinos'lu Thomas'ın Din Felsefesinde 'Zamanın Başlangıcı ve Yaratma' Sorunu
   karar: [tanri-alem-iliskisi]
+'1435255':  # Caputo’s Postmodern Understanding of Religion
+  karar: [din-felsefesi-tanim-yontem-tarih]
+'1676183':  # Zayıf Düşünce ve Din: Vattimo’nun Post-metafizik Teolojisi
+  karar: [din-felsefesi-tanim-yontem-tarih]
+'100651':  # Wilfred Cantwell Smith’de Dini Araştırmaların Objektifliği Problemi
+  karar: [din-felsefesi-tanim-yontem-tarih]
+'1788792':  # İlahiyat Metafiziğin Nesi Oluyor? Rasyonel Metafizikten Varoluşçu Teolojiye
+  karar: [din-felsefesi-tanim-yontem-tarih]
+'430238':  # Tanrı-İnsan İlişkileri
+  karar: [tanri-tasavvurlari]
+'429738':  # Doğaya Saygı-Din Felsefesi Açısından Kısa Bir Değerlendirme
+  karar: [din-ve-ahlak]
+'295274':  # Voltaire’in Dinî Hoşgörü Anlayışı ve İslâm’la İlgili Düşüncelerinin Değerlendiri
+  karar: [dini-cesitlilik]
+'276373':  # PEYGAMBER VARİSİ MEVLANA: İNSAN SEVGİSİ MERKEZLİ ÇOĞULCU BİR OKUMA DENEMESİ
+  karar: [dini-cesitlilik]

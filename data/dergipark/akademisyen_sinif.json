@@ -62,9 +62,11 @@
    "Celal Büyük"
   ],
   "baslik": "Wilfred Cantwell Smith’de Dini Araştırmaların Objektifliği Problemi",
-  "basliklar": [],
-  "durum": "konusuz",
-  "elle": false,
+  "basliklar": [
+   "din-felsefesi-tanim-yontem-tarih"
+  ],
+  "durum": "konulu",
+  "elle": true,
   "eslesen": [],
   "ilgili": [],
   "kanit": {
@@ -2718,8 +2720,10 @@
    "Bilal Bekalp"
   ],
   "baslik": "Caputo’s Postmodern Understanding of Religion",
-  "basliklar": [],
-  "durum": "kapsam-disi",
+  "basliklar": [
+   "din-felsefesi-tanim-yontem-tarih"
+  ],
+  "durum": "konulu",
   "elle": true,
   "eslesen": [
    "hermeneutics → din-dili"
@@ -3249,9 +3253,11 @@
    "Bilal Bekalp"
   ],
   "baslik": "Zayıf Düşünce ve Din: Vattimo’nun Post-metafizik Teolojisi",
-  "basliklar": [],
-  "durum": "konusuz",
-  "elle": false,
+  "basliklar": [
+   "din-felsefesi-tanim-yontem-tarih"
+  ],
+  "durum": "konulu",
+  "elle": true,
   "eslesen": [],
   "ilgili": [],
   "kanit": {
@@ -3772,9 +3778,11 @@
    "Rafız Manafov"
   ],
   "baslik": "İlahiyat Metafiziğin Nesi Oluyor? Rasyonel Metafizikten Varoluşçu Teolojiye",
-  "basliklar": [],
-  "durum": "konusuz",
-  "elle": false,
+  "basliklar": [
+   "din-felsefesi-tanim-yontem-tarih"
+  ],
+  "durum": "konulu",
+  "elle": true,
   "eslesen": [],
   "ilgili": [],
   "kanit": {
@@ -5373,9 +5381,11 @@
    "Rıfat Atay"
   ],
   "baslik": "PEYGAMBER VARİSİ MEVLANA: İNSAN SEVGİSİ MERKEZLİ ÇOĞULCU BİR OKUMA DENEMESİ",
-  "basliklar": [],
-  "durum": "kelime-yok",
-  "elle": false,
+  "basliklar": [
+   "dini-cesitlilik"
+  ],
+  "durum": "konulu",
+  "elle": true,
   "eslesen": [],
   "ilgili": [],
   "kanit": {
@@ -5672,9 +5682,11 @@
    "Mehmet Fatih Kalın"
   ],
   "baslik": "Voltaire’in Dinî Hoşgörü Anlayışı ve İslâm’la İlgili Düşüncelerinin Değerlendirilmesi",
-  "basliklar": [],
-  "durum": "konusuz",
-  "elle": false,
+  "basliklar": [
+   "dini-cesitlilik"
+  ],
+  "durum": "konulu",
+  "elle": true,
   "eslesen": [],
   "ilgili": [],
   "kanit": {
@@ -6850,9 +6862,11 @@
    "Metin Yasa"
   ],
   "baslik": "Doğaya Saygı-Din Felsefesi Açısından Kısa Bir Değerlendirme",
-  "basliklar": [],
-  "durum": "kelime-yok",
-  "elle": false,
+  "basliklar": [
+   "din-ve-ahlak"
+  ],
+  "durum": "konulu",
+  "elle": true,
   "eslesen": [],
   "ilgili": [],
   "kanit": {
@@ -6865,9 +6879,11 @@
    "Rahim Acar"
   ],
   "baslik": "Tanrı-İnsan İlişkileri",
-  "basliklar": [],
-  "durum": "kelime-yok",
-  "elle": false,
+  "basliklar": [
+   "tanri-tasavvurlari"
+  ],
+  "durum": "konulu",
+  "elle": true,
   "eslesen": [],
   "ilgili": [],
   "kanit": {
@@ -8009,8 +8025,10 @@
    "Rahim Acar"
   ],
   "baslik": "Kierkegaard'da Ahlakın Öznelliği Problemi",
-  "basliklar": [],
-  "durum": "kapsam-disi",
+  "basliklar": [
+   "din-ve-ahlak"
+  ],
+  "durum": "konulu",
   "elle": true,
   "eslesen": [
    "oznel ahlak → din-ve-ahlak",
