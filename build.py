@@ -4206,7 +4206,7 @@ def avesis_veri() -> dict:
                 ham = re.sub(r"(?<=[a-zçğıöşü])(?=İ[a-zçğıöşü])", " ", ham)
             baslik = e_.get("baslik") or baslik_standart(baslik_temizle(ham, ad_))
             ogeler.append({"kimlik": kimlik, "sahip": ad_, "baslik": baslik, "yazarlar": yazarlar, "yil": y["yil"],
-                           "tur": e_.get("tur") or avesis_tur(y["bolum"], y["baslik"], y["kaynak"]), "kunye": avesis_kunye(y["kaynak"], y["yil"]) if kaynak == "avesis" else
+                           "tur": e_.get("tur") or avesis_tur(y["bolum"], y["baslik"], y["kaynak"]), "kunye": e_["kunye"] if e_.get("kunye") else avesis_kunye(y["kaynak"], y["yil"]) if kaynak == "avesis" else
                            yok_kunye_ek(y, yok_kunye(y["kaynak"], y["yil"], y["bolum"])) if kaynak == "yok" else kisisel_kunye(y["kaynak"], y["yil"]),
                            "baglanti": f'https://doi.org/{y["doi"]}' if y.get("doi") else
                            (bulunan or {}).get("sayfa") or (y["url"] if kaynak in ("avesis", "elle") else ""), "doi": bool(y.get("doi")),
@@ -4339,6 +4339,9 @@ def baslik_esit(a: str, yil: str, kayitlar: list, yazarlar=None) -> bool:
         if k == b:
             # "Din Felsefesi" gibi kısa ve genel adlar farklı yıllarda ya da farklı yazarlarca yazılmış farklı eserlerdir
             if len(k) < 25 and ((yil and y and str(yil) != str(y)) or (soy and ek and ek[0] and not soy & ek[0])):
+                continue
+            # Uzun adlarda hem yazar hem yıl ayrıysa bunlar da farklı yayınlardır (kitap ile aynı adı taşıyan tanıtım yazısı)
+            if yil and y and str(yil) != str(y) and soy and ek and ek[0] and not soy & ek[0]:
                 continue
             return True
         kisa, uzun = sorted((k, b), key=len)
@@ -4535,9 +4538,11 @@ def akademi_verisi() -> dict:
     veri = dp_veri()
     import dergipark_siniflandir as dps
     # yazarı doğrulanmış ama hiçbir başlığa girmeyen DergiPark makaleleri yalnızca kişinin sayfasında listelenir
+    dz_ = DP_DIZIN / "baslik_duzeltme.yaml"  # elle düzeltilen başlıklar kişi sayfasında da geçerlidir
+    duzeltme_ = (yaml.safe_load(dz_.read_text(encoding="utf-8")) or {}) if dz_.exists() else {}
     for r, x in akademisyen_dp():
         if x["durum"] != "konulu":
-            m = dp_kaydi(r, {}, {}, dps)
+            m = dp_kaydi(r, {}, duzeltme_, dps)
             for ad_ in x["akademisyenler"]:
                 if slugify(ad_) in _AKADEMI:
                     _AKADEMI[slugify(ad_)]["dp_diger"].append(m)
@@ -4657,8 +4662,8 @@ DP_YAYIN_TUR = {"": "makale", "kitap-tanitimi": "kitap-tanitimi", "ceviri": "cev
                 "soylesi": "soylesi", "kitap": "kitap", "kitap-bolumu": "kitap-bolumu", "bildiri": "bildiri", "tez": "tez"}
 
 
-KAYNAK_SIRA = {"yok": 0, "elle": 0, "avesis": 1, "kisisel": 2, "orcid": 3, "dergipark": 4, "fis": 5}
-KAYNAK_AD = {"avesis": "AVESİS", "kisisel": "Kişisel site", "orcid": "ORCID", "dergipark": "DergiPark"}
+KAYNAK_SIRA = {"yok": 0, "avesis": 1, "kisisel": 2, "orcid": 3, "dergipark": 4, "elle": 4, "fis": 5}
+KAYNAK_AD = {"elle": "Künye taraması", "avesis": "AVESİS", "kisisel": "Kişisel site", "orcid": "ORCID", "dergipark": "DergiPark"}
 
 
 def yok_tarihi() -> str:
