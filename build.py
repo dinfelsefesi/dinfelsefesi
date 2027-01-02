@@ -4633,7 +4633,10 @@ def diger_yayin_ogeleri(v) -> list:
     # AVESİS ve kişisel site kayıtları YÖK kayıtlarından önce gelir; aynı yayının YÖK kopyası ayıklanır
     ays = (avesis_veri().get(slugify(v["p"]["ad"])) or {}).get("yayinlar", [])
     for y in sorted(ays, key=lambda y: (y["kaynak"] != "yok", y["yil"] or "0"), reverse=True):
-        if y["konular"] or baslik_esit(y["baslik"], y["yil"], kayitlar):
+        # Konusu olan eser genelde din felsefesi listesinden gelmiştir ve burada atlanır. Başka birinin aynı adlı eseri yüzünden
+        # o listeye girememişse kişinin sayfasında yine din felsefesi sekmesinde gösterilir.
+        d_ = y["baglanti"].lower().removeprefix("https://doi.org/") if y["doi"] else ""
+        if (d_ and d_ in doiler) or baslik_esit(y["baslik"], y["yil"], kayitlar):
             continue
         if y["kaynak"] == "yok" and y["tur"] == "kitap-bolumu":
             kb = baslik_anahtari(y["baslik"])
@@ -4642,7 +4645,7 @@ def diger_yayin_ogeleri(v) -> list:
                 continue
         kayitlar.append((baslik_anahtari(y["baslik"]), y["yil"]))
         bilgi = ", ".join(x for x in [e(y["kunye"]), e(y["yil"])] if x)
-        ogeler.append({"grup": "diger", "tur": y["tur"] if y["tur"] in YAYIN_TUR_AD else "diger", "yil": y["yil"], "ad": y["baslik"],
+        ogeler.append({"grup": "df" if y["konular"] else "diger", "tur": y["tur"] if y["tur"] in YAYIN_TUR_AD else "diger", "yil": y["yil"], "ad": y["baslik"],
                        "kaynak": y["kaynak"], "kunye": y["kunye"],
                        "html": eser_adi(y["baglanti"], y["baslik"]) +
                                f'<span class="eser-bilgi">{bilgi}</span>'})
