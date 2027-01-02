@@ -792,7 +792,7 @@ ul.bk-oku{list-style:none;margin:0 0 1rem;padding:0;font-size:.98rem}
 .yayin-liste .eser-bilgi{display:block}
 .yt{display:inline-block;font-family:var(--sans);font-size:.75rem;font-weight:600;letter-spacing:.03em;text-transform:uppercase;
   padding:.05rem .4rem;border-radius:4px;margin-right:.45rem;vertical-align:.12em;border:1px solid currentColor;color:var(--ink-soft)}
-.yt-kitap{background:var(--accent);border-color:var(--accent);color:#fff}
+.yt-kitap{color:#2f6650}
 .yt-kitap-bolumu{color:var(--accent)}
 .yt-makale{color:var(--gold)}
 .yt-bildiri,.yt-tez{color:var(--accent-ink)}
